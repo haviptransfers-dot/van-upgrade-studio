@@ -90,15 +90,19 @@ describe("homepage header logo", () => {
   });
 
   it("centres the logo on the full header width on mobile and keeps it left on desktop", () => {
-    for (const cls of ["absolute", "left-1/2", "top-0", "h-full", "-translate-x-1/2"]) {
+    for (const cls of ["absolute", "left-1/2", "top-0", "h-[72px]", "-translate-x-1/2"]) {
       expect(brandWrap).toContain(cls);
     }
+    // h-full would stretch the wrapper over the whole expanded nav, so the logo
+    // would float on top of open-menu links such as Gallery or About and block taps.
+    expect(brandWrap).not.toContain("h-full");
     for (const cls of ["md:static", "md:h-auto", "md:translate-x-0", "md:flex-none", "md:justify-start"]) {
       expect(brandWrap).toContain(cls);
     }
-    for (const cls of ["absolute", "left-1/2", "top-0", "h-full", "-translate-x-1/2", "md:static", "md:h-auto", "md:translate-x-0", "md:justify-start"]) {
+    for (const cls of ["absolute", "left-1/2", "top-0", "h-[72px]", "-translate-x-1/2", "md:static", "md:h-auto", "md:translate-x-0", "md:justify-start"]) {
       expect(snapshotBrand).toContain(cls);
     }
+    expect(snapshotBrand).not.toContain("h-full");
     for (const cls of ["relative", "min-h-[72px]", "md:min-h-[84px]"]) {
       expect(navRow).toContain(cls);
       expect(snapshotRow).toContain(cls);
@@ -115,6 +119,7 @@ describe("homepage header logo", () => {
   it("ships the snapshot's own sizing rules in the critical stylesheet", () => {
     expect(critical).toContain("--header: 0 0% 0%;");
     expect(critical).toContain(".h-16 { height: 4rem; }");
+    expect(critical).toContain(".h-\\[72px\\] { height: 72px; }");
     expect(critical).toContain(".w-auto { width: auto; }");
     expect(critical).toContain(".py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }");
     expect(critical).toContain(".flex-1 { flex: 1 1 0%; }");

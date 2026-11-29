@@ -135,6 +135,7 @@
 }
 
 .h-16 { height: 4rem; }
+.h-\[72px\] { height: 72px; }
 .w-auto { width: auto; }
 .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
 .flex-1 { flex: 1 1 0%; }
