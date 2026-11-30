@@ -70,6 +70,7 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
 
   return <>
       {/* Services */}
+      <DeferredSection anchor="calculator"><PriceCalculator /></DeferredSection>
       <section id="services" className="home-services relative py-16 md:py-24 px-4 overflow-hidden bg-card/70 backdrop-blur-sm">
         <DeferredBackground src={bgServices} className="absolute inset-0 bg-cover bg-center md:bg-fixed opacity-10" />
         <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-transparent to-background/40" aria-hidden="true" />
@@ -127,7 +128,6 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
       </section>
 
       <DeferredSection anchor="gallery" placeholderClass="min-h-[1100px]"><Gallery home={home} /></DeferredSection>
-      <DeferredSection anchor="calculator"><PriceCalculator /></DeferredSection>
       <DeferredSection placeholderClass="min-h-[100px]"><PaymentMethods /></DeferredSection>
       <DeferredSection><ReviewsComponent /></DeferredSection>
       <DeferredSection><FAQ home={home} /></DeferredSection>

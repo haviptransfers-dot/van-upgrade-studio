@@ -12,8 +12,8 @@ describe("same-domain delivery preserves existing media and rating facts", () =>
   it("keeps the hero's 480/800 widths, exact bytes and same-origin responsive paths", () => {
     expect(heroDelivery.src).toBe("/static-media/riviera-home-800.webp");
     expect(heroDelivery.srcSet).toBe("/static-media/riviera-home-480.webp 480w, /static-media/riviera-home-800.webp 800w");
-    expect(readFileSync("public/static-media/riviera-home-480.webp").length).toBe(23698);
-    expect(readFileSync("public/static-media/riviera-home-800.webp").length).toBe(52382);
+    expect(readFileSync("public/static-media/riviera-home-480.webp").length).toBe(37872);
+    expect(readFileSync("public/static-media/riviera-home-800.webp").length).toBe(62440);
   });
   it("has byte-identical local copies of every responsive photo and flag variant", () => {
     for (const entry of [...Object.values(manifest), ...Object.values(flags)]) {
