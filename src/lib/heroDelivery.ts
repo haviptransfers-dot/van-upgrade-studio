@@ -1,5 +1,5 @@
-import mobile from "../assets/hero-acropolis-480.webp.asset.json";
-import desktop from "../assets/hero-acropolis-800.webp.asset.json";
+import mobile from "../assets/hero-acropolis-night-480.webp.asset.json";
+import desktop from "../assets/hero-acropolis-night-800.webp.asset.json";
 import { hostedImageUrl } from "./mediaUrl";
 export { hostedImageUrl } from "./mediaUrl";
 
