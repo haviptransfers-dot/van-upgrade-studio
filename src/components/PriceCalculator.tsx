@@ -39,7 +39,9 @@ const tieredPrices: Partial<Record<ServiceKey, { upTo4: number; fiveToSeven: num
 
 // The form is laid out once at this width (the desktop proportions) and scaled down to fit narrower
 // screens, so every screen keeps the same side-by-side arrangement instead of stacking.
-const FORM_DESIGN_WIDTH = 620;
+const FORM_DESIGN_WIDTH = 900;
+// Narrow screens: services + time/pax side by side, price below both.
+const COMPACT_DESIGN_WIDTH = 470;
 
 // useLayoutEffect warns during server rendering; the static pages render this component too.
 const useIsomorphicLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
@@ -55,6 +57,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
 
   const hostRef = useRef<HTMLDivElement>(null);
   const [zoom, setZoom] = useState(1);
+  const [compact, setCompact] = useState(false);
 
   useIsomorphicLayoutEffect(() => {
     const host = hostRef.current;
@@ -62,7 +65,9 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
     const measure = () => {
       const width = host.clientWidth;
       if (width <= 0) return;
-      const next = Math.min(1, width / FORM_DESIGN_WIDTH);
+      const isCompact = width < FORM_DESIGN_WIDTH;
+      setCompact(isCompact);
+      const next = Math.min(1, width / (isCompact ? COMPACT_DESIGN_WIDTH : FORM_DESIGN_WIDTH));
       setZoom((prev) => (Math.abs(prev - next) < 0.001 ? prev : next));
     };
     measure();
@@ -133,9 +138,9 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
         <div ref={hostRef} className="w-full overflow-hidden">
           <div
             className="mx-auto"
-            style={scaled ? { zoom: String(zoom), width: FORM_DESIGN_WIDTH } : undefined}
+            style={scaled ? { zoom: String(zoom), width: compact ? COMPACT_DESIGN_WIDTH : FORM_DESIGN_WIDTH } : undefined}
           >
-            <div className="grid grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)_minmax(0,1.2fr)] items-start gap-3">
+            <div className={`grid ${compact ? "grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]" : "grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)_minmax(0,1.2fr)]"} items-start gap-3`}>
             {/* Service */}
             <div className="min-w-0 bg-background border border-border rounded-md p-4">
               <label className="block text-[10px] tracking-[0.2em] uppercase text-primary mb-3">
@@ -245,7 +250,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
             </div>
 
             {/* Result */}
-            <div className="min-w-0 rounded-md p-4 text-center border border-primary bg-gradient-to-br from-primary/10 to-background">
+            <div className={`min-w-0 ${compact ? "col-span-2" : ""} rounded-md p-4 text-center border border-primary bg-gradient-to-br from-primary/10 to-background`}>
               <div className="font-display text-5xl text-primary leading-none mb-1">€{total}</div>
               {night && <p className="text-sm text-foreground mt-2 mb-2">{t("calc.nightIncluded")}</p>}
               <p className="text-[10px] tracking-[0.15em] uppercase text-muted-foreground mb-3">
