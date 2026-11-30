@@ -102,7 +102,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
         <div className="grid grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)_minmax(0,1.2fr)] items-start gap-1.5 sm:gap-2 md:gap-3">
         {/* Service */}
         <div className="min-w-0 bg-background border border-border rounded-md p-1.5 sm:p-3 md:p-4">
-          <label className="block text-[8px] sm:text-[10px] tracking-[0.08em] sm:tracking-[0.2em] uppercase text-primary mb-2 sm:mb-3 [overflow-wrap:anywhere]">
+          <label className="block text-[7px] sm:text-[10px] tracking-normal sm:tracking-[0.2em] uppercase text-primary mb-2 sm:mb-3 [overflow-wrap:anywhere]">
             {t("calc.selectService")}
           </label>
           <div className="grid grid-cols-2 gap-1 sm:gap-2">
@@ -110,7 +110,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
               <button
                 key={s.key}
                 onClick={() => setService(s.key)}
-                className={`min-w-0 text-[8px] sm:text-[10px] md:text-[11px] leading-tight uppercase px-1 py-1.5 sm:px-2 sm:py-2 rounded-sm border transition-all ${
+                className={`min-w-0 text-[7px] sm:text-[10px] md:text-[11px] leading-tight max-sm:whitespace-normal max-sm:[overflow-wrap:anywhere] uppercase px-1 py-1.5 sm:px-2 sm:py-2 rounded-sm border transition-all ${
                   service === s.key
                     ? "bg-primary text-primary-foreground border-primary font-semibold"
                     : "border-border text-muted-foreground hover:border-primary hover:text-primary"
@@ -125,7 +125,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
         <div className="min-w-0 grid grid-cols-[minmax(0,1fr)] gap-1.5 sm:gap-2 md:gap-3">
         {/* Pick-up time */}
         <div className="bg-background border border-border rounded-md p-1.5 sm:p-3 md:p-4">
-          <label htmlFor="calc-pickup-time" className="block text-[8px] sm:text-[10px] tracking-[0.08em] sm:tracking-[0.2em] uppercase text-primary mb-2 sm:mb-3 [overflow-wrap:anywhere]">
+          <label htmlFor="calc-pickup-time" className="block text-[7px] sm:text-[10px] tracking-normal sm:tracking-[0.2em] uppercase text-primary mb-2 sm:mb-3 [overflow-wrap:anywhere]">
             {t("calc.pickupTime")}
           </label>
           <input
@@ -140,7 +140,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
         {/* Passengers */}
         {!isFixed && (
           <div className="bg-background border border-border rounded-md p-1.5 sm:p-3 md:p-4">
-            <label className="block text-[8px] sm:text-[10px] tracking-[0.08em] sm:tracking-[0.2em] uppercase text-primary mb-2 sm:mb-3 [overflow-wrap:anywhere]">
+            <label className="block text-[7px] sm:text-[10px] tracking-normal sm:tracking-[0.2em] uppercase text-primary mb-2 sm:mb-3 [overflow-wrap:anywhere]">
               {t("calc.passengers")}
             </label>
             <div className="flex items-center justify-center gap-0.5 sm:gap-2 md:gap-3">
@@ -224,15 +224,15 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
           >
             <Button className="w-full min-w-0 h-auto min-h-8 sm:min-h-10 px-1 sm:px-4 gap-1 sm:gap-2 bg-primary text-primary-foreground hover:bg-primary/80 uppercase text-[7px] sm:text-[11px] leading-tight font-bold py-1.5 sm:py-2 whitespace-normal [overflow-wrap:anywhere]">
               <MessageCircle className="w-3 h-3 sm:w-4 sm:h-4 shrink-0" />
-              {t("calc.bookWhatsapp")}
+              <span className="min-w-0 [overflow-wrap:anywhere] sm:contents">{t("calc.bookWhatsapp")}</span>
             </Button>
           </a>
           <Button asChild variant="outline" className="w-full min-w-0 h-auto min-h-8 sm:min-h-10 mt-2 px-1 sm:px-4 gap-1 sm:gap-2 py-1.5 sm:py-2 text-[7px] sm:text-sm leading-tight whitespace-normal [overflow-wrap:anywhere] border-foreground/20 text-foreground hover:bg-foreground/10">
-            <a href={emailUrl}><Mail className="w-3 h-3 sm:w-4 sm:h-4 shrink-0" />{t("calc.bookEmail")}</a>
+            <a href={emailUrl}><Mail className="w-3 h-3 sm:w-4 sm:h-4 shrink-0" /><span className="min-w-0 [overflow-wrap:anywhere] sm:contents">{t("calc.bookEmail")}</span></a>
           </Button>
           <div className="flex flex-wrap justify-center items-center gap-x-1 sm:gap-x-4 gap-y-1 sm:gap-y-2 mt-2 sm:mt-4">
             {(t("calc.includes", { returnObjects: true }) as string[]).slice(0, hideChildSeats ? -1 : undefined).map((item) => (
-              <span key={item} className="text-[7px] sm:text-[9px] tracking-[0.05em] sm:tracking-[0.15em] uppercase text-muted-foreground">
+              <span key={item} className="max-sm:min-w-0 max-sm:[overflow-wrap:anywhere] text-[7px] sm:text-[9px] tracking-[0.05em] sm:tracking-[0.15em] uppercase text-muted-foreground">
                 <span className="text-primary">✓</span> {item}
               </span>
             ))}
@@ -240,7 +240,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
               href={`https://wa.me/306949393700?text=${encodeURIComponent(t("calc.askOtherMsg"))}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[7px] sm:text-[9px] tracking-[0.05em] sm:tracking-[0.15em] uppercase text-primary hover:text-primary/80 underline underline-offset-2"
+              className="max-sm:min-w-0 max-sm:[overflow-wrap:anywhere] text-[7px] sm:text-[9px] tracking-[0.05em] sm:tracking-[0.15em] uppercase text-primary hover:text-primary/80 underline underline-offset-2"
             >
               ✉ {t("calc.askOther")}
             </a>
