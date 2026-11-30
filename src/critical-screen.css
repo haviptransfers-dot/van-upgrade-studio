@@ -90,6 +90,7 @@
 .home-hero-description { max-width: 440px; font-size: 16px; line-height: 1.8; margin: 0 0 32px; }
 .home-hero-shade { background: var(--hero-shade); }
 .home-hero-photo { object-position: 60% center; }
+@media (min-width: 768px) { .home-hero { align-items: flex-end; } .home-hero-photo { object-fit: contain; object-position: center top; animation: none; } }
 .home-hero-actions { max-width: 530px; align-items: center; gap: 8px 12px; }
 .home-hero-actions > a:first-child { flex-basis: 100%; margin-bottom: 4px; }
 .home-hero-primary { min-height: 52px; height: auto; padding: 12px 24px; white-space: normal; line-height: 1.5; }
