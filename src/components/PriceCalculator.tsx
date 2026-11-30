@@ -39,7 +39,7 @@ const tieredPrices: Partial<Record<ServiceKey, { upTo4: number; fiveToSeven: num
 
 // The form is laid out once at this width (the desktop proportions) and scaled down to fit narrower
 // screens, so every screen keeps the same side-by-side arrangement instead of stacking.
-const FORM_DESIGN_WIDTH = 900;
+const FORM_DESIGN_WIDTH = 620;
 
 // useLayoutEffect warns during server rendering; the static pages render this component too.
 const useIsomorphicLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
@@ -116,8 +116,8 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
   );
 
   return (
-    <section id="calculator" className="py-8 md:py-10 px-4 bg-card">
-      <div className="container mx-auto max-w-xl lg:max-w-6xl">
+    <section id="calculator" className="py-8 md:py-10 px-2 md:px-4 bg-card">
+      <div className="container px-0 md:px-8 mx-auto max-w-xl lg:max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
