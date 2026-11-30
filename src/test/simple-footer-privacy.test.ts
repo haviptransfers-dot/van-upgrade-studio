@@ -27,4 +27,12 @@ describe("Athens tour article image alts", () => {
   it("keeps the Facebook page name in the Contact section unchanged", () => {
     expect(readFileSync("src/components/HomeSections.tsx", "utf8")).toContain('value: "H&A Tours ΕΕ"');
   });
+
+  it("does not repeat the Instagram/Facebook icons in the shared footer", () => {
+    const footer = readFileSync("src/components/SiteFooter.tsx", "utf8");
+    expect(footer).not.toContain("instagram.com");
+    expect(footer).not.toContain("facebook.com");
+    expect(footer).not.toContain("aria-label=\"Instagram\"");
+    expect(footer).not.toContain("aria-label=\"Facebook\"");
+  });
 });
