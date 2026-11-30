@@ -86,7 +86,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
 
   return (
     <section id="calculator" className="py-16 md:py-24 px-4 bg-card">
-      <div className="container mx-auto max-w-xl">
+      <div className="container mx-auto max-w-xl lg:max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -99,12 +99,13 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
           </h2>
         </motion.div>
 
+        <div className="lg:grid lg:grid-cols-[1.4fr_1fr] lg:items-start lg:gap-6">
         {/* Service */}
         <div className="bg-background border border-border rounded-md p-4 md:p-6 mb-4">
           <label className="block text-[10px] tracking-[0.2em] uppercase text-primary mb-3">
             {t("calc.selectService")}
           </label>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
             {services.map((s) => (
               <button
                 key={s.key}
@@ -121,6 +122,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
           </div>
         </div>
 
+        <div>
         {/* Pick-up time */}
         <div className="bg-background border border-border rounded-md p-4 md:p-6 mb-4">
           <label htmlFor="calc-pickup-time" className="block text-[10px] tracking-[0.2em] uppercase text-primary mb-3">
@@ -241,6 +243,8 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
               ✉ {t("calc.askOther")}
             </a>
           </div>
+        </div>
+        </div>
         </div>
       </div>
     </section>
