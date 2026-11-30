@@ -12,28 +12,6 @@ export default {
     "תצוגת Mercedes Vito VIP של H&A Tours עם מבטים חיצוניים, פנימיים ותקריבים של פרטים",
     "אם חוגרת את ילדה בכיסא בטיחות בתוך Mercedes Vito VIP, עם האקרופוליס ברקע"
   ],
-  "showcaseSlides": [
-    {
-      "title": "היכנסו ליוקרה",
-      "subtitle": "עור איכותי. תא נוסעים שקט במיוחד.",
-      "alt": "Mercedes Vito VIP עם דלת צד פתוחה במוסך יוקרתי"
-    },
-    {
-      "title": "מחשבה בכל פרט",
-      "subtitle": "כל משטח, בגימור מושלם.",
-      "alt": "תקריב של ידית הדלת של Mercedes Vito VIP"
-    },
-    {
-      "title": "לכל מקום ביוון",
-      "subtitle": "מאתונה למטאורה — בנוחות מוחלטת.",
-      "alt": "Mercedes Vito VIP בכביש הררי ציורי"
-    },
-    {
-      "title": "מרחב להירגע",
-      "subtitle": "עד 7 נוסעים. מרווח נדיב לרגליים.",
-      "alt": "תא נוסעים אחורי של Mercedes Vito VIP עם מושבי עור בגוון קוניאק"
-    }
-  ],
   "roadAlt": "Mercedes Vito VIP נוסע בכביש המהיר",
   "childPhotoAlts": [
     "אם חוגרת את ילדה המחייך בכיסא בטיחות בתוך Mercedes Vito VIP, עם האקרופוליס של אתונה ברקע"

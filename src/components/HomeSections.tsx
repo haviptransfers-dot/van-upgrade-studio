@@ -20,7 +20,6 @@ import bgCta from "@/assets/wall-3.webp";
 import bgContact from "@/assets/showcase-3.webp";
 const FleetArticleLinks = lazy(() => import("@/components/FleetArticleLinks"));
 const Gallery = lazy(() => import("@/components/Gallery"));
-const Showcase = lazy(() => import("@/components/Showcase"));
 const PhotoWall = lazy(() => import("@/components/PhotoWall"));
 const PrivateTours = lazy(() => import("@/components/PrivateTours"));
 const PriceCalculator = lazy(() => import("@/components/PriceCalculator"));
@@ -98,7 +97,6 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
       <RelatedTravelLinks piraeus={port} hub={home} />
       {homeExtra?.sections && <HomeExtraSections sections={homeExtra.sections} />}
 
-      <DeferredSection placeholderClass="h-[240vh] min-h-[1760px] md:h-[400vh]"><Showcase /></DeferredSection>
       <DeferredSection placeholderClass="h-[60vh] min-h-[440px] md:h-screen"><PhotoWall /></DeferredSection>
       <DeferredSection anchor="tours" placeholderClass="min-h-[900px]"><PrivateTours /></DeferredSection>
 

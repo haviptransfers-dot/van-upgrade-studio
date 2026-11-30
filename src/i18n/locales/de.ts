@@ -12,28 +12,6 @@ export default {
     "Präsentation des Mercedes Vito VIP von H&A Tours mit Außen-, Innen- und Detailansichten",
     "Mutter sichert ihr Kind in einem Kindersitz im Mercedes Vito VIP, mit der Akropolis im Hintergrund"
   ],
-  "showcaseSlides": [
-    {
-      "title": "Steigen Sie in Luxus ein",
-      "subtitle": "Hochwertiges Leder. Flüsterleiser Innenraum.",
-      "alt": "Mercedes Vito VIP mit offener Seitentür in einer luxuriösen Garage"
-    },
-    {
-      "title": "Bis ins Detail gestaltet",
-      "subtitle": "Jede Oberfläche perfekt verarbeitet.",
-      "alt": "Nahaufnahme des Türgriffs eines Mercedes Vito VIP"
-    },
-    {
-      "title": "Überall in Griechenland",
-      "subtitle": "Von Athen bis Meteora — in absolutem Komfort.",
-      "alt": "Mercedes Vito VIP auf einer malerischen Bergstraße"
-    },
-    {
-      "title": "Raum zum Entspannen",
-      "subtitle": "Bis zu 7 Fahrgäste. Großzügige Beinfreiheit.",
-      "alt": "Fond des Mercedes Vito VIP mit cognacfarbenen Ledersitzen"
-    }
-  ],
   "roadAlt": "Mercedes Vito VIP auf der Autobahn",
   "childPhotoAlts": [
     "Mutter sichert ihr lächelndes Kind in einem Kindersitz im Mercedes Vito VIP, mit der Akropolis von Athen im Hintergrund"
