@@ -85,13 +85,13 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
   );
 
   return (
-    <section id="calculator" className="py-16 md:py-24 px-4 bg-card">
+    <section id="calculator" className="py-8 md:py-10 px-4 bg-card">
       <div className="container mx-auto max-w-xl lg:max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-8 md:mb-10"
+          className="text-center mb-5 md:mb-6"
         >
           <p className="text-primary uppercase tracking-[0.2em] text-xs md:text-sm mb-3">{t("calc.eyebrow")}</p>
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold">
@@ -99,18 +99,18 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
           </h2>
         </motion.div>
 
-        <div className="lg:grid lg:grid-cols-[1.4fr_1fr] lg:items-start lg:gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr_1.2fr] items-start gap-3">
         {/* Service */}
-        <div className="bg-background border border-border rounded-md p-4 md:p-6 mb-4">
+        <div className="min-w-0 bg-background border border-border rounded-md p-3 md:p-4">
           <label className="block text-[10px] tracking-[0.2em] uppercase text-primary mb-3">
             {t("calc.selectService")}
           </label>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+          <div className="grid grid-cols-2 gap-2">
             {services.map((s) => (
               <button
                 key={s.key}
                 onClick={() => setService(s.key)}
-                className={`text-[11px] tracking-wide uppercase px-2 py-3 rounded-sm border transition-all ${
+                className={`min-w-0 text-[11px] uppercase px-2 py-2 rounded-sm border transition-all ${
                   service === s.key
                     ? "bg-primary text-primary-foreground border-primary font-semibold"
                     : "border-border text-muted-foreground hover:border-primary hover:text-primary"
@@ -122,9 +122,9 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
           </div>
         </div>
 
-        <div>
+        <div className="min-w-0 grid gap-3">
         {/* Pick-up time */}
-        <div className="bg-background border border-border rounded-md p-4 md:p-6 mb-4">
+        <div className="bg-background border border-border rounded-md p-3 md:p-4">
           <label htmlFor="calc-pickup-time" className="block text-[10px] tracking-[0.2em] uppercase text-primary mb-3">
             {t("calc.pickupTime")}
           </label>
@@ -139,11 +139,11 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
 
         {/* Passengers */}
         {!isFixed && (
-          <div className="bg-background border border-border rounded-md p-4 md:p-6 mb-4">
+          <div className="bg-background border border-border rounded-md p-3 md:p-4">
             <label className="block text-[10px] tracking-[0.2em] uppercase text-primary mb-3">
               {t("calc.passengers")}
             </label>
-            <div className="flex items-center justify-center gap-4">
+            <div className="flex items-center justify-center gap-3">
               <button
                 onClick={() => setPax((p) => Math.max(1, p - 1))}
                 aria-label={t("seoUi.uiTranslations.Decrease passengers")}
@@ -164,7 +164,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
               {t("calc.maxPax")}
             </p>
 
-            <div className="flex items-center justify-between gap-3 mt-4 pt-4 border-t border-border">
+            <div className="flex items-center justify-between gap-3 mt-3 pt-3 border-t border-border">
               <span className="text-sm text-foreground flex items-center gap-2">
                 <Moon className="w-4 h-4 shrink-0" /> {t("calc.nightRate")}
               </span>
@@ -186,7 +186,7 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
         )}
 
         {isFixed && (
-          <div className="bg-background border border-border rounded-md p-4 md:p-6 mb-4 flex items-center justify-between gap-3">
+          <div className="bg-background border border-border rounded-md p-3 md:p-4 flex items-center justify-between gap-3">
             <span className="text-sm text-foreground flex items-center gap-2">
               <Moon className="w-4 h-4 shrink-0" /> {t("calc.nightRate")}
             </span>
@@ -206,11 +206,13 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
           </div>
         )}
 
+        </div>
+
         {/* Result */}
-        <div className="rounded-md p-5 md:p-7 text-center border border-primary bg-gradient-to-br from-primary/10 to-background">
+        <div className="min-w-0 rounded-md p-4 text-center border border-primary bg-gradient-to-br from-primary/10 to-background">
           <div className="font-display text-4xl md:text-5xl text-primary leading-none mb-1">€{total}</div>
           {night && <p className="text-sm text-foreground mt-2 mb-2">{t("calc.nightIncluded")}</p>}
-          <p className="text-[10px] tracking-[0.15em] uppercase text-muted-foreground mb-6">
+          <p className="text-[10px] tracking-[0.15em] uppercase text-muted-foreground mb-3">
             {t("calc.fixedPrice")}
             {night && ` · ${t("calc.base")} €${base} + ${t("calc.nightSurcharge")} €${nightExtra}`}
             {isTour && ` · ${t("calc.perVehicle")}`}
@@ -220,12 +222,12 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
             target="_blank"
             rel="noopener noreferrer"
           >
-            <Button className="w-full gap-2 bg-primary text-primary-foreground hover:bg-primary/80 tracking-[0.15em] md:tracking-[0.2em] uppercase text-[11px] md:text-xs font-bold py-5 md:py-6">
+            <Button className="w-full h-auto min-h-10 gap-2 bg-primary text-primary-foreground hover:bg-primary/80 uppercase text-[11px] font-bold py-2 whitespace-normal">
               <MessageCircle className="w-4 h-4" />
               {t("calc.bookWhatsapp")}
             </Button>
           </a>
-          <Button asChild variant="outline" className="w-full mt-3 gap-2 py-5 md:py-6 text-sm border-foreground/20 text-foreground hover:bg-foreground/10">
+          <Button asChild variant="outline" className="w-full h-auto min-h-10 mt-2 gap-2 py-2 text-sm whitespace-normal border-foreground/20 text-foreground hover:bg-foreground/10">
             <a href={emailUrl}><Mail className="w-4 h-4" />{t("calc.bookEmail")}</a>
           </Button>
           <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 mt-4">
@@ -243,7 +245,6 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
               ✉ {t("calc.askOther")}
             </a>
           </div>
-        </div>
         </div>
         </div>
       </div>
