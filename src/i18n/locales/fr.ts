@@ -528,7 +528,7 @@ export default {
       certified: "Certifiés & Approuvés",
       ages: "Bébés & Enfants",
       clean: "Propres & Bien Entretenus",
-      vans: "Mercedes de Luxe",
+      vans: "Mercedes Vito VIP",
     },
     offerTitle: "Nous proposons des sièges enfant pour chaque âge et besoin",
     group0: { name: "Groupe 0+", range: "0 - 13 kg · Jusqu’à environ 2–3 ans" },

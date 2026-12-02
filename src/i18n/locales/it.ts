@@ -528,7 +528,7 @@ export default {
       certified: "Omologati & Approvati",
       ages: "Neonati & Bambini",
       clean: "Puliti & Ben Curati",
-      vans: "Mercedes di Lusso",
+      vans: "Mercedes Vito VIP",
     },
     offerTitle: "Offriamo seggiolini per ogni età ed esigenza",
     group0: { name: "Gruppo 0+", range: "0 - 13 kg · Fino a circa 2–3 anni" },

@@ -5,7 +5,8 @@ export const SITE_URL = "https://haviptransfers.gr";
 export const organization = {
   "@type": ["Organization", "LocalBusiness", "TaxiService"],
   "@id": `${SITE_URL}/#organization`,
-  name: "H&A VIP Tours",
+  name: "H&A Tours ΕΕ",
+  alternateName: "H&A EE VIP Tours",
   url: `${SITE_URL}/`,
   telephone: ["+306949393700", "+302109925244"],
   priceRange: "€€€",

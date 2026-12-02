@@ -528,7 +528,7 @@ export default {
       certified: "معتمدة وموافق عليها",
       ages: "الرضّع والأطفال",
       clean: "نظيفة ومهتمة جيدًا",
-      vans: "مرسيدس فاخرة",
+      vans: "Mercedes Vito VIP",
     },
     offerTitle: "نوفر مقاعد أطفال لكل عمر واحتياج",
     group0: { name: "المجموعة 0+", range: "0 - 13 كغ · حتى عمر 2–3 سنوات تقريبًا" },

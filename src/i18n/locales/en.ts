@@ -528,7 +528,7 @@ export default {
       certified: "Certified & Approved",
       ages: "Babies & Children",
       clean: "Clean & Well Maintained",
-      vans: "Mercedes Luxury Vans",
+      vans: "Mercedes Vito VIP",
     },
     offerTitle: "We offer child seats for every age and need",
     group0: { name: "Group 0+", range: "0 - 13 kg · Up to approximately 2–3 years" },

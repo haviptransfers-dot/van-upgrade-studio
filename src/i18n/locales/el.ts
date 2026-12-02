@@ -528,7 +528,7 @@ export default {
       certified: "Πιστοποιημένα & Εγκεκριμένα",
       ages: "Βρέφη & Παιδιά",
       clean: "Καθαρά & Συντηρημένα",
-      vans: "Πολυτελή Mercedes",
+      vans: "Mercedes Vito VIP",
     },
     offerTitle: "Προσφέρουμε παιδικά καθίσματα για κάθε ηλικία και ανάγκη",
     group0: { name: "Group 0+", range: "0 - 13 kg · Έως περίπου 2–3 ετών" },

@@ -528,7 +528,7 @@ export default {
       certified: "Homologadas y Aprobadas",
       ages: "Bebés y Niños",
       clean: "Limpias y Bien Cuidadas",
-      vans: "Mercedes de Lujo",
+      vans: "Mercedes Vito VIP",
     },
     offerTitle: "Ofrecemos sillas infantiles para cada edad y necesidad",
     group0: { name: "Grupo 0+", range: "0 - 13 kg · Hasta aproximadamente 2–3 años" },

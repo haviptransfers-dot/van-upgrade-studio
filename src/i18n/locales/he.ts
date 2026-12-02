@@ -528,7 +528,7 @@ export default {
       certified: "מאושרים ומוסמכים",
       ages: "תינוקות וילדים",
       clean: "נקיים ומתוחזקים",
-      vans: "מרצדס יוקרתיות",
+      vans: "Mercedes Vito VIP",
     },
     offerTitle: "אנו מציעים כיסאות בטיחות לכל גיל וצורך",
     group0: { name: "קבוצה 0+", range: "0 - 13 ק״ג · עד גיל 2–3 בערך" },
