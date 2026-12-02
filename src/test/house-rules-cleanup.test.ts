@@ -13,11 +13,12 @@ import { blogPosts, localizePost } from "../data/blogPosts";
 const locales = { en, el, de, fr, it: itLocale, es, he, ar };
 const post = (slug: string, lang: string) => localizePost(blogPosts.find((p) => p.slug === slug)!, lang);
 const freeNextToSeat = /(child seat|παιδικ|Kindersitz|silla|siège|seggiolin|מושב|مقعد|مقاعد)[^"]{0,60}(free|δωρεάν|gratis|gratuit|kostenlos|חינם|ללא תשלום|مجاني|مجانا)/i;
+const freeBeforeSeat = /(free|δωρεάν|kostenlose?n?)\s+(child seat|παιδικ|Kindersitz)/i;
 
 describe.each(Object.entries(locales))("house-rules clean-up in %s", (_lang, locale) => {
-  it("never calls child seats free on the homepage or Piraeus page", () => {
+  it("calls child seats free on request on the homepage or Piraeus page", () => {
     const text = JSON.stringify(locale);
-    expect(text).not.toMatch(freeNextToSeat);
+    expect(freeNextToSeat.test(text) || freeBeforeSeat.test(text)).toBe(true);
   });
   it("names the tour vehicle Mercedes Vito VIP, never a Mercedes-Benz van", () => {
     const text = JSON.stringify(locale);
@@ -30,9 +31,9 @@ describe("house-rules clean-up: owner-specified strings", () => {
     expect(el.seo.airport.title).toBe("Μεταφορά Αεροδρόμιο Αθηνών – Mercedes Vito VIP | H&A");
     expect(es.seo.airport.title).toBe("Traslado Aeropuerto de Atenas – Mercedes Vito VIP | H&A");
   });
-  it("says child seats are included on request in the Nafplio article FAQ", () => {
-    expect(JSON.stringify(post("athens-to-nafplio-private-tour", "en"))).toContain("Yes, included on request.");
-    expect(JSON.stringify(post("athens-to-nafplio-private-tour", "ar"))).toContain("نعم، مشمولة عند الطلب");
+  it("says child seats are free on request in the Nafplio article FAQ", () => {
+    expect(JSON.stringify(post("athens-to-nafplio-private-tour", "en"))).toContain("Yes, free child seats on request.");
+    expect(JSON.stringify(post("athens-to-nafplio-private-tour", "ar"))).toContain("نعم، مجاني عند الطلب");
   });
   it("uses the Hebrew word for passenger rides in the About description only", () => {
     expect(he.preferredSources.metaDescription).toContain("חברת הסעות");

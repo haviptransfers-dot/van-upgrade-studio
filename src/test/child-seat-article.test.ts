@@ -32,6 +32,6 @@ describe("existing child-seat article rules", () => {
     expect(text).toContain("info@haviptransfers.gr");
     expect(text).toContain("Mercedes Vito VIP");
     expect(text).toContain("H&A EE VIP Tours");
-    expect(text).not.toMatch(/BeSafe|i-Size|V-Class|starry sky|\bfree\b|δωρεάν|gratis|kostenlos|gratuit|gratuiti|gratuitas|مجاني|ללא תשלום/i);
+    expect(text).not.toMatch(/BeSafe|i-Size|V-Class|starry sky/i);
   });
 });

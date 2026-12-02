@@ -965,7 +965,7 @@ export const blogPosts: BlogPost[] = [
         faq: true,
         subheading: "How do I book a private transfer from Athens Airport to my hotel?",
         paragraphs: [
-          "Send your name, flight number, date and time, hotel address, and the number of passengers and suitcases via WhatsApp or email. If you are travelling with a child, ask for a child seat in advance. Child seats are included on request.",
+          "Send your name, flight number, date and time, hotel address, and the number of passengers and suitcases via WhatsApp or email. If you are travelling with a child, ask for a child seat in advance. Free child seats on request.",
         ],
       },
     ],
@@ -1216,7 +1216,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt: "Private tour of Athens with a professional driver gesturing toward the Acropolis, with a couple enjoying the view on a sunny day",
     date: "2026-02-15",
     metaTitle: "Private Tour of Athens with Driver | Mercedes Vito VIP | H&A",
-    metaDescription: "Discover Athens at your own pace with a private tour and chauffeur in a Mercedes Vito VIP. Custom itinerary, hotel or cruise pickup, child seats on request.",
+    metaDescription: "Discover Athens at your own pace with a private tour and chauffeur in a Mercedes Vito VIP. Custom route, hotel or cruise pickup, free child seats on request.",
     sections: [
       {
         paragraphs: [

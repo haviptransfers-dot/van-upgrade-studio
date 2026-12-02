@@ -114,7 +114,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           faq: true,
           subheading: "Πώς κλείνω ιδιωτική μεταφορά από το αεροδρόμιο της Αθήνας στο ξενοδοχείο μου;",
           paragraphs: [
-            "Στείλτε μας το όνομά σας, τον αριθμό πτήσης, την ημερομηνία και την ώρα, τη διεύθυνση του ξενοδοχείου και τον αριθμό επιβατών και αποσκευών μέσω WhatsApp ή email. Αν ταξιδεύετε με παιδί, ζητήστε παιδικό κάθισμα εκ των προτέρων. Τα παιδικά καθίσματα περιλαμβάνονται κατόπιν αιτήματος.",
+            "Στείλτε μας το όνομά σας, τον αριθμό πτήσης, την ημερομηνία και την ώρα, τη διεύθυνση του ξενοδοχείου και τον αριθμό επιβατών και αποσκευών μέσω WhatsApp ή email. Αν ταξιδεύετε με παιδί, ζητήστε παιδικό κάθισμα εκ των προτέρων. Δωρεάν παιδικά καθίσματα κατόπιν αιτήματος.",
           ],
         },
       ],
@@ -205,7 +205,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           faq: true,
           subheading: "Come prenoto un trasferimento privato dall'aeroporto di Atene al mio hotel?",
           paragraphs: [
-            "Inviaci il tuo nome, il numero di volo, la data e l'ora, l'indirizzo dell'hotel e il numero di passeggeri e valigie via WhatsApp o e-mail. Se viaggi con un bambino, richiedi un seggiolino in anticipo. I seggiolini sono inclusi su richiesta.",
+            "Inviaci il tuo nome, il numero di volo, la data e l'ora, l'indirizzo dell'hotel e il numero di passeggeri e valigie via WhatsApp o e-mail. Se viaggi con un bambino, richiedi un seggiolino in anticipo. Seggiolini gratuiti su richiesta.",
           ],
         },
       ],
@@ -296,7 +296,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           faq: true,
           subheading: "¿Cómo reservo un traslado privado del aeropuerto de Atenas a mi hotel?",
           paragraphs: [
-            "Envíanos tu nombre, número de vuelo, fecha y hora, la dirección del hotel y el número de pasajeros y maletas por WhatsApp o email. Si viajas con un niño, solicita una silla infantil con antelación. Las sillas infantiles están incluidas bajo petición.",
+            "Envíanos tu nombre, número de vuelo, fecha y hora, la dirección del hotel y el número de pasajeros y maletas por WhatsApp o email. Si viajas con un niño, solicita una silla infantil con antelación. Sillas infantiles gratuitas bajo petición.",
           ],
         },
       ],
@@ -387,7 +387,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           faq: true,
           subheading: "Comment réserver un transfert privé de l'aéroport d'Athènes vers mon hôtel ?",
           paragraphs: [
-            "Envoyez-nous votre nom, le numéro de vol, la date et l'heure, l'adresse de l'hôtel et le nombre de passagers et de valises via WhatsApp ou e-mail. Si vous voyagez avec un enfant, demandez un siège enfant à l'avance. Les sièges enfant sont inclus sur demande.",
+            "Envoyez-nous votre nom, le numéro de vol, la date et l'heure, l'adresse de l'hôtel et le nombre de passagers et de valises via WhatsApp ou e-mail. Si vous voyagez avec un enfant, demandez un siège enfant à l'avance. Sièges enfant gratuits sur demande.",
           ],
         },
       ],
@@ -478,7 +478,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           faq: true,
           subheading: "Wie buche ich einen privaten Transfer vom Flughafen Athen zu meinem Hotel?",
           paragraphs: [
-            "Senden Sie uns Ihren Namen, Flugnummer, Datum und Uhrzeit, die Hoteladresse sowie die Anzahl der Fahrgäste und Koffer per WhatsApp oder E-Mail. Wenn Sie mit einem Kind reisen, fragen Sie im Voraus nach einem Kindersitz. Kindersitze sind auf Anfrage inbegriffen.",
+            "Senden Sie uns Ihren Namen, Flugnummer, Datum und Uhrzeit, die Hoteladresse sowie die Anzahl der Fahrgäste und Koffer per WhatsApp oder E-Mail. Wenn Sie mit einem Kind reisen, fragen Sie im Voraus nach einem Kindersitz. Kostenlose Kindersitze auf Anfrage.",
           ],
         },
       ],
@@ -569,7 +569,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           faq: true,
           subheading: "كيف أحجز نقلاً خاصًا من مطار أثينا إلى فندقي؟",
           paragraphs: [
-            "أرسلوا إلينا الاسم ورقم الرحلة والتاريخ والوقت وعنوان الفندق وعدد الركاب والحقائب عبر واتساب أو البريد الإلكتروني. إذا كنتم تسافرون مع طفل، اطلبوا مقعد أطفال مسبقًا. مقاعد الأطفال مشمولة عند الطلب.",
+            "أرسلوا إلينا الاسم ورقم الرحلة والتاريخ والوقت وعنوان الفندق وعدد الركاب والحقائب عبر واتساب أو البريد الإلكتروني. إذا كنتم تسافرون مع طفل، اطلبوا مقعد أطفال مسبقًا. مقاعد الأطفال مجانية عند الطلب.",
           ],
         },
       ],
@@ -660,7 +660,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           faq: true,
           subheading: "איך מזמינים הסעה פרטית מנמל התעופה של אתונה למלון שלי?",
           paragraphs: [
-            "שלחו לנו את השם, מספר הטיסה, התאריך והשעה, כתובת המלון ואת מספר הנוסעים והמזוודות בוואטסאפ או באימייל. אם אתם נוסעים עם ילד, בקשו מושב בטיחות מראש. מושבי בטיחות לילדים כלולים לפי בקשה.",
+            "שלחו לנו את השם, מספר הטיסה, התאריך והשעה, כתובת המלון ואת מספר הנוסעים והמזוודות בוואטסאפ או באימייל. אם אתם נוסעים עם ילד, בקשו מושב בטיחות מראש. מושבי בטיחות לילדים בחינם לפי בקשה.",
           ],
         },
       ],
@@ -2281,7 +2281,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       excerpt: "Μια προγραμματισμένη ιδιωτική ξενάγηση με οδηγό μετατρέπει μια φορτωμένη ημέρα στην Αθήνα σε μια ιδιωτική εμπειρία φτιαγμένη στις δικές σας προτεραιότητες — επαγγελματίας σοφέρ, premium όχημα, ευέλικτο πρόγραμμα.",
       imageAlt: "Εικονογράφηση H&A EE VIP Tours — ιδιωτική ξενάγηση στο ιστορικό κέντρο της Αθήνας με μαύρο Mercedes Vito VIP, ο Παρθενώνας και ο Λυκαβηττός στο ηλιοβασίλεμα",
       metaTitle: "Ιδιωτική Ξενάγηση Αθήνας με Οδηγό | Mercedes Vito VIP | H&A",
-      metaDescription: "Ιδιωτική ξενάγηση στην Αθήνα με σοφέρ σε Mercedes Vito VIP. Πρόγραμμα στα μέτρα σας, παραλαβή ξενοδοχείου ή κρουαζιέρας, παιδικά καθίσματα κατόπιν αιτήματος.",
+      metaDescription: "Ιδιωτική ξενάγηση στην Αθήνα με σοφέρ σε Mercedes Vito VIP. Δικό σας πρόγραμμα, παραλαβή ξενοδοχείου ή κρουαζιέρας, δωρεάν παιδικά καθίσματα κατόπιν αιτήματος.",
       sections: [
         {
           paragraphs: [
@@ -2356,7 +2356,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       excerpt: "Un tour privato pianificato con autista trasforma una giornata intensa ad Atene in un'esperienza privata costruita sulle tue priorità — autista professionista, veicolo premium, itinerario flessibile.",
       imageAlt: "Illustrazione H&A EE VIP Tours — tour privato del centro storico di Atene con un Mercedes Vito VIP nero, il Partenone e la collina di Licabetto al tramonto",
       metaTitle: "Tour Privato di Atene con Autista | Mercedes Vito VIP | H&A",
-      metaDescription: "Scopri Atene al tuo ritmo con un tour privato e autista in Mercedes Vito VIP. Itinerario su misura, prelievo in hotel o al porto, seggiolini su richiesta.",
+      metaDescription: "Scopri Atene al tuo ritmo con un tour privato e autista in Mercedes Vito VIP. Itinerario su misura, prelievo hotel o porto, seggiolini gratuiti su richiesta.",
       sections: [
         {
           paragraphs: [
@@ -2431,7 +2431,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       excerpt: "Un tour privado planificado con conductor convierte un día ajetreado en Atenas en una experiencia privada construida en torno a tus prioridades — chófer profesional, vehículo premium, itinerario flexible.",
       imageAlt: "Ilustración de H&A EE VIP Tours — tour privado por el centro histórico de Atenas con un Mercedes Vito VIP negro, el Partenón y la colina de Licabeto al atardecer",
       metaTitle: "Tour Privado de Atenas con Conductor | H&A",
-      metaDescription: "Descubre Atenas a tu ritmo: tour privado con chófer en Mercedes Vito VIP. Itinerario a medida, recogida en hotel o crucero, sillas infantiles bajo petición.",
+      metaDescription: "Atenas a tu ritmo: tour privado con chófer en Mercedes Vito VIP. Itinerario a medida, recogida en hotel o crucero, sillas infantiles gratuitas bajo petición.",
       sections: [
         {
           paragraphs: [
@@ -2506,7 +2506,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       excerpt: "Une visite privée planifiée avec chauffeur transforme une journée chargée à Athènes en une expérience privée construite autour de vos priorités — chauffeur professionnel, véhicule premium, itinéraire flexible.",
       imageAlt: "Illustration H&A EE VIP Tours — visite privée du centre historique d'Athènes avec un Mercedes Vito VIP noir, le Parthénon et la colline de Lycabette au coucher du soleil",
       metaTitle: "Visite Privée d'Athènes avec Chauffeur | H&A",
-      metaDescription: "Athènes à votre rythme : visite privée avec chauffeur en Mercedes Vito VIP. Itinéraire sur mesure, accueil à l'hôtel ou au port, sièges enfants sur demande.",
+      metaDescription: "Visite privée d'Athènes avec chauffeur en Mercedes Vito VIP. Itinéraire sur mesure, accueil à l'hôtel ou au port, sièges enfants gratuits sur demande.",
       sections: [
         {
           paragraphs: [
@@ -2581,7 +2581,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       excerpt: "Eine geplante private Tour mit Fahrer verwandelt einen vollen Tag in Athen in ein privates Erlebnis nach Ihren Prioritäten — professioneller Chauffeur, Premium-Fahrzeug, flexibler Ablauf.",
       imageAlt: "H&A EE VIP Tours Illustration — private Tour durch das historische Zentrum Athens mit einem schwarzen Mercedes Vito VIP, dem Parthenon und dem Lykabettos bei Sonnenuntergang",
       metaTitle: "Private Athen-Tour mit Fahrer | Mercedes Vito VIP | H&A",
-      metaDescription: "Athen in Ihrem Tempo: private Tour mit Chauffeur im Mercedes Vito VIP. Individueller Ablauf, Abholung am Hotel oder Kreuzfahrthafen, Kindersitze auf Anfrage.",
+      metaDescription: "Private Athen-Tour mit Chauffeur im Mercedes Vito VIP. Individueller Ablauf, Abholung am Hotel oder Kreuzfahrthafen, kostenlose Kindersitze auf Anfrage.",
       sections: [
         {
           paragraphs: [
@@ -2656,7 +2656,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       excerpt: "جولة خاصة مخططة مع سائق تحوّل يومًا مزدحمًا في أثينا إلى تجربة خاصة مبنية حول أولوياتك — سائق محترف، مركبة فاخرة، برنامج مرن.",
       imageAlt: "رسم توضيحي لشركة H&A EE VIP Tours — جولة خاصة في وسط أثينا التاريخي مع مرسيدس Mercedes Vito VIP سوداء، البارثينون وتل ليكابيتوس عند الغروب",
       metaTitle: "جولة خاصة في أثينا مع سائق | Mercedes Vito VIP | H&A",
-      metaDescription: "اكتشف أثينا بإيقاعك الخاص مع جولة خاصة وسائق محترف في Mercedes Vito VIP. برنامج مخصص، استقبال من الفندق أو محطة الرحلات البحرية، مقاعد أطفال عند الطلب.",
+      metaDescription: "اكتشف أثينا بإيقاعك الخاص مع جولة خاصة وسائق محترف في Mercedes Vito VIP. برنامج مخصص، استقبال من الفندق أو محطة الرحلات البحرية، مقاعد أطفال مجانية عند الطلب.",
       sections: [
         {
           paragraphs: [
@@ -2731,7 +2731,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       excerpt: "סיור פרטי מתוכנן עם נהג הופך יום עמוס באתונה לחוויה פרטית הבנויה סביב סדרי העדיפויות שלכם — נהג מקצועי, רכב יוקרתי, מסלול גמיש.",
       imageAlt: "איור של H&A EE VIP Tours — סיור פרטי במרכז ההיסטורי של אתונה עם Mercedes Vito VIP שחורה, הפרתנון וגבעת ליקבטוס בשקיעה",
       metaTitle: "סיור פרטי באתונה עם נהג | Mercedes Vito VIP | H&A",
-      metaDescription: "גלו את אתונה בקצב שלכם עם סיור פרטי ונהג מקצועי ב-Mercedes Vito VIP יוקרתית. מסלול מותאם אישית, איסוף מהמלון ומטרמינל השייט, מושבי בטיחות לילדים לפי בקשה.",
+      metaDescription: "גלו את אתונה בקצב שלכם עם סיור פרטי ונהג מקצועי ב-Mercedes Vito VIP יוקרתית. מסלול מותאם אישית, איסוף מהמלון ומטרמינל השייט, מושבי בטיחות לילדים בחינם לפי בקשה.",
       sections: [
         {
           paragraphs: [

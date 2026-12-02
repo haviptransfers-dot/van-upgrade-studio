@@ -14,10 +14,9 @@ const locales = { en, el, de, fr, it: itLocale, es, he, ar };
 const freeWords = /free|δωρεάν|gratis|kostenlos|gratuit|gratuiti|חינם|ללא תשלום|مجاني/i;
 
 describe.each(Object.entries(locales))("owner text corrections in %s", (_language, locale) => {
-  it("describes child seats on their page as included on request, not free", () => {
-    expect(locale.seoContent.childTitle).not.toMatch(freeWords);
-    expect(locale.seoContent.childDescription).not.toMatch(freeWords);
-    expect(locale.childSeats.eyebrow).not.toMatch(freeWords);
+  it("describes child seats on their page as free on request", () => {
+        expect(locale.seoContent.childDescription).toMatch(freeWords);
+    expect(locale.childSeats.eyebrow).toMatch(freeWords);
   });
   it("quotes transfers from €55 in the cost FAQ", () => {
     expect(locale.faq.items.a1).toMatch(/55/);

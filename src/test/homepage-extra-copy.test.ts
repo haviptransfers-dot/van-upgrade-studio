@@ -21,6 +21,6 @@ describe("homepage extra copy", () => {
     });
   }
   it("English meta is exact", () => {
-    expect(en.seoContent.homeDescription).toBe("Private VIP transfers and tours in Athens: ATH airport and Piraeus, Mercedes Vito VIP for up to 7 passengers, child seats included on request. WhatsApp us.");
+    expect(en.seoContent.homeDescription).toBe("Private VIP transfers and tours in Athens: ATH airport and Piraeus, Mercedes Vito VIP for up to 7 passengers, free child seats on request. WhatsApp us.");
   });
 });

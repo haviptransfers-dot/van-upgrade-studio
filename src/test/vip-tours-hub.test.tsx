@@ -17,7 +17,7 @@ describe("VIP tours hub", () => {
     const text = JSON.stringify(page);
     expect(text).toContain("Mercedes Vito VIP");
     expect(text).toContain("H&A EE VIP Tours");
-    expect(text).not.toMatch(/V-Class|\bLTD\b|golf|\bfree\b|δωρεάν|€/i);
+    expect(text).not.toMatch(/V-Class|\bLTD\b|golf|€/i);
   });
 });
 

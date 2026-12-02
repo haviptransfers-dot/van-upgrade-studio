@@ -4,7 +4,7 @@ import en from "@/i18n/locales/en";
 import { showTwitterDescription } from "@/lib/twitterDescription";
 
 const expected: Record<string, string> = {
-  "athens-private-tour-with-driver": "Discover Athens at your own pace with a private tour and chauffeur in a Mercedes Vito VIP. Custom itinerary, hotel or cruise pickup, child seats on request.",
+  "athens-private-tour-with-driver": "Discover Athens at your own pace with a private tour and chauffeur in a Mercedes Vito VIP. Custom route, hotel or cruise pickup, free child seats on request.",
   "bachelor-bachelorette-party-transfers-greece": "Private party transfers in a black Mercedes Vito VIP: bars and clubs in Athens, beach days, wineries and airport pickups. All-night availability, fixed price.",
   "chauffeur-transfer-versus-athens-taxi": "Chauffeur transfer versus Athens taxi: availability, luggage, child seats, privacy and fixed scheduling — when a private Mercedes Vito VIP is a better choice.",
   "night-transfer-athens-airport-late-arrival": "Arriving late in Athens? Book a private night transfer from Athens Airport in a Mercedes Vito VIP, professional chauffeur, luggage space and WhatsApp 24/7.",

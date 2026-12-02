@@ -173,10 +173,10 @@ export default {
 },
   seoContent: {
   "homeTitle": "VIP Transfers Athens | Airport & Port Transfers | H&A",
-  "homeDescription": "Private VIP transfers and tours in Athens: ATH airport and Piraeus, Mercedes Vito VIP for up to 7 passengers, child seats included on request. WhatsApp us.",
+  "homeDescription": "Private VIP transfers and tours in Athens: ATH airport and Piraeus, Mercedes Vito VIP for up to 7 passengers, free child seats on request. WhatsApp us.",
   "homeH1": "VIP Transfers in Athens",
   "piraeusTitle": "Piraeus Port Transfer | Piraeus to Athens Airport | H&A",
-  "piraeusDescription": "Private Piraeus transfers to Athens Airport, hotels and the city centre. Mercedes Vito VIP for up to 7 passengers, meet & greet, child seats on request.",
+  "piraeusDescription": "Private Piraeus transfers to Athens Airport, hotels and the city centre. Mercedes Vito VIP for up to 7 passengers, meet & greet, free child seats on request.",
   "piraeusH1": "Private Piraeus Port Transfers",
   "piraeusIntro": "Private VIP transfers from Piraeus Port in a Mercedes Vito VIP: cruise terminal and ferry gates to Athens Airport, hotels in the city centre and the Athens Riviera, for up to 7 passengers.",
   "piraeusAirportLabel": "Athens International Airport (ATH)",
@@ -187,7 +187,7 @@ export default {
   "maxPax": "Mercedes Vito VIP · Up to 7 passengers",
   "familyHeading": "Family transfers with child seats",
   "childTitle": "Child Seats for Private Transfers in Athens",
-  "childDescription": "Tell us your children’s ages and request child seats, included on request, when arranging your transfer. Confirm the required seats before booking.",
+  "childDescription": "Tell us your children’s ages and request free child seats when arranging your transfer. Confirm the required seats before booking.",
   "relatedHeading": "Related tours and travel guides",
   "vehicleAlt": "Mercedes Vito VIP interior with a face-to-face lounge seating layout for up to 7 passengers, excluding the driver",
   "faqTitle": "Frequently asked questions",
@@ -216,7 +216,7 @@ export default {
     {
       "heading": "Family Transfers with Child Seats",
       "paragraphs": [
-        "Travel together with space for up to seven passengers, excluding the driver. Child seats are included on request: share each child’s age and confirm the seats needed before booking your airport, port or hotel transfer.",
+        "Travel together with space for up to seven passengers, excluding the driver. Free child seats on request: share each child’s age and confirm the seats needed before booking your airport, port or hotel transfer.",
         "Let us know about pushchairs and other luggage when arranging your journey. We can discuss your family’s requirements alongside the pickup details, helping you plan an arrival or departure without leaving important questions until the day."
       ]
     }
@@ -248,7 +248,7 @@ export default {
             "Flight and ship tracking for delays",
             "1 hour of free waiting at the airport and at the port",
             "Help with luggage",
-            "Child seats included on request"
+            "Free child seats on request"
         ]
     },
     {
@@ -261,10 +261,10 @@ export default {
       ]
     },
     {
-      "heading": "Luggage and Family Travel with Child Seats Included on Request",
+      "heading": "Luggage and Family Travel with Free Child Seats on Request",
       "paragraphs": [
         "Keep your group together in a Mercedes Vito VIP with a face-to-face lounge layout and capacity for up to seven passengers, excluding the driver. Tell us how many bags you are bringing, including large suitcases, pushchairs or other bulky items. Passenger capacity alone does not confirm that every luggage combination will fit, so discuss your luggage requirements before confirming the journey.",
-        "Child seats are included on request. Please give us your children’s ages and the number of seats required when asking for a quote, and confirm the arrangement before booking. The same care applies whether your family is travelling from a cruise terminal to a hotel, from a ferry to Athens Airport or back to Piraeus. Share the complete journey with us so the route, requested seats, luggage, meeting point and fare can be agreed in advance."
+        "Free child seats on request. Please give us your children’s ages and the number of seats required when asking for a quote, and confirm the arrangement before booking. The same care applies whether your family is travelling from a cruise terminal to a hotel, from a ferry to Athens Airport or back to Piraeus. Share the complete journey with us so the route, requested seats, luggage, meeting point and fare can be agreed in advance."
       ]
     }
   ],
@@ -296,7 +296,7 @@ export default {
   ],
   "aboutParagraphs": [
     "H&A EE VIP Tours is a licensed private transfer and tour company based in Athens, Greece, operating as H&A Tours EE (licence ΜΗΤΕ 0261E60000128500). We specialise in private airport transfers, port pickups, hotel drop-offs and private day tours in a Mercedes Vito VIP, with professional English-speaking drivers.",
-    "We are a local, family-run company. Every ride is private and only for your group, not a shared shuttle. A typical transfer includes a professional driver, complimentary Wi-Fi, bottled water, and flight or ship monitoring. Child seats are included on request: tell us your children's ages on WhatsApp or by email when you book.",
+    "We are a local, family-run company. Every ride is private and only for your group, not a shared shuttle. A typical transfer includes a professional driver, complimentary Wi-Fi, bottled water, and flight or ship monitoring. Free child seats on request: tell us your children's ages on WhatsApp or by email when you book.",
     "We operate 24/7, including early mornings, late evenings and public holidays, from a late-night arrival at Athens Airport (ATH) to a pickup at Piraeus Port or a full-day tour. The Mercedes Vito VIP suits families, couples and small groups of up to 7 passengers, with room for luggage.",
     "We also arrange private tours from Athens to the city highlights, Cape Sounion, Delphi, Nafplio and Meteora, always only for your party. Whether you visit for business, a holiday, a cruise stop, a wedding or a night out, we collect you from the airport, the port, your hotel or any address and take you back again.",
     "Why travellers choose us: fixed prices agreed before your ride, with no meter and no surprises. Your driver meets you at arrivals with a name sign, helps with your luggage and knows Athens well, so you can ask for tips about restaurants, sights and the best times to visit. We reply quickly on WhatsApp and by email, before and during your trip. Our customers rate us 5.0 on Google, and many of them book us again for their next visit to Greece.",
@@ -445,7 +445,7 @@ export default {
     "faq": [
       {
         "q": "What is a VIP transfer in Athens?",
-        "a": "A VIP transfer in Athens is a private ride in a Mercedes Vito VIP, with your own professional driver. H&A EE VIP Tours covers Athens airport (ATH), Piraeus and other ports, hotels, and private tours in Greece, for up to 7 passengers in one vehicle. Child seats are included on request."
+        "a": "A VIP transfer in Athens is a private ride in a Mercedes Vito VIP, with your own professional driver. H&A EE VIP Tours covers Athens airport (ATH), Piraeus and other ports, hotels, and private tours in Greece, for up to 7 passengers in one vehicle. Free child seats on request."
       },
       {
         "q": "Do you offer VIP tours as well as transfers?",
@@ -454,7 +454,7 @@ export default {
       {"q": "Do you operate 24/7?", "a": "Yes. H&A EE VIP Tours provides private transfers at any hour, including early-morning flights and late arrivals, in a Mercedes Vito VIP. Contact us on WhatsApp with your time."},
       {"q": "Do you provide transfers for weddings, a night out or a bachelor or bachelorette party?", "a": "Yes. We arrange private transfers for weddings, a night out in Athens, and bachelor or bachelorette parties, in a Mercedes Vito VIP for up to 7 passengers. Tell us the date, pickup points and number of passengers and we will plan the journey."}
     ],
-    "sections": {"included": {"title": "What's included", "intro": "Every private transfer with H&A EE VIP Tours includes:", "items": ["A professional English-speaking chauffeur", "A Mercedes Vito VIP for up to 7 passengers", "Meet & greet at Athens Airport (ATH) and at Piraeus Port", "A fixed price with no hidden charges", "Child seats included on request", "Luggage space for your group", "Flight and ship tracking, with 1 hour of free waiting", "Service at any hour, 24/7"]}, "popular": {"title": "Popular transfers", "intro": "Private VIP transfers and tours we run most often:", "items": [{"label": "Athens Airport (ATH)", "to": "/airport-transfer-athens"}, {"label": "Private transfer from Athens Airport to your hotel", "to": "/blog/private-transfer-athens-airport-to-hotel"}, {"label": "Piraeus Port transfer", "to": "/piraeus-port-transfer"}, {"label": "Athens city tour", "to": "/athens-city-tour"}, {"label": "Nafplio private tour", "to": "/nafplio-private-tour"}, {"label": "Delphi private tour", "to": "/delphi-private-tour"}, {"label": "Meteora private tour", "to": "/meteora-private-tour"}, {"label": "Cape Sounion tour", "to": "/cape-sounion-tour"}]}, "occasions": {"title": "For every occasion", "intro": "H&A EE VIP Tours arranges private transfers in a Mercedes Vito VIP for:", "items": ["Airport and port arrivals and departures.", "[Business travel](/blog/private-chauffeur-service-business-travel-athens).", "[Weddings](/blog/wedding-transfers-greece-mercedes-vito-vip).", "A night out in Athens.", "[Bachelor and bachelorette parties](/blog/bachelor-bachelorette-party-transfers-greece).", "Families travelling with children, [child seats included on request](/child-seats).", "VIP tours with a private driver."]}}
+    "sections": {"included": {"title": "What's included", "intro": "Every private transfer with H&A EE VIP Tours includes:", "items": ["A professional English-speaking chauffeur", "A Mercedes Vito VIP for up to 7 passengers", "Meet & greet at Athens Airport (ATH) and at Piraeus Port", "A fixed price with no hidden charges", "Free child seats on request", "Luggage space for your group", "Flight and ship tracking, with 1 hour of free waiting", "Service at any hour, 24/7"]}, "popular": {"title": "Popular transfers", "intro": "Private VIP transfers and tours we run most often:", "items": [{"label": "Athens Airport (ATH)", "to": "/airport-transfer-athens"}, {"label": "Private transfer from Athens Airport to your hotel", "to": "/blog/private-transfer-athens-airport-to-hotel"}, {"label": "Piraeus Port transfer", "to": "/piraeus-port-transfer"}, {"label": "Athens city tour", "to": "/athens-city-tour"}, {"label": "Nafplio private tour", "to": "/nafplio-private-tour"}, {"label": "Delphi private tour", "to": "/delphi-private-tour"}, {"label": "Meteora private tour", "to": "/meteora-private-tour"}, {"label": "Cape Sounion tour", "to": "/cape-sounion-tour"}]}, "occasions": {"title": "For every occasion", "intro": "H&A EE VIP Tours arranges private transfers in a Mercedes Vito VIP for:", "items": ["Airport and port arrivals and departures.", "[Business travel](/blog/private-chauffeur-service-business-travel-athens).", "[Weddings](/blog/wedding-transfers-greece-mercedes-vito-vip).", "A night out in Athens.", "[Bachelor and bachelorette parties](/blog/bachelor-bachelorette-party-transfers-greece).", "Families travelling with children, [free child seats on request](/child-seats).", "VIP tours with a private driver."]}}
   },
   why: {
     eyebrow: "Why H&A Tours",
@@ -519,7 +519,7 @@ export default {
     includes: ["Meet & Greet", "Flight Tracking", "Free Wait", "Free WiFi", "Child Seats"],
   },
   childSeats: {
-    eyebrow: "Included on request",
+    eyebrow: "Free on request",
     title1: "Child",
     title2: "Seats",
     subtitle: "Safe travels for the little ones",
@@ -604,7 +604,7 @@ export default {
       q6: "What if my flight is delayed?",
       a6: "We monitor your flight or ship arrival in real time and wait accordingly — no extra charge for reasonable delays.",
       q7: "Do you provide child seats?",
-      a7: "Yes, child seats are available on request. Approximate ages: Group 0+ (0–13 kg), up to 2–3 years; Group 1 (9–18 kg), from 2.5–3 to 4–5 years; boosters (15–36 kg), from 4 years onward. Please tell us the child’s age and weight, and how many seats you need when booking.",
+      a7: "Yes, free child seats on request. Approximate ages: Group 0+ (0–13 kg), up to 2–3 years; Group 1 (9–18 kg), from 2.5–3 to 4–5 years; boosters (15–36 kg), from 4 years onward. Please tell us the child’s age and weight, and how many seats you need when booking.",
       q8: "How will I find my driver at the airport?",
       a8: "Your driver waits for you inside the Arrivals hall, holding a sign with your name.",
     },
@@ -910,7 +910,7 @@ export default {
     "ctaText": "Message us on WhatsApp at [+30 694 939 3700](https://wa.me/306949393700) or email [info@haviptransfers.gr](mailto:info@haviptransfers.gr), and we will confirm your Athens airport transfer."
   },
   childSeatsPage: {
-    "lead": "Included on request for your private transfer or tour.",
+    "lead": "Free on request for your private transfer or tour.",
     "intro": "We provide certified child seats for all ages, so your family can travel in a Mercedes Vito VIP with peace of mind. Tell us your children's ages when you book and we will have the right seats ready.",
     "safeTitle": "Safe for every age",
     "safe": "Choose the seat type that matches your child, or just tell us their ages. Seats are clean, well maintained and fitted by the driver before your ride.",
@@ -924,11 +924,11 @@ export default {
     ],
     "stepsNote": "You can also message us after booking.",
     "faqTitle": "FAQ",
-    "closing": "Book your family transfer today – child seats included on request.",
+    "closing": "Book your family transfer today – free child seats on request.",
     "faq": [
       {
         "q": "Is there an extra charge for child seats?",
-        "a": "No. Child seats are included on request with every private transfer and tour."
+        "a": "No. Free child seats on request with every private transfer and tour."
       },
       {
         "q": "How do I request a child seat?",

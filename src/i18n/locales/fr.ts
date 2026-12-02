@@ -173,10 +173,10 @@ export default {
 },
   seoContent: {
   "homeTitle": "Transferts VIP Athènes | Aéroport et Ports | H&A",
-  "homeDescription": "Transferts VIP privés et visites à Athènes : aéroport ATH et Pirée, Mercedes Vito VIP jusqu’à 7 passagers, sièges enfants inclus sur demande. Contact WhatsApp.",
+  "homeDescription": "Transferts VIP et visites à Athènes : aéroport ATH et Pirée, Mercedes Vito VIP jusqu’à 7 passagers, sièges enfants gratuits sur demande. Contact WhatsApp.",
   "homeH1": "Transferts VIP à Athènes",
   "piraeusTitle": "Transfert Port du Pirée | Vers l’Aéroport d’Athènes | H&A",
-  "piraeusDescription": "Transferts privés du Pirée vers l’aéroport d’Athènes, les hôtels et le centre. Mercedes Vito VIP jusqu’à 7 passagers, accueil et sièges enfants sur demande.",
+  "piraeusDescription": "Transferts privés du Pirée vers l’aéroport, les hôtels et le centre. Mercedes Vito VIP jusqu’à 7 passagers, accueil et sièges enfants gratuits sur demande.",
   "piraeusH1": "Transferts Privés au Port du Pirée",
   "piraeusIntro": "Transferts VIP privés depuis le port du Pirée en Mercedes Vito VIP : du terminal de croisière et des portes des ferries vers l’aéroport d’Athènes, les hôtels du centre-ville et la Riviera d’Athènes, pour jusqu’à 7 passagers.",
   "piraeusAirportLabel": "aéroport international d’Athènes (ATH)",
@@ -187,7 +187,7 @@ export default {
   "maxPax": "Mercedes Vito VIP · Jusqu’à 7 passagers",
   "familyHeading": "Transferts familiaux avec sièges enfants",
   "childTitle": "Sièges enfants pour transferts privés à Athènes",
-  "childDescription": "Indiquez l’âge de vos enfants et demandez des sièges enfants, inclus sur demande, en organisant le transfert. Confirmez les sièges utiles avant de réserver.",
+  "childDescription": "Indiquez l’âge de vos enfants et demandez des sièges enfants gratuits en organisant le transfert. Confirmez les sièges utiles avant de réserver.",
   "relatedHeading": "Excursions et guides de voyage associés",
   "vehicleAlt": "Intérieur du Mercedes Vito VIP avec sièges face à face en configuration salon pour jusqu’à 7 passagers, hors conducteur",
   "faqTitle": "Questions fréquentes",
@@ -216,7 +216,7 @@ export default {
     {
       "heading": "Transferts Familiaux avec Sièges Enfants",
       "paragraphs": [
-        "Voyagez ensemble avec de la place pour jusqu’à sept passagers, hors conducteur. Les sièges enfants sont inclus sur demande : précisez l’âge de chaque enfant et confirmez les sièges nécessaires avant de réserver votre transfert aéroport, port ou hôtel.",
+        "Voyagez ensemble avec de la place pour jusqu’à sept passagers, hors conducteur. Sièges enfants gratuits sur demande : précisez l’âge de chaque enfant et confirmez les sièges nécessaires avant de réserver votre transfert aéroport, port ou hôtel.",
         "Signalez les poussettes et autres bagages lors de l’organisation du trajet. Nous pouvons discuter des besoins de votre famille en même temps que des modalités de prise en charge, pour préparer l’arrivée ou le départ sans reporter les questions importantes au jour du voyage."
       ]
     }
@@ -248,7 +248,7 @@ export default {
             "Suivi des vols et des navires en cas de retard",
             "1 heure d’attente gratuite à l’aéroport et au port",
             "Aide avec les bagages",
-            "Sièges enfants inclus sur demande"
+            "Sièges enfants gratuits sur demande"
         ]
     },
     {
@@ -261,10 +261,10 @@ export default {
       ]
     },
     {
-      "heading": "Bagages et Voyages en Famille avec sièges enfants inclus sur demande",
+      "heading": "Bagages et Voyages en Famille avec sièges enfants gratuits sur demande",
       "paragraphs": [
         "Gardez votre groupe réuni dans un Mercedes Vito VIP avec sièges face à face en configuration salon, pour jusqu’à sept passagers, hors conducteur. Indiquez le nombre de bagages, y compris les grandes valises, poussettes ou autres objets encombrants. La capacité en passagers ne confirme pas à elle seule que toute combinaison de bagages conviendra ; discutez de vos besoins avant de confirmer le trajet.",
-        "Les sièges enfants sont inclus sur demande. Précisez les âges et le nombre de sièges nécessaires lors de la demande de devis, puis confirmez l’organisation avant de réserver. La même attention s’applique que votre famille aille d’un terminal de croisière à un hôtel, d’un ferry à l’aéroport d’Athènes ou retourne au Pirée. Communiquez le voyage complet pour convenir à l’avance du parcours, des sièges demandés, des bagages, du point de rencontre et du prix."
+        "Sièges enfants gratuits sur demande. Précisez les âges et le nombre de sièges nécessaires lors de la demande de devis, puis confirmez l’organisation avant de réserver. La même attention s’applique que votre famille aille d’un terminal de croisière à un hôtel, d’un ferry à l’aéroport d’Athènes ou retourne au Pirée. Communiquez le voyage complet pour convenir à l’avance du parcours, des sièges demandés, des bagages, du point de rencontre et du prix."
       ]
     }
   ],
@@ -296,7 +296,7 @@ export default {
   ],
   "aboutParagraphs": [
     "H&A EE VIP Tours est une société agréée de transferts et d'excursions privés basée à Athènes, en Grèce, exerçant sous le nom H&A Tours EE (licence ΜΗΤΕ 0261E60000128500). Nous sommes spécialisés dans les transferts privés vers l'aéroport, les prises en charge au port, les transferts vers les hôtels et les excursions privées à la journée en Mercedes Vito VIP, avec des chauffeurs professionnels anglophones.",
-    "Nous sommes une entreprise locale et familiale. Chaque trajet est privé et réservé à votre groupe, pas une navette partagée. Un transfert type comprend un chauffeur professionnel, le Wi-Fi gratuit, de l'eau en bouteille et le suivi de votre vol ou de votre bateau. Les sièges enfants sont inclus sur demande : indiquez-nous l'âge de vos enfants par WhatsApp ou par e-mail lors de la réservation.",
+    "Nous sommes une entreprise locale et familiale. Chaque trajet est privé et réservé à votre groupe, pas une navette partagée. Un transfert type comprend un chauffeur professionnel, le Wi-Fi gratuit, de l'eau en bouteille et le suivi de votre vol ou de votre bateau. Sièges enfants gratuits sur demande : indiquez-nous l'âge de vos enfants par WhatsApp ou par e-mail lors de la réservation.",
     "Nous travaillons 24h/24 et 7j/7, y compris tôt le matin, tard le soir et les jours fériés, d'une arrivée tardive à l'aéroport d'Athènes (ATH) à une prise en charge au port du Pirée ou une excursion d'une journée. Le Mercedes Vito VIP convient aux familles, aux couples et aux petits groupes jusqu'à 7 passagers, avec de la place pour les bagages.",
     "Nous organisons aussi des excursions privées au départ d'Athènes vers les sites phares de la ville, le cap Sounion, Delphes, Nauplie et les Météores, toujours réservées à votre groupe. Que vous veniez pour affaires, en vacances, pour une escale de croisière, un mariage ou une soirée, nous venons vous chercher à l'aéroport, au port, à votre hôtel ou à toute adresse et vous y ramenons.",
     "Pourquoi les voyageurs nous choisissent : des prix fixes convenus avant le trajet, sans compteur et sans surprise. Votre chauffeur vous accueille aux arrivées avec une pancarte à votre nom, vous aide avec vos bagages et connaît bien Athènes : demandez-lui des conseils sur les restaurants, les sites et les meilleurs moments pour les visiter. Nous répondons rapidement sur WhatsApp et par e-mail, avant et pendant votre voyage. Nos clients nous attribuent la note de 5,0 sur Google, et beaucoup nous réservent à nouveau lors de leur prochain séjour en Grèce.",
@@ -432,7 +432,7 @@ export default {
       "Sièges en cuir et éclairage d'ambiance",
       "Wi-Fi et eau offerts",
       "Chauffeur professionnel anglophone",
-      "Sièges enfants disponibles sur demande",
+      "Sièges enfants gratuits sur demande",
     ],
   },
   gallery: { eyebrow: "Notre Véhicule", title: "Galerie Photo" },
@@ -445,7 +445,7 @@ export default {
     "faq": [
       {
         "q": "Qu’est-ce qu’un transfert VIP à Athènes ?",
-        "a": "Un transfert VIP à Athènes est un trajet privé en Mercedes Vito VIP, avec votre propre chauffeur professionnel. H&A EE VIP Tours dessert l’aéroport d’Athènes (ATH), le Pirée et d’autres ports, les hôtels et les visites privées en Grèce, jusqu’à 7 passagers dans un même véhicule. Les sièges enfants sont inclus sur demande."
+        "a": "Un transfert VIP à Athènes est un trajet privé en Mercedes Vito VIP, avec votre propre chauffeur professionnel. H&A EE VIP Tours dessert l’aéroport d’Athènes (ATH), le Pirée et d’autres ports, les hôtels et les visites privées en Grèce, jusqu’à 7 passagers dans un même véhicule. Sièges enfants gratuits sur demande."
       },
       {
         "q": "Proposez-vous aussi des visites VIP, en plus des transferts ?",
@@ -454,7 +454,7 @@ export default {
       {"q": "Êtes-vous disponibles 24h/24 et 7j/7 ?", "a": "Oui. H&A EE VIP Tours assure des transferts privés à toute heure, y compris pour les vols tôt le matin et les arrivées tardives, en Mercedes Vito VIP. Contactez-nous sur WhatsApp avec votre horaire."},
       {"q": "Proposez-vous des transferts pour les mariages, une soirée ou un enterrement de vie de garçon ou de jeune fille ?", "a": "Oui. Nous organisons des transferts privés pour les mariages, une soirée à Athènes et les enterrements de vie de garçon ou de jeune fille, en Mercedes Vito VIP jusqu'à 7 passagers. Indiquez-nous la date, les lieux de prise en charge et le nombre de passagers et nous planifierons le trajet."}
     ],
-    "sections": {"included": {"title": "Ce qui est inclus", "intro": "Chaque transfert privé avec H&A EE VIP Tours comprend :", "items": ["Un chauffeur professionnel anglophone", "Un Mercedes Vito VIP jusqu'à 7 passagers", "Accueil à l'aéroport d'Athènes (ATH) et au port du Pirée", "Un prix fixe sans frais cachés", "Sièges enfant inclus sur demande", "De l'espace pour les bagages de votre groupe", "Suivi des vols et des bateaux, avec 1 heure d'attente gratuite", "Service à toute heure, 24h/24 et 7j/7"]}, "popular": {"title": "Transferts populaires", "intro": "Les transferts VIP privés et excursions que nous assurons le plus souvent :", "items": [{"label": "Aéroport d'Athènes (ATH)", "to": "/airport-transfer-athens"}, {"label": "Transfert privé de l'aéroport d'Athènes à votre hôtel", "to": "/blog/private-transfer-athens-airport-to-hotel"}, {"label": "Transfert au port du Pirée", "to": "/piraeus-port-transfer"}, {"label": "Visite d'Athènes", "to": "/athens-city-tour"}, {"label": "Excursion privée à Nauplie", "to": "/nafplio-private-tour"}, {"label": "Excursion privée à Delphes", "to": "/delphi-private-tour"}, {"label": "Excursion privée aux Météores", "to": "/meteora-private-tour"}, {"label": "Excursion au cap Sounion", "to": "/cape-sounion-tour"}]}, "occasions": {"title": "Pour chaque occasion", "intro": "H&A EE VIP Tours organise des transferts privés en Mercedes Vito VIP pour :", "items": ["Les arrivées et départs à l'aéroport et au port.", "[Les voyages d'affaires](/blog/private-chauffeur-service-business-travel-athens).", "[Les mariages](/blog/wedding-transfers-greece-mercedes-vito-vip).", "Une soirée à Athènes.", "[Les enterrements de vie de garçon et de jeune fille](/blog/bachelor-bachelorette-party-transfers-greece).", "Les familles voyageant avec des enfants, [sièges enfant inclus sur demande](/child-seats).", "Les excursions VIP avec chauffeur privé."]}}
+    "sections": {"included": {"title": "Ce qui est inclus", "intro": "Chaque transfert privé avec H&A EE VIP Tours comprend :", "items": ["Un chauffeur professionnel anglophone", "Un Mercedes Vito VIP jusqu'à 7 passagers", "Accueil à l'aéroport d'Athènes (ATH) et au port du Pirée", "Un prix fixe sans frais cachés", "Sièges enfant gratuits sur demande", "De l'espace pour les bagages de votre groupe", "Suivi des vols et des bateaux, avec 1 heure d'attente gratuite", "Service à toute heure, 24h/24 et 7j/7"]}, "popular": {"title": "Transferts populaires", "intro": "Les transferts VIP privés et excursions que nous assurons le plus souvent :", "items": [{"label": "Aéroport d'Athènes (ATH)", "to": "/airport-transfer-athens"}, {"label": "Transfert privé de l'aéroport d'Athènes à votre hôtel", "to": "/blog/private-transfer-athens-airport-to-hotel"}, {"label": "Transfert au port du Pirée", "to": "/piraeus-port-transfer"}, {"label": "Visite d'Athènes", "to": "/athens-city-tour"}, {"label": "Excursion privée à Nauplie", "to": "/nafplio-private-tour"}, {"label": "Excursion privée à Delphes", "to": "/delphi-private-tour"}, {"label": "Excursion privée aux Météores", "to": "/meteora-private-tour"}, {"label": "Excursion au cap Sounion", "to": "/cape-sounion-tour"}]}, "occasions": {"title": "Pour chaque occasion", "intro": "H&A EE VIP Tours organise des transferts privés en Mercedes Vito VIP pour :", "items": ["Les arrivées et départs à l'aéroport et au port.", "[Les voyages d'affaires](/blog/private-chauffeur-service-business-travel-athens).", "[Les mariages](/blog/wedding-transfers-greece-mercedes-vito-vip).", "Une soirée à Athènes.", "[Les enterrements de vie de garçon et de jeune fille](/blog/bachelor-bachelorette-party-transfers-greece).", "Les familles voyageant avec des enfants, [Sièges enfant gratuits sur demande](/child-seats).", "Les excursions VIP avec chauffeur privé."]}}
   },
   why: {
     eyebrow: "Pourquoi H&A Tours",
@@ -519,7 +519,7 @@ export default {
     includes: ["Accueil", "Suivi de Vol", "Attente Gratuite", "WiFi Gratuit", "Sièges Enfants"],
   },
   childSeats: {
-    eyebrow: "Inclus sur demande",
+    eyebrow: "Gratuits sur demande",
     title1: "Sièges",
     title2: "Enfant",
     subtitle: "Des voyages sûrs pour les tout-petits",
@@ -604,7 +604,7 @@ export default {
       q6: "Que se passe-t-il si mon vol est retardé ?",
       a6: "Nous surveillons l'arrivée de votre vol ou navire en temps réel et attendons en conséquence — sans frais supplémentaires pour les retards raisonnables.",
       q7: "Proposez-vous des sièges enfants ?",
-      a7: "Oui, des sièges enfants sont disponibles sur demande. Âges indicatifs : groupe 0+ (0–13 kg), jusqu’à 2–3 ans ; groupe 1 (9–18 kg), de 2,5–3 à 4–5 ans ; rehausseurs (15–36 kg), à partir de 4 ans. Indiquez l’âge et le poids de l’enfant et le nombre de sièges nécessaires lors de la réservation.",
+      a7: "Oui, sièges enfants gratuits sur demande. Âges indicatifs : groupe 0+ (0–13 kg), jusqu’à 2–3 ans ; groupe 1 (9–18 kg), de 2,5–3 à 4–5 ans ; rehausseurs (15–36 kg), à partir de 4 ans. Indiquez l’âge et le poids de l’enfant et le nombre de sièges nécessaires lors de la réservation.",
       q8: "Comment trouver mon chauffeur à l'aéroport ?",
       a8: "Votre chauffeur vous attend dans le hall des arrivées avec une pancarte à votre nom.",
     },
@@ -910,7 +910,7 @@ export default {
     "ctaText": "Écrivez-nous sur WhatsApp au [+30 694 939 3700](https://wa.me/306949393700) ou par e-mail à [info@haviptransfers.gr](mailto:info@haviptransfers.gr), et nous confirmerons votre transfert aéroport à Athènes."
   },
   childSeatsPage: {
-    "lead": "Inclus sur demande pour votre transfert ou excursion privé.",
+    "lead": "Gratuits sur demande pour votre transfert ou excursion privé.",
     "intro": "Nous fournissons des sièges enfants certifiés pour tous les âges, afin que votre famille voyage sereinement en Mercedes Vito VIP. Indiquez-nous l'âge de vos enfants lors de la réservation et nous préparerons les sièges adaptés.",
     "safeTitle": "Sûrs à chaque âge",
     "safe": "Choisissez le type de siège adapté à votre enfant, ou indiquez-nous simplement son âge. Les sièges sont propres, bien entretenus et installés par le chauffeur avant le trajet.",
@@ -924,11 +924,11 @@ export default {
     ],
     "stepsNote": "Vous pouvez aussi nous écrire après la réservation.",
     "faqTitle": "Questions fréquentes",
-    "closing": "Réservez dès aujourd'hui votre transfert en famille – sièges enfants inclus sur demande.",
+    "closing": "Réservez dès aujourd'hui votre transfert en famille – Sièges enfants gratuits sur demande.",
     "faq": [
       {
         "q": "Les sièges enfants sont-ils facturés en supplément ?",
-        "a": "Non. Les sièges enfants sont inclus sur demande avec chaque transfert et excursion privés."
+        "a": "Non. Sièges enfants gratuits sur demande avec chaque transfert et excursion privés."
       },
       {
         "q": "Comment demander un siège enfant ?",

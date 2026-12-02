@@ -173,10 +173,10 @@ export default {
 },
   seoContent: {
   "homeTitle": "Trasferimenti VIP Atene | Aeroporto e Porti | H&A",
-  "homeDescription": "Transfer VIP privati e tour ad Atene: aeroporto ATH e Pireo, Mercedes Vito VIP fino a 7 passeggeri, seggiolini inclusi su richiesta. Contatto WhatsApp.",
+  "homeDescription": "Transfer VIP privati e tour ad Atene: aeroporto ATH e Pireo, Mercedes Vito VIP fino a 7 passeggeri, seggiolini gratuiti su richiesta. Contatto WhatsApp.",
   "homeH1": "Trasferimenti VIP ad Atene",
   "piraeusTitle": "Transfer Porto del Pireo | Per l’Aeroporto di Atene | H&A",
-  "piraeusDescription": "Transfer privati dal Pireo all’aeroporto di Atene, hotel e centro. Mercedes Vito VIP fino a 7 passeggeri, accoglienza e seggiolini inclusi su richiesta.",
+  "piraeusDescription": "Transfer privati dal Pireo all’aeroporto di Atene, hotel e centro. Mercedes Vito VIP fino a 7 passeggeri, accoglienza e seggiolini gratuiti su richiesta.",
   "piraeusH1": "Trasferimenti Privati al Porto del Pireo",
   "piraeusIntro": "Transfer VIP privati dal porto del Pireo in Mercedes Vito VIP: dal terminal crociere e dai varchi dei traghetti all’Aeroporto di Atene, agli hotel del centro città e alla Riviera di Atene, per un massimo di 7 passeggeri.",
   "piraeusAirportLabel": "Aeroporto Internazionale di Atene (ATH)",
@@ -187,7 +187,7 @@ export default {
   "maxPax": "Mercedes Vito VIP · Fino a 7 passeggeri",
   "familyHeading": "Transfer per famiglie con seggiolini",
   "childTitle": "Seggiolini per transfer privati ad Atene",
-  "childDescription": "Comunica l’età dei bambini e richiedi i seggiolini, inclusi su richiesta, quando organizzi il transfer. Conferma i seggiolini prima della prenotazione.",
+  "childDescription": "Comunica l’età dei bambini e richiedi i seggiolini gratuiti quando organizzi il transfer. Conferma i seggiolini prima della prenotazione.",
   "relatedHeading": "Tour e guide di viaggio correlati",
   "vehicleAlt": "Interni del Mercedes Vito VIP con sedili contrapposti in configurazione salotto per fino a 7 passeggeri, escluso il conducente",
   "faqTitle": "Domande frequenti",
@@ -216,7 +216,7 @@ export default {
     {
       "heading": "Transfer per Famiglie con Seggiolini",
       "paragraphs": [
-        "Viaggiate insieme con spazio per fino a sette passeggeri, escluso il conducente. I seggiolini sono inclusi su richiesta: comunica l’età di ogni bambino e conferma i seggiolini necessari prima di prenotare il transfer aeroportuale, portuale o alberghiero.",
+        "Viaggiate insieme con spazio per fino a sette passeggeri, escluso il conducente. Seggiolini gratuiti su richiesta: comunica l’età di ogni bambino e conferma i seggiolini necessari prima di prenotare il transfer aeroportuale, portuale o alberghiero.",
         "Segnala passeggini e altri bagagli quando organizzi il viaggio. Possiamo discutere le esigenze familiari insieme ai dettagli del prelievo, aiutandoti a pianificare l’arrivo o la partenza senza rimandare questioni importanti al giorno del trasferimento."
       ]
     }
@@ -248,7 +248,7 @@ export default {
             "Monitoraggio di voli e navi per eventuali ritardi",
             "1 ora di attesa gratuita all’aeroporto e al porto",
             "Aiuto con i bagagli",
-            "Seggiolini inclusi su richiesta"
+            "Seggiolini gratuiti su richiesta"
         ]
     },
     {
@@ -261,10 +261,10 @@ export default {
       ]
     },
     {
-      "heading": "Bagagli e Viaggi in Famiglia con seggiolini inclusi su richiesta",
+      "heading": "Bagagli e Viaggi in Famiglia con seggiolini gratuiti su richiesta",
       "paragraphs": [
         "Mantieni unito il gruppo in un Mercedes Vito VIP con sedili contrapposti in configurazione salotto e capacità fino a sette passeggeri, escluso il conducente. Comunica quanti bagagli porterai, comprese valigie grandi, passeggini o altri oggetti ingombranti. La sola capacità di passeggeri non conferma che qualsiasi combinazione di bagagli trovi posto: discuti le esigenze prima di confermare il viaggio.",
-        "I seggiolini sono inclusi su richiesta. Indica le età dei bambini e il numero di seggiolini necessari nella richiesta di preventivo e conferma l’organizzazione prima di prenotare. La stessa attenzione vale per un viaggio dal terminal crociere all’hotel, dal traghetto all’aeroporto di Atene o di ritorno al Pireo. Comunica il viaggio completo per concordare in anticipo percorso, seggiolini richiesti, bagagli, punto d’incontro e tariffa."
+        "Seggiolini gratuiti su richiesta. Indica le età dei bambini e il numero di seggiolini necessari nella richiesta di preventivo e conferma l’organizzazione prima di prenotare. La stessa attenzione vale per un viaggio dal terminal crociere all’hotel, dal traghetto all’aeroporto di Atene o di ritorno al Pireo. Comunica il viaggio completo per concordare in anticipo percorso, seggiolini richiesti, bagagli, punto d’incontro e tariffa."
       ]
     }
   ],
@@ -296,7 +296,7 @@ export default {
   ],
   "aboutParagraphs": [
     "H&A EE VIP Tours è un'azienda autorizzata di transfer e tour privati con sede ad Atene, in Grecia, che opera come H&A Tours EE (licenza ΜΗΤΕ 0261E60000128500). Siamo specializzati in transfer privati da e per l'aeroporto, prelievi al porto, transfer verso gli hotel e tour privati di un giorno in Mercedes Vito VIP, con autisti professionisti che parlano inglese.",
-    "Siamo un'azienda locale a conduzione familiare. Ogni corsa è privata e solo per il vostro gruppo, non una navetta condivisa. Un transfer tipico include un autista professionista, Wi-Fi gratuito, acqua in bottiglia e monitoraggio del volo o della nave. I seggiolini per bambini sono inclusi su richiesta: indicateci l'età dei vostri bambini su WhatsApp o via email al momento della prenotazione.",
+    "Siamo un'azienda locale a conduzione familiare. Ogni corsa è privata e solo per il vostro gruppo, non una navetta condivisa. Un transfer tipico include un autista professionista, Wi-Fi gratuito, acqua in bottiglia e monitoraggio del volo o della nave. Seggiolini per bambini gratuiti su richiesta: indicateci l'età dei vostri bambini su WhatsApp o via email al momento della prenotazione.",
     "Siamo operativi 24/7, anche al mattino presto, a tarda sera e nei giorni festivi, da un arrivo notturno all'aeroporto di Atene (ATH) a un prelievo al porto del Pireo o a un tour di un'intera giornata. La Mercedes Vito VIP è adatta a famiglie, coppie e piccoli gruppi fino a 7 passeggeri, con spazio per i bagagli.",
     "Organizziamo anche tour privati da Atene verso i luoghi più belli della città, Capo Sounion, Delfi, Nauplia e Meteora, sempre solo per il vostro gruppo. Che veniate per lavoro, in vacanza, per uno scalo crociera, un matrimonio o una serata fuori, vi preleviamo all'aeroporto, al porto, in hotel o a qualsiasi indirizzo e vi riaccompagniamo.",
     "Perché i viaggiatori ci scelgono: prezzi fissi concordati prima della corsa, senza tassametro e senza sorprese. Il vostro autista vi accoglie agli arrivi con un cartello con il vostro nome, vi aiuta con i bagagli e conosce bene Atene, così potete chiedergli consigli su ristoranti, luoghi da visitare e gli orari migliori. Rispondiamo rapidamente su WhatsApp e via email, prima e durante il viaggio. I nostri clienti ci valutano 5.0 su Google e molti ci prenotano di nuovo per la loro prossima visita in Grecia.",
@@ -432,7 +432,7 @@ export default {
       "Sedili in pelle e illuminazione d'ambiente",
       "Wi-Fi e acqua in omaggio",
       "Autista professionista anglofono",
-      "Seggiolini per bambini su richiesta",
+      "Seggiolini per bambini gratuiti su richiesta",
     ],
   },
   gallery: { eyebrow: "Scopri il Nostro Veicolo", title: "Galleria Fotografica" },
@@ -445,7 +445,7 @@ export default {
     "faq": [
       {
         "q": "Che cos’è un transfer VIP ad Atene?",
-        "a": "Un transfer VIP ad Atene è un viaggio privato in Mercedes Vito VIP, con il vostro autista professionista. H&A EE VIP Tours copre l’aeroporto di Atene (ATH), il Pireo e altri porti, gli hotel e i tour privati in Grecia, fino a 7 passeggeri in un unico veicolo. I seggiolini sono inclusi su richiesta."
+        "a": "Un transfer VIP ad Atene è un viaggio privato in Mercedes Vito VIP, con il vostro autista professionista. H&A EE VIP Tours copre l’aeroporto di Atene (ATH), il Pireo e altri porti, gli hotel e i tour privati in Grecia, fino a 7 passeggeri in un unico veicolo. Seggiolini gratuiti su richiesta."
       },
       {
         "q": "Offrite anche tour VIP, oltre ai transfer?",
@@ -454,7 +454,7 @@ export default {
       {"q": "Siete operativi 24/7?", "a": "Sì. H&A EE VIP Tours offre transfer privati a qualsiasi ora, anche per voli all'alba e arrivi a tarda sera, in un Mercedes Vito VIP. Contattateci su WhatsApp indicando l'orario."},
       {"q": "Offrite transfer per matrimoni, una serata o un addio al celibato o al nubilato?", "a": "Sì. Organizziamo transfer privati per matrimoni, una serata ad Atene e addii al celibato o al nubilato, in un Mercedes Vito VIP fino a 7 passeggeri. Indicateci la data, i punti di partenza e il numero di passeggeri e pianificheremo il viaggio."}
     ],
-    "sections": {"included": {"title": "Cosa è incluso", "intro": "Ogni transfer privato con H&A EE VIP Tours include:", "items": ["Un autista professionista che parla inglese", "Un Mercedes Vito VIP fino a 7 passeggeri", "Accoglienza all'aeroporto di Atene (ATH) e al porto del Pireo", "Un prezzo fisso senza costi nascosti", "Seggiolini per bambini inclusi su richiesta", "Spazio per i bagagli del vostro gruppo", "Monitoraggio di voli e navi, con 1 ora di attesa gratuita", "Servizio a qualsiasi ora, 24/7"]}, "popular": {"title": "Transfer più richiesti", "intro": "I transfer VIP privati e i tour che effettuiamo più spesso:", "items": [{"label": "Aeroporto di Atene (ATH)", "to": "/airport-transfer-athens"}, {"label": "Transfer privato dall'aeroporto di Atene al vostro hotel", "to": "/blog/private-transfer-athens-airport-to-hotel"}, {"label": "Transfer al porto del Pireo", "to": "/piraeus-port-transfer"}, {"label": "Tour di Atene", "to": "/athens-city-tour"}, {"label": "Tour privato a Nauplia", "to": "/nafplio-private-tour"}, {"label": "Tour privato a Delfi", "to": "/delphi-private-tour"}, {"label": "Tour privato alle Meteore", "to": "/meteora-private-tour"}, {"label": "Tour a Capo Sounion", "to": "/cape-sounion-tour"}]}, "occasions": {"title": "Per ogni occasione", "intro": "H&A EE VIP Tours organizza transfer privati in Mercedes Vito VIP per:", "items": ["Arrivi e partenze in aeroporto e al porto.", "[Viaggi di lavoro](/blog/private-chauffeur-service-business-travel-athens).", "[Matrimoni](/blog/wedding-transfers-greece-mercedes-vito-vip).", "Una serata ad Atene.", "[Addii al celibato e al nubilato](/blog/bachelor-bachelorette-party-transfers-greece).", "Famiglie in viaggio con bambini, [seggiolini per bambini inclusi su richiesta](/child-seats).", "Tour VIP con autista privato."]}}
+    "sections": {"included": {"title": "Cosa è incluso", "intro": "Ogni transfer privato con H&A EE VIP Tours include:", "items": ["Un autista professionista che parla inglese", "Un Mercedes Vito VIP fino a 7 passeggeri", "Accoglienza all'aeroporto di Atene (ATH) e al porto del Pireo", "Un prezzo fisso senza costi nascosti", "Seggiolini per bambini gratuiti su richiesta", "Spazio per i bagagli del vostro gruppo", "Monitoraggio di voli e navi, con 1 ora di attesa gratuita", "Servizio a qualsiasi ora, 24/7"]}, "popular": {"title": "Transfer più richiesti", "intro": "I transfer VIP privati e i tour che effettuiamo più spesso:", "items": [{"label": "Aeroporto di Atene (ATH)", "to": "/airport-transfer-athens"}, {"label": "Transfer privato dall'aeroporto di Atene al vostro hotel", "to": "/blog/private-transfer-athens-airport-to-hotel"}, {"label": "Transfer al porto del Pireo", "to": "/piraeus-port-transfer"}, {"label": "Tour di Atene", "to": "/athens-city-tour"}, {"label": "Tour privato a Nauplia", "to": "/nafplio-private-tour"}, {"label": "Tour privato a Delfi", "to": "/delphi-private-tour"}, {"label": "Tour privato alle Meteore", "to": "/meteora-private-tour"}, {"label": "Tour a Capo Sounion", "to": "/cape-sounion-tour"}]}, "occasions": {"title": "Per ogni occasione", "intro": "H&A EE VIP Tours organizza transfer privati in Mercedes Vito VIP per:", "items": ["Arrivi e partenze in aeroporto e al porto.", "[Viaggi di lavoro](/blog/private-chauffeur-service-business-travel-athens).", "[Matrimoni](/blog/wedding-transfers-greece-mercedes-vito-vip).", "Una serata ad Atene.", "[Addii al celibato e al nubilato](/blog/bachelor-bachelorette-party-transfers-greece).", "Famiglie in viaggio con bambini, [Seggiolini per bambini gratuiti su richiesta](/child-seats).", "Tour VIP con autista privato."]}}
   },
   why: {
     eyebrow: "Perché H&A Tours",
@@ -519,7 +519,7 @@ export default {
     includes: ["Accoglienza", "Tracciamento Volo", "Attesa Gratis", "WiFi Gratis", "Seggiolini"],
   },
   childSeats: {
-    eyebrow: "Incluso su richiesta",
+    eyebrow: "Gratuiti su richiesta",
     title1: "Seggiolini",
     title2: "Bambino",
     subtitle: "Viaggi sicuri per i più piccoli",
@@ -604,7 +604,7 @@ export default {
       q6: "Cosa succede se il mio volo è in ritardo?",
       a6: "Monitoriamo l'arrivo del tuo volo o nave in tempo reale e attendiamo di conseguenza — nessun supplemento per ritardi ragionevoli.",
       q7: "Fornite seggiolini per bambini?",
-      a7: "Sì, i seggiolini sono disponibili su richiesta. Età indicative: gruppo 0+ (0–13 kg), fino a 2–3 anni; gruppo 1 (9–18 kg), da 2,5–3 a 4–5 anni; rialzi (15–36 kg), dai 4 anni in su. Indicate l’età e il peso del bambino e quanti seggiolini servono al momento della prenotazione.",
+      a7: "Sì, seggiolini gratuiti su richiesta. Età indicative: gruppo 0+ (0–13 kg), fino a 2–3 anni; gruppo 1 (9–18 kg), da 2,5–3 a 4–5 anni; rialzi (15–36 kg), dai 4 anni in su. Indicate l’età e il peso del bambino e quanti seggiolini servono al momento della prenotazione.",
       q8: "Come trovo il mio autista all'aeroporto?",
       a8: "Il tuo autista ti aspetta all’interno della sala arrivi con un cartello con il tuo nome.",
     },
@@ -910,7 +910,7 @@ export default {
     "ctaText": "Scriveteci su WhatsApp al [+30 694 939 3700](https://wa.me/306949393700) o via e-mail a [info@haviptransfers.gr](mailto:info@haviptransfers.gr) e confermeremo il vostro transfer dall'aeroporto di Atene."
   },
   childSeatsPage: {
-    "lead": "Inclusi su richiesta per il vostro transfer o tour privato.",
+    "lead": "Gratuiti su richiesta per il vostro transfer o tour privato.",
     "intro": "Forniamo seggiolini per bambini certificati per tutte le età, così la vostra famiglia può viaggiare serena in Mercedes Vito VIP. Indicateci l'età dei bambini al momento della prenotazione e avremo pronti i seggiolini giusti.",
     "safeTitle": "Sicuri per ogni età",
     "safe": "Scegliete il tipo di seggiolino adatto al vostro bambino, o indicateci semplicemente l'età. I seggiolini sono puliti, ben mantenuti e montati dall'autista prima della corsa.",
@@ -924,11 +924,11 @@ export default {
     ],
     "stepsNote": "Potete scriverci anche dopo la prenotazione.",
     "faqTitle": "Domande frequenti",
-    "closing": "Prenotate oggi il vostro transfer per la famiglia – seggiolini inclusi su richiesta.",
+    "closing": "Prenotate oggi il vostro transfer per la famiglia – Seggiolini gratuiti su richiesta.",
     "faq": [
       {
         "q": "I seggiolini hanno un costo aggiuntivo?",
-        "a": "No. I seggiolini sono inclusi su richiesta con ogni transfer e tour privato."
+        "a": "No. Seggiolini gratuiti su richiesta con ogni transfer e tour privato."
       },
       {
         "q": "Come richiedo un seggiolino?",

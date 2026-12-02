@@ -43,7 +43,7 @@ describe("public AI discovery", () => {
     expect(llms).toContain("+30 694 939 3700");
     expect(llms).toContain("66 Afroditis str, Elliniko 167 77, Greece");
     expect(llms).toContain("from €85 (1–4 passengers), €100 (5–7 passengers)");
-    expect(llms).toContain("Child seats included on request");
+    expect(llms).toContain("Free child seats on request");
     expect(llms).not.toMatch(/free of charge/i);
     expect(llms).toContain("info@haviptransfers.gr");
     expect(llms).not.toContain("h.a.viptransfers@gmail.com");

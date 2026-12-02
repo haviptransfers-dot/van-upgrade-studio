@@ -4,7 +4,7 @@ import el from "@/i18n/locales/el";
 import { showTwitterDescription } from "@/lib/twitterDescription";
 
 const expected: Record<string, string> = {
-  "athens-private-tour-with-driver": "Ιδιωτική ξενάγηση στην Αθήνα με σοφέρ σε Mercedes Vito VIP. Πρόγραμμα στα μέτρα σας, παραλαβή ξενοδοχείου ή κρουαζιέρας, παιδικά καθίσματα κατόπιν αιτήματος.",
+  "athens-private-tour-with-driver": "Ιδιωτική ξενάγηση στην Αθήνα με σοφέρ σε Mercedes Vito VIP. Δικό σας πρόγραμμα, παραλαβή ξενοδοχείου ή κρουαζιέρας, δωρεάν παιδικά καθίσματα κατόπιν αιτήματος.",
   "athens-to-nafplio-private-tour": "Ιδιωτική περιήγηση στο Ναύπλιο από την Αθήνα με Mercedes Vito VIP. Κόρινθος, Μυκήνες, Επίδαυρος. WhatsApp 24/7, παιδικά καθίσματα, παραλαβή από ξενοδοχείο.",
   "bachelor-bachelorette-party-transfers-greece": "Ιδιωτικές μεταφορές πάρτι με μαύρη Mercedes Vito VIP: μπαράκια και κλαμπ στην Αθήνα, παραλίες, οινοποιεία και το αεροδρόμιο. Όλο το βράδυ, σταθερή τιμή.",
   "mercedes-vito-vip-chauffeur-service-athens": "Κλείστε υπηρεσία σοφέρ Mercedes Vito VIP στην Αθήνα. Μεταφορές αεροδρομίου, λιμανιού και ξενοδοχείου, και ιδιωτικές περιηγήσεις με επαγγελματία οδηγό.",
@@ -26,8 +26,8 @@ describe("Part 2 Greek meta descriptions", () => {
 
   it("About, Child Seats and Piraeus use the approved Greek descriptions", () => {
     expect(el.preferredSources.metaDescription).toBe("Οι H&A EE VIP Tours είναι μια τοπική, οικογενειακή εταιρεία μεταφορών στην Αθήνα. Ιδιωτικές μεταφορές και εκδρομές με Mercedes Vito VIP.");
-    expect(el.seoContent.childDescription).toBe("Πείτε μας τις ηλικίες των παιδιών και ζητήστε παιδικά καθίσματα κατόπιν αιτήματος όταν κλείνετε τη μεταφορά. Επιβεβαιώστε τα καθίσματα πριν από την κράτηση.");
-    expect(el.seoContent.piraeusDescription).toBe("Ιδιωτικές μεταφορές Πειραιά προς αεροδρόμιο, ξενοδοχεία και κέντρο Αθήνας. Mercedes Vito VIP έως 7 επιβάτες, υποδοχή και παιδικά καθίσματα κατόπιν αιτήματος.");
+    expect(el.seoContent.childDescription).toBe("Πείτε μας τις ηλικίες των παιδιών και ζητήστε δωρεάν παιδικά καθίσματα κατόπιν αιτήματος. Επιβεβαιώστε τα καθίσματα πριν από την κράτηση.");
+    expect(el.seoContent.piraeusDescription).toBe("Ιδιωτικές μεταφορές Πειραιά προς αεροδρόμιο, ξενοδοχεία και κέντρο. Mercedes Vito VIP έως 7 επιβάτες, υποδοχή και δωρεάν παιδικά καθίσματα κατόπιν αιτήματος.");
   });
 
   it("keeps the Greek child-seat article out of the twitter rollout", () => {
