@@ -165,7 +165,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "A chauffeur is not merely a driver assigned to a car. In premium private transportation, the driver supports the flow of your schedule. Pickup instructions are clear, timing is confirmed, and the service is adapted to your party's requirements.",
           "That support becomes even more useful when your needs go beyond a single transfer. You may want transportation between hotels, a private vehicle for an evening out, or a custom tour arranged around your preferred pace. Instead of fitting your plans into a fixed transportation schedule, private service lets the schedule reflect your plans.",
-          "H&A VIP Tours provides this style of premium private transfer in Athens with Mercedes Vito VIP vehicles, professional chauffeurs, and direct 24/7 WhatsApp booking access. Guests can arrange airport, port, hotel, and private journey requirements directly, including luggage, child-seat, and timing details.",
+          "H&A EE VIP Tours provides this style of premium private transfer in Athens with Mercedes Vito VIP vehicles, professional chauffeurs, and direct 24/7 WhatsApp booking access. Guests can arrange airport, port, hotel, and private journey requirements directly, including luggage, child-seat, and timing details.",
         ],
       },
       {
@@ -450,7 +450,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         paragraphs: [
-          "These are small points, but together they shape a transfer that feels organized rather than improvised. H&A VIP Tours offers private Mercedes Vito VIP transfers in Athens with direct 24/7 WhatsApp booking for travelers who value reliable coordination and a refined arrival experience. For guests who want to add sightseeing, dining plans, or additional transportation to their itinerary, private journeys and custom tours can also be arranged around individual schedules.",
+          "These are small points, but together they shape a transfer that feels organized rather than improvised. H&A EE VIP Tours offers private Mercedes Vito VIP transfers in Athens with direct 24/7 WhatsApp booking for travelers who value reliable coordination and a refined arrival experience. For guests who want to add sightseeing, dining plans, or additional transportation to their itinerary, private journeys and custom tours can also be arranged around individual schedules.",
         ],
       },
       {
@@ -491,7 +491,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What to Expect",
         paragraphs: [
-          "At H&A VIP Tours, business transfers run in Mercedes Vito VIP vehicles, chosen for their space and comfort — ideal for executives or small groups with luggage and presentation materials. A private vehicle waiting on time also creates a composed first impression for colleagues or clients arriving from abroad.",
+          "At H&A EE VIP Tours, business transfers run in Mercedes Vito VIP vehicles, chosen for their space and comfort — ideal for executives or small groups with luggage and presentation materials. A private vehicle waiting on time also creates a composed first impression for colleagues or clients arriving from abroad.",
         ],
       },
       {
@@ -621,7 +621,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Choosing service over assumptions",
         paragraphs: [
           "When several bags are involved, a private transfer is most valuable before the vehicle arrives. The booking conversation is where the right experience is created: the number of guests is confirmed, luggage is accounted for, child seating is arranged where needed, and the pickup schedule is established around your itinerary.",
-          "H&A VIP Tours offers premium private transportation in Athens with Mercedes Vito VIP vehicles and direct 24/7 WhatsApp booking, making it straightforward to communicate those requirements. A short message with your passenger count, luggage details, and travel schedule can help shape a transfer that feels personal from the first response.",
+          "H&A EE VIP Tours offers premium private transportation in Athens with Mercedes Vito VIP vehicles and direct 24/7 WhatsApp booking, making it straightforward to communicate those requirements. A short message with your passenger count, luggage details, and travel schedule can help shape a transfer that feels personal from the first response.",
           "Your bags should be part of the plan, not an afterthought at the curb. When space, timing, and guest comfort are arranged in advance, the journey through Athens begins with the composed, private experience you intended to book.",
         ],
       },
@@ -706,7 +706,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Plan your private Meteora experience",
         paragraphs: [
           "Advance planning makes a noticeable difference. Share your preferred travel date, number of passengers, pickup point, luggage needs, child-seat requirements, and any mobility considerations. If you have particular monasteries, photography interests, or dining preferences in mind, these details can help create a more personal schedule.",
-          "H&A VIP Tours provides premium private transfers and custom tours from Athens with a service approach centered on punctuality, comfort, and direct communication. A Mercedes Vito VIP and professional chauffeur provide the right foundation for a long-distance day that still feels calm and personal. Booking assistance is available 24/7 through WhatsApp, which is particularly useful for international travelers finalizing plans across time zones.",
+          "H&A EE VIP Tours provides premium private transfers and custom tours from Athens with a service approach centered on punctuality, comfort, and direct communication. A Mercedes Vito VIP and professional chauffeur provide the right foundation for a long-distance day that still feels calm and personal. Booking assistance is available 24/7 through WhatsApp, which is particularly useful for international travelers finalizing plans across time zones.",
           "Meteora is at its best when there is room to look up, pause, and take in the scale of the landscape. Choose a private journey that gives the destination the time, comfort, and attention it deserves.",
         ],
       },
@@ -796,7 +796,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Premium transport for a day that deserves time",
         paragraphs: [
-          "H&A VIP Tours provides private Delphi journeys designed around the way you want to travel: direct hotel pickup, a luxury Mercedes Vito VIP, discreet professional service, and a schedule tailored to your priorities. Booking access through WhatsApp is available 24/7, which is useful when plans change after arrival in Athens or when a cruise, flight, or dinner reservation affects your timing.",
+          "H&A EE VIP Tours provides private Delphi journeys designed around the way you want to travel: direct hotel pickup, a luxury Mercedes Vito VIP, discreet professional service, and a schedule tailored to your priorities. Booking access through WhatsApp is available 24/7, which is useful when plans change after arrival in Athens or when a cruise, flight, or dinner reservation affects your timing.",
           "Delphi rewards travelers who give it room to breathe. Leave Athens early, take the mountain road at an easy pace, and let the final view over the valley be the moment that sets the rhythm for the rest of your Greece journey.",
         ],
       },
@@ -862,7 +862,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "The appeal of Sounion is its setting, but the quality of the journey influences the entire experience. After a full day of sightseeing in Athens, navigating traffic and coastal roads can take energy away from the occasion. In a luxury Mercedes Vito VIP, guests can settle into a quiet, climate-controlled cabin and focus on the view, conversation, or simply a moment of rest.",
           "Privacy also matters. A private vehicle keeps your party together and allows the day to move at a personal rhythm. You can depart when your group is ready, remain at a viewpoint a little longer, or make a last-minute adjustment if weather or dining preferences change. Flexibility has limits around site hours and road conditions, but a well-planned private service leaves far more room to adapt than a rigid itinerary.",
-          "H&A VIP Tours provides this type of chauffeur-driven Sounio experience with premium private transfers, custom tour planning, and direct 24/7 WhatsApp booking access. For international visitors, clear communication before pickup is as valuable as the vehicle itself: your timing, passenger needs, pickup point, and desired stops can be confirmed in advance.",
+          "H&A EE VIP Tours provides this type of chauffeur-driven Sounio experience with premium private transfers, custom tour planning, and direct 24/7 WhatsApp booking access. For international visitors, clear communication before pickup is as valuable as the vehicle itself: your timing, passenger needs, pickup point, and desired stops can be confirmed in advance.",
         ],
       },
       {
@@ -907,7 +907,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Hotels in the Athens city centre",
         paragraphs: [
-          "Most guests go from Athens Airport to a hotel in the city centre. H&A VIP Tours provides a private transfer in a Mercedes Vito VIP to hotels in Syntagma, Plaka, Monastiraki, Koukaki and Kolonaki, as well as nearby streets around the Acropolis. Share your hotel name or the full address when you book, and your driver takes you to the entrance — useful when you have luggage, a late arrival or a group travelling together.",
+          "Most guests go from Athens Airport to a hotel in the city centre. H&A EE VIP Tours provides a private transfer in a Mercedes Vito VIP to hotels in Syntagma, Plaka, Monastiraki, Koukaki and Kolonaki, as well as nearby streets around the Acropolis. Share your hotel name or the full address when you book, and your driver takes you to the entrance — useful when you have luggage, a late arrival or a group travelling together.",
         ],
       },
       {
@@ -941,7 +941,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How to make a correct booking",
         paragraphs: [
           "You need: main passenger name, date, time and flight number, destination or full hotel address, number of passengers and luggage. If you travel with a child, ask for the appropriate child seat in advance.",
-          "[H&A VIP Tours](https://haviptransfers.gr/) serves exactly this need with premium private transfers in Athens, Mercedes Vito VIP and direct communication via WhatsApp, 24 hours a day.",
+          "[H&A EE VIP Tours](https://haviptransfers.gr/) serves exactly this need with premium private transfers in Athens, Mercedes Vito VIP and direct communication via WhatsApp, 24 hours a day.",
         ],
       },
       {
@@ -951,7 +951,7 @@ export const blogPosts: BlogPost[] = [
         faq: true,
         subheading: "Do you provide a private transfer from Athens Airport to hotels in the city centre?",
         paragraphs: [
-          "Yes. H&A VIP Tours provides a private transfer from Athens Airport to hotels in the Athens city centre, including Syntagma, Plaka, Monastiraki, Koukaki and Kolonaki, in a Mercedes Vito VIP for up to 7 passengers. Share your hotel name or address when you book.",
+          "Yes. H&A EE VIP Tours provides a private transfer from Athens Airport to hotels in the Athens city centre, including Syntagma, Plaka, Monastiraki, Koukaki and Kolonaki, in a Mercedes Vito VIP for up to 7 passengers. Share your hotel name or address when you book.",
         ],
       },
       {
@@ -976,7 +976,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Discover why a Mercedes Vito VIP chauffeur service is the ideal way to move through Athens — from airport transfers and port connections to custom private tours.",
     image: hostedAssetUrl(mercedesVitoVipChauffeurAthens),
-    imageAlt: "Black Mercedes Vito VIP with professional chauffeur and H&A VIP Tours branding, Acropolis of Athens in the background",
+    imageAlt: "Black Mercedes Vito VIP with professional chauffeur and H&A EE VIP Tours branding, Acropolis of Athens in the background",
     date: "2025-11-15",
     metaTitle: "Mercedes Vito VIP Chauffeur Service in Athens | H&A",
     metaDescription:
@@ -1046,7 +1046,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Booking details that make the journey better",
         paragraphs: [
           "The most useful booking request includes the travel date, pickup and drop-off locations, number of passengers, luggage estimate, flight or vessel details when relevant, and any child-seat requirements. For private tours, it also helps to share the preferred destinations, available hours, and whether the day should emphasize history, scenery, shopping, dining, or a relaxed mix.",
-          "Direct 24/7 WhatsApp access is especially helpful when plans change during travel. A delayed flight, updated hotel address, or revised port timing can be addressed quickly with a clear conversation. H&A VIP Tours approaches these requests as part of guest care, not an interruption to the service.",
+          "Direct 24/7 WhatsApp access is especially helpful when plans change during travel. A delayed flight, updated hotel address, or revised port timing can be addressed quickly with a clear conversation. H&A EE VIP Tours approaches these requests as part of guest care, not an interruption to the service.",
           "For the best result, reserve the Mercedes Vito VIP as soon as your core itinerary is confirmed, particularly during high-demand travel periods. Then allow the transfer to become the quiet, well-organized part of your Athens stay: a private space between the places you came to enjoy.",
         ],
       },
@@ -1059,7 +1059,7 @@ export const blogPosts: BlogPost[] = [
       "Departing from Piraeus after a cruise or a stay at the port? Discover why a pre-booked private transfer to Athens Airport is the calmest way to end your trip.",
     image: hostedAssetUrl(privateTransferPiraeusPort),
     imageAlt:
-      "Black Mercedes Vito VIP on the coastal road from Piraeus Port with a cruise ship, the Acropolis at sunset and H&A VIP Tours branding",
+      "Black Mercedes Vito VIP on the coastal road from Piraeus Port with a cruise ship, the Acropolis at sunset and H&A EE VIP Tours branding",
     date: "2025-12-15",
     metaTitle: "Private Transfer Piraeus Port to Athens Airport | H&A",
     metaDescription:
@@ -1094,7 +1094,7 @@ export const blogPosts: BlogPost[] = [
         heading: "What to expect from a premium service",
         paragraphs: [
           "The value of a private transfer is evident even before the vehicle door opens. The booking needs to be clear, with confirmed pick-up details, time, destination and contact information. On the day of the transfer, the driver's punctuality and the cleanliness of the vehicle create the level of confidence a demanding traveler is looking for.",
-          "At H&A VIP Tours, transfers with Mercedes Vito VIP are organized as a personal service and not just a simple ride. This means the team knows your schedule in advance and can handle changes or questions via WhatsApp, 24 hours a day. For visitors who do not know Athens or have limited time, direct communication is an essential part of the experience.",
+          "At H&A EE VIP Tours, transfers with Mercedes Vito VIP are organized as a personal service and not just a simple ride. This means the team knows your schedule in advance and can handle changes or questions via WhatsApp, 24 hours a day. For visitors who do not know Athens or have limited time, direct communication is an essential part of the experience.",
           "Professionalism does not need to be showy. It is expressed through a polite, discreet driver, careful driving, help with luggage and knowledge of the routes to the airport. For business travelers, this creates the quiet time they need before a flight. For families and couples, it offers a more comfortable end to their holiday.",
         ],
       },
@@ -1190,7 +1190,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Οι λεπτομέρειες που κάνουν τη διαφορά",
         paragraphs: [
           "Μια premium μεταφορά δεν κρίνεται μόνο από το όχημα. Κρίνεται από την επικοινωνία πριν από την άφιξη, την καθαρότητα των οδηγιών συνάντησης, την επαγγελματική παρουσία του οδηγού και την ικανότητα να προσαρμόζεται σε αλλαγές. Οι καθυστερήσεις πλοίων, οι αλλαγές στην ώρα αποβίβασης και οι απρόβλεπτες συνθήκες στο λιμάνι είναι μέρος του ταξιδιού, όχι εξαίρεση.",
-          "Η H&A VIP Tours οργανώνει ιδιωτικές μεταφορές από και προς τον Πειραιά με Mercedes Vito VIP και άμεση επικοινωνία μέσω WhatsApp, διαθέσιμη όλο το 24ωρο. Αυτό είναι ιδιαίτερα χρήσιμο όταν χρειάζεται να επιβεβαιώσετε μια λεπτομέρεια της παραλαβής, να ενημερώσετε για αλλαγή στο πρόγραμμά σας ή να ζητήσετε προσαρμογή της διαδρομής.",
+          "Η H&A EE VIP Tours οργανώνει ιδιωτικές μεταφορές από και προς τον Πειραιά με Mercedes Vito VIP και άμεση επικοινωνία μέσω WhatsApp, διαθέσιμη όλο το 24ωρο. Αυτό είναι ιδιαίτερα χρήσιμο όταν χρειάζεται να επιβεβαιώσετε μια λεπτομέρεια της παραλαβής, να ενημερώσετε για αλλαγή στο πρόγραμμά σας ή να ζητήσετε προσαρμογή της διαδρομής.",
           "Πριν επιβεβαιώσετε οποιαδήποτε υπηρεσία, αξίζει να ελέγξετε αν η τιμή αφορά αποκλειστικά ιδιωτικό όχημα, αν περιλαμβάνεται η αναμονή που σχετίζεται με την αποβίβαση και αν το προτεινόμενο όχημα επαρκεί πραγματικά για τα άτομα και τις αποσκευές σας. Η χαμηλότερη αρχική τιμή δεν είναι πάντα η πιο πρακτική επιλογή, ειδικά όταν οδηγεί σε αναμονή, περιορισμένο χώρο ή ανάγκη για δεύτερο όχημα.",
         ],
       },
@@ -1277,7 +1277,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "The difference between a standard sightseeing day and a premium private tour is often felt in the intervals. It is the ease of being met at the right place, the space to settle into a clean Mercedes Vito VIP, and the reassurance of having an experienced local chauffeur handling the route while you focus on Athens.",
           "That level of service is especially valuable during warm months, when a comfortable vehicle between outdoor sites can make a full day more enjoyable. It also matters for multigenerational families, guests with limited mobility, and travelers carrying luggage between accommodations. Luxury in this setting is practical: more space, more privacy, and less friction around each transition.",
-          "H&A VIP Tours arranges premium private transfers and custom Athens tours for guests who want this experience to feel straightforward from the first message to the final drop-off. The emphasis is on a polished, reliable service that respects your time while leaving room for the Athens you came to see.",
+          "H&A EE VIP Tours arranges premium private transfers and custom Athens tours for guests who want this experience to feel straightforward from the first message to the final drop-off. The emphasis is on a polished, reliable service that respects your time while leaving room for the Athens you came to see.",
         ],
       },
       {

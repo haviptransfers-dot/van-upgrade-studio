@@ -182,7 +182,7 @@ export default {
   "piraeusAirportLabel": "Aeroporto Internazionale di Atene (ATH)",
   "piraeusRelated": "Per maggiori dettagli, consulta le nostre guide su [come andare dall’Aeroporto di Atene al porto del Pireo](/blog/athens-airport-to-piraeus-port-transport-options/), [un transfer privato dal porto del Pireo all’Aeroporto di Atene](/blog/private-transfer-piraeus-port-to-athens-airport/) e [i transfer crociere del Pireo](/blog/piraeus-cruise-transfer/).",
   "privacyTitle": "Informativa sulla Privacy | H&A",
-  "privacyDescription": "Come H&A VIP Tours raccoglie, utilizza e protegge i tuoi dati personali: cookie, analisi e diritti previsti dal GDPR.",
+  "privacyDescription": "Come H&A EE VIP Tours raccoglie, utilizza e protegge i tuoi dati personali: cookie, analisi e diritti previsti dal GDPR.",
   "passengerLabel": "Fino a 7 passeggeri",
   "maxPax": "Mercedes Vito VIP · Fino a 7 passeggeri",
   "familyHeading": "Transfer per famiglie con seggiolini",
@@ -195,7 +195,7 @@ export default {
     {
       "heading": "Trasferimenti Aeroporto",
       "paragraphs": [
-        "Organizza un trasferimento privato da o per l’Aeroporto Internazionale di Atene (ATH) con H&A VIP Tours. Il nostro Mercedes Vito VIP accoglie fino a sette passeggeri, escluso il conducente, in un abitacolo salotto con sedili contrapposti. Comunica i dettagli del volo, la destinazione e le esigenze di bagaglio quando richiedi il viaggio, sia per l’arrivo ad Atene sia per il ritorno in aeroporto.",
+        "Organizza un trasferimento privato da o per l’Aeroporto Internazionale di Atene (ATH) con H&A EE VIP Tours. Il nostro Mercedes Vito VIP accoglie fino a sette passeggeri, escluso il conducente, in un abitacolo salotto con sedili contrapposti. Comunica i dettagli del volo, la destinazione e le esigenze di bagaglio quando richiedi il viaggio, sia per l’arrivo ad Atene sia per il ritorno in aeroporto.",
         "L’accoglienza ti aiuta a iniziare con un piano di incontro chiaro. Contattaci su WhatsApp per il transfer aeroportuale, l’arrivo in hotel o un viaggio verso Glyfada, Vouliagmeni e la Riviera di Atene. I dettagli del prelievo vengono concordati prima del viaggio."
       ]
     },
@@ -210,7 +210,7 @@ export default {
       "heading": "Tour Privati",
       "paragraphs": [
         "Scopri Atene e le destinazioni più rappresentative della Grecia con un tour privato organizzato secondo i tuoi programmi. Il salotto del Mercedes Vito VIP con sedili contrapposti offre uno spazio condiviso al gruppo tra una visita e l’altra. Discuti il percorso e le soste desiderate prima di prenotare, anziché presumere un itinerario fisso.",
-        "Che i tuoi programmi comprendano Atene, Glyfada, Vouliagmeni o la Riviera di Atene, contatta H&A VIP Tours per parlarne. Indica dove vuoi iniziare e terminare, così possiamo preparare una proposta personalizzata."
+        "Che i tuoi programmi comprendano Atene, Glyfada, Vouliagmeni o la Riviera di Atene, contatta H&A EE VIP Tours per parlarne. Indica dove vuoi iniziare e terminare, così possiamo preparare una proposta personalizzata."
       ]
     },
     {
@@ -225,7 +225,7 @@ export default {
     {
       "heading": "Dal Porto del Pireo all’Aeroporto di Atene",
       "paragraphs": [
-        "Organizza un trasferimento privato tra il porto del Pireo e l’Aeroporto Internazionale di Atene (ATH) con H&A VIP Tours. Che tu stia scendendo da una nave da crociera, arrivando in traghetto o viaggiando dall’aeroporto al porto, comunica l’itinerario prima di prenotare. Servono data, numero di passeggeri, dettagli dei bagagli e informazioni sul volo o sulla nave per discutere un prelievo adatto al tuo viaggio.",
+        "Organizza un trasferimento privato tra il porto del Pireo e l’Aeroporto Internazionale di Atene (ATH) con H&A EE VIP Tours. Che tu stia scendendo da una nave da crociera, arrivando in traghetto o viaggiando dall’aeroporto al porto, comunica l’itinerario prima di prenotare. Servono data, numero di passeggeri, dettagli dei bagagli e informazioni sul volo o sulla nave per discutere un prelievo adatto al tuo viaggio.",
         "Il Mercedes Vito VIP trasporta fino a sette passeggeri, escluso il conducente, in un abitacolo salotto con sedili contrapposti. I tempi dipendono dal percorso, dall’accesso al porto e dal traffico: lascia quindi un margine per il collegamento tra viaggio marittimo e aereo. Chiedici di valutare gli orari proposti anziché presumere una durata fissa o una coincidenza garantita."
       ]
     },
@@ -307,7 +307,7 @@ export default {
     {
       "heading": "Chi siamo",
       "paragraphs": [
-        "H&A VIP Tours (H&A Tours ΕΕ, società in accomandita semplice di diritto greco) è un’azienda di trasferimenti privati e tour con sede ad Atene, in Grecia. Siamo il titolare del trattamento dei dati personali raccolti tramite questo sito.",
+        "H&A EE VIP Tours (H&A Tours ΕΕ, società in accomandita semplice di diritto greco) è un’azienda di trasferimenti privati e tour con sede ad Atene, in Grecia. Siamo il titolare del trattamento dei dati personali raccolti tramite questo sito.",
         "Email: info@haviptransfers.gr",
         "Telefono: +30 210 992 5244",
         "WhatsApp / Viber: +30 694 939 3700",
@@ -439,22 +439,22 @@ export default {
   homeExtra: {
     "eyebrow": "Trasferimenti VIP privati ad Atene e in Grecia",
     "intro": "Vivi la Grecia con stile a bordo della nostra Mercedes Vito VIP. Transfer aeroportuali, prelievi al porto, tour privati e trasporti VIP ad Atene e in tutta la Grecia, fino a 7 passeggeri.",
-    "servicesIntro": "H&A VIP Tours offre trasferimenti VIP ad Atene — prelievi in aeroporto e al porto, transfer in hotel e tour privati in Grecia.",
+    "servicesIntro": "H&A EE VIP Tours offre trasferimenti VIP ad Atene — prelievi in aeroporto e al porto, transfer in hotel e tour privati in Grecia.",
     "airportPhrase": "Aeroporto Internazionale di Atene (ATH)",
     "portWord": "Pireo",
     "faq": [
       {
         "q": "Che cos’è un transfer VIP ad Atene?",
-        "a": "Un transfer VIP ad Atene è un viaggio privato in Mercedes Vito VIP, con il vostro autista professionista. H&A VIP Tours copre l’aeroporto di Atene (ATH), il Pireo e altri porti, gli hotel e i tour privati in Grecia, fino a 7 passeggeri in un unico veicolo. I seggiolini sono inclusi su richiesta."
+        "a": "Un transfer VIP ad Atene è un viaggio privato in Mercedes Vito VIP, con il vostro autista professionista. H&A EE VIP Tours copre l’aeroporto di Atene (ATH), il Pireo e altri porti, gli hotel e i tour privati in Grecia, fino a 7 passeggeri in un unico veicolo. I seggiolini sono inclusi su richiesta."
       },
       {
         "q": "Offrite anche tour VIP, oltre ai transfer?",
         "a": "Sì. Oltre ai transfer aeroportuali e portuali, organizziamo tour privati a Delfi, Meteora, Nafplio e Capo Sounion, nella stessa Mercedes Vito VIP. Diteci i vostri programmi e vi proporremo un itinerario."
       },
-      {"q": "Siete operativi 24/7?", "a": "Sì. H&A VIP Tours offre transfer privati a qualsiasi ora, anche per voli all'alba e arrivi a tarda sera, in un Mercedes Vito VIP. Contattateci su WhatsApp indicando l'orario."},
+      {"q": "Siete operativi 24/7?", "a": "Sì. H&A EE VIP Tours offre transfer privati a qualsiasi ora, anche per voli all'alba e arrivi a tarda sera, in un Mercedes Vito VIP. Contattateci su WhatsApp indicando l'orario."},
       {"q": "Offrite transfer per matrimoni, una serata o un addio al celibato o al nubilato?", "a": "Sì. Organizziamo transfer privati per matrimoni, una serata ad Atene e addii al celibato o al nubilato, in un Mercedes Vito VIP fino a 7 passeggeri. Indicateci la data, i punti di partenza e il numero di passeggeri e pianificheremo il viaggio."}
     ],
-    "sections": {"included": {"title": "Cosa è incluso", "intro": "Ogni transfer privato con H&A VIP Tours include:", "items": ["Un autista professionista che parla inglese", "Un Mercedes Vito VIP fino a 7 passeggeri", "Accoglienza all'aeroporto di Atene (ATH) e al porto del Pireo", "Un prezzo fisso senza costi nascosti", "Seggiolini per bambini inclusi su richiesta", "Spazio per i bagagli del vostro gruppo", "Monitoraggio di voli e navi, con 1 ora di attesa gratuita", "Servizio a qualsiasi ora, 24/7"]}, "popular": {"title": "Transfer più richiesti", "intro": "I transfer VIP privati e i tour che effettuiamo più spesso:", "items": [{"label": "Aeroporto di Atene (ATH)", "to": "/airport-transfer-athens"}, {"label": "Transfer privato dall'aeroporto di Atene al vostro hotel", "to": "/blog/private-transfer-athens-airport-to-hotel"}, {"label": "Transfer al porto del Pireo", "to": "/piraeus-port-transfer"}, {"label": "Tour di Atene", "to": "/athens-city-tour"}, {"label": "Tour privato a Nauplia", "to": "/nafplio-private-tour"}, {"label": "Tour privato a Delfi", "to": "/delphi-private-tour"}, {"label": "Tour privato alle Meteore", "to": "/meteora-private-tour"}, {"label": "Tour a Capo Sounion", "to": "/cape-sounion-tour"}]}, "occasions": {"title": "Per ogni occasione", "intro": "H&A VIP Tours organizza transfer privati in Mercedes Vito VIP per:", "items": ["Arrivi e partenze in aeroporto e al porto.", "[Viaggi di lavoro](/blog/private-chauffeur-service-business-travel-athens).", "[Matrimoni](/blog/wedding-transfers-greece-mercedes-vito-vip).", "Una serata ad Atene.", "[Addii al celibato e al nubilato](/blog/bachelor-bachelorette-party-transfers-greece).", "Famiglie in viaggio con bambini, [seggiolini per bambini inclusi su richiesta](/child-seats).", "Tour VIP con autista privato."]}}
+    "sections": {"included": {"title": "Cosa è incluso", "intro": "Ogni transfer privato con H&A EE VIP Tours include:", "items": ["Un autista professionista che parla inglese", "Un Mercedes Vito VIP fino a 7 passeggeri", "Accoglienza all'aeroporto di Atene (ATH) e al porto del Pireo", "Un prezzo fisso senza costi nascosti", "Seggiolini per bambini inclusi su richiesta", "Spazio per i bagagli del vostro gruppo", "Monitoraggio di voli e navi, con 1 ora di attesa gratuita", "Servizio a qualsiasi ora, 24/7"]}, "popular": {"title": "Transfer più richiesti", "intro": "I transfer VIP privati e i tour che effettuiamo più spesso:", "items": [{"label": "Aeroporto di Atene (ATH)", "to": "/airport-transfer-athens"}, {"label": "Transfer privato dall'aeroporto di Atene al vostro hotel", "to": "/blog/private-transfer-athens-airport-to-hotel"}, {"label": "Transfer al porto del Pireo", "to": "/piraeus-port-transfer"}, {"label": "Tour di Atene", "to": "/athens-city-tour"}, {"label": "Tour privato a Nauplia", "to": "/nafplio-private-tour"}, {"label": "Tour privato a Delfi", "to": "/delphi-private-tour"}, {"label": "Tour privato alle Meteore", "to": "/meteora-private-tour"}, {"label": "Tour a Capo Sounion", "to": "/cape-sounion-tour"}]}, "occasions": {"title": "Per ogni occasione", "intro": "H&A EE VIP Tours organizza transfer privati in Mercedes Vito VIP per:", "items": ["Arrivi e partenze in aeroporto e al porto.", "[Viaggi di lavoro](/blog/private-chauffeur-service-business-travel-athens).", "[Matrimoni](/blog/wedding-transfers-greece-mercedes-vito-vip).", "Una serata ad Atene.", "[Addii al celibato e al nubilato](/blog/bachelor-bachelorette-party-transfers-greece).", "Famiglie in viaggio con bambini, [seggiolini per bambini inclusi su richiesta](/child-seats).", "Tour VIP con autista privato."]}}
   },
   why: {
     eyebrow: "Perché H&A Tours",
@@ -798,7 +798,7 @@ export default {
   },
   preferredSources: {
     aboutTitle: "Chi siamo - H&A EE VIP Tours",
-    metaDescription: "H&A VIP Tours è un'azienda di trasferimenti locale e a conduzione familiare ad Atene. Transfer e tour privati in Mercedes Vito VIP.",
+    metaDescription: "H&A EE VIP Tours è un'azienda di trasferimenti locale e a conduzione familiare ad Atene. Transfer e tour privati in Mercedes Vito VIP.",
   },
   music: {
     play: "Riproduci musica rilassante",
@@ -823,7 +823,7 @@ export default {
   },
   airportPage: {
     "h1": "Transfer aeroporto di Atene (ATH) con Mercedes Vito VIP",
-    "intro": "Atterrare all'Athens International Airport Eleftherios Venizelos dovrebbe essere rilassante, non complicato. Con H&A VIP Tours, un autista professionista di lingua inglese vi aspetta agli arrivi, e il prezzo è stato concordato prima ancora dell'imbarco. Che siate diretti a un hotel in città, a un porto o a una gita sulla terraferma, il vostro viaggio inizia nel momento in cui varcate le porte.",
+    "intro": "Atterrare all'Athens International Airport Eleftherios Venizelos dovrebbe essere rilassante, non complicato. Con H&A EE VIP Tours, un autista professionista di lingua inglese vi aspetta agli arrivi, e il prezzo è stato concordato prima ancora dell'imbarco. Che siate diretti a un hotel in città, a un porto o a una gita sulla terraferma, il vostro viaggio inizia nel momento in cui varcate le porte.",
     "sections": [
       {
         "title": "Accoglienza all'Aeroporto Internazionale di Atene",

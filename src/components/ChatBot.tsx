@@ -95,7 +95,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
         {
           role: "assistant",
           content:
-            "👋 Welcome to **H&A VIP Tours**! I'm your concierge for luxury transfers in Athens — airport, port, private tours and more.\n\nHow can I help you today?",
+            "👋 Welcome to **H&A EE VIP Tours**! I'm your concierge for luxury transfers in Athens — airport, port, private tours and more.\n\nHow can I help you today?",
         },
       ]);
     }

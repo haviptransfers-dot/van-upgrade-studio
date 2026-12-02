@@ -49,7 +49,7 @@ describe("privacy policy pages", () => {
       "Τα δικαιώματά σας (GDPR)",
     ]);
     const text = textOf(el);
-    expect(text).toContain("Η H&A VIP Tours (H&A Tours \u0395\u0395, Ετερόρρυθμη Εταιρεία) είναι ο υπεύθυνος επεξεργασίας.");
+    expect(text).toContain("Η H&A EE VIP Tours (H&A Tours \u0395\u0395, Ετερόρρυθμη Εταιρεία) είναι ο υπεύθυνος επεξεργασίας.");
     expect(text).toContain("Έχετε επίσης δικαίωμα να υποβάλετε καταγγελία στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα, Λεωφ. Κηφισίας 1-3, 115 23 Αθήνα, www.dpa.gr, τηλ. +30 210 6475 600.");
   });
 

@@ -22,7 +22,7 @@ export default function SiteFooter() {
             {t("footer.privacy")}
           </Link>
         </div>
-        <p className="text-muted-foreground text-xs">© {new Date().getFullYear()} H&A VIP Tours. {t("footer.rights")}</p>
+        <p className="text-muted-foreground text-xs">© {new Date().getFullYear()} H&A EE VIP Tours. {t("footer.rights")}</p>
       </div>
     </footer>
   );

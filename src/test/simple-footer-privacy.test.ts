@@ -18,10 +18,10 @@ describe("simple footer privacy link", () => {
 });
 
 describe("Athens tour article image alts", () => {
-  it("use H&A VIP Tours instead of H&A Tours Ltd", () => {
+  it("use the H&A EE VIP Tours brand instead of the old names", () => {
     const source = readFileSync("src/data/blogPostTranslations.ts", "utf8");
-    expect(source).not.toContain("H&A Tours Ltd");
-    expect(JSON.stringify(blogPostTranslations).match(/H&A VIP Tours/g)?.length ?? 0).toBeGreaterThanOrEqual(7);
+    expect(source).not.toMatch(/H&A (VIP Tours|VIP Transfers|Tours Ltd)/);
+    expect(JSON.stringify(blogPostTranslations).match(/H&A EE VIP Tours/g)?.length ?? 0).toBeGreaterThanOrEqual(7);
   });
 
   it("keeps the Facebook page name in the Contact section unchanged", () => {

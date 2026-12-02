@@ -76,7 +76,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
       "heading": "Επιλέγοντας εξυπηρέτηση αντί για υποθέσεις",
       "paragraphs": [
         "Όταν εμπλέκονται αρκετές αποσκευές, η ιδιωτική μεταφορά αποδεικνύεται πιο πολύτιμη πριν ακόμη φτάσει το όχημα. Η συζήτηση κατά την κράτηση είναι εκεί όπου δημιουργείται η σωστή εμπειρία: επιβεβαιώνεται ο αριθμός των επισκεπτών, λαμβάνονται υπόψη οι αποσκευές, διευθετούνται τα παιδικά καθίσματα όπου χρειάζεται, και καθορίζεται το πρόγραμμα παραλαβής γύρω από το δικό σας πρόγραμμα.",
-        "Η H&A VIP Tours προσφέρει πολυτελή ιδιωτική μεταφορά στην Αθήνα με οχήματα Mercedes Vito VIP και απευθείας κράτηση 24/7 μέσω WhatsApp, καθιστώντας εύκολη την επικοινωνία αυτών των απαιτήσεων. Ένα σύντομο μήνυμα με τον αριθμό επιβατών, τις λεπτομέρειες αποσκευών και το πρόγραμμα ταξιδιού σας μπορεί να συμβάλει στη διαμόρφωση μιας μεταφοράς που αισθάνεται προσωπική από την πρώτη κιόλας απάντηση.",
+        "Η H&A EE VIP Tours προσφέρει πολυτελή ιδιωτική μεταφορά στην Αθήνα με οχήματα Mercedes Vito VIP και απευθείας κράτηση 24/7 μέσω WhatsApp, καθιστώντας εύκολη την επικοινωνία αυτών των απαιτήσεων. Ένα σύντομο μήνυμα με τον αριθμό επιβατών, τις λεπτομέρειες αποσκευών και το πρόγραμμα ταξιδιού σας μπορεί να συμβάλει στη διαμόρφωση μιας μεταφοράς που αισθάνεται προσωπική από την πρώτη κιόλας απάντηση.",
         "Οι αποσκευές σας θα πρέπει να αποτελούν μέρος του σχεδιασμού, όχι μια σκέψη της τελευταίας στιγμής στο πεζοδρόμιο. Όταν ο χώρος, ο χρονισμός και η άνεση των επισκεπτών έχουν διευθετηθεί εκ των προτέρων, η διαδρομή μέσα από την Αθήνα ξεκινά με την ήρεμη, ιδιωτική εμπειρία που είχατε σκοπό να κλείσετε."
       ]
     }
@@ -157,7 +157,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
       "heading": "Scegliere il servizio invece delle supposizioni",
       "paragraphs": [
         "Quando sono coinvolti diversi bagagli, un transfer privato dà il suo massimo valore ancor prima dell'arrivo del veicolo. È nel dialogo della prenotazione che si costruisce l'esperienza giusta: si conferma il numero di ospiti, si tiene conto dei bagagli, si organizzano i seggiolini per bambini dove necessario e si stabilisce l'orario di ritiro in base al vostro itinerario.",
-        "H&A VIP Tours offre un trasporto privato di alta gamma ad Atene con veicoli Mercedes Vito VIP e prenotazione diretta tramite WhatsApp 24 ore su 24, 7 giorni su 7, rendendo semplice comunicare queste esigenze. Un breve messaggio con il numero di passeggeri, i dettagli dei bagagli e il programma di viaggio può aiutare a definire un transfer che risulti personale fin dalla prima risposta.",
+        "H&A EE VIP Tours offre un trasporto privato di alta gamma ad Atene con veicoli Mercedes Vito VIP e prenotazione diretta tramite WhatsApp 24 ore su 24, 7 giorni su 7, rendendo semplice comunicare queste esigenze. Un breve messaggio con il numero di passeggeri, i dettagli dei bagagli e il programma di viaggio può aiutare a definire un transfer che risulti personale fin dalla prima risposta.",
         "I vostri bagagli dovrebbero far parte del piano, non un ripensamento dell'ultimo minuto al momento del ritiro. Quando spazio, tempistiche e comfort degli ospiti vengono organizzati in anticipo, il viaggio attraverso Atene inizia con l'esperienza composta e privata che avevate intenzione di prenotare."
       ]
     }
@@ -238,7 +238,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
       "heading": "Elegir el servicio en lugar de las suposiciones",
       "paragraphs": [
         "Cuando hay varias maletas involucradas, un traslado privado adquiere su mayor valor antes de que llegue el vehículo. La conversación previa a la reserva es donde se crea la experiencia adecuada: se confirma el número de huéspedes, se tiene en cuenta el equipaje, se organizan las sillas infantiles cuando son necesarias y se establece el horario de recogida en función de su itinerario.",
-        "H&A VIP Tours ofrece transporte privado premium en Atenas con vehículos Mercedes Vito VIP y reservas directas por WhatsApp las 24 horas, lo que facilita comunicar esos requisitos. Un breve mensaje con el número de pasajeros, los detalles del equipaje y el horario de viaje puede ayudar a diseñar un traslado que se sienta personal desde la primera respuesta.",
+        "H&A EE VIP Tours ofrece transporte privado premium en Atenas con vehículos Mercedes Vito VIP y reservas directas por WhatsApp las 24 horas, lo que facilita comunicar esos requisitos. Un breve mensaje con el número de pasajeros, los detalles del equipaje y el horario de viaje puede ayudar a diseñar un traslado que se sienta personal desde la primera respuesta.",
         "Sus maletas deben formar parte del plan, no una ocurrencia de última hora en la acera. Cuando el espacio, los tiempos y la comodidad de los huéspedes se organizan con antelación, el recorrido por Atenas comienza con la experiencia serena y privada que se propuso reservar."
       ]
     }
@@ -319,7 +319,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
       "heading": "Choisir le service plutôt que les suppositions",
       "paragraphs": [
         "Lorsque plusieurs bagages sont en jeu, un transfert privé prend toute sa valeur avant même l'arrivée du véhicule. C'est lors de l'échange de réservation que la bonne expérience se construit : le nombre de voyageurs est confirmé, les bagages sont pris en compte, les sièges enfants sont organisés si nécessaire, et l'horaire de prise en charge est établi en fonction de votre itinéraire.",
-        "H&A VIP Tours propose un transport privé haut de gamme à Athènes avec des véhicules Mercedes Vito VIP et une réservation directe par WhatsApp disponible 24 h/24 et 7 j/7, facilitant la communication de ces besoins. Un court message précisant le número de passagers, les détails des bagages et le programme de voyage peut aider à concevoir un transfert personnalisé dès la première réponse.",
+        "H&A EE VIP Tours propose un transport privé haut de gamme à Athènes avec des véhicules Mercedes Vito VIP et une réservation directe par WhatsApp disponible 24 h/24 et 7 j/7, facilitant la communication de ces besoins. Un court message précisant le número de passagers, les détails des bagages et le programme de voyage peut aider à concevoir un transfert personnalisé dès la première réponse.",
         "Vos bagages doivent faire partie du plan, et non une réflexion de dernière minute au bord du trottoir. Lorsque l'espace, le timing et le confort des voyageurs sont organisés à l'avance, le trajet à travers Athènes commence avec l'expérience privée et sereine que vous souhaitiez réserver."
       ]
     }
@@ -400,7 +400,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
       "heading": "Service statt Annahmen wählen",
       "paragraphs": [
         "Wenn mehrere Gepäckstücke im Spiel sind, entfaltet ein privater Transfer seinen größten Wert schon vor der Ankunft des Fahrzeugs. Im Buchungsgespräch entsteht das richtige Erlebnis: Die Anzahl der Gäste wird bestätigt, das Gepäck wird berücksichtigt, Kindersitze werden bei Bedarf organisiert, und der Abholzeitplan wird entsprechend Ihrer Reiseroute festgelegt.",
-        "H&A VIP Tours bietet erstklassigen privaten Transport in Athen mit Fahrzeugen der Mercedes Vito VIP und direkter 24/7-Buchung per WhatsApp, wodurch die Kommunikation dieser Anforderungen unkompliziert wird. Eine kurze Nachricht mit Angabe der Passagierzahl, der Gepäckdetails und des Reiseplans kann dazu beitragen, dass sich der Transfer schon ab der ersten Antwort persönlich anfühlt.",
+        "H&A EE VIP Tours bietet erstklassigen privaten Transport in Athen mit Fahrzeugen der Mercedes Vito VIP und direkter 24/7-Buchung per WhatsApp, wodurch die Kommunikation dieser Anforderungen unkompliziert wird. Eine kurze Nachricht mit Angabe der Passagierzahl, der Gepäckdetails und des Reiseplans kann dazu beitragen, dass sich der Transfer schon ab der ersten Antwort persönlich anfühlt.",
         "Ihr Gepäck sollte Teil des Plans sein, nicht ein nachträglicher Gedanke am Bordstein. Wenn Platz, Timing und Gästekomfort im Voraus arrangiert sind, beginnt die Fahrt durch Athen mit genau dem gelassenen, privaten Erlebnis, das Sie buchen wollten."
       ]
     }
@@ -481,7 +481,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
       "heading": "اختيار الخدمة بدلًا من الافتراضات",
       "paragraphs": [
         "عندما يتعلق الأمر بعدة حقائب، تكون قيمة النقل الخاص في أوجها قبل وصول المركبة. فمحادثة الحجز هي المكان الذي تُصنع فيه التجربة الصحيحة: يتم فيها تأكيد عدد الضيوف، وحساب الأمتعة، وترتيب مقاعد الأطفال عند الحاجة، وتحديد جدول الاستلام وفقًا لبرنامج رحلتك.",
-        "تقدم H&A VIP Tours خدمة نقل خاصة فاخرة في أثينا بسيارات مرسيدس Mercedes Vito VIP مع إمكانية الحجز المباشر عبر واتساب على مدار الساعة طوال أيام الأسبوع، مما يجعل من السهل التواصل بشأن هذه المتطلبات. رسالة قصيرة تتضمن عدد الركاب وتفاصيل الأمتعة وجدول السفر يمكن أن تساعد في تشكيل رحلة نقل تبدو شخصية منذ أول رد.",
+        "تقدم H&A EE VIP Tours خدمة نقل خاصة فاخرة في أثينا بسيارات مرسيدس Mercedes Vito VIP مع إمكانية الحجز المباشر عبر واتساب على مدار الساعة طوال أيام الأسبوع، مما يجعل من السهل التواصل بشأن هذه المتطلبات. رسالة قصيرة تتضمن عدد الركاب وتفاصيل الأمتعة وجدول السفر يمكن أن تساعد في تشكيل رحلة نقل تبدو شخصية منذ أول رد.",
         "ينبغي أن تكون حقائبك جزءًا من الخطة، لا فكرة لاحقة عند الرصيف. فعندما يتم ترتيب المساحة والتوقيت وراحة الضيف مسبقًا، تبدأ رحلتك عبر أثينا بالتجربة الخاصة المنظمة التي أردت حجزها."
       ]
     }
@@ -562,7 +562,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
       "heading": "בחירת שירות במקום הנחות",
       "paragraphs": [
         "כאשר מדובר בכמה תיקים, ההעברה הפרטית היא בעלת הערך הרב ביותר עוד לפני שהרכב מגיע. שיחת ההזמנה היא המקום שבו נוצרת החוויה הנכונה: מספר האורחים מאושר, הכבודה נלקחת בחשבון, סידורי ישיבה לילדים מוסדרים במידת הצורך, ולוח הזמנים לאיסוף נקבע סביב מסלול הטיול שלכם.",
-        "H&A VIP Tours מציעה הסעות פרטיות יוקרתיות באתונה עם רכבי מרצדס Mercedes Vito VIP והזמנה ישירה בוואטסאפ 24/7, מה שמקל על העברת הדרישות הללו. הודעה קצרה עם מספר הנוסעים, פרטי הכבודה ולוח הזמנים שלכם יכולה לסייע לעצב העברה שמרגישה אישית כבר מהתגובה הראשונה.",
+        "H&A EE VIP Tours מציעה הסעות פרטיות יוקרתיות באתונה עם רכבי מרצדס Mercedes Vito VIP והזמנה ישירה בוואטסאפ 24/7, מה שמקל על העברת הדרישות הללו. הודעה קצרה עם מספר הנוסעים, פרטי הכבודה ולוח הזמנים שלכם יכולה לסייע לעצב העברה שמרגישה אישית כבר מהתגובה הראשונה.",
         "התיקים שלכם צריכים להיות חלק מהתוכנית, לא מחשבה שנייה בשולי המדרכה. כאשר המרחב, התזמון ונוחות האורחים מסודרים מראש, המסע דרך אתונה מתחיל בחוויה המסודרת והפרטית שהתכוונתם להזמין."
       ]
     }

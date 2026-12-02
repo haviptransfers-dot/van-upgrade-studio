@@ -74,7 +74,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
         paragraphs: [
           "Ένας σοφέρ δεν είναι απλώς ένας οδηγός που έχει ανατεθεί σε ένα αυτοκίνητο. Στη premium ιδιωτική μεταφορά, ο οδηγός υποστηρίζει τη ροή του προγράμματός σου. Οι οδηγίες παραλαβής είναι σαφείς, οι ώρες επιβεβαιωμένες και η υπηρεσία προσαρμόζεται στις απαιτήσεις της παρέας σου.",
           "Αυτή η υποστήριξη γίνεται ακόμα πιο χρήσιμη όταν οι ανάγκες σου ξεπερνούν μία μεταφορά. Μπορεί να θέλεις μετακινήσεις μεταξύ ξενοδοχείων, ιδιωτικό όχημα για μια βραδινή έξοδο ή μια περιήγηση κατ' απαίτηση οργανωμένη με τον ρυθμό που προτιμάς. Αντί να χωρέσεις τα πλάνα σου σε σταθερό πρόγραμμα μεταφορών, η ιδιωτική υπηρεσία αφήνει το πρόγραμμα να αντικατοπτρίζει τα δικά σου πλάνα.",
-          "Η H&A VIP Tours προσφέρει αυτό το στυλ premium ιδιωτικής μεταφοράς στην Αθήνα με οχήματα Mercedes Vito VIP, επαγγελματίες σοφέρ και απευθείας κρατήσεις μέσω WhatsApp 24/7. Οι επισκέπτες μπορούν να τακτοποιήσουν απευθείας ανάγκες για αεροδρόμιο, λιμάνι, ξενοδοχείο και ιδιωτικές διαδρομές, συμπεριλαμβανομένων αποσκευών, παιδικών καθισμάτων και λεπτομερειών ώρων.",
+          "Η H&A EE VIP Tours προσφέρει αυτό το στυλ premium ιδιωτικής μεταφοράς στην Αθήνα με οχήματα Mercedes Vito VIP, επαγγελματίες σοφέρ και απευθείας κρατήσεις μέσω WhatsApp 24/7. Οι επισκέπτες μπορούν να τακτοποιήσουν απευθείας ανάγκες για αεροδρόμιο, λιμάνι, ξενοδοχείο και ιδιωτικές διαδρομές, συμπεριλαμβανομένων αποσκευών, παιδικών καθισμάτων και λεπτομερειών ώρων.",
         ],
       },
       {
@@ -160,7 +160,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
         paragraphs: [
           "Un autista non è semplicemente un conducente assegnato a un'auto. Nel trasporto privato premium, l'autista supporta il flusso del tuo programma. Le istruzioni di prelievo sono chiare, gli orari confermati e il servizio si adatta alle esigenze del gruppo.",
           "Questo supporto diventa ancora più utile quando le esigenze vanno oltre un singolo trasferimento. Potresti voler spostamenti tra hotel, un veicolo privato per una serata o un tour su misura con il ritmo che preferisci. Invece di adattare i tuoi piani a un orario fisso di trasporto, il servizio privato fa sì che l'orario rifletta i tuoi piani.",
-          "H&A VIP Tours offre questo stile di transfer privato premium ad Atene con veicoli Mercedes Vito VIP, autisti professionisti e prenotazione diretta via WhatsApp 24/7. Gli ospiti possono organizzare direttamente esigenze di aeroporto, porto, hotel e viaggi privati, inclusi bagagli, seggiolini e orari.",
+          "H&A EE VIP Tours offre questo stile di transfer privato premium ad Atene con veicoli Mercedes Vito VIP, autisti professionisti e prenotazione diretta via WhatsApp 24/7. Gli ospiti possono organizzare direttamente esigenze di aeroporto, porto, hotel e viaggi privati, inclusi bagagli, seggiolini e orari.",
         ],
       },
       {
@@ -246,7 +246,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
         paragraphs: [
           "Un chófer no es meramente un conductor asignado a un coche. En el transporte privado premium, el conductor apoya el flujo de tu horario. Las instrucciones de recogida son claras, los tiempos confirmados y el servicio se adapta a los requisitos de tu grupo.",
           "Ese apoyo es aún más útil cuando tus necesidades van más allá de un traslado único. Puedes querer desplazamientos entre hoteles, un vehículo privado para una salida nocturna o un tour a medida con tu ritmo preferido. En lugar de encajar tus planes en un horario fijo de transporte, el servicio privado deja que el horario refleje tus planes.",
-          "H&A VIP Tours ofrece este estilo de traslado privado premium en Atenas con vehículos Mercedes Vito VIP, chóferes profesionales y reserva directa por WhatsApp 24/7. Los huéspedes pueden organizar directamente necesidades de aeropuerto, puerto, hotel y trayectos privados, incluidos equipaje, sillas infantiles y horarios.",
+          "H&A EE VIP Tours ofrece este estilo de traslado privado premium en Atenas con vehículos Mercedes Vito VIP, chóferes profesionales y reserva directa por WhatsApp 24/7. Los huéspedes pueden organizar directamente necesidades de aeropuerto, puerto, hotel y trayectos privados, incluidos equipaje, sillas infantiles y horarios.",
         ],
       },
       {
@@ -332,7 +332,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
         paragraphs: [
           "Un chauffeur n'est pas seulement un conducteur affecté à une voiture. Dans le transport privé premium, le chauffeur soutient le déroulement de votre programme. Les consignes de prise en charge sont claires, les horaires confirmés et le service s'adapte aux exigences de votre groupe.",
           "Ce soutien devient encore plus utile quand vos besoins vont au-delà d'un simple transfert. Vous pouvez souhaiter des déplacements entre hôtels, un véhicule privé pour une soirée ou un tour sur mesure à votre rythme préféré. Au lieu de faire entrer vos projets dans un horaire de transport fixe, le service privé laisse l'horaire refléter vos projets.",
-          "H&A VIP Tours propose ce style de transfert privé premium à Athènes avec des véhicules Mercedes Vito VIP, des chauffeurs professionnels et une réservation directe par WhatsApp 24/7. Les hôtes peuvent organiser directement leurs besoins aéroport, port, hôtel et trajets privés, y compris bagages, sièges enfants et horaires.",
+          "H&A EE VIP Tours propose ce style de transfert privé premium à Athènes avec des véhicules Mercedes Vito VIP, des chauffeurs professionnels et une réservation directe par WhatsApp 24/7. Les hôtes peuvent organiser directement leurs besoins aéroport, port, hôtel et trajets privés, y compris bagages, sièges enfants et horaires.",
         ],
       },
       {
@@ -418,7 +418,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
         paragraphs: [
           "Ein Chauffeur ist nicht einfach ein Fahrer, dem ein Auto zugewiesen wurde. Im Premium-Privattransport unterstützt der Fahrer den Ablauf Ihres Programms. Die Abholhinweise sind klar, die Zeiten bestätigt, und der Service passt sich den Anforderungen Ihrer Gruppe an.",
           "Diese Unterstützung wird noch wertvoller, wenn Ihre Bedürfnisse über einen einzelnen Transfer hinausgehen. Sie möchten vielleicht Transfers zwischen Hotels, ein privates Fahrzeug für einen Abend oder eine maßgeschneiderte Tour in Ihrem Tempo. Statt Ihre Pläne in einen festen Fahrplan zu pressen, lässt der private Service den Fahrplan Ihre Pläne widerspiegeln.",
-          "H&A VIP Tours bietet diesen Premium-Privattransfer in Athen mit Mercedes Vito VIP-Fahrzeugen, professionellen Chauffeuren und direkter 24/7-WhatsApp-Buchung. Gäste können Flughafen-, Hafen-, Hotel- und private Fahrtwünsche direkt klären — inklusive Gepäck, Kindersitzen und Zeitangaben.",
+          "H&A EE VIP Tours bietet diesen Premium-Privattransfer in Athen mit Mercedes Vito VIP-Fahrzeugen, professionellen Chauffeuren und direkter 24/7-WhatsApp-Buchung. Gäste können Flughafen-, Hafen-, Hotel- und private Fahrtwünsche direkt klären — inklusive Gepäck, Kindersitzen und Zeitangaben.",
         ],
       },
       {
@@ -504,7 +504,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
         paragraphs: [
           "السائق الخاص ليس مجرد قائد مركبة. في النقل الخاص الفاخر، يدعم السائق إيقاع جدولك. تعليمات الاستلام واضحة، والمواعيد مؤكدة، والخدمة تتكيف مع متطلبات مجموعتك.",
           "يصبح هذا الدعم أكثر فائدة عندما تتجاوز احتياجاتك نقلًا واحدًا. قد ترغب في تنقلات بين الفنادق، أو مركبة خاصة لسهرة مسائية، أو جولة مخصصة على وتيرتك المفضلة. بدل إدخال خططك في جدول نقل ثابت، تتيح الخدمة الخاصة أن يعكس الجدول خططك.",
-          "تقدم H&A VIP Tours هذا النمط من النقل الخاص الفاخر في أثينا بمركبات مرسيدس Mercedes Vito VIP وسائقين محترفين وحجز مباشر عبر واتساب على مدار الساعة. يمكن للضيوف ترتيب احتياجات المطار والميناء والفندق والرحلات الخاصة مباشرة، بما في ذلك الأمتعة ومقاعد الأطفال وتفاصيل التوقيت.",
+          "تقدم H&A EE VIP Tours هذا النمط من النقل الخاص الفاخر في أثينا بمركبات مرسيدس Mercedes Vito VIP وسائقين محترفين وحجز مباشر عبر واتساب على مدار الساعة. يمكن للضيوف ترتيب احتياجات المطار والميناء والفندق والرحلات الخاصة مباشرة، بما في ذلك الأمتعة ومقاعد الأطفال وتفاصيل التوقيت.",
         ],
       },
       {
@@ -590,7 +590,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
         paragraphs: [
           "נהג פרטי הוא לא סתם נהג שהוקצה לרכב. בהובלה פרטית פרימיום, הנהג תומך בזרימת לוח הזמנים שלכם. הוראות האיסוף ברורות, השעות מאושרות והשירות מותאם לדרישות הקבוצה.",
           "התמיכה הזו שווה עוד יותר כשהצרכים חורגים מהסעה אחת. אולי תרצו נסיעות בין מלונות, רכב פרטי לערב בילוי או סיור מותאם אישית בקצב המועדף עליכם. במקום לדחוס את התוכניות שלכם ללוח תחבורה קבוע, השירות הפרטי מאפשר ללוח לשקף את התוכניות שלכם.",
-          "H&A VIP Tours מספקת סגנון זה של הסעה פרטית פרימיום באתונה עם רכבי מרצדס Mercedes Vito VIP, נהגים מקצועיים והזמנה ישירה דרך וואטסאפ 24/7. האורחים יכולים לסדר ישירות צרכי שדה תעופה, נמל, מלון ונסיעות פרטיות, כולל מטען, מושבי בטיחות ופרטי זמנים.",
+          "H&A EE VIP Tours מספקת סגנון זה של הסעה פרטית פרימיום באתונה עם רכבי מרצדס Mercedes Vito VIP, נהגים מקצועיים והזמנה ישירה דרך וואטסאפ 24/7. האורחים יכולים לסדר ישירות צרכי שדה תעופה, נמל, מלון ונסיעות פרטיות, כולל מטען, מושבי בטיחות ופרטי זמנים.",
         ],
       },
       {

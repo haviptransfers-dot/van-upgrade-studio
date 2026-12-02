@@ -182,7 +182,7 @@ export default {
   "piraeusAirportLabel": "internationalen Flughafen Athen (ATH)",
   "piraeusRelated": "Weitere Einzelheiten finden Sie in unseren Ratgebern über [die Verbindung vom Flughafen Athen zum Hafen Piräus](/blog/athens-airport-to-piraeus-port-transport-options/), [einen privaten Transfer vom Hafen Piräus zum Flughafen Athen](/blog/private-transfer-piraeus-port-to-athens-airport/) und [Kreuzfahrttransfers in Piräus](/blog/piraeus-cruise-transfer/).",
   "privacyTitle": "Datenschutzerklärung | H&A",
-  "privacyDescription": "Wie H&A VIP Tours Ihre personenbezogenen Daten erhebt, nutzt und schützt — Cookies, Analysen und Ihre Rechte nach der DSGVO.",
+  "privacyDescription": "Wie H&A EE VIP Tours Ihre personenbezogenen Daten erhebt, nutzt und schützt — Cookies, Analysen und Ihre Rechte nach der DSGVO.",
   "passengerLabel": "Bis zu 7 Fahrgäste",
   "maxPax": "Mercedes Vito VIP · Bis zu 7 Fahrgäste",
   "familyHeading": "Familientransfers mit Kindersitzen",
@@ -195,7 +195,7 @@ export default {
     {
       "heading": "Flughafentransfers",
       "paragraphs": [
-        "Planen Sie mit H&A VIP Tours einen privaten Transfer zum oder vom internationalen Flughafen Athen (ATH). Unser Mercedes Vito VIP bietet bis zu sieben Fahrgästen, ohne Fahrer, Platz in einer Lounge-Kabine mit gegenüberliegenden Sitzen. Nennen Sie bei Ihrer Anfrage Flugdetails, Ziel und Gepäckbedarf, unabhängig davon, ob Sie in Athen ankommen oder zum Flughafen zurückfahren.",
+        "Planen Sie mit H&A EE VIP Tours einen privaten Transfer zum oder vom internationalen Flughafen Athen (ATH). Unser Mercedes Vito VIP bietet bis zu sieben Fahrgästen, ohne Fahrer, Platz in einer Lounge-Kabine mit gegenüberliegenden Sitzen. Nennen Sie bei Ihrer Anfrage Flugdetails, Ziel und Gepäckbedarf, unabhängig davon, ob Sie in Athen ankommen oder zum Flughafen zurückfahren.",
         "Mit persönlichem Empfang beginnen Sie Ihre Reise mit einem klaren Abholplan. Kontaktieren Sie uns über WhatsApp für Ihren Flughafentransfer, die Ankunft im Hotel oder eine Fahrt nach Glyfada, Vouliagmeni und an die Athener Riviera. Die Abholdetails werden vor der Reise abgestimmt."
       ]
     },
@@ -210,7 +210,7 @@ export default {
       "heading": "Private Touren",
       "paragraphs": [
         "Entdecken Sie Athen und Griechenlands berühmte Reiseziele bei einer privaten Tour nach Ihren Plänen. Die Lounge im Mercedes Vito VIP mit gegenüberliegenden Sitzen bietet Ihrer Gruppe einen gemeinsamen Raum zwischen den Besichtigungen. Besprechen Sie Ihre gewünschte Route und Stopps vor der Buchung, statt von einem festen Programm auszugehen.",
-        "Ob Athen, Glyfada, Vouliagmeni oder die Athener Riviera auf Ihrem Plan stehen: Besprechen Sie die Fahrt mit H&A VIP Tours. Nennen Sie Start- und Endpunkt, damit wir einen persönlichen Vorschlag erstellen können."
+        "Ob Athen, Glyfada, Vouliagmeni oder die Athener Riviera auf Ihrem Plan stehen: Besprechen Sie die Fahrt mit H&A EE VIP Tours. Nennen Sie Start- und Endpunkt, damit wir einen persönlichen Vorschlag erstellen können."
       ]
     },
     {
@@ -225,7 +225,7 @@ export default {
     {
       "heading": "Vom Hafen Piräus zum Flughafen Athen",
       "paragraphs": [
-        "Planen Sie mit H&A VIP Tours einen privaten Transfer zwischen dem Hafen Piräus und dem internationalen Flughafen Athen (ATH). Ob Sie ein Kreuzfahrtschiff verlassen, mit der Fähre ankommen oder vom Flughafen zum Hafen fahren: Teilen Sie uns Ihren Reiseplan vor der Buchung mit. Wir benötigen Reisedatum, Fahrgastzahl, Gepäckangaben sowie Flug- oder Schiffsinformationen, um eine passende Abholung zu besprechen.",
+        "Planen Sie mit H&A EE VIP Tours einen privaten Transfer zwischen dem Hafen Piräus und dem internationalen Flughafen Athen (ATH). Ob Sie ein Kreuzfahrtschiff verlassen, mit der Fähre ankommen oder vom Flughafen zum Hafen fahren: Teilen Sie uns Ihren Reiseplan vor der Buchung mit. Wir benötigen Reisedatum, Fahrgastzahl, Gepäckangaben sowie Flug- oder Schiffsinformationen, um eine passende Abholung zu besprechen.",
         "Der Mercedes Vito VIP befördert bis zu sieben Fahrgäste, ohne Fahrer, in einer Lounge-Kabine mit gegenüberliegenden Sitzen. Die Fahrzeit hängt von Route, Hafenzugang und Verkehr ab. Planen Sie deshalb Spielraum für die Verbindung zwischen See- und Flugreise ein. Lassen Sie uns Ihren Zeitplan prüfen, statt von einer festen Fahrtdauer oder einer garantierten Verbindung auszugehen."
       ]
     },
@@ -307,7 +307,7 @@ export default {
     {
       "heading": "Wer wir sind",
       "paragraphs": [
-        "H&A VIP Tours (H&A Tours ΕΕ, eine griechische Kommanditgesellschaft) ist ein Unternehmen für private Transfers und Touren mit Sitz in Athen, Griechenland. Wir sind der Verantwortliche für die personenbezogenen Daten, die über diese Website erhoben werden.",
+        "H&A EE VIP Tours (H&A Tours ΕΕ, eine griechische Kommanditgesellschaft) ist ein Unternehmen für private Transfers und Touren mit Sitz in Athen, Griechenland. Wir sind der Verantwortliche für die personenbezogenen Daten, die über diese Website erhoben werden.",
         "E-Mail: info@haviptransfers.gr",
         "Telefon: +30 210 992 5244",
         "WhatsApp / Viber: +30 694 939 3700",
@@ -439,22 +439,22 @@ export default {
   homeExtra: {
     "eyebrow": "Private VIP-Transfers in Athen und Griechenland",
     "intro": "Erleben Sie Griechenland mit Stil in unserem Mercedes Vito VIP. Flughafentransfers, Hafenabholungen, Privattouren und VIP-Transport in Athen und in ganz Griechenland, für bis zu 7 Fahrgäste.",
-    "servicesIntro": "H&A VIP Tours bietet VIP-Transfers in Athen — Flughafen- und Hafenabholungen, Hoteltransfers und Privattouren in Griechenland.",
+    "servicesIntro": "H&A EE VIP Tours bietet VIP-Transfers in Athen — Flughafen- und Hafenabholungen, Hoteltransfers und Privattouren in Griechenland.",
     "airportPhrase": "internationalen Flughafen Athen (ATH)",
     "portWord": "Piräus",
     "faq": [
       {
         "q": "Was ist ein VIP-Transfer in Athen?",
-        "a": "Ein VIP-Transfer in Athen ist eine private Fahrt im Mercedes Vito VIP mit Ihrem eigenen professionellen Fahrer. H&A VIP Tours fährt zum Flughafen Athen (ATH), nach Piräus und zu anderen Häfen, zu Hotels und zu Privattouren in Griechenland, mit bis zu 7 Fahrgästen in einem Fahrzeug. Kindersitze sind inklusive auf Anfrage."
+        "a": "Ein VIP-Transfer in Athen ist eine private Fahrt im Mercedes Vito VIP mit Ihrem eigenen professionellen Fahrer. H&A EE VIP Tours fährt zum Flughafen Athen (ATH), nach Piräus und zu anderen Häfen, zu Hotels und zu Privattouren in Griechenland, mit bis zu 7 Fahrgästen in einem Fahrzeug. Kindersitze sind inklusive auf Anfrage."
       },
       {
         "q": "Bieten Sie neben Transfers auch VIP-Touren an?",
         "a": "Ja. Neben Flughafen- und Hafentransfers organisieren wir Privattouren nach Delphi, Meteora, Nafplio und Kap Sounion, im selben Mercedes Vito VIP. Teilen Sie uns Ihre Pläne mit, und wir schlagen eine Route vor."
       },
-      {"q": "Sind Sie rund um die Uhr im Einsatz?", "a": "Ja. H&A VIP Tours bietet private Transfers zu jeder Uhrzeit an, auch für Frühflüge und späte Ankünfte, in einem Mercedes Vito VIP. Schreiben Sie uns auf WhatsApp mit Ihrer Uhrzeit."},
+      {"q": "Sind Sie rund um die Uhr im Einsatz?", "a": "Ja. H&A EE VIP Tours bietet private Transfers zu jeder Uhrzeit an, auch für Frühflüge und späte Ankünfte, in einem Mercedes Vito VIP. Schreiben Sie uns auf WhatsApp mit Ihrer Uhrzeit."},
       {"q": "Bieten Sie Transfers für Hochzeiten, einen Abend in Athen oder einen Junggesellenabschied an?", "a": "Ja. Wir organisieren private Transfers für Hochzeiten, einen Abend in Athen sowie Junggesellen- und Junggesellinnenabschiede, in einem Mercedes Vito VIP für bis zu 7 Fahrgäste. Nennen Sie uns Datum, Abholorte und Anzahl der Fahrgäste, und wir planen die Fahrt."}
     ],
-    "sections": {"included": {"title": "Inklusive Leistungen", "intro": "Jeder private Transfer mit H&A VIP Tours beinhaltet:", "items": ["Einen professionellen, Englisch sprechenden Chauffeur", "Einen Mercedes Vito VIP für bis zu 7 Fahrgäste", "Meet & Greet am Flughafen Athen (ATH) und im Hafen Piräus", "Einen Festpreis ohne versteckte Kosten", "Kindersitze auf Anfrage inklusive", "Gepäckraum für Ihre Gruppe", "Flug- und Schiffsverfolgung mit 1 Stunde kostenloser Wartezeit", "Service rund um die Uhr, 24/7"]}, "popular": {"title": "Beliebte Transfers", "intro": "Private VIP-Transfers und Touren, die wir am häufigsten fahren:", "items": [{"label": "Flughafen Athen (ATH)", "to": "/airport-transfer-athens"}, {"label": "Privater Transfer vom Flughafen Athen zu Ihrem Hotel", "to": "/blog/private-transfer-athens-airport-to-hotel"}, {"label": "Transfer zum Hafen Piräus", "to": "/piraeus-port-transfer"}, {"label": "Athen Stadttour", "to": "/athens-city-tour"}, {"label": "Private Tour nach Nafplio", "to": "/nafplio-private-tour"}, {"label": "Private Tour nach Delphi", "to": "/delphi-private-tour"}, {"label": "Private Tour nach Meteora", "to": "/meteora-private-tour"}, {"label": "Tour zum Kap Sounion", "to": "/cape-sounion-tour"}]}, "occasions": {"title": "Für jeden Anlass", "intro": "H&A VIP Tours organisiert private Transfers in einem Mercedes Vito VIP für:", "items": ["Ankünfte und Abfahrten an Flughafen und Hafen.", "[Geschäftsreisen](/blog/private-chauffeur-service-business-travel-athens).", "[Hochzeiten](/blog/wedding-transfers-greece-mercedes-vito-vip).", "Einen Abend in Athen.", "[Junggesellen- und Junggesellinnenabschiede](/blog/bachelor-bachelorette-party-transfers-greece).", "Familien mit Kindern, [Kindersitze auf Anfrage inklusive](/child-seats).", "VIP-Touren mit privatem Fahrer."]}}
+    "sections": {"included": {"title": "Inklusive Leistungen", "intro": "Jeder private Transfer mit H&A EE VIP Tours beinhaltet:", "items": ["Einen professionellen, Englisch sprechenden Chauffeur", "Einen Mercedes Vito VIP für bis zu 7 Fahrgäste", "Meet & Greet am Flughafen Athen (ATH) und im Hafen Piräus", "Einen Festpreis ohne versteckte Kosten", "Kindersitze auf Anfrage inklusive", "Gepäckraum für Ihre Gruppe", "Flug- und Schiffsverfolgung mit 1 Stunde kostenloser Wartezeit", "Service rund um die Uhr, 24/7"]}, "popular": {"title": "Beliebte Transfers", "intro": "Private VIP-Transfers und Touren, die wir am häufigsten fahren:", "items": [{"label": "Flughafen Athen (ATH)", "to": "/airport-transfer-athens"}, {"label": "Privater Transfer vom Flughafen Athen zu Ihrem Hotel", "to": "/blog/private-transfer-athens-airport-to-hotel"}, {"label": "Transfer zum Hafen Piräus", "to": "/piraeus-port-transfer"}, {"label": "Athen Stadttour", "to": "/athens-city-tour"}, {"label": "Private Tour nach Nafplio", "to": "/nafplio-private-tour"}, {"label": "Private Tour nach Delphi", "to": "/delphi-private-tour"}, {"label": "Private Tour nach Meteora", "to": "/meteora-private-tour"}, {"label": "Tour zum Kap Sounion", "to": "/cape-sounion-tour"}]}, "occasions": {"title": "Für jeden Anlass", "intro": "H&A EE VIP Tours organisiert private Transfers in einem Mercedes Vito VIP für:", "items": ["Ankünfte und Abfahrten an Flughafen und Hafen.", "[Geschäftsreisen](/blog/private-chauffeur-service-business-travel-athens).", "[Hochzeiten](/blog/wedding-transfers-greece-mercedes-vito-vip).", "Einen Abend in Athen.", "[Junggesellen- und Junggesellinnenabschiede](/blog/bachelor-bachelorette-party-transfers-greece).", "Familien mit Kindern, [Kindersitze auf Anfrage inklusive](/child-seats).", "VIP-Touren mit privatem Fahrer."]}}
   },
   why: {
     eyebrow: "Warum H&A Tours",
@@ -798,7 +798,7 @@ export default {
   },
   preferredSources: {
     aboutTitle: "Über H&A EE VIP Tours",
-    metaDescription: "H&A VIP Tours ist ein lokales, familiengeführtes Transferunternehmen in Athen. Private Transfers und Touren im Mercedes Vito VIP.",
+    metaDescription: "H&A EE VIP Tours ist ein lokales, familiengeführtes Transferunternehmen in Athen. Private Transfers und Touren im Mercedes Vito VIP.",
   },
   music: {
     play: "Entspannende Musik abspielen",
@@ -823,7 +823,7 @@ export default {
   },
   airportPage: {
     "h1": "Flughafentransfer Athen (ATH) im Mercedes Vito VIP",
-    "intro": "Die Landung am Athens International Airport Eleftherios Venizelos sollte entspannt sein, nicht kompliziert. Bei H&A VIP Tours erwartet Sie ein professioneller, Englisch sprechender Fahrer in der Ankunftshalle, und der Preis wurde vereinbart, bevor Sie überhaupt eingestiegen sind. Ob Sie zu einem Hotel in der Stadt, zu einem Hafen oder zu einem Tagesausflug auf dem Festland fahren – Ihre Reise beginnt in dem Moment, in dem Sie durch die Türen gehen.",
+    "intro": "Die Landung am Athens International Airport Eleftherios Venizelos sollte entspannt sein, nicht kompliziert. Bei H&A EE VIP Tours erwartet Sie ein professioneller, Englisch sprechender Fahrer in der Ankunftshalle, und der Preis wurde vereinbart, bevor Sie überhaupt eingestiegen sind. Ob Sie zu einem Hotel in der Stadt, zu einem Hafen oder zu einem Tagesausflug auf dem Festland fahren – Ihre Reise beginnt in dem Moment, in dem Sie durch die Türen gehen.",
     "sections": [
       {
         "title": "Persönlicher Empfang am Internationalen Flughafen Athen",

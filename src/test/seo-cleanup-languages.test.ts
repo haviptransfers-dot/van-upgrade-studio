@@ -37,7 +37,7 @@ describe("multilingual SEO clean-up", () => {
   it.each(Object.entries(locales))("%s FAQ: up to 7 passengers and a sign with the customer's name", (_, locale) => {
     expect(locale.faq.items.a3).not.toMatch(/8/);
     expect(locale.faq.items.a3).toMatch(/7/);
-    expect(locale.faq.items.a8).not.toMatch(/H&A VIP Transfers/);
+    expect(locale.faq.items.a8).not.toMatch(/H&A EE VIP Tours/);
   });
 
   it("lists all eight languages in the business details", () => {
