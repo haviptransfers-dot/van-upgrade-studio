@@ -17,7 +17,7 @@ const text = (page: typeof en.airportPage) => JSON.stringify(page);
 
 describe("dedicated Athens airport transfer page", () => {
   it("keeps the existing English title and uses the owner's English H1 and description", () => {
-    expect(en.seo.airport.title).toBe("Athens Airport Transfer (ATH) – Mercedes Vito VIP | H&A VIP Tours");
+    expect(en.seo.airport.title).toBe("Athens Airport Transfer (ATH) – Mercedes Vito VIP | H&A");
     expect(en.airportPage.h1).toBe("Athens Airport Transfer (ATH) in a Mercedes Vito VIP");
     expect(en.seo.airport.description).toBe("Private Athens Airport (ATH) transfers in a Mercedes Vito VIP. Meet & greet, flight monitoring, fixed price agreed in advance. Book on WhatsApp.");
   });

@@ -11,7 +11,7 @@ const NotFound = () => {
 
   useEffect(() => {
     console.error("404 Error: User attempted to access non-existent route:", location.pathname);
-    document.title = "404 – Page Not Found | H&A VIP Tours";
+    document.title = "404 – Page Not Found | H&A";
 
     const meta = document.createElement("meta");
     meta.name = "robots";

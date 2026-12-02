@@ -5,7 +5,7 @@ export const bachelorTranslations: Record<string, BlogPostTranslation> = {
     title: "Μεταφορές για Bachelor & Bachelorette στην Ελλάδα – Πάρτι με Ασφάλεια και Στυλ",
     excerpt: "Το πάρτι ξεκινά από τη στιγμή που μπαίνετε στο βαν. Ιδιωτικές μεταφορές για bachelor και bachelorette σε όλη την Ελλάδα με τη μαύρη Mercedes Vito VIP μας με δέρμα καραμέλα.",
     imageAlt: "Έξι φίλες με κορδέλες Team Bride και Bride to Be γελούν μαζί δίπλα σε μαύρη Mercedes Vito VIP με δέρμα καραμέλα το βράδυ",
-    metaTitle: "Μεταφορές Bachelor & Bachelorette στην Ελλάδα | H&A Tours",
+    metaTitle: "Μεταφορές Bachelor & Bachelorette στην Ελλάδα | H&A",
     metaDescription: "Ιδιωτικές μεταφορές πάρτι με μαύρη Mercedes Vito VIP: μπαράκια και κλαμπ στην Αθήνα, παραλίες, οινοποιεία και το αεροδρόμιο. Όλο το βράδυ, σταθερή τιμή.",
     sections: [
       { paragraphs: ["Το πάρτι ξεκινά από τη στιγμή που μπαίνετε στο βαν.", "Σχεδιάζετε bachelor ή bachelorette στην Ελλάδα; Μην αφήσετε την οργάνωση να χαλάσει τη διασκέδαση. Στην H&A Tours προσφέρουμε την απόλυτη λύση μεταφοράς πάρτι – ώστε όλη η παρέα σας να γιορτάζει μαζί, με ασφάλεια και απόλυτο στυλ.", "Ξεχάστε τα ταξί και το πρόσωπο που θα έμενε νηφάλιο για να οδηγήσει. Η μαύρη [Mercedes Vito VIP](https://haviptransfers.gr/blog/mercedes-vito-vip-chauffeur-service-athens) μας με το πολυτελές δέρμα καραμέλα είναι το ιδιωτικό σας πάρτι βαν."] },
@@ -20,7 +20,7 @@ export const bachelorTranslations: Record<string, BlogPostTranslation> = {
     title: "Transfer per Addio al Celibato/Nubilato in Grecia – Festeggiate al Sicuro con Stile",
     excerpt: "La festa inizia appena salite a bordo. Transfer privati per addio al celibato e al nubilato in tutta la Grecia con la nostra Mercedes Vito VIP nera con interni in pelle caramello.",
     imageAlt: "Sei amiche con sciarpe Team Bride e Bride to Be ridono insieme accanto a una Mercedes Vito VIP nera con interni in pelle caramello la sera",
-    metaTitle: "Transfer Addio al Celibato e Nubilato in Grecia | H&A Tours",
+    metaTitle: "Transfer Addio al Celibato e Nubilato in Grecia | H&A",
     metaDescription: "Transfer privati per feste in Mercedes Vito VIP nera: bar e locali ad Atene, spiaggia, cantine e aeroporto. Disponibilità tutta la notte, prezzo fisso.",
     sections: [
       { paragraphs: ["La festa inizia appena salite a bordo.", "State organizzando un addio al celibato o al nubilato in Grecia? Non lasciate che la logica rovini il divertimento. Da H&A Tours offriamo la soluzione definitiva per i transfer di festa – così tutta la comitiva può festeggiare insieme, in sicurezza e in grande stile.", "Dimenticate i taxi e l'amico che resta sobrio alla guida. La nostra [Mercedes Vito VIP](https://haviptransfers.gr/blog/mercedes-vito-vip-chauffeur-service-athens) nera con lussuosi interni in pelle caramello è il vostro party shuttle privato."] },
@@ -35,7 +35,7 @@ export const bachelorTranslations: Record<string, BlogPostTranslation> = {
     title: "Traslados de Despedida de Soltero/a en Grecia – Fiesta Segura y con Estilo",
     excerpt: "La fiesta empieza en cuanto subes a la van. Traslados privados de despedida de soltero/a en toda Grecia con nuestra Mercedes Vito VIP negra de interior en piel caramelo.",
     imageAlt: "Seis amigas con bandas de Team Bride y Bride to Be riendo juntas junto a una Mercedes Vito VIP negra con interior en piel caramelo por la noche",
-    metaTitle: "Traslados de Despedida de Soltero/a en Grecia | H&A Tours",
+    metaTitle: "Traslados de Despedida de Soltero/a en Grecia | H&A",
     metaDescription: "Traslados privados de fiesta en Mercedes Vito VIP negra: bares y discotecas en Atenas, playa, bodegas y aeropuerto. Disponibilidad toda la noche, precio fijo.",
     sections: [
       { paragraphs: ["La fiesta empieza en cuanto subes a la van.", "¿Planeando una despedida de soltero/a en Grecia? No dejes que la logística arruine la diversión. En H&A Tours ofrecemos la solución definitiva de traslados de fiesta – para que todo el grupo celebre junto, con seguridad y con mucho estilo.", "Olvida los taxis y a quien tendría que quedarse sobrio para conducir. Nuestra [Mercedes Vito VIP](https://haviptransfers.gr/blog/mercedes-vito-vip-chauffeur-service-athens) negra con lujoso interior en piel caramelo es tu lanzadera privada de fiesta."] },
@@ -50,7 +50,7 @@ export const bachelorTranslations: Record<string, BlogPostTranslation> = {
     title: "Transferts Enterrement de Vie de Garçon / Jeune Fille en Grèce – Fêtez en Sécurité avec Style",
     excerpt: "La fête commence dès que vous montez à bord. Transferts privés d'enterrement de vie de garçon et de jeune fille dans toute la Grèce avec notre Mercedes Vito VIP noire à l'intérieur en cuir caramel.",
     imageAlt: "Six amies avec écharpes Team Bride et Bride to Be riant ensemble à côté d'une Mercedes Vito VIP noire à l'intérieur en cuir caramel le soir",
-    metaTitle: "Transferts EVG et EVJF en Grèce | H&A Tours",
+    metaTitle: "Transferts EVG et EVJF en Grèce | H&A",
     metaDescription: "Transferts privés de fête en Mercedes Vito VIP noire : bars et clubs à Athènes, plage, dégustations et aéroport pour le groupe. Toute la nuit, tarif fixe.",
     sections: [
       { paragraphs: ["La fête commence dès que vous montez à bord.", "Vous préparez un enterrement de vie de garçon ou de jeune fille en Grèce ? Ne laissez pas la logistique gâcher le plaisir. Chez H&A Tours, nous proposons la solution ultime de transfert de fête – pour que tout le groupe fête ensemble, en toute sécurité et avec beaucoup de style.", "Oubliez les taxis et le copain qui resterait sobre au volant. Notre [Mercedes Vito VIP](https://haviptransfers.gr/blog/mercedes-vito-vip-chauffeur-service-athens) noire au somptueux intérieur en cuir caramel est votre navette de fête privée."] },
@@ -65,7 +65,7 @@ export const bachelorTranslations: Record<string, BlogPostTranslation> = {
     title: "Junggesellen- & Junggesellinnenabschied-Transfers in Griechenland – Sicher feiern mit Stil",
     excerpt: "Die Party beginnt, sobald Sie in den Van steigen. Private Abschiedsfeier-Transfers in ganz Griechenland mit unserer schwarzen Mercedes Vito VIP mit Caramel-Lederausstattung.",
     imageAlt: "Sechs Freundinnen mit Team-Bride- und Bride-to-Be-Schärpen lachen gemeinsam neben einer schwarzen Mercedes Vito VIP mit Caramel-Lederausstattung am Abend",
-    metaTitle: "Junggesellenabschied-Transfers in Griechenland | H&A Tours",
+    metaTitle: "Junggesellenabschied-Transfers in Griechenland | H&A",
     metaDescription: "Private Party-Transfers im schwarzen Mercedes Vito VIP: Bars und Clubs in Athen, Strand, Weingüter, Flughafenabholung. Die ganze Nacht verfügbar, Festpreis.",
     sections: [
       { paragraphs: ["Die Party beginnt, sobald Sie in den Van steigen.", "Planen Sie einen Junggesellen- oder Junggesellinnenabschied in Griechenland? Lassen Sie sich die Feier nicht von der Logistik verderben. Bei H&A Tours bieten wir die ultimative Party-Transfer-Lösung – damit Ihre ganze Crew zusammen, sicher und mit Stil feiert.", "Vergessen Sie Taxis und den nüchternen Fahrer aus der Gruppe. Unsere schwarze [Mercedes Vito VIP](https://haviptransfers.gr/blog/mercedes-vito-vip-chauffeur-service-athens) mit luxuriösem Caramel-Leder ist Ihr privater Party-Shuttle."] },
@@ -80,7 +80,7 @@ export const bachelorTranslations: Record<string, BlogPostTranslation> = {
     title: "نقل حفلات العزوبية في اليونان – احتفلوا بأمان وأناقة",
     excerpt: "الحفلة تبدأ لحظة صعودك إلى الفان. نقل خاص لحفلات العزوبية في جميع أنحاء اليونان مع مرسيدس Mercedes Vito VIP السوداء بجلود بلون الكراميل.",
     imageAlt: "ست صديقات يرتدين شارات Team Bride و Bride to Be يضحكن معًا بجانب مرسيدس Mercedes Vito VIP سوداء بجلود بلون الكراميل في المساء",
-    metaTitle: "نقل حفلات العزوبية في اليونان | H&A Tours",
+    metaTitle: "نقل حفلات العزوبية في اليونان | H&A",
     metaDescription: "نقل خاص لحفلات العزوبية في Mercedes Vito VIP سوداء: البارات والملاهي في أثينا، أيام الشاطئ، مصانع النبيذ واستقبال المطار للمجموعة. متاح طوال الليل وبسعر ثابت.",
     sections: [
       { paragraphs: ["الحفلة تبدأ لحظة صعودك إلى الفان.", "تخطط لحفلة عزوبية في اليونان؟ لا تدع الترتيبات تفسد المتعة. في H&A Tours نقدم الحل الأمثل لنقل الحفلات – لتحتفل المجموعة كاملة معًا، بأمان وأناقة تامة.", "انسَ سيارات الأجرة وانسَ من سيبقى صاحيًا ليقود. [مرسيدس Mercedes Vito VIP](https://haviptransfers.gr/blog/mercedes-vito-vip-chauffeur-service-athens) السوداء بجلودها الفاخرة بلون الكراميل هي مكوك الحفلة الخاص بك."] },
@@ -95,7 +95,7 @@ export const bachelorTranslations: Record<string, BlogPostTranslation> = {
     title: "הסעות למסיבות רווקים/רווקות ביוון – חוגגים בבטחה ובסטייל",
     excerpt: "המסיבה מתחילה ברגע שנכנסים לוואן. הסעות פרטיות למסיבות רווקים/רווקות בכל רחבי יוון עם מרצדס Mercedes Vito VIP שחורה בריפוד עור קרמל.",
     imageAlt: "שש חברות עם סרטי Team Bride ו-Bride to Be צוחקות יחד ליד מרצדס Mercedes Vito VIP שחורה בריפוד עור קרמל בערב",
-    metaTitle: "הסעות למסיבות רווקים/רווקות ביוון | H&A Tours",
+    metaTitle: "הסעות למסיבות רווקים/רווקות ביוון | H&A",
     metaDescription: "הסעות פרטיות למסיבות רווקים ורווקות ב-Mercedes Vito VIP שחורה: ברים ומועדונים באתונה, ימי חוף, יקבים ואיסופים מהשדה לכל החבורה. זמינים כל הלילה, מחיר קבוע.",
     sections: [
       { paragraphs: ["המסיבה מתחילה ברגע שנכנסים לוואן.", "מתכננים מסיבת רווקים או רווקות ביוון? אל תיתנו ללוגיסטיקה להרוס את הכיף. ב-H&A Tours אנחנו מציעים את פתרון ההסעות האולטימטיבי למסיבות – כדי שכל החבורה תחגוג יחד, בבטחה ובסטייל מושלם.", "שכחו ממוניות ומהחבר שנשאר פיכח מאחורי ההגה. ה[מרצדס Mercedes Vito VIP](https://haviptransfers.gr/blog/mercedes-vito-vip-chauffeur-service-athens) השחורה שלנו בריפוד עור קרמל מפנק היא ההסעה הפרטית של המסיבה שלכם."] },

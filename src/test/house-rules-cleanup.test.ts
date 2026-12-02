@@ -27,8 +27,8 @@ describe.each(Object.entries(locales))("house-rules clean-up in %s", (_lang, loc
 
 describe("house-rules clean-up: owner-specified strings", () => {
   it("shortens the Greek and Spanish airport titles", () => {
-    expect(el.seo.airport.title).toBe("Μεταφορά Αεροδρόμιο Αθηνών – Mercedes Vito VIP | H&A VIP Tours");
-    expect(es.seo.airport.title).toBe("Traslado Aeropuerto de Atenas – Mercedes Vito VIP | H&A VIP Tours");
+    expect(el.seo.airport.title).toBe("Μεταφορά Αεροδρόμιο Αθηνών – Mercedes Vito VIP | H&A");
+    expect(es.seo.airport.title).toBe("Traslado Aeropuerto de Atenas – Mercedes Vito VIP | H&A");
   });
   it("says child seats are included on request in the Nafplio article FAQ", () => {
     expect(JSON.stringify(post("athens-to-nafplio-private-tour", "en"))).toContain("Yes, included on request.");

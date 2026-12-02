@@ -172,21 +172,21 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "VIP-Transfers Athen | Private Flughafen- & Hafentransfers | H&A",
+  "homeTitle": "VIP-Transfers Athen | Flughafen- & Hafentransfers | H&A",
   "homeDescription": "Private VIP-Transfers und Touren in Athen: Flughafen ATH und Piräus, Mercedes Vito VIP für bis zu 7 Fahrgäste, Kindersitze inklusive auf Anfrage. WhatsApp.",
   "homeH1": "VIP-Transfers in Athen",
-  "piraeusTitle": "Transfer Hafen Piräus | Privater Transfer zum Flughafen Athen",
+  "piraeusTitle": "Transfer Hafen Piräus | Zum Flughafen Athen | H&A",
   "piraeusDescription": "Private Transfers von Piräus zum Flughafen Athen, zu Hotels und ins Zentrum. Mercedes Vito VIP bis 7 Fahrgäste, Empfang und Kindersitze inklusive auf Anfrage.",
   "piraeusH1": "Private Transfers am Hafen Piräus",
   "piraeusIntro": "Private VIP-Transfers vom Hafen Piräus im Mercedes Vito VIP: vom Kreuzfahrtterminal und den Fährtoren zum Flughafen Athen, zu Hotels im Stadtzentrum und an die Athener Riviera, für bis zu 7 Fahrgäste.",
   "piraeusAirportLabel": "internationalen Flughafen Athen (ATH)",
   "piraeusRelated": "Weitere Einzelheiten finden Sie in unseren Ratgebern über [die Verbindung vom Flughafen Athen zum Hafen Piräus](/blog/athens-airport-to-piraeus-port-transport-options/), [einen privaten Transfer vom Hafen Piräus zum Flughafen Athen](/blog/private-transfer-piraeus-port-to-athens-airport/) und [Kreuzfahrttransfers in Piräus](/blog/piraeus-cruise-transfer/).",
-  "privacyTitle": "Datenschutzerklärung | H&A VIP Tours Athen",
+  "privacyTitle": "Datenschutzerklärung | H&A",
   "privacyDescription": "Wie H&A VIP Tours Ihre personenbezogenen Daten erhebt, nutzt und schützt — Cookies, Analysen und Ihre Rechte nach der DSGVO.",
   "passengerLabel": "Bis zu 7 Fahrgäste",
   "maxPax": "Mercedes Vito VIP · Bis zu 7 Fahrgäste",
   "familyHeading": "Familientransfers mit Kindersitzen",
-  "childTitle": "Kindersitze auf Anfrage inklusive",
+  "childTitle": "Kindersitze für private Transfers in Athen",
   "childDescription": "Nennen Sie uns das Alter Ihrer Kinder und fragen Sie Kindersitze an, die auf Anfrage inklusive sind. Bestätigen Sie die benötigten Sitze vor der Buchung.",
   "relatedHeading": "Passende Touren und Reiseführer",
   "vehicleAlt": "Innenraum des Mercedes Vito VIP mit gegenüberliegenden Sitzen in Lounge-Anordnung für bis zu 7 Fahrgäste, ohne Fahrer",
@@ -295,9 +295,12 @@ export default {
     }
   ],
   "aboutParagraphs": [
-    "H&A VIP Tours ist ein lizenziertes, familiengeführtes Unternehmen für private Transfers und Touren mit Sitz in Athen, Griechenland. Wir sind auf luxuriöse Fahrten im Mercedes Vito VIP für Flughafentransfers, Hafenabholungen, Fahrten zu Hotels und private Tagesausflüge zu Griechenlands bekanntesten Reisezielen spezialisiert.",
-    "Mit langjähriger Erfahrung in der Betreuung von Reisenden aus aller Welt ist unsere Mission einfach: sichere, komfortable und stressfreie Reisen mit persönlicher Note. Jede Fahrt umfasst einen professionellen englischsprachigen Fahrer, kostenloses WLAN, Wasser in Flaschen sowie Flug- oder Schiffsüberwachung bei Bedarf.",
-    "Ob Sie Athen geschäftlich oder privat besuchen: Wir sind rund um die Uhr für Sie da, um Ihre Reise unvergesslich zu machen."
+    "H&A EE VIP Tours ist ein lizenziertes Unternehmen für private Transfers und Touren mit Sitz in Athen, Griechenland, und firmiert als H&A Tours EE (Lizenz ΜΗΤΕ 0261E60000128500). Wir sind auf private Flughafentransfers, Abholungen am Hafen, Hoteltransfers und private Tagestouren im Mercedes Vito VIP mit professionellen, Englisch sprechenden Fahrern spezialisiert.",
+    "Wir sind ein lokales Familienunternehmen. Jede Fahrt ist privat und nur für Ihre Gruppe, kein geteilter Shuttle. Ein typischer Transfer umfasst einen professionellen Fahrer, kostenloses WLAN, Wasser in Flaschen sowie die Überwachung Ihres Fluges oder Schiffes. Kindersitze sind auf Anfrage inklusive: Nennen Sie uns bei der Buchung per WhatsApp oder E-Mail das Alter Ihrer Kinder.",
+    "Wir sind rund um die Uhr im Einsatz, auch früh morgens, spät abends und an Feiertagen – von der späten Ankunft am Flughafen Athen (ATH) bis zur Abholung am Hafen Piräus oder einer Ganztagestour. Der Mercedes Vito VIP eignet sich für Familien, Paare und kleine Gruppen von bis zu 7 Fahrgästen, mit Platz für Gepäck.",
+    "Außerdem organisieren wir private Touren ab Athen zu den Highlights der Stadt, nach Kap Sounion, Delphi, Nafplio und Meteora, immer nur für Ihre Gruppe. Ob Geschäftsreise, Urlaub, Kreuzfahrtstopp, Hochzeit oder ein Abend in der Stadt – wir holen Sie am Flughafen, am Hafen, in Ihrem Hotel oder an jeder Adresse ab und bringen Sie wieder zurück.",
+    "Kontaktieren Sie uns jederzeit, Tag und Nacht.",
+    "H&A EE VIP Tours, Afroditis 66, Elliniko 167 77, Griechenland. Telefon: +30 694 939 3700. E-Mail: info@haviptransfers.gr"
   ],
   "privacySections": [
     {
@@ -606,13 +609,13 @@ export default {
     },
   },
   seo: {
-    airport: { title: "Athen Flughafentransfer (ATH) – Mercedes Vito VIP | H&A VIP Tours", description: "Private Transfers vom Flughafen Athen (ATH) im Mercedes Vito VIP. Empfang, Flugüberwachung, im Voraus vereinbarter Festpreis. Buchung per WhatsApp." },
-    piraeus: { title: "Hafentransfer Piräus von Athen & Flughafen | H&A VIP Tours", description: "Luxuriöse private Transfers zu und von den Häfen Piräus, Rafina und Lavrio. Perfekt für Kreuzfahrt- und Fährreisende. Mercedes Vito VIP, 7 Passagiere, Festpreise." },
-    athens: { title: "Private Stadtführung Athen – Akropolis & Highlights | H&A VIP Tours", description: "Private Stadttour durch Athen mit professionellem Fahrer. Besuchen Sie Akropolis, Plaka, Syntagma & Panathenäisches Stadion in einer Mercedes Vito VIP." },
-    delphi: { title: "Private Tagestour nach Delphi ab Athen | H&A VIP Tours", description: "Private Ganztagestour von Athen nach Delphi, dem antiken Orakel des Apollo. Luxuriöse Mercedes Vito VIP mit englischsprachigem Fahrer. Stopp in Arachova." },
-    meteora: { title: "Private Meteora-Tour ab Athen | H&A VIP Tours", description: "Private Tour zu den UNESCO-Klöstern von Meteora ab Athen in einer Mercedes Vito VIP. Komfortable Ganztagesreise mit professionellem Fahrer." },
-    nafplio: { title: "Private Tagestour nach Nafplio ab Athen | H&A VIP Tours", description: "Private Tagestour von Athen nach Nafplio, Mykene und Epidauros. Entdecken Sie Griechenlands erste Hauptstadt in einer Mercedes Vito VIP." },
-    sounion: { title: "Kap Sounion Sonnenuntergangstour – Poseidon-Tempel | H&A VIP Tours", description: "Private Sonnenuntergangstour von Athen zum Kap Sounion und dem Poseidon-Tempel. Malerische Fahrt entlang der athenischen Riviera in einer Mercedes Vito VIP." },
+    airport: { title: "Athen Flughafentransfer (ATH) – Mercedes Vito VIP | H&A", description: "Private Transfers vom Flughafen Athen (ATH) im Mercedes Vito VIP. Empfang, Flugüberwachung, im Voraus vereinbarter Festpreis. Buchung per WhatsApp." },
+    piraeus: { title: "Hafentransfer Piräus von Athen & Flughafen", description: "Luxuriöse private Transfers zu und von den Häfen Piräus, Rafina und Lavrio. Perfekt für Kreuzfahrt- und Fährreisende. Mercedes Vito VIP, 7 Passagiere, Festpreise." },
+    athens: { title: "Private Stadtführung Athen – Akropolis & Highlights | H&A", description: "Private Stadttour durch Athen mit professionellem Fahrer. Besuchen Sie Akropolis, Plaka, Syntagma & Panathenäisches Stadion in einer Mercedes Vito VIP." },
+    delphi: { title: "Private Tagestour nach Delphi ab Athen | H&A", description: "Private Ganztagestour von Athen nach Delphi, dem antiken Orakel des Apollo. Luxuriöse Mercedes Vito VIP mit englischsprachigem Fahrer. Stopp in Arachova." },
+    meteora: { title: "Private Meteora-Tour ab Athen | H&A", description: "Private Tour zu den UNESCO-Klöstern von Meteora ab Athen in einer Mercedes Vito VIP. Komfortable Ganztagesreise mit professionellem Fahrer." },
+    nafplio: { title: "Private Tagestour nach Nafplio ab Athen | H&A", description: "Private Tagestour von Athen nach Nafplio, Mykene und Epidauros. Entdecken Sie Griechenlands erste Hauptstadt in einer Mercedes Vito VIP." },
+    sounion: { title: "Kap Sounion Sonnenuntergangstour – Poseidon-Tempel | H&A", description: "Private Sonnenuntergangstour von Athen zum Kap Sounion und dem Poseidon-Tempel. Malerische Fahrt entlang der athenischen Riviera in einer Mercedes Vito VIP." },
   },
   delphiTour: {
     badge: "Exklusiv Private VIP-Erfahrung",
@@ -789,11 +792,11 @@ export default {
     ctaTitle: "Bereit für Ihre Buchung?",
     ctaDesc: "Schreiben Sie uns auf WhatsApp und wir bestätigen innerhalb weniger Minuten.",
     ctaWhatsapp: "Über WhatsApp buchen",
-    metaTitle: "Reiseführer & Blog | H&A VIP Transfers Athen",
+    metaTitle: "Reiseführer & Blog | H&A",
     metaDescription: "Reiseführer, Tipps und Insiderwissen zu Flughafentransfers, Hafentransfers und privaten Touren in Griechenland.",
   },
   preferredSources: {
-    aboutTitle: "Über H&A VIP Tours",
+    aboutTitle: "Über H&A EE VIP Tours",
     metaDescription: "H&A VIP Tours ist ein lokales, familiengeführtes Transferunternehmen in Athen. Private Transfers und Touren im Mercedes Vito VIP.",
   },
   music: {
@@ -904,5 +907,40 @@ export default {
     ],
     "ctaTitle": "Bereit zu buchen?",
     "ctaText": "Schreiben Sie uns auf WhatsApp unter [+30 694 939 3700](https://wa.me/306949393700) oder per E-Mail an [info@haviptransfers.gr](mailto:info@haviptransfers.gr), und wir bestätigen Ihren Flughafentransfer in Athen."
+  },
+  childSeatsPage: {
+    "lead": "Auf Anfrage inklusive bei Ihrem privaten Transfer oder Ihrer Tour.",
+    "intro": "Wir stellen zertifizierte Kindersitze für alle Altersstufen bereit, damit Ihre Familie entspannt im Mercedes Vito VIP reisen kann. Nennen Sie uns bei der Buchung das Alter Ihrer Kinder, und wir halten die passenden Sitze bereit.",
+    "safeTitle": "Sicher in jedem Alter",
+    "safe": "Wählen Sie den passenden Sitztyp für Ihr Kind oder nennen Sie uns einfach das Alter. Die Sitze sind sauber, gut gepflegt und werden vor der Fahrt vom Fahrer eingebaut.",
+    "comfortTitle": "Komfort ab der ersten Minute",
+    "comfort": "Ihre Familie fährt im Mercedes Vito VIP mit Platz für Erwachsene, Kinder und Gepäck – ab Flughafen Athen (ATH), Hafen Piräus, Ihrem Hotel oder jeder Adresse.",
+    "howTitle": "So fragen Sie einen Kindersitz an",
+    "steps": [
+      "Wählen Sie Ihren Transfer oder Ihre Tour auf unserer Website oder schreiben Sie uns.",
+      "Teilen Sie uns bei der Buchung per WhatsApp oder E-Mail die Anzahl und das Alter der Kinder mit.",
+      "Wir bestätigen die Sitze vor Ihrer Fahrt."
+    ],
+    "stepsNote": "Sie können uns auch nach der Buchung schreiben.",
+    "faqTitle": "Häufige Fragen",
+    "closing": "Buchen Sie noch heute Ihren Familientransfer – Kindersitze auf Anfrage inklusive.",
+    "faq": [
+      {
+        "q": "Kosten Kindersitze extra?",
+        "a": "Nein. Kindersitze sind bei jedem privaten Transfer und jeder Tour auf Anfrage inklusive."
+      },
+      {
+        "q": "Wie frage ich einen Kindersitz an?",
+        "a": "Teilen Sie uns bei der Buchung per WhatsApp oder E-Mail das Alter Ihrer Kinder mit."
+      },
+      {
+        "q": "Kann ich mehr als einen Kindersitz anfragen?",
+        "a": "Ja. Nennen Sie uns die Anzahl der benötigten Sitze und das Alter jedes Kindes."
+      },
+      {
+        "q": "Sind die Kindersitze sicher?",
+        "a": "Ja. Sie sind zertifiziert, sauber, gut gepflegt und werden vom Fahrer eingebaut."
+      }
+    ]
   },
 };

@@ -5,7 +5,7 @@ export const nightTransferTranslations: Record<string, BlogPostTranslation> = {
     title: "Βραδινή Μεταφορά από το Αεροδρόμιο της Αθήνας: Ήρεμη, Ιδιωτική Άφιξη με Mercedes Vito VIP",
     excerpt: "Μια αργοπορημένη άφιξη στην Αθήνα δεν πρέπει να ξεκινά με αβεβαιότητα έξω από τον σταθμό. Δείτε πώς μια προγραμματισμένη ιδιωτική βραδινή μεταφορά από το αεροδρόμιο θέτει τους σωστούς τόνους για όλη τη διαμονή σας.",
     imageAlt: "Σοφέρ με σκούρο κοστούμι και βαλίτσα δίπλα σε μαύρη Mercedes Vito VIP με ανοιχτό πορτ-μπαγάζ έξω από το αεροδρόμιο της Αθήνας τη νύχτα, με αεροπλάνο και πύργο ελέγχου στο βάθος",
-    metaTitle: "Βραδινή Μεταφορά από Αεροδρόμιο Αθήνας | H&A VIP Tours",
+    metaTitle: "Βραδινή Μεταφορά από Αεροδρόμιο Αθήνας | H&A",
     metaDescription: "Άφιξη αργά στην Αθήνα; Κλείστε ιδιωτική βραδινή μεταφορά από το αεροδρόμιο με Mercedes Vito VIP, επαγγελματία σοφέρ, χώρο αποσκευών και WhatsApp 24/7.",
     sections: [
       { paragraphs: ["Μια αργοπορημένη άφιξη στην Αθήνα δεν πρέπει να ξεκινά με αβεβαιότητα έξω από τον σταθμό. Για τους ταξιδιώτες που αναζητούν βραδινή μεταφορά από το αεροδρόμιο, η πραγματική προτεραιότητα δεν είναι απλώς να φτάσουν σε ένα ξενοδοχείο. Είναι να γνωρίζουν ότι ένα επαγγελματικό ιδιωτικό όχημα, επαρκής χώρος αποσκευών και ένας προσεκτικός σοφέρ έχουν ήδη τακτοποιηθεί πριν προσγειωθεί το αεροπλάνο.", "Το νυχτερινό ταξίδι έχει τις δικές του απαιτήσεις. Ίσως φτάνετε μετά από μια μακρινή διεθνή πτήση, ταξιδεύετε με παιδιά που χρειάζονται το κατάλληλο [παιδικό ή βρεφικό κάθισμα](https://haviptransfers.gr/blog/child-car-seats-private-transfers-greece), έχετε πολλές βαλίτσες ή πηγαίνετε απευθείας σε κρουαζιέρα, συνάντηση ή ιδιωτική κατοικία. Μια προκαταβολικά οργανωμένη premium ιδιωτική μεταφορά χαρίζει στις πρώτες ώρες της διαμονής σας στην Αθήνα την ηρεμία, την ιδιωτικότητα και την αξιοπιστία που τους αξίζουν."] },
@@ -22,7 +22,7 @@ export const nightTransferTranslations: Record<string, BlogPostTranslation> = {
     title: "Transfer Notturno dall'Aeroporto di Atene: Un Arrivo Sereno e Privato con Mercedes Vito VIP",
     excerpt: "Un arrivo tardivo ad Atene non dovrebbe iniziare con l'incertezza fuori dal terminal. Scopri come un transfer privato notturno prenotato in anticipo dà il tono giusto all'intero soggiorno.",
     imageAlt: "Chauffeur in abito scuro con valigia accanto a una Mercedes Vito VIP nera con bagagliaio aperto fuori dal terminal dell'aeroporto di Atene di notte, con aereo e torre di controllo sullo sfondo",
-    metaTitle: "Transfer Notturno dall'Aeroporto di Atene | H&A VIP Tours",
+    metaTitle: "Transfer Notturno dall'Aeroporto di Atene | H&A",
     metaDescription: "Arrivi tardi ad Atene? Prenota un transfer notturno privato dall'aeroporto con Mercedes Vito VIP, chauffeur professionista, spazio bagagli e WhatsApp 24/7.",
     sections: [
       { paragraphs: ["Un arrivo tardivo ad Atene non dovrebbe iniziare con l'incertezza fuori dal terminal. Per i viaggiatori che cercano un transfer notturno dall'aeroporto, la vera priorità non è semplicemente raggiungere un hotel. È sapere che un veicolo privato professionale, spazio sufficiente per i bagagli e uno chauffeur attento sono organizzati prima che l'aereo atterri.", "Viaggiare di notte ha le sue esigenze. Potresti arrivare dopo un lungo volo internazionale, viaggiare con bambini che necessitano di un adeguato [seggiolino o seggiolone](https://haviptransfers.gr/blog/child-car-seats-private-transfers-greece), portare più valigie o dirigerti direttamente verso una crociera, una riunione o una residenza privata. Un transfer privato premium prenotato in anticipo regala alle prime ore del tuo soggiorno ad Atene la calma, la privacy e l'affidabilità che meritano."] },
@@ -39,7 +39,7 @@ export const nightTransferTranslations: Record<string, BlogPostTranslation> = {
     title: "Traslado Nocturno desde el Aeropuerto de Atenas: Una Llegada Tranquila y Privada en Mercedes Vito VIP",
     excerpt: "Una llegada tardía a Atenas no debería empezar con incertidumbre frente a la terminal. Descubre cómo un traslado privado nocturno reservado con antelación marca el tono de toda tu estancia.",
     imageAlt: "Chofer con traje oscuro y maleta junto a una Mercedes Vito VIP negra con el maletero abierto frente a la terminal del aeropuerto de Atenas de noche, con un avión y la torre de control al fondo",
-    metaTitle: "Traslado Nocturno desde el Aeropuerto de Atenas | H&A VIP Tours",
+    metaTitle: "Traslado Nocturno desde el Aeropuerto de Atenas | H&A",
     metaDescription: "¿Llegas tarde a Atenas? Traslado nocturno privado desde el aeropuerto con Mercedes Vito VIP, chófer profesional, espacio para equipaje y WhatsApp 24/7.",
     sections: [
       { paragraphs: ["Una llegada tardía a Atenas no debería empezar con incertidumbre frente a la terminal. Para los viajeros que buscan un traslado nocturno desde el aeropuerto, la verdadera prioridad no es simplemente llegar a un hotel. Es saber que un vehículo privado profesional, espacio suficiente para el equipaje y un chofer atento están organizados antes de que el avión aterrice.", "Viajar de noche tiene sus propias exigencias. Puede que llegues después de un largo vuelo internacional, viajes con niños que necesitan una [silla infantil o para bebés](https://haviptransfers.gr/blog/child-car-seats-private-transfers-greece) adecuada, lleves varias maletas o vayas directamente a un crucero, una reunión o una residencia privada. Un traslado privado premium reservado con antelación da a las primeras horas de tu estancia en Atenas la calma, la privacidad y la fiabilidad que merecen."] },
@@ -56,7 +56,7 @@ export const nightTransferTranslations: Record<string, BlogPostTranslation> = {
     title: "Transfert de Nuit depuis l'Aéroport d'Athènes : Une Arrivée Sereine et Privée en Mercedes Vito VIP",
     excerpt: "Une arrivée tardive à Athènes ne devrait pas commencer par l'incertitude devant le terminal. Découvrez comment un transfert privé de nuit organisé à l'avance donne le ton à tout votre séjour.",
     imageAlt: "Chauffeur en costume sombre avec une valise à côté d'une Mercedes Vito VIP noire au coffre ouvert devant le terminal de l'aéroport d'Athènes la nuit, avec un avion et la tour de contrôle en arrière-plan",
-    metaTitle: "Transfert de Nuit depuis l'Aéroport d'Athènes | H&A VIP Tours",
+    metaTitle: "Transfert de Nuit depuis l'Aéroport d'Athènes | H&A",
     metaDescription: "Vous arrivez tard à Athènes ? Transfert de nuit privé depuis l'aéroport en Mercedes Vito VIP, chauffeur professionnel, espace bagages et WhatsApp 24/7.",
     sections: [
       { paragraphs: ["Une arrivée tardive à Athènes ne devrait pas commencer par l'incertitude devant le terminal. Pour les voyageurs qui recherchent un transfert de nuit depuis l'aéroport, la vraie priorité n'est pas simplement de rejoindre un hôtel. C'est de savoir qu'un véhicule privé professionnel, un espace bagages suffisant et un chauffeur attentif sont organisés avant même l'atterrissage de l'avion.", "Voyager de nuit a ses propres exigences. Vous arrivez peut-être après un long vol international, avec des enfants qui ont besoin d'un [siège bébé ou enfant](https://haviptransfers.gr/blog/child-car-seats-private-transfers-greece) adapté, avec plusieurs valises, ou vous vous dirigez directement vers une croisière, une réunion ou une résidence privée. Un transfert privé premium organisé à l'avance offre aux premières heures de votre séjour athénien le calme, l'intimité et la fiabilité qu'elles méritent."] },
@@ -73,7 +73,7 @@ export const nightTransferTranslations: Record<string, BlogPostTranslation> = {
     title: "Nachttransfer vom Flughafen Athen: Eine Ruhige, Private Ankunft mit Mercedes Vito VIP",
     excerpt: "Eine späte Ankunft in Athen sollte nicht mit Unsicherheit vor dem Terminal beginnen. Erfahren Sie, wie ein im Voraus organisierter privater Nachttransfer den Ton für Ihren gesamten Aufenthalt setzt.",
     imageAlt: "Chauffeur im dunklen Anzug mit Koffer neben einer schwarzen Mercedes Vito VIP mit geöffnetem Kofferraum vor dem Terminal des Flughafens Athen bei Nacht, mit Flugzeug und Tower im Hintergrund",
-    metaTitle: "Nachttransfer vom Flughafen Athen – Private Ankunft | H&A VIP Tours",
+    metaTitle: "Nachttransfer vom Flughafen Athen – Private Ankunft | H&A",
     metaDescription: "Späte Ankunft in Athen? Privater Nachttransfer vom Flughafen Athen mit Mercedes Vito VIP, professionellem Chauffeur, Platz für Gepäck und WhatsApp 24/7.",
     sections: [
       { paragraphs: ["Eine späte Ankunft in Athen sollte nicht mit Unsicherheit vor dem Terminal beginnen. Für Reisende, die einen Nachttransfer vom Flughafen suchen, steht nicht einfach das Erreichen des Hotels im Vordergrund. Entscheidend ist das Wissen, dass ein professionelles privates Fahrzeug, ausreichend Platz fürs Gepäck und ein aufmerksamer Chauffeur organisiert sind, bevor das Flugzeug landet.", "Reisen bei Nacht hat eigene Anforderungen. Vielleicht kommen Sie nach einem langen internationalen Flug an, reisen mit Kindern, die einen passenden [Kindersitz oder Babysitz](https://haviptransfers.gr/blog/child-car-seats-private-transfers-greece) brauchen, haben mehrere Koffer dabei oder fahren direkt zu einer Kreuzfahrt, einem Termin oder einer Privatunterkunft. Ein im Voraus gebuchter Premium-Privattransfer schenkt den ersten Stunden Ihres Aufenthalts in Athen die Ruhe, Privatsphäre und Verlässlichkeit, die sie verdienen."] },
@@ -90,7 +90,7 @@ export const nightTransferTranslations: Record<string, BlogPostTranslation> = {
     title: "نقل ليلي من مطار أثينا: وصول هادئ وخاص بـMercedes Vito VIP",
     excerpt: "لا ينبغي أن تبدأ الوصول المتأخر إلى أثينا بالحيرة أمام المبنى. اكتشف كيف يمنحك النقل الخاص الليلي المنظم مسبقًا بداية مثالية لإقامتك.",
     imageAlt: "سائق ببدلة داكنة وحقيبة سفر بجانب مرسيدس Mercedes Vito VIP سوداء بصندوق مفتوح أمام مبنى مطار أثينا ليلًا، مع طائرة وبرج المراقبة في الخلفية",
-    metaTitle: "نقل ليلي من مطار أثينا – وصول خاص | H&A VIP Tours",
+    metaTitle: "نقل ليلي من مطار أثينا – وصول خاص | H&A",
     metaDescription: "تصل إلى أثينا في وقت متأخر؟ احجز نقلًا ليليًا خاصًا من مطار أثينا مع Mercedes Vito VIP، سائق محترف، مساحة للأمتعة، وحجز عبر واتساب على مدار الساعة.",
     sections: [
       { paragraphs: ["لا ينبغي أن تبدأ الوصول المتأخر إلى أثينا بالحيرة أمام المبنى. بالنسبة للمسافرين الذين يبحثون عن نقل ليلي من المطار، فالأولوية الحقيقية ليست مجرد الوصول إلى فندق. إنها معرفة أن مركبة خاصة احترافية، ومساحة كافية للأمتعة، وسائقًا منتبهًا، كلها مرتبة قبل هبوط الطائرة.", "لسفر الليل متطلباته الخاصة. قد تصل بعد رحلة دولية طويلة، أو تسافر مع أطفال يحتاجون إلى [كرسي أطفال أو حضانة](https://haviptransfers.gr/blog/child-car-seats-private-transfers-greece) مناسب، أو تحمل حقائب متعددة، أو تتجه مباشرة إلى رحلة بحرية أو اجتماع أو مسكن خاص. النقل الخاص الفاخر المرتب مسبقًا يمنح الساعات الأولى من إقامتك في أثينا الهدوء والخصوصية والموثوقية التي تستحقها."] },
@@ -107,7 +107,7 @@ export const nightTransferTranslations: Record<string, BlogPostTranslation> = {
     title: "הסעה לילית מנמל התעופה של אתונה: הגעה רגועה ופרטית ב-Mercedes Vito VIP",
     excerpt: "הגעה מאוחרת לאתונה לא צריכה להתחיל באי-ודאות מול הטרמינל. גלו כיצד העברה פרטית לילית שמסודרת מראש מציבה את הטון לכל השהות שלכם.",
     imageAlt: "נהג בחליפה כהה עם מזוודה לצד מרצדס Mercedes Vito VIP שחורה עם תא מטען פתוח מול הטרמינל של נמל התעופה של אתונה בלילה, עם מטוס ומגדל פיקוח ברקע",
-    metaTitle: "הסעה לילית מנמל התעופה של אתונה – הגעה פרטית | H&A VIP Tours",
+    metaTitle: "הסעה לילית מנמל התעופה של אתונה – הגעה פרטית | H&A",
     metaDescription: "מגיעים מאוחר לאתונה? הזמינו הסעה לילית פרטית מנמל התעופה של אתונה עם Mercedes Vito VIP, נהג מקצועי, מקום למזוודות והזמנה בוואטסאפ 24/7.",
     sections: [
       { paragraphs: ["הגעה מאוחרת לאתונה לא צריכה להתחיל באי-ודאות מול הטרמינל. למטיילים שמחפשים העברה לילית משדה התעופה, העדיפות האמיתית איננה רק להגיע למלון. העדיפות היא לדעת שרכב פרטי מקצועי, מקום מספק למזוודות ונהג קשוב כבר מסודרים לפני שהמטוס נוחת.", "לנסיעה לילית יש דרישות משלה. ייתכן שאתם מגיעים אחרי טיסה בינלאומית ארוכה, נוסעים עם ילדים שזקוקים ל[מושב בטיחות או סל-קל](https://haviptransfers.gr/blog/child-car-seats-private-transfers-greece) מתאים, נושאים כמה מזוודות, או נוסעים ישירות להפלגה, לפגישה או למגורים פרטיים. העברה פרטית פרימיום שמסודרת מראש מעניקה לשעות הראשונות של השהות באתונה את השקט, הפרטיות והאמינות שהן ראויות להן."] },

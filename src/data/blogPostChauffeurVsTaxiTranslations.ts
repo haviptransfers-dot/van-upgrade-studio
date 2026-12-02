@@ -8,7 +8,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
       "Όψιμη άφιξη, πολλές αποσκευές, παιδικά καθίσματα ή ένα ραντεβού που δεν μπορείς να χάσεις αλλάζουν την αξία της μεταφοράς σου. Δες πότε υπερτερεί ο σοφέρ και πότε το ταξί.",
     imageAlt:
       "Διαιρεμένη εικόνα: σοφέρ ανοίγει την πόρτα μαύρης Mercedes Vito VIP σε επιβάτη και κίτρινο ταξί της Αθήνας μπροστά στην Ακρόπολη",
-    metaTitle: "Ιδιωτική Μεταφορά με Σοφέρ ή Ταξί στην Αθήνα | H&A Tours",
+    metaTitle: "Ιδιωτική Μεταφορά με Σοφέρ ή Ταξί στην Αθήνα | H&A",
     metaDescription:
       "Σύγκριση ιδιωτικής μεταφοράς με σοφέρ και ταξί στην Αθήνα: διαθεσιμότητα, χώρος για αποσκευές, παιδικά καθίσματα, ιδιωτικότητα και σταθερή παραλαβή.",
     sections: [
@@ -94,7 +94,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
       "Un arrivo tardivo, tante valigie, seggiolini per bambini o un appuntamento impossibile da perdere cambiano il valore del tuo trasferimento. Scopri quando conviene l'autista e quando il taxi.",
     imageAlt:
       "Immagine divisa: un autista apre lo sportello di una Mercedes Vito VIP nera a un ospite e un taxi giallo di Atene davanti all'Acropoli",
-    metaTitle: "Transfer con Autista o Taxi ad Atene | H&A Tours",
+    metaTitle: "Transfer con Autista o Taxi ad Atene | H&A",
     metaDescription:
       "Confronto tra transfer privato con autista e taxi ad Atene: disponibilità, spazio bagagli, seggiolini per bambini, privacy e prelievo programmato.",
     sections: [
@@ -180,7 +180,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
       "Una llegada nocturna, varias maletas, sillas infantiles o una cita que no puedes perderte cambian el valor de tu traslado. Descubre cuándo conviene el chófer y cuándo el taxi.",
     imageAlt:
       "Imagen dividida: un chófer abre la puerta de una Mercedes Vito VIP negra a un pasajero y un taxi amarillo de Atenas frente a la Acrópolis",
-    metaTitle: "Traslado con Chófer o Taxi en Atenas | H&A Tours",
+    metaTitle: "Traslado con Chófer o Taxi en Atenas | H&A",
     metaDescription:
       "Comparación entre traslado privado con chófer y taxi en Atenas: disponibilidad, espacio para maletas, sillas infantiles, privacidad y recogida programada.",
     sections: [
@@ -266,7 +266,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
       "Une arrivée tardive, plusieurs valises, des sièges enfants ou un rendez-vous impossible à manquer changent la valeur de votre transfert. Découvrez quand choisir le chauffeur ou le taxi.",
     imageAlt:
       "Image partagée : un chauffeur ouvre la portière d'une Mercedes Vito VIP noire à un passager et un taxi jaune d'Athènes devant l'Acropole",
-    metaTitle: "Transfert avec Chauffeur ou Taxi à Athènes | H&A Tours",
+    metaTitle: "Transfert avec Chauffeur ou Taxi à Athènes | H&A",
     metaDescription:
       "Comparatif entre transfert privé avec chauffeur et taxi à Athènes : disponibilité, espace bagages, sièges enfants, intimité et prise en charge programmée.",
     sections: [
@@ -352,7 +352,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
       "Eine späte Ankunft, mehrere Koffer, Kindersitze oder ein Termin, den Sie nicht verpassen dürfen, verändern den Wert Ihrer Fahrt. Erfahren Sie, wann Chauffeur und wann Taxi passt.",
     imageAlt:
       "Geteiltes Bild: Ein Chauffeur öffnet einem Gast die Tür einer schwarzen Mercedes Vito VIP und ein gelbes Athener Taxi vor der Akropolis",
-    metaTitle: "Chauffeur-Transfer oder Taxi in Athen | H&A Tours",
+    metaTitle: "Chauffeur-Transfer oder Taxi in Athen | H&A",
     metaDescription:
       "Vergleich: privater Chauffeur-Transfer oder Taxi in Athen — Verfügbarkeit, Stauraum, Kindersitze, Privatsphäre und geplante Abholung.",
     sections: [
@@ -438,7 +438,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
       "وصول متأخر، حقائب متعددة، مقاعد أطفال أو موعد لا يمكنك تفويته — كلها تغيّر قيمة وسيلة نقلك. اكتشف متى يتفوق السائق الخاص ومتى يكفي التاكسي.",
     imageAlt:
       "صورة مقسومة: سائق يفتح باب مرسيدس Mercedes Vito VIP السوداء لضيف وتاكسي أصفر في أثينا أمام الأكروبوليس",
-    metaTitle: "نقل خاص بسائق أو تاكسي في أثينا | H&A Tours",
+    metaTitle: "نقل خاص بسائق أو تاكسي في أثينا | H&A",
     metaDescription:
       "مقارنة بين النقل الخاص بسائق والتاكسي في أثينا: التوفر، مساحة الأمتعة، مقاعد الأطفال، الخصوصية والاستلام المجدول.",
     sections: [
@@ -524,7 +524,7 @@ export const chauffeurVsTaxiTranslations: Record<string, BlogPostTranslation> = 
       "הגעה מאוחרת, כמה מזוודות, מושבי בטיחות לילדים או פגישה שאי אפשר לפספס משנים את ערך ההסעה שלכם. גלו מתי עדיף נהג פרטי ומתי מונית.",
     imageAlt:
       "תמונה מפוצלת: נהג פותח דלת מרצדס Mercedes Vito VIP שחורה לאורח ומונית צהובה באתונה מול האקרופוליס",
-    metaTitle: "הסעה עם נהג פרטי או מונית באתונה | H&A Tours",
+    metaTitle: "הסעה עם נהג פרטי או מונית באתונה | H&A",
     metaDescription:
       "השוואה בין הסעה פרטית עם נהג למונית באתונה: זמינות, מקום למזוודות, מושבי בטיחות, פרטיות ואיסוף מתוכנן.",
     sections: [

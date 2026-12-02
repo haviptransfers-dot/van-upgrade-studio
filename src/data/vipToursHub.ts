@@ -13,7 +13,7 @@ const links = (instant: string, airport: string) => [{ to: "/", label: "H&A VIP 
 
 export const vipToursHub: Record<string, VipToursHub> = {
   en: {
-    title: "VIP Tours Athens | Private Tours & Day Trips | H&A VIP Tours",
+    title: "VIP Tours Athens | Private Tours & Day Trips | H&A",
     description: "Private VIP tours from Athens: city tour, Cape Sounion, Delphi, Nafplio and Meteora. Mercedes Vito VIP, up to 7 passengers, child seats included on request.",
     h1: "VIP Tours in Athens",
     intro: "H&A VIP Tours offers private VIP tours from Athens in a Mercedes Vito VIP, for up to 7 passengers, with a professional English-speaking chauffeur. Each day trip is only for your group. We pick you up from your hotel, Airbnb, Athens Airport or Piraeus Port, and we plan the route with you. [Child seats are included on request.](/child-seats)",
@@ -37,8 +37,8 @@ export const vipToursHub: Record<string, VipToursHub> = {
     ],
   },
   el: {
-    title: "VIP Εκδρομές Αθήνα | Ιδιωτικές Εκδρομές & Ημερήσιες | H&A VIP Tours",
-    description: "Ιδιωτικές VIP εκδρομές από την Αθήνα: ξενάγηση στην πόλη, Σούνιο, Δελφοί, Ναύπλιο και Μετέωρα. Mercedes Vito VIP, έως 7 επιβάτες, παιδικά καθίσματα κατόπιν αιτήματος.",
+    title: "VIP Εκδρομές Αθήνα | Ιδιωτικές Εκδρομές & Ημερήσιες | H&A",
+    description: "Ιδιωτικές VIP εκδρομές από Αθήνα: πόλη, Σούνιο, Δελφοί, Ναύπλιο, Μετέωρα. Mercedes Vito VIP, έως 7 επιβάτες, παιδικά καθίσματα κατόπιν αιτήματος.",
     h1: "VIP εκδρομές στην Αθήνα",
     intro: "Η H&A VIP Tours προσφέρει ιδιωτικές VIP εκδρομές από την Αθήνα με Mercedes Vito VIP, για έως 7 επιβάτες, με επαγγελματία οδηγό που μιλά αγγλικά. Κάθε ημερήσια εκδρομή είναι μόνο για τη δική σας ομάδα. Σας παραλαμβάνουμε από το ξενοδοχείο σας, το Airbnb, το Αεροδρόμιο της Αθήνας ή το Λιμάνι του Πειραιά και σχεδιάζουμε τη διαδρομή μαζί σας. [Τα παιδικά καθίσματα περιλαμβάνονται κατόπιν αιτήματος.](/child-seats)",
     toursTitle: "Οι ιδιωτικές μας εκδρομές από την Αθήνα",
@@ -61,7 +61,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     ],
   },
   de: {
-    title: "VIP-Touren Athen | Private Touren & Tagesausflüge | H&A VIP Tours",
+    title: "VIP-Touren Athen | Private Touren & Tagesausflüge | H&A",
     description: "Private VIP-Touren ab Athen: Stadttour, Kap Sounion, Delphi, Nafplio und Meteora. Mercedes Vito VIP, bis zu 7 Fahrgäste, Kindersitze auf Anfrage inbegriffen.",
     h1: "VIP-Touren in Athen",
     intro: "H&A VIP Tours bietet private VIP-Touren ab Athen im Mercedes Vito VIP für bis zu 7 Fahrgäste, mit einem professionellen, Englisch sprechenden Chauffeur. Jeder Tagesausflug ist nur für Ihre Gruppe. Wir holen Sie an Ihrem Hotel, Airbnb, am Flughafen Athen oder am Hafen Piräus ab und planen die Route gemeinsam mit Ihnen. [Kindersitze sind auf Anfrage inbegriffen.](/child-seats)",
@@ -85,8 +85,8 @@ export const vipToursHub: Record<string, VipToursHub> = {
     ],
   },
   es: {
-    title: "Tours VIP Atenas | Tours Privados y Excursiones | H&A VIP Tours",
-    description: "Tours VIP privados desde Atenas: tour por la ciudad, cabo Sunión, Delfos, Nauplia y Meteora. Mercedes Vito VIP, hasta 7 pasajeros, sillas infantiles bajo petición.",
+    title: "Tours VIP Atenas | Tours Privados y Excursiones | H&A",
+    description: "Tours VIP privados desde Atenas: ciudad, cabo Sunión, Delfos, Nauplia y Meteora. Mercedes Vito VIP, hasta 7 pasajeros, sillas infantiles incluidas a petición.",
     h1: "Tours VIP en Atenas",
     intro: "H&A VIP Tours ofrece tours VIP privados desde Atenas en un Mercedes Vito VIP, para hasta 7 pasajeros, con un chófer profesional que habla inglés. Cada excursión de un día es solo para su grupo. Le recogemos en su hotel, Airbnb, el aeropuerto de Atenas o el puerto del Pireo, y planificamos la ruta con usted. [Las sillas infantiles están incluidas bajo petición.](/child-seats)",
     toursTitle: "Nuestros tours privados desde Atenas",
@@ -109,8 +109,8 @@ export const vipToursHub: Record<string, VipToursHub> = {
     ],
   },
   fr: {
-    title: "Excursions VIP Athènes | Visites Privées & Journées | H&A VIP Tours",
-    description: "Excursions VIP privées depuis Athènes : visite de la ville, cap Sounion, Delphes, Nauplie et Météores. Mercedes Vito VIP, jusqu’à 7 passagers, sièges enfants sur demande.",
+    title: "Excursions VIP Athènes | Visites Privées & Journées | H&A",
+    description: "Excursions VIP depuis Athènes : ville, cap Sounion, Delphes, Nauplie, Météores. Mercedes Vito VIP, jusqu’à 7 passagers, sièges enfants inclus sur demande.",
     h1: "Excursions VIP à Athènes",
     intro: "H&A VIP Tours propose des excursions VIP privées depuis Athènes en Mercedes Vito VIP, pour jusqu’à 7 passagers, avec un chauffeur professionnel anglophone. Chaque excursion à la journée est réservée à votre seul groupe. Nous venons vous chercher à votre hôtel, votre Airbnb, l’aéroport d’Athènes ou le port du Pirée, et nous planifions l’itinéraire avec vous. [Les sièges enfants sont inclus sur demande.](/child-seats)",
     toursTitle: "Nos excursions privées depuis Athènes",
@@ -133,7 +133,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     ],
   },
   it: {
-    title: "Tour VIP Atene | Tour Privati e Gite di un Giorno | H&A VIP Tours",
+    title: "Tour VIP Atene | Tour Privati e Gite di un Giorno | H&A",
     description: "Tour VIP privati da Atene: tour della città, Capo Sounion, Delfi, Nauplia e Meteora. Mercedes Vito VIP, fino a 7 passeggeri, seggiolini inclusi su richiesta.",
     h1: "Tour VIP ad Atene",
     intro: "H&A VIP Tours offre tour VIP privati da Atene con un Mercedes Vito VIP, per fino a 7 passeggeri, con un autista professionista che parla inglese. Ogni gita di un giorno è solo per il vostro gruppo. Vi prendiamo in hotel, all’Airbnb, all’aeroporto di Atene o al porto del Pireo, e pianifichiamo il percorso insieme a voi. [I seggiolini sono inclusi su richiesta.](/child-seats)",
@@ -157,7 +157,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     ],
   },
   he: {
-    title: "סיורי VIP באתונה | סיורים פרטיים וטיולי יום | H&A VIP Tours",
+    title: "סיורי VIP באתונה | סיורים פרטיים וטיולי יום | H&A",
     description: "סיורי VIP פרטיים מאתונה: סיור בעיר, כף סוניון, דלפי, נפליון ומטאורה. Mercedes Vito VIP, עד 7 נוסעים, מושבי בטיחות לילדים כלולים לפי בקשה.",
     h1: "סיורי VIP באתונה",
     intro: "H&A VIP Tours מציעה סיורי VIP פרטיים מאתונה ב-Mercedes Vito VIP, לעד 7 נוסעים, עם נהג מקצועי דובר אנגלית. כל טיול יום מיועד לקבוצה שלכם בלבד. אנחנו אוספים אתכם מהמלון, מה-Airbnb, מנמל התעופה של אתונה או מנמל פיראוס, ומתכננים איתכם את המסלול. [מושבי בטיחות לילדים כלולים לפי בקשה.](/child-seats)",
@@ -181,7 +181,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     ],
   },
   ar: {
-    title: "جولات VIP في أثينا | جولات خاصة ورحلات يومية | H&A VIP Tours",
+    title: "جولات VIP في أثينا | جولات خاصة ورحلات يومية | H&A",
     description: "جولات VIP خاصة من أثينا: جولة في المدينة، رأس سونيون، دلفي، نافبليو وميتيورا. Mercedes Vito VIP، حتى 7 ركاب، مقاعد الأطفال مشمولة عند الطلب.",
     h1: "جولات VIP في أثينا",
     intro: "تقدم H&A VIP Tours جولات VIP خاصة من أثينا في Mercedes Vito VIP، لما يصل إلى 7 ركاب، مع سائق محترف يتحدث الإنجليزية. كل رحلة يومية مخصصة لمجموعتكم فقط. نستقبلكم من فندقكم أو Airbnb أو مطار أثينا أو ميناء بيرايوس، ونخطط المسار معكم. [مقاعد الأطفال مشمولة عند الطلب.](/child-seats)",

@@ -5,7 +5,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
   "title": "Ιδιωτική Μεταφορά στην Αθήνα για Πολλαπλές Βαλίτσες: Χώρος, Άνεση & Σχεδιασμός Αποσκευών με Mercedes Vito VIP",
   "excerpt": "Προσγειώνεστε στην Αθήνα με αρκετές αποσκευές; Δείτε γιατί μια ιδιωτική μεταφορά με Mercedes Vito VIP είναι η έξυπνη επιλογή όταν μετράνε ο χώρος αποσκευών, ο χρονισμός και μια ήρεμη άφιξη.",
   "imageAlt": "Επαγγελματίας οδηγός φορτώνει βαλίτσες σε μαύρη Mercedes Vito VIP με την Ακρόπολη της Αθήνας στο βάθος",
-  "metaTitle": "Ιδιωτική Μεταφορά στην Αθήνα για Πολλαπλές Βαλίτσες | H&A VIP Tours",
+  "metaTitle": "Ιδιωτική Μεταφορά στην Αθήνα για Πολλαπλές Βαλίτσες | H&A",
   "metaDescription": "Ιδιωτική μεταφορά στην Αθήνα με χώρο για πολλές βαλίτσες. Mercedes Vito VIP, επαγγελματίας οδηγός, WhatsApp 24/7, αποσκευές σχεδιασμένες εκ των προτέρων.",
   "sections": [
     {
@@ -86,7 +86,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
   "title": "Transfer Privato ad Atene per Numerosi Bagagli: Spazio, Comfort e Pianificazione dei Bagagli con Mercedes Vito VIP",
   "excerpt": "Atterrate ad Atene con diverse valigie? Scoprite perché un transfer privato con Mercedes Vito VIP è la scelta ideale quando capienza dei bagagli, puntualità e un arrivo sereno fanno la differenza.",
   "imageAlt": "Autista professionista che carica valigie su una Mercedes Vito VIP nera con l'Acropoli di Atene sullo sfondo",
-  "metaTitle": "Transfer Privato ad Atene per Numerosi Bagagli | H&A VIP Tours",
+  "metaTitle": "Transfer Privato ad Atene per Numerosi Bagagli | H&A",
   "metaDescription": "Transfer privato ad Atene con spazio per numerosi bagagli. Mercedes Vito VIP, autista professionista, WhatsApp 24/7 e bagagli pianificati in anticipo.",
   "sections": [
     {
@@ -167,7 +167,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
   "title": "Traslado Privado en Atenas para Varias Maletas: Espacio, Comodidad y Planificación de Equipaje con el Mercedes Vito VIP",
   "excerpt": "¿Llega a Atenas con varias maletas? Descubra por qué un traslado privado en Mercedes Vito VIP es la opción inteligente cuando la capacidad de equipaje, los horarios y una llegada tranquila son importantes.",
   "imageAlt": "Chófer profesional cargando maletas en un Mercedes Vito VIP negro con la Acrópolis de Atenas visible al fondo",
-  "metaTitle": "Traslado Privado en Atenas para Varias Maletas | H&A VIP Tours",
+  "metaTitle": "Traslado Privado en Atenas para Varias Maletas | H&A",
   "metaDescription": "Traslado privado en Atenas con espacio para varias maletas. Mercedes Vito VIP, chófer profesional, WhatsApp 24/7 y equipaje planificado con antelación.",
   "sections": [
     {
@@ -248,7 +248,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
   "title": "Transfert privé à Athènes pour plusieurs valises : espace, confort et organisation des bagages en Mercedes Vito VIP",
   "excerpt": "Vous arrivez à Athènes avec plusieurs bagages ? Découvrez pourquoi un transfert privé en Mercedes Vito VIP est le choix judicieux lorsque capacité de chargement, ponctualité et arrivée sereine comptent réellement.",
   "imageAlt": "Chauffeur professionnel chargeant des valises dans une Mercedes Vito VIP noire avec l'Acropole d'Athènes visible en arrière-plan",
-  "metaTitle": "Transfert privé à Athènes pour plusieurs valises | H&A VIP Tours",
+  "metaTitle": "Transfert privé à Athènes pour plusieurs valises | H&A",
   "metaDescription": "Transfert privé à Athènes avec de l'espace pour plusieurs valises. Mercedes Vito VIP, chauffeur professionnel, WhatsApp 24/7 et bagages planifiés à l'avance.",
   "sections": [
     {
@@ -329,7 +329,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
   "title": "Privater Transfer in Athen für mehrere Koffer: Platz, Komfort und Gepäckplanung mit der Mercedes Vito VIP",
   "excerpt": "Landen Sie in Athen mit mehreren Gepäckstücken? Erfahren Sie, warum ein privater Transfer mit der Mercedes Vito VIP die kluge Wahl ist, wenn Gepäckkapazität, Timing und eine entspannte Ankunft entscheidend sind.",
   "imageAlt": "Professioneller Chauffeur verlädt Koffer in eine schwarze Mercedes Vito VIP, im Hintergrund die Akropolis von Athen",
-  "metaTitle": "Privater Transfer in Athen für mehrere Koffer | H&A VIP Tours",
+  "metaTitle": "Privater Transfer in Athen für mehrere Koffer | H&A",
   "metaDescription": "Privater Transfer in Athen mit Platz für mehrere Koffer. Mercedes Vito VIP, professioneller Chauffeur, Buchung per WhatsApp 24/7, im Voraus geplantes Gepäck.",
   "sections": [
     {
@@ -410,7 +410,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
   "title": "النقل الخاص في أثينا لعدد كبير من حقائب السفر: المساحة والراحة وتخطيط الأمتعة بسيارة Mercedes Vito VIP",
   "excerpt": "هل ستصل إلى أثينا ومعك عدة حقائب؟ اكتشف لماذا يُعد النقل الخاص بسيارة مرسيدس Mercedes Vito VIP الخيار الأذكى عندما تكون سعة الأمتعة والتوقيت والوصول الهادئ أمورًا مهمة.",
   "imageAlt": "سائق خاص محترف يقوم بتحميل حقائب السفر في سيارة مرسيدس Mercedes Vito VIP سوداء مع ظهور أكروبوليس أثينا في الخلفية",
-  "metaTitle": "النقل الخاص في أثينا لعدد كبير من حقائب السفر | H&A VIP Tours",
+  "metaTitle": "النقل الخاص في أثينا لعدد كبير من حقائب السفر | H&A",
   "metaDescription": "احجز خدمة نقل خاص في أثينا مع مساحة كافية لعدة حقائب سفر. سيارة Mercedes Vito VIP، سائق محترف، حجز عبر واتساب على مدار الساعة، وتخطيط مسبق للأمتعة.",
   "sections": [
     {
@@ -491,7 +491,7 @@ export const luggageTranslations: Record<string, BlogPostTranslation> = {
   "title": "הסעה פרטית באתונה למספר מזוודות: מרחב, נוחות ותכנון כבודה ב-Mercedes Vito VIP",
   "excerpt": "נוחתים באתונה עם כמה תיקים? גלו מדוע העברה פרטית במרצדס Mercedes Vito VIP היא הבחירה החכמה כשקיבולת כבודה, תזמון והגעה רגועה חשובים לכם.",
   "imageAlt": "נהג מקצועי טוען מזוודות למרצדס Mercedes Vito VIP שחורה כאשר האקרופוליס של אתונה נראה ברקע",
-  "metaTitle": "הסעה פרטית באתונה למספר מזוודות | H&A VIP Tours",
+  "metaTitle": "הסעה פרטית באתונה למספר מזוודות | H&A",
   "metaDescription": "הזמינו הסעה פרטית באתונה עם מקום למספר מזוודות. Mercedes Vito VIP, נהג מקצועי, הזמנה בוואטסאפ 24/7, ותכנון כבודה מראש.",
   "sections": [
     {

@@ -99,7 +99,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       "Split image comparing a chauffeur opening the door of a black Mercedes Vito VIP for an arriving guest and a yellow Athens taxi parked in front of the Acropolis",
     date: "2027-01-16",
-    metaTitle: "Chauffeur Transfer Versus Athens Taxi | H&A Tours",
+    metaTitle: "Chauffeur Transfer Versus Athens Taxi | H&A",
     metaDescription:
       "Chauffeur transfer versus Athens taxi: availability, luggage, child seats, privacy and fixed scheduling — when a private Mercedes Vito VIP is a better choice.",
     sections: [
@@ -188,7 +188,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       "Six friends wearing Team Bride and Bride to Be sashes laughing together beside a black Mercedes Vito VIP with caramel leather interior in the evening",
     date: "2026-12-16",
-    metaTitle: "Bachelor & Bachelorette Party Transfers in Greece | H&A Tours",
+    metaTitle: "Bachelor & Bachelorette Party Transfers in Greece | H&A",
     metaDescription:
       "Private party transfers in a black Mercedes Vito VIP: bars and clubs in Athens, beach days, wineries and airport pickups. All-night availability, fixed price.",
     sections: [
@@ -256,7 +256,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       "Bride in a white wedding dress stepping into a black Mercedes Vito VIP with caramel leather interior, assisted by the groom outside a flower-decorated wedding venue",
     date: "2026-11-16",
-    metaTitle: "Wedding Transfers in Greece – Luxury Mercedes Vito VIP | H&A Tours",
+    metaTitle: "Wedding Transfers in Greece – Luxury Mercedes Vito VIP | H&A",
     metaDescription:
       "Private wedding transfers across Greece: bridal, couple and guest transport in a black Mercedes Vito VIP with a professional chauffeur. Full-day availability.",
     sections: [
@@ -390,7 +390,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       "Chauffeur in a dark suit with a suitcase standing beside a black Mercedes Vito VIP with its trunk open outside Athens Airport terminal at night, an aircraft and the control tower in the background",
     date: "2026-09-16",
-    metaTitle: "Night Transfer from Athens Airport – Late Arrival | H&A VIP Tours",
+    metaTitle: "Night Transfer from Athens Airport – Late Arrival | H&A",
     metaDescription:
       "Arriving late in Athens? Book a private night transfer from Athens Airport in a Mercedes Vito VIP, professional chauffeur, luggage space and WhatsApp 24/7.",
     sections: [
@@ -549,7 +549,7 @@ export const blogPosts: BlogPost[] = [
       "Professional chauffeur loading suitcases into a black Mercedes Vito VIP with the Acropolis of Athens visible in the background",
     date: "2026-07-15",
     metaTitle:
-      "Private Transfer in Athens for Multiple Suitcases | H&A VIP Tours",
+      "Private Transfer in Athens for Multiple Suitcases | H&A",
     metaDescription:
       "Book a private Athens transfer with space for multiple suitcases. Mercedes Vito VIP, professional chauffeur, WhatsApp 24/7, luggage planned in advance.",
     sections: [
@@ -642,7 +642,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       "Woman in a sun hat standing beside a black Mercedes Vito VIP overlooking the Meteora monasteries on sandstone pillars at sunset",
     date: "2026-05-15",
-    metaTitle: "Private Meteora Day Trip from Athens | H&A VIP Tours",
+    metaTitle: "Private Meteora Day Trip from Athens | H&A",
     metaDescription:
       "Private chauffeur-driven day trip from Athens to Meteora in a Mercedes Vito VIP. Hotel pickup, monastery visits, flexible timing and 24/7 WhatsApp booking.",
     sections: [
@@ -721,7 +721,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       "Ancient Tholos of Delphi ruins with Doric columns set against the mountains of Mount Parnassus and the Pleistos Valley", 
     date: "2026-04-15",
-    metaTitle: "Private Delphi Day Trip from Athens | H&A VIP Tours",
+    metaTitle: "Private Delphi Day Trip from Athens | H&A",
     metaDescription:
       "Private chauffeur-driven day trip from Athens to Delphi in a Mercedes Vito VIP. Hotel pickup, an Arachova stop, and flexible timing. Book via WhatsApp 24/7.",
     sections: [
@@ -812,7 +812,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       "Elegant couple with a black Mercedes Vito VIP at Cape Sounion, the Temple of Poseidon silhouetted against a golden sunset over the Aegean Sea",
     date: "2026-03-15",
-    metaTitle: "Private Transfer Athens to Cape Sounio & Poseidon | H&A VIP Tours",
+    metaTitle: "Private Transfer Athens to Cape Sounio & Poseidon | H&A",
     metaDescription:
       "Private transfer from Athens to Cape Sounion and the Temple of Poseidon in a Mercedes Vito VIP. Sunset tours and coastal stops. Book via WhatsApp 24/7.",
     sections: [
@@ -886,7 +886,7 @@ export const blogPosts: BlogPost[] = [
       "Black Mercedes Vito VIP on a scenic Athens road at golden hour with the Acropolis and a private tour guide pointing toward the ancient monuments",
     date: "2025-10-15",
     metaTitle:
-      "Private Transfer from Athens Airport to Hotel | H&A VIP Transfers",
+      "Private Transfer from Athens Airport to Hotel | H&A",
     metaDescription:
       "Private transfer from Athens Airport to city-centre hotels (Syntagma, Plaka, Monastiraki, Koukaki) or the Riviera. Mercedes Vito VIP, up to 7 passengers.",
     sections: [
@@ -978,7 +978,7 @@ export const blogPosts: BlogPost[] = [
     image: hostedAssetUrl(mercedesVitoVipChauffeurAthens),
     imageAlt: "Black Mercedes Vito VIP with professional chauffeur and H&A VIP Tours branding, Acropolis of Athens in the background",
     date: "2025-11-15",
-    metaTitle: "Mercedes Vito VIP Chauffeur Service in Athens | H&A VIP Transfers",
+    metaTitle: "Mercedes Vito VIP Chauffeur Service in Athens | H&A",
     metaDescription:
       "Book a premium Mercedes Vito VIP chauffeur service in Athens. Airport, port, hotel transfers and custom private tours with a professional driver.",
     sections: [
@@ -1061,7 +1061,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       "Black Mercedes Vito VIP on the coastal road from Piraeus Port with a cruise ship, the Acropolis at sunset and H&A VIP Tours branding",
     date: "2025-12-15",
-    metaTitle: "Private Transfer Piraeus Port to Athens Airport | H&A VIP Transfers",
+    metaTitle: "Private Transfer Piraeus Port to Athens Airport | H&A",
     metaDescription:
       "Book a private transfer from Piraeus Port to Athens Airport. Mercedes Vito VIP, cruise pickup coordination, 24/7 WhatsApp support, fixed scheduling.",
     sections: [
@@ -1142,7 +1142,7 @@ export const blogPosts: BlogPost[] = [
       "Επαγγελματίας οδηγός ανοίγει την πόρτα μαύρου Mercedes Vito VIP στο λιμάνι του Πειραιά, με κρουαζιερόπλοιο και αεροπλάνο στον ορίζοντα — ιδιωτική μεταφορά κρουαζιέρας",
     date: "2026-01-15",
     metaTitle:
-      "Μεταφορά Κρουαζιέρας Πειραιά με Mercedes Vito VIP | H&A VIP",
+      "Μεταφορά Κρουαζιέρας Πειραιά με Mercedes Vito VIP | H&A",
     metaDescription:
       "Προκρατημένη ιδιωτική μεταφορά κρουαζιέρας από το λιμάνι του Πειραιά προς ξενοδοχείο, αεροδρόμιο ή Αθήνα. Mercedes Vito VIP, συντονισμός αποβίβασης, WhatsApp 24/7.",
     sections: [
@@ -1215,7 +1215,7 @@ export const blogPosts: BlogPost[] = [
     image: hostedAssetUrl(privateAthensTourWithDriver),
     imageAlt: "Private tour of Athens with a professional driver gesturing toward the Acropolis, with a couple enjoying the view on a sunny day",
     date: "2026-02-15",
-    metaTitle: "Private Tour of Athens with Driver | Mercedes Vito VIP | H&A VIP Tours",
+    metaTitle: "Private Tour of Athens with Driver | Mercedes Vito VIP | H&A",
     metaDescription: "Discover Athens at your own pace with a private tour and chauffeur in a Mercedes Vito VIP. Custom itinerary, hotel or cruise pickup, child seats on request.",
     sections: [
       {

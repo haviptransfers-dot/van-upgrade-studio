@@ -35,7 +35,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "Εικονογράφηση ιδιωτικής μεταφοράς από το αεροδρόμιο της Αθήνας προς ξενοδοχείο στο ηλιοβασίλεμα",
       metaTitle:
-        "Ιδιωτική Μεταφορά Αεροδρόμιο Αθηνών–Ξενοδοχείο | H&A VIP Transfers",
+        "Ιδιωτική Μεταφορά Αεροδρόμιο Αθηνών–Ξενοδοχείο | H&A",
       metaDescription:
         "Ιδιωτική μεταφορά από το αεροδρόμιο Αθηνών σε ξενοδοχεία στο κέντρο (Σύνταγμα, Πλάκα, Μοναστηράκι, Κουκάκι) ή στη Ριβιέρα. Mercedes Vito VIP, έως 7 επιβάτες.",
       sections: [
@@ -126,7 +126,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "Illustrazione di un trasferimento privato in auto dall'aeroporto di Atene a un hotel al tramonto",
       metaTitle:
-        "Trasferimento Privato Aeroporto di Atene – Hotel | H&A VIP Transfers",
+        "Trasferimento Privato Aeroporto di Atene – Hotel | H&A",
       metaDescription:
         "Transfer privato dall'aeroporto di Atene agli hotel del centro (Syntagma, Plaka, Monastiraki, Koukaki) o la Riviera. Mercedes Vito VIP, fino a 7 passeggeri.",
       sections: [
@@ -217,7 +217,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "Ilustración de un traslado privado en coche del aeropuerto de Atenas a un hotel al atardecer",
       metaTitle:
-        "Traslado Privado Aeropuerto de Atenas – Hotel | H&A VIP Transfers",
+        "Traslado Privado Aeropuerto de Atenas – Hotel | H&A",
       metaDescription:
         "Traslado privado del aeropuerto de Atenas a hoteles del centro (Syntagma, Plaka, Monastiraki, Koukaki) o la Riviera. Mercedes Vito VIP, hasta 7 pasajeros.",
       sections: [
@@ -308,7 +308,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "Illustration d'un transfert privé en voiture de l'aéroport d'Athènes vers un hôtel au coucher du soleil",
       metaTitle:
-        "Transfert Privé Aéroport d'Athènes – Hôtel | H&A VIP Transfers",
+        "Transfert Privé Aéroport d'Athènes – Hôtel | H&A",
       metaDescription:
         "Transfert privé de l'aéroport d'Athènes aux hôtels du centre (Syntagma, Plaka, Monastiraki, Koukaki) ou la Riviera. Mercedes Vito VIP, jusqu'à 7 passagers.",
       sections: [
@@ -399,7 +399,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "Illustration eines privaten Autotransfers vom Flughafen Athen zu einem Hotel bei Sonnenuntergang",
       metaTitle:
-        "Privater Transfer Flughafen Athen – Hotel | H&A VIP Transfers",
+        "Privater Transfer Flughafen Athen – Hotel | H&A",
       metaDescription:
         "Privater Transfer vom Flughafen Athen zu Hotels im Zentrum (Syntagma, Plaka, Monastiraki, Koukaki) oder an die Riviera. Mercedes Vito VIP, bis zu 7 Fahrgäste.",
       sections: [
@@ -490,7 +490,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "رسم توضيحي لنقل خاص بالسيارة من مطار أثينا إلى فندق عند غروب الشمس",
       metaTitle:
-        "نقل خاص من مطار أثينا إلى الفندق | H&A VIP Transfers",
+        "نقل خاص من مطار أثينا إلى الفندق | H&A",
       metaDescription:
         "نقل خاص من مطار أثينا إلى فنادق وسط المدينة (سينتاغما، بلاكا، موناستيراكي، كوكاكي) أو الريفييرا. Mercedes Vito VIP، حتى 7 ركاب.",
       sections: [
@@ -581,7 +581,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "איור של הסעה פרטית ברכב מנמל התעופה של אתונה למלון בשקיעה",
       metaTitle:
-        "הסעה פרטית מנמל התעופה אתונה למלון | H&A VIP Transfers",
+        "הסעה פרטית מנמל התעופה אתונה למלון | H&A",
       metaDescription:
         "הסעה פרטית מנמל התעופה של אתונה למלונות במרכז העיר (סינטגמה, פלאקה, מונסטיראקי, קוקאקי) או לריוויירה. Mercedes Vito VIP, עד 7 נוסעים.",
       sections: [
@@ -674,7 +674,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
     imageAlt:
       "Μαύρη Mercedes Vito VIP με σοφέρ και την Ακρόπολη της Αθήνας στο βάθος",
     metaTitle:
-      "Υπηρεσία Σοφέρ Mercedes Vito VIP στην Αθήνα | H&A VIP Transfers",
+      "Υπηρεσία Σοφέρ Mercedes Vito VIP στην Αθήνα | H&A",
     metaDescription:
       "Κλείστε υπηρεσία σοφέρ Mercedes Vito VIP στην Αθήνα. Μεταφορές αεροδρομίου, λιμανιού και ξενοδοχείου, και ιδιωτικές περιηγήσεις με επαγγελματία οδηγό.",
     sections: [
@@ -755,7 +755,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
     imageAlt:
       "Mercedes Vito VIP nera con autista e l'Acropoli di Atene sullo sfondo",
     metaTitle:
-      "Servizio di Autista Mercedes Vito VIP ad Atene | H&A VIP Transfers",
+      "Servizio di Autista Mercedes Vito VIP ad Atene | H&A",
     metaDescription:
       "Prenotate un servizio premium di autista Mercedes Vito VIP ad Atene. Transfer da aeroporto, porto, hotel e tour privati su misura con autista professionista.",
     sections: [
@@ -836,7 +836,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
     imageAlt:
       "Mercedes Vito VIP negro con chófer y la Acrópolis de Atenas al fondo",
     metaTitle:
-      "Servicio de Chófer Mercedes Vito VIP en Atenas | H&A VIP Transfers",
+      "Servicio de Chófer Mercedes Vito VIP en Atenas | H&A",
     metaDescription:
       "Reserve un servicio premium de chófer Mercedes Vito VIP en Atenas. Traslados de aeropuerto, puerto, hotel y tours privados a medida con conductor profesional.",
     sections: [
@@ -917,7 +917,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
     imageAlt:
       "Mercedes Vito VIP noire avec chauffeur et l'Acropole d'Athènes en arrière-plan",
     metaTitle:
-      "Service de Chauffeur Mercedes Vito VIP à Athènes | H&A VIP Transfers",
+      "Service de Chauffeur Mercedes Vito VIP à Athènes | H&A",
     metaDescription:
       "Réservez un chauffeur Mercedes Vito VIP à Athènes. Transferts aéroport, port et hôtel, et excursions privées sur mesure avec un chauffeur professionnel.",
     sections: [
@@ -998,7 +998,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
     imageAlt:
       "Schwarze Mercedes Vito VIP mit Chauffeur und der Akropolis von Athen im Hintergrund",
     metaTitle:
-      "Mercedes Vito VIP Chauffeurservice in Athen | H&A VIP Transfers",
+      "Mercedes Vito VIP Chauffeurservice in Athen | H&A",
     metaDescription:
       "Buchen Sie einen Chauffeurservice mit der Mercedes Vito VIP in Athen. Flughafen-, Hafen- und Hoteltransfers sowie individuelle Privattouren mit Profi-Fahrer.",
     sections: [
@@ -1079,7 +1079,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
     imageAlt:
       "سيارة مرسيدس Mercedes Vito VIP سوداء مع سائق خاص والأكروبوليس في أثينا في الخلفية",
     metaTitle:
-      "خدمة سائق خاص بسيارة Mercedes Vito VIP في أثينا | H&A VIP Transfers",
+      "خدمة سائق خاص بسيارة Mercedes Vito VIP في أثينا | H&A",
     metaDescription:
       "احجزوا خدمة سائق خاص فاخرة بسيارة Mercedes Vito VIP في أثينا. نقل من المطار والميناء والفندق وجولات خاصة مصممة حسب الطلب مع سائق محترف.",
     sections: [
@@ -1160,7 +1160,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
     imageAlt:
       "מרצדס Mercedes Vito VIP שחורה עם נהג פרטי והאקרופוליס של אתונה ברקע",
     metaTitle:
-      "שירות נהג פרטי ב-Mercedes Vito VIP באתונה | H&A VIP Transfers",
+      "שירות נהג פרטי ב-Mercedes Vito VIP באתונה | H&A",
     metaDescription:
       "הזמינו שירות נהג פרטי יוקרתי ב-Mercedes Vito VIP באתונה. הסעות משדה תעופה, נמל ומלון וסיורים פרטיים בהתאמה אישית עם נהג מקצועי.",
     sections: [
@@ -1242,7 +1242,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "Αναχωρείτε από τον Πειραιά μετά από κρουαζιέρα ή διαμονή στο λιμάνι; Δείτε γιατί μια προκρατημένη ιδιωτική μεταφορά προς το αεροδρόμιο της Αθήνας είναι ο πιο ήρεμος τρόπος να κλείσει το ταξίδι σας.",
       imageAlt:
         "Εικονογράφηση H&A Tours με Mercedes Vito VIP που συνδέει το λιμάνι του Πειραιά, την πόλη και το αεροδρόμιο της Αθήνας",
-      metaTitle: "Ιδιωτική Μεταφορά Πειραιάς - Αεροδρόμιο Αθηνών | H&A VIP Transfers",
+      metaTitle: "Ιδιωτική Μεταφορά Πειραιάς - Αεροδρόμιο Αθηνών | H&A",
       metaDescription:
         "Κλείστε ιδιωτική μεταφορά από το λιμάνι του Πειραιά στο αεροδρόμιο της Αθήνας. Mercedes Vito VIP, συντονισμός παραλαβής από κρουαζιερόπλοιο, WhatsApp 24/7.",
       sections: [
@@ -1318,7 +1318,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "Partite dal Pireo dopo una crociera o un soggiorno al porto? Scoprite perché un trasferimento privato prenotato in anticipo verso l'aeroporto di Atene è il modo più sereno per concludere il viaggio.",
       imageAlt:
         "Illustrazione H&A Tours di una Mercedes Vito VIP che collega il porto del Pireo, la città e l'aeroporto di Atene",
-      metaTitle: "Trasferimento Privato Pireo - Aeroporto di Atene | H&A VIP Transfers",
+      metaTitle: "Trasferimento Privato Pireo - Aeroporto di Atene | H&A",
       metaDescription:
         "Prenotate un trasferimento privato dal porto del Pireo all'aeroporto di Atene. Mercedes Vito VIP, coordinamento per crociere, supporto WhatsApp 24/7.",
       sections: [
@@ -1394,7 +1394,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "¿Sale del Pireo después de un crucero o una estancia en el puerto? Descubra por qué un traslado privado reservado con antelación al aeropuerto de Atenas es la forma más tranquila de terminar su viaje.",
       imageAlt:
         "Ilustración de H&A Tours con una Mercedes Vito VIP que conecta el puerto del Pireo, la ciudad y el aeropuerto de Atenas",
-      metaTitle: "Traslado Privado Pireo - Aeropuerto de Atenas | H&A VIP Transfers",
+      metaTitle: "Traslado Privado Pireo - Aeropuerto de Atenas | H&A",
       metaDescription:
         "Reserve un traslado privado desde el puerto del Pireo al aeropuerto de Atenas. Mercedes Vito VIP, coordinación de recogida en cruceros, WhatsApp 24/7.",
       sections: [
@@ -1470,7 +1470,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "Vous quittez le Pirée après une croisière ou un séjour au port ? Découvrez pourquoi un transfert privé réservé à l'avance vers l'aéroport d'Athènes est la façon la plus sereine de terminer votre voyage.",
       imageAlt:
         "Illustration H&A Tours d'une Mercedes Vito VIP reliant le port du Pirée, la ville et l'aéroport d'Athènes",
-      metaTitle: "Transfert Privé Pirée - Aéroport d'Athènes | H&A VIP Transfers",
+      metaTitle: "Transfert Privé Pirée - Aéroport d'Athènes | H&A",
       metaDescription:
         "Réservez un transfert privé du port du Pirée à l'aéroport d'Athènes. Mercedes Vito VIP, coordination pour les croisières, assistance WhatsApp 24/7.",
       sections: [
@@ -1546,7 +1546,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "Abreise aus Piräus nach einer Kreuzfahrt oder einem Aufenthalt am Hafen? Erfahren Sie, warum ein vorab gebuchter Privattransfer zum Flughafen Athen die entspannteste Art ist, Ihre Reise zu beenden.",
       imageAlt:
         "H&A Tours Illustration eines Mercedes Vito VIP, der den Hafen Piräus, die Stadt und den Flughafen Athen verbindet",
-      metaTitle: "Privater Transfer Piräus - Flughafen Athen | H&A VIP Transfers",
+      metaTitle: "Privater Transfer Piräus - Flughafen Athen | H&A",
       metaDescription:
         "Buchen Sie einen privaten Transfer vom Hafen Piräus zum Flughafen Athen. Mercedes Vito VIP, Abholkoordination für Kreuzfahrten, WhatsApp-Support 24/7.",
       sections: [
@@ -1622,7 +1622,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "تغادر من بيرايوس بعد رحلة بحرية أو إقامة في الميناء؟ اكتشف لماذا يُعد النقل الخاص المحجوز مسبقاً إلى مطار أثينا الطريقة الأكثر هدوءاً لإنهاء رحلتك.",
       imageAlt:
         "رسم توضيحي من H&A Tours لسيارة مرسيدس Mercedes Vito VIP تربط ميناء بيرايوس والمدينة ومطار أثينا",
-      metaTitle: "نقل خاص بيرايوس - مطار أثينا | H&A VIP Transfers",
+      metaTitle: "نقل خاص بيرايوس - مطار أثينا | H&A",
       metaDescription:
         "احجز نقلاً خاصاً من ميناء بيرايوس إلى مطار أثينا. Mercedes Vito VIP، تنسيق الاستقبال من السفن السياحية، دعم واتساب على مدار الساعة.",
       sections: [
@@ -1698,7 +1698,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "יוצאים מפיראוס אחרי שייט או שהייה בנמל? גלו למה הסעה פרטית מוזמנת מראש לשדה התעופה של אתונה היא הדרך הרגועה ביותר לסיים את הטיול.",
       imageAlt:
         "איור של H&A Tours עם מרצדס Mercedes Vito VIP המחברת את נמל פיראוס, העיר ושדה התעופה של אתונה",
-      metaTitle: "הסעה פרטית פיראוס - שדה התעופה אתונה | H&A VIP Transfers",
+      metaTitle: "הסעה פרטית פיראוס - שדה התעופה אתונה | H&A",
       metaDescription:
         "הזמינו הסעה פרטית מנמל פיראוס לשדה התעופה של אתונה. Mercedes Vito VIP, תיאום איסוף מאוניות תענוגות, תמיכת וואטסאפ 24/7.",
       sections: [
@@ -1777,7 +1777,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "H&A Tours illustration with a Mercedes Vito VIP, a cruise ship in Piraeus and the Acropolis — private cruise transfer",
       metaTitle:
-        "Piraeus Cruise Transfer in a Mercedes Vito VIP | H&A VIP Transfers",
+        "Piraeus Cruise Transfer in a Mercedes Vito VIP | H&A",
       metaDescription:
         "Pre-booked private cruise transfer from the Port of Piraeus to your hotel, the airport or Athens. Mercedes Vito VIP, disembarkation coordination, 24/7 WhatsApp.",
       sections: [
@@ -1849,7 +1849,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "Illustrazione H&A Tours con Mercedes Vito VIP, nave da crociera al Pireo e l'Acropoli — transfer crociera privato",
       metaTitle:
-        "Transfer Crociera Pireo in Mercedes Vito VIP | H&A VIP Transfers",
+        "Transfer Crociera Pireo in Mercedes Vito VIP | H&A",
       metaDescription:
         "Transfer privato prenotato dal Porto del Pireo verso hotel, aeroporto o Atene. Mercedes Vito VIP, coordinamento dello sbarco, WhatsApp 24/7.",
       sections: [
@@ -1921,7 +1921,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "Ilustración de H&A Tours con un Mercedes Vito VIP, un crucero en El Pireo y la Acrópolis — traslado privado de crucero",
       metaTitle:
-        "Traslado de Crucero desde El Pireo | H&A VIP Transfers",
+        "Traslado de Crucero desde El Pireo | H&A",
       metaDescription:
         "Traslado privado de crucero reservado desde el puerto de El Pireo a tu hotel, el aeropuerto o Atenas. Mercedes Vito VIP, coordinación del desembarque.",
       sections: [
@@ -1993,7 +1993,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "Illustration H&A Tours avec une Mercedes Vito VIP, un navire de croisière au Pirée et l'Acropole — transfert privé de croisière",
       metaTitle:
-        "Transfert Croisière Privé du Pirée | H&A VIP Transfers",
+        "Transfert Croisière Privé du Pirée | H&A",
       metaDescription:
         "Transfert privé de croisière réservé depuis le port du Pirée vers votre hôtel, l'aéroport ou Athènes. Mercedes Vito VIP et coordination du débarquement.",
       sections: [
@@ -2065,7 +2065,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "H&A Tours Illustration mit Mercedes Vito VIP, Kreuzfahrtschiff in Piräus und der Akropolis — privater Kreuzfahrttransfer",
       metaTitle:
-        "Piräus-Kreuzfahrttransfer mit Mercedes Vito VIP | H&A VIP Transfers",
+        "Piräus-Kreuzfahrttransfer mit Mercedes Vito VIP | H&A",
       metaDescription:
         "Vorab gebuchter privater Kreuzfahrttransfer vom Hafen Piräus zum Hotel, Flughafen oder nach Athen. Mercedes Vito VIP, Ausschiffungs-Koordination, WhatsApp.",
       sections: [
@@ -2137,7 +2137,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "رسم توضيحي من H&A Tours يظهر مرسيدس Mercedes Vito VIP وسفينة كروز في بيريوس والأكروبوليس — نقل كروز خاص",
       metaTitle:
-        "نقل الكروز من بيرايوس بسيارة Mercedes Vito VIP | H&A VIP Transfers",
+        "نقل الكروز من بيرايوس بسيارة Mercedes Vito VIP | H&A",
       metaDescription:
         "نقل خاص محجوز مسبقًا لرحلات الكروز من ميناء بيرايوس إلى الفندق أو المطار أو أثينا. Mercedes Vito VIP، تنسيق النزول، واتساب على مدار الساعة.",
       sections: [
@@ -2209,7 +2209,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       imageAlt:
         "איור של H&A Tours עם Mercedes Vito VIP, אוניית תענוגות בפיראוס והאקרופוליס — הסעת שייט פרטית",
       metaTitle:
-        "הסעה משייט בפיראוס ב-Mercedes Vito VIP | H&A VIP Transfers",
+        "הסעה משייט בפיראוס ב-Mercedes Vito VIP | H&A",
       metaDescription:
         "הסעה פרטית משייט שהוזמנה מראש מנמל פיראוס למלון, לשדה התעופה או לאתונה. Mercedes Vito VIP, תיאום הורדה, וואטסאפ 24/7.",
       sections: [
@@ -2280,7 +2280,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Ιδιωτική Ξενάγηση στην Αθήνα με Οδηγό: Ανακαλύψτε την Πόλη με Mercedes Vito VIP",
       excerpt: "Μια προγραμματισμένη ιδιωτική ξενάγηση με οδηγό μετατρέπει μια φορτωμένη ημέρα στην Αθήνα σε μια ιδιωτική εμπειρία φτιαγμένη στις δικές σας προτεραιότητες — επαγγελματίας σοφέρ, premium όχημα, ευέλικτο πρόγραμμα.",
       imageAlt: "Εικονογράφηση H&A VIP Tours — ιδιωτική ξενάγηση στο ιστορικό κέντρο της Αθήνας με μαύρο Mercedes Vito VIP, ο Παρθενώνας και ο Λυκαβηττός στο ηλιοβασίλεμα",
-      metaTitle: "Ιδιωτική Ξενάγηση Αθήνας με Οδηγό | Mercedes Vito VIP | H&A VIP Tours",
+      metaTitle: "Ιδιωτική Ξενάγηση Αθήνας με Οδηγό | Mercedes Vito VIP | H&A",
       metaDescription: "Ιδιωτική ξενάγηση στην Αθήνα με σοφέρ σε Mercedes Vito VIP. Πρόγραμμα στα μέτρα σας, παραλαβή ξενοδοχείου ή κρουαζιέρας, παιδικά καθίσματα κατόπιν αιτήματος.",
       sections: [
         {
@@ -2355,7 +2355,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Tour Privato di Atene con Autista: Scopri la Città in Mercedes Vito VIP",
       excerpt: "Un tour privato pianificato con autista trasforma una giornata intensa ad Atene in un'esperienza privata costruita sulle tue priorità — autista professionista, veicolo premium, itinerario flessibile.",
       imageAlt: "Illustrazione H&A VIP Tours — tour privato del centro storico di Atene con un Mercedes Vito VIP nero, il Partenone e la collina di Licabetto al tramonto",
-      metaTitle: "Tour Privato di Atene con Autista | Mercedes Vito VIP | H&A VIP Tours",
+      metaTitle: "Tour Privato di Atene con Autista | Mercedes Vito VIP | H&A",
       metaDescription: "Scopri Atene al tuo ritmo con un tour privato e autista in Mercedes Vito VIP. Itinerario su misura, prelievo in hotel o al porto, seggiolini su richiesta.",
       sections: [
         {
@@ -2430,7 +2430,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Tour Privado de Atenas con Conductor: Descubre la Ciudad en un Mercedes Vito VIP",
       excerpt: "Un tour privado planificado con conductor convierte un día ajetreado en Atenas en una experiencia privada construida en torno a tus prioridades — chófer profesional, vehículo premium, itinerario flexible.",
       imageAlt: "Ilustración de H&A VIP Tours — tour privado por el centro histórico de Atenas con un Mercedes Vito VIP negro, el Partenón y la colina de Licabeto al atardecer",
-      metaTitle: "Tour Privado de Atenas con Conductor | H&A VIP Tours",
+      metaTitle: "Tour Privado de Atenas con Conductor | H&A",
       metaDescription: "Descubre Atenas a tu ritmo: tour privado con chófer en Mercedes Vito VIP. Itinerario a medida, recogida en hotel o crucero, sillas infantiles bajo petición.",
       sections: [
         {
@@ -2505,7 +2505,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Visite Privée d'Athènes avec Chauffeur : Découvrez la Ville en Mercedes Vito VIP",
       excerpt: "Une visite privée planifiée avec chauffeur transforme une journée chargée à Athènes en une expérience privée construite autour de vos priorités — chauffeur professionnel, véhicule premium, itinéraire flexible.",
       imageAlt: "Illustration H&A VIP Tours — visite privée du centre historique d'Athènes avec un Mercedes Vito VIP noir, le Parthénon et la colline de Lycabette au coucher du soleil",
-      metaTitle: "Visite Privée d'Athènes avec Chauffeur | H&A VIP Tours",
+      metaTitle: "Visite Privée d'Athènes avec Chauffeur | H&A",
       metaDescription: "Athènes à votre rythme : visite privée avec chauffeur en Mercedes Vito VIP. Itinéraire sur mesure, accueil à l'hôtel ou au port, sièges enfants sur demande.",
       sections: [
         {
@@ -2580,7 +2580,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Private Athen-Tour mit Fahrer: Entdecken Sie die Stadt in einem Mercedes Vito VIP",
       excerpt: "Eine geplante private Tour mit Fahrer verwandelt einen vollen Tag in Athen in ein privates Erlebnis nach Ihren Prioritäten — professioneller Chauffeur, Premium-Fahrzeug, flexibler Ablauf.",
       imageAlt: "H&A VIP Tours Illustration — private Tour durch das historische Zentrum Athens mit einem schwarzen Mercedes Vito VIP, dem Parthenon und dem Lykabettos bei Sonnenuntergang",
-      metaTitle: "Private Athen-Tour mit Fahrer | Mercedes Vito VIP | H&A VIP Tours",
+      metaTitle: "Private Athen-Tour mit Fahrer | Mercedes Vito VIP | H&A",
       metaDescription: "Athen in Ihrem Tempo: private Tour mit Chauffeur im Mercedes Vito VIP. Individueller Ablauf, Abholung am Hotel oder Kreuzfahrthafen, Kindersitze auf Anfrage.",
       sections: [
         {
@@ -2655,7 +2655,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "جولة خاصة في أثينا مع سائق: اكتشف المدينة في Mercedes Vito VIP",
       excerpt: "جولة خاصة مخططة مع سائق تحوّل يومًا مزدحمًا في أثينا إلى تجربة خاصة مبنية حول أولوياتك — سائق محترف، مركبة فاخرة، برنامج مرن.",
       imageAlt: "رسم توضيحي لشركة H&A VIP Tours — جولة خاصة في وسط أثينا التاريخي مع مرسيدس Mercedes Vito VIP سوداء، البارثينون وتل ليكابيتوس عند الغروب",
-      metaTitle: "جولة خاصة في أثينا مع سائق | Mercedes Vito VIP | H&A VIP Tours",
+      metaTitle: "جولة خاصة في أثينا مع سائق | Mercedes Vito VIP | H&A",
       metaDescription: "اكتشف أثينا بإيقاعك الخاص مع جولة خاصة وسائق محترف في Mercedes Vito VIP. برنامج مخصص، استقبال من الفندق أو محطة الرحلات البحرية، مقاعد أطفال عند الطلب.",
       sections: [
         {
@@ -2730,7 +2730,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "סיור פרטי באתונה עם נהג: גלו את העיר ב-Mercedes Vito VIP",
       excerpt: "סיור פרטי מתוכנן עם נהג הופך יום עמוס באתונה לחוויה פרטית הבנויה סביב סדרי העדיפויות שלכם — נהג מקצועי, רכב יוקרתי, מסלול גמיש.",
       imageAlt: "איור של H&A VIP Tours — סיור פרטי במרכז ההיסטורי של אתונה עם Mercedes Vito VIP שחורה, הפרתנון וגבעת ליקבטוס בשקיעה",
-      metaTitle: "סיור פרטי באתונה עם נהג | Mercedes Vito VIP | H&A VIP Tours",
+      metaTitle: "סיור פרטי באתונה עם נהג | Mercedes Vito VIP | H&A",
       metaDescription: "גלו את אתונה בקצב שלכם עם סיור פרטי ונהג מקצועי ב-Mercedes Vito VIP יוקרתית. מסלול מותאם אישית, איסוף מהמלון ומטרמינל השייט, מושבי בטיחות לילדים לפי בקשה.",
       sections: [
         {
@@ -2807,7 +2807,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Ιδιωτική Μεταφορά από την Αθήνα στο Σούνιο: Ναός του Ποσειδώνα με Mercedes Vito VIP",
       excerpt: "Μια χαλαρή παρακτιακή διαδρομή προς τον Ναό του Ποσειδώνα, οργανωμένη γύρω από τη δική σας ώρα αναχώρησης και ρυθμό. Δείτε γιατί ένας ιδιωτικός οδηγός με Mercedes Vito VIP είναι ο καλύτερος τρόπος να ζήσετε το Σούνιο.",
       imageAlt: "Εικονογράφηση μαύρης Mercedes Vito VIP σε πολύχρωμο παρακτιακό δρόμο προς τον Ναό του Ποσειδώνα στο Σούνιο στο ηλιοβασίλεμα",
-      metaTitle: "Ιδιωτική Μεταφορά Αθήνα – Σούνιο, Ναός Ποσειδώνα | H&A VIP Tours",
+      metaTitle: "Ιδιωτική Μεταφορά Αθήνα – Σούνιο, Ναός Ποσειδώνα | H&A",
       metaDescription: "Ιδιωτική μεταφορά με οδηγό από την Αθήνα στο Σούνιο και τον Ναό του Ποσειδώνα με Mercedes Vito VIP. Ηλιοβασίλεμα, παράκτιες στάσεις. Κράτηση WhatsApp 24/7.",
       sections: [
         { paragraphs: [
@@ -2851,7 +2851,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Trasferimento Privato da Atene a Capo Sounio: Tempio di Poseidone in Mercedes Vito VIP",
       excerpt: "Un viaggio costiero senza fretta verso il Tempio di Poseidone, organizzato secondo i vostri orari e il vostro ritmo. Scoprite perché uno chauffeur privato con Mercedes Vito VIP è il modo migliore per vivere Capo Sounion.",
       imageAlt: "Illustrazione di una Mercedes Vito VIP nera su una colorata strada costiera verso il Tempio di Poseidone a Capo Sounion al tramonto",
-      metaTitle: "Transfer Privato Atene – Capo Sounio e Poseidone | H&A VIP Tours",
+      metaTitle: "Transfer Privato Atene – Capo Sounio e Poseidone | H&A",
       metaDescription: "Trasferimento privato con autista da Atene a Capo Sounion e al Tempio di Poseidone in Mercedes Vito VIP. Tramonto e soste costiere. Prenota via WhatsApp 24/7.",
       sections: [
         { paragraphs: [
@@ -2895,7 +2895,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Traslado Privado de Atenas al Cabo Sunio: Templo de Poseidón en Mercedes Vito VIP",
       excerpt: "Un viaje costero sin prisas hasta el Templo de Poseidón, organizado según tu hora de salida y tu ritmo. Descubre por qué un chófer privado con Mercedes Vito VIP es la mejor manera de vivir el Cabo Sunión.",
       imageAlt: "Ilustración de una Mercedes Vito VIP negra en una colorida carretera costera hacia el Templo de Poseidón en el Cabo Sunión al atardecer",
-      metaTitle: "Traslado Privado Atenas – Cabo Sunio y Poseidón | H&A VIP Tours",
+      metaTitle: "Traslado Privado Atenas – Cabo Sunio y Poseidón | H&A",
       metaDescription: "Traslado privado con chófer de Atenas al Cabo Sunión y al Templo de Poseidón en Mercedes Vito VIP. Tours al atardecer y paradas costeras. Reserva WhatsApp.",
       sections: [
         { paragraphs: [
@@ -2939,7 +2939,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Transfert Privé d'Athènes au Cap Sounion : Temple de Poséidon en Mercedes Vito VIP",
       excerpt: "Un voyage côtier sans hâte vers le Temple de Poséidon, organisé selon votre heure de départ et votre rythme. Découvrez pourquoi un chauffeur privé avec Mercedes Vito VIP est la plus belle façon de vivre le Cap Sounion.",
       imageAlt: "Illustration d'une Mercedes Vito VIP noire sur une route côtière colorée vers le Temple de Poséidon au Cap Sounion au coucher du soleil",
-      metaTitle: "Transfert Privé Athènes – Cap Sounion et Poséidon | H&A VIP Tours",
+      metaTitle: "Transfert Privé Athènes – Cap Sounion et Poséidon | H&A",
       metaDescription: "Transfert privé avec chauffeur d'Athènes au cap Sounion et au temple de Poséidon en Mercedes Vito VIP. Coucher de soleil, arrêts côtiers, WhatsApp 24/7.",
       sections: [
         { paragraphs: [
@@ -2983,7 +2983,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Privater Transfer von Athen zum Kap Sounion: Poseidon-Tempel mit der Mercedes Vito VIP",
       excerpt: "Eine ungehastete Küstenfahrt zum Poseidon-Tempel, abgestimmt auf Ihre Abfahrtszeit und Ihr Tempo. Entdecken Sie, warum ein privater Chauffeur mit Mercedes Vito VIP der schönste Weg ist, Kap Sounion zu erleben.",
       imageAlt: "Illustration einer schwarzen Mercedes Vito VIP auf einer farbenfrohen Küstenstraße zum Poseidon-Tempel am Kap Sounion bei Sonnenuntergang",
-      metaTitle: "Privater Transfer Athen – Kap Sounion, Poseidon-Tempel | H&A VIP Tours",
+      metaTitle: "Privater Transfer Athen – Kap Sounion, Poseidon-Tempel | H&A",
       metaDescription: "Privater Chauffeur-Transfer von Athen zum Kap Sounion und Poseidon-Tempel im Mercedes Vito VIP. Sonnenuntergang, Küstenstopps, flexible Zeiten. WhatsApp 24/7.",
       sections: [
         { paragraphs: [
@@ -3027,7 +3027,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "نقل خاص من أثينا إلى رأس سونيو: معبد بوسيدون بسيارة Mercedes Vito VIP",
       excerpt: "رحلة ساحلية هادئة إلى معبد بوسيدون، منظمة حسب وقت مغادرتك وإيقاعك. اكتشف لماذا يُعد السائق الخاص مع مرسيدس Mercedes Vito VIP أفضل طريقة لعيش تجربة رأس سونيون.",
       imageAlt: "رسم توضيحي لسيارة مرسيدس Mercedes Vito VIP سوداء على طريق ساحلي ملون باتجاه معبد بوسيدون في رأس سونيون عند الغروب",
-      metaTitle: "نقل خاص أثينا – رأس سونيو، معبد بوسيدون | H&A VIP Tours",
+      metaTitle: "نقل خاص أثينا – رأس سونيو، معبد بوسيدون | H&A",
       metaDescription: "نقل خاص بسائق من أثينا إلى رأس سونيون ومعبد بوسيدون بسيارة Mercedes Vito VIP. جولات الغروب، توقفات ساحلية، مواعيد مرنة. احجز عبر واتساب 24/7.",
       sections: [
         { paragraphs: [
@@ -3071,7 +3071,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "הסעה פרטית מאתונה לכף סוניו: מקדש פוסידון ב-Mercedes Vito VIP",
       excerpt: "מסע חוף רגוע אל מקדש פוסידון, מאורגן סביב שעת היציאה והקצב שלכם. גלו מדוע נהג פרטי עם מרצדס Mercedes Vito VIP הוא הדרך הטובה ביותר לחוות את כף סוניון.",
       imageAlt: "איור של מרצדס Mercedes Vito VIP שחורה בכביש חוף צבעוני לעבר מקדש פוסידון בכף סוניון בשקיעה",
-      metaTitle: "הסעה פרטית אתונה – כף סוניו, מקדש פוסידון | H&A VIP Tours",
+      metaTitle: "הסעה פרטית אתונה – כף סוניו, מקדש פוסידון | H&A",
       metaDescription: "הסעה פרטית עם נהג מאתונה לכף סוניון ומקדש פוסידון ב-Mercedes Vito VIP. סיורי שקיעה, עצירות חוף, זמנים גמישים. הזמנה בוואטסאפ 24/7.",
       sections: [
         { paragraphs: [
@@ -3117,7 +3117,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Ιδιωτική Ημερήσια Εκδρομή στους Δελφούς από την Αθήνα με Mercedes Vito VIP",
       excerpt: "Μια ολόκληρη μέρα στην κεντρική Ελλάδα, στις πλαγιές του Παρνασσού. Παραλαβή από το ξενοδοχείο, πολυτελής Mercedes Vito VIP και χαλαρό πρόγραμμα με Δελφούς, μουσείο και Αράχωβα.",
       imageAlt: "Πολύχρωμη εικονογράφηση μαύρης Mercedes Vito VIP σε ορεινό δρόμο προς το αρχαίο ιερό των Δελφών κάτω από τον Παρνασσό στο ηλιοβασίλεμα",
-      metaTitle: "Ιδιωτική Εκδρομή στους Δελφούς από την Αθήνα | H&A VIP Tours",
+      metaTitle: "Ιδιωτική Εκδρομή στους Δελφούς από την Αθήνα | H&A",
       metaDescription: "Ιδιωτική ημερήσια εκδρομή με οδηγό από την Αθήνα στους Δελφούς με Mercedes Vito VIP. Παραλαβή ξενοδοχείου, στάση Αράχωβα, ευέλικτο ωράριο. WhatsApp 24/7.",
       sections: [
         { paragraphs: [
@@ -3169,7 +3169,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Escursione privata a Delfi da Atene: una giornata intera con Mercedes Vito VIP",
       excerpt: "Una giornata intera nella Grecia centrale, sulle pendici del Monte Parnaso. Prelievo in hotel, Mercedes Vito VIP di lusso e un itinerario senza fretta tra Delfi, il museo e Arachova.",
       imageAlt: "Illustrazione colorata di una Mercedes Vito VIP nera su una strada di montagna verso l'antico santuario di Delfi al tramonto",
-      metaTitle: "Escursione privata a Delfi da Atene | H&A VIP Tours",
+      metaTitle: "Escursione privata a Delfi da Atene | H&A",
       metaDescription: "Escursione privata di un giorno da Atene a Delfi con autista e Mercedes Vito VIP. Prelievo in hotel, sosta ad Arachova, orari flessibili. Prenota su WhatsApp.",
       sections: [
         { paragraphs: [
@@ -3221,7 +3221,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Excursión privada a Delfos desde Atenas: un día completo en Mercedes Vito VIP",
       excerpt: "Un día completo por la Grecia central, en las laderas del monte Parnaso. Recogida en el hotel, Mercedes Vito VIP de lujo y un itinerario sin prisas por Delfos, su museo y Arachova.",
       imageAlt: "Ilustración colorida de un Mercedes Vito VIP negro en una carretera de montaña hacia el antiguo santuario de Delfos al atardecer",
-      metaTitle: "Excursión privada a Delfos desde Atenas | H&A VIP Tours",
+      metaTitle: "Excursión privada a Delfos desde Atenas | H&A",
       metaDescription: "Excursión privada de un día de Atenas a Delfos con chófer y Mercedes Vito VIP. Recogida en el hotel, parada en Arachova, horarios flexibles. WhatsApp 24/7.",
       sections: [
         { paragraphs: [
@@ -3273,7 +3273,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Excursion privée à Delphes depuis Athènes : une journée complète en Mercedes Vito VIP",
       excerpt: "Une journée entière au cœur de la Grèce centrale, sur les pentes du mont Parnasse. Prise en charge à l'hôtel, Mercedes Vito VIP de luxe et itinéraire sans hâte entre Delphes, son musée et Arachova.",
       imageAlt: "Illustration colorée d'un Mercedes Vito VIP noir sur une route de montagne vers l'ancien sanctuaire de Delphes au coucher du soleil",
-      metaTitle: "Visite privée de Delphes depuis Athènes | H&A VIP Tours",
+      metaTitle: "Visite privée de Delphes depuis Athènes | H&A",
       metaDescription: "Excursion privée d'une journée d'Athènes à Delphes avec chauffeur en Mercedes Vito VIP. Prise en charge à l'hôtel, arrêt à Arachova, horaires flexibles.",
       sections: [
         { paragraphs: [
@@ -3325,7 +3325,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "Privater Tagesausflug nach Delphi ab Athen: ein ganzer Tag im Mercedes Vito VIP",
       excerpt: "Ein ganzer Tag durch Mittelgriechenland an den Hängen des Parnass. Abholung am Hotel, luxuriöser Mercedes Vito VIP und ein entspanntes Programm mit Delphi, Museum und Arachova.",
       imageAlt: "Farbenfrohe Illustration eines schwarzen Mercedes Vito VIP auf einer Bergstraße zum antiken Heiligtum von Delphi bei Sonnenuntergang",
-      metaTitle: "Privater Delphi-Tagesausflug ab Athen | H&A VIP Tours",
+      metaTitle: "Privater Delphi-Tagesausflug ab Athen | H&A",
       metaDescription: "Privater Tagesausflug mit Chauffeur von Athen nach Delphi im Mercedes Vito VIP. Hotelabholung, Stopp in Arachova, flexible Zeiten. Buchung per WhatsApp 24/7.",
       sections: [
         { paragraphs: [
@@ -3377,7 +3377,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "رحلة يومية خاصة إلى دلفي من أثينا بسيارة Mercedes Vito VIP",
       excerpt: "يوم كامل عبر وسط اليونان على سفوح جبل بارناسوس. استقبال من الفندق، مرسيدس Mercedes Vito VIP فاخرة، وبرنامج مريح يشمل دلفي والمتحف وأراخوفا.",
       imageAlt: "رسم ملوّن لسيارة مرسيدس Mercedes Vito VIP سوداء على طريق جبلي نحو موقع دلفي الأثري عند الغروب",
-      metaTitle: "رحلة خاصة إلى دلفي من أثينا – Mercedes Vito VIP | H&A VIP Tours",
+      metaTitle: "رحلة خاصة إلى دلفي من أثينا – Mercedes Vito VIP | H&A",
       metaDescription: "رحلة يومية خاصة بسائق من أثينا إلى دلفي بسيارة Mercedes Vito VIP. استقبال من الفندق، توقف في أراخوفا، مواعيد مرنة. الحجز عبر واتساب على مدار الساعة.",
       sections: [
         { paragraphs: [
@@ -3429,7 +3429,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       title: "טיול יום פרטי לדלפי מאתונה: יום שלם עם Mercedes Vito VIP",
       excerpt: "יום שלם ביוון המרכזית, במורדות הר פרנסוס. איסוף מהמלון, מרצדס Mercedes Vito VIP יוקרתית ומסלול נינוח הכולל את דלפי, המוזיאון ואראחובה.",
       imageAlt: "איור צבעוני של מרצדס Mercedes Vito VIP שחורה בדרך הרים אל אתר דלפי העתיק בשקיעה",
-      metaTitle: "טיול יום פרטי לדלפי מאתונה – Mercedes Vito VIP | H&A VIP Tours",
+      metaTitle: "טיול יום פרטי לדלפי מאתונה – Mercedes Vito VIP | H&A",
       metaDescription: "טיול יום פרטי עם נהג מאתונה לדלפי ב-Mercedes Vito VIP. איסוף מהמלון, עצירה באראחובה, שעות גמישות. הזמנה בוואטסאפ 24/7.",
       sections: [
         { paragraphs: [
@@ -3485,7 +3485,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "Ολοήμερη ιδιωτική εκδρομή από την Αθήνα στα μοναστήρια των Μετεώρων. Πολυτελής Mercedes Vito VIP, παραλαβή από το ξενοδοχείο, ευέλικτο πρόγραμμα και πρόγραμμα προσαρμοσμένο στις προτεραιότητές σας.",
       imageAlt:
         "Εικονογράφηση μαύρης Mercedes Vito VIP που οδηγεί προς τα μοναστήρια των Μετεώρων πάνω σε βραχώδεις πυλώνες στο ηλιοβασίλεμα",
-      metaTitle: "Ιδιωτική ημερήσια εκδρομή στα Μετέωρα | H&A VIP Tours",
+      metaTitle: "Ιδιωτική ημερήσια εκδρομή στα Μετέωρα | H&A",
       metaDescription:
         "Ιδιωτική ημερήσια εκδρομή από την Αθήνα στα Μετέωρα με Mercedes Vito VIP. Παραλαβή ξενοδοχείου, επίσκεψη σε μοναστήρια, ευέλικτο πρόγραμμα. WhatsApp 24/7.",
       sections: [
@@ -3535,7 +3535,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "Un viaggio privato di un'intera giornata da Atene ai monasteri di Meteora. Lussuosa Mercedes Vito VIP, prelievo in hotel, orari flessibili e un programma costruito sulle vostre priorità.",
       imageAlt:
         "Illustrazione di una Mercedes Vito VIP nera che guida verso i monasteri di Meteora su pilastri di arenaria al tramonto",
-      metaTitle: "Escursione Privata a Meteora da Atene | H&A VIP Tours",
+      metaTitle: "Escursione Privata a Meteora da Atene | H&A",
       metaDescription:
         "Escursione privata di un giorno da Atene a Meteora con autista in Mercedes Vito VIP. Prelievo in hotel, visite ai monasteri, orari flessibili. WhatsApp 24/7.",
       sections: [
@@ -3585,7 +3585,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "Un viaje privado de día completo desde Atenas a los monasterios de Meteora. Lujosa Mercedes Vito VIP, recogida en el hotel, horarios flexibles y un programa adaptado a sus prioridades.",
       imageAlt:
         "Ilustración de una Mercedes Vito VIP negra conduciendo hacia los monasterios de Meteora sobre pilares de arenisca al atardecer",
-      metaTitle: "Excursión Privada a Meteora desde Atenas | H&A VIP Tours",
+      metaTitle: "Excursión Privada a Meteora desde Atenas | H&A",
       metaDescription:
         "Excursión privada de un día de Atenas a Meteora con chófer en Mercedes Vito VIP. Recogida en el hotel, visitas a monasterios, horarios flexibles. WhatsApp.",
       sections: [
@@ -3635,7 +3635,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "Un voyage privé d'une journée complète d'Athènes aux monastères des Météores. Luxueuse Mercedes Vito VIP, prise en charge à l'hôtel, horaires flexibles et programme adapté à vos priorités.",
       imageAlt:
         "Illustration d'une Mercedes Vito VIP noire roulant vers les monastères des Météores sur des piliers de grès au coucher du soleil",
-      metaTitle: "Visite privée des Météores depuis Athènes | H&A VIP Tours",
+      metaTitle: "Visite privée des Météores depuis Athènes | H&A",
       metaDescription:
         "Excursion privée d'une journée d'Athènes aux Météores en Mercedes Vito VIP. Prise en charge à l'hôtel, visite des monastères, horaires flexibles, WhatsApp.",
       sections: [
@@ -3685,7 +3685,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "Eine private Ganztagesreise von Athen zu den Klöstern von Meteora. Luxuriöse Mercedes Vito VIP, Hotelabholung, flexible Zeiten und ein Programm nach Ihren Prioritäten.",
       imageAlt:
         "Illustration einer schwarzen Mercedes Vito VIP, die bei Sonnenuntergang zu den Meteora-Klöstern auf Sandsteinfelsen fährt",
-      metaTitle: "Private Meteora-Tagestour ab Athen – Mercedes Vito VIP | H&A VIP Tours",
+      metaTitle: "Private Meteora-Tagestour ab Athen – Mercedes Vito VIP | H&A",
       metaDescription:
         "Private Tagestour mit Chauffeur von Athen nach Meteora im Mercedes Vito VIP. Hotelabholung, Klosterbesuche, flexible Zeiten, WhatsApp-Buchung rund um die Uhr.",
       sections: [
@@ -3735,7 +3735,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "رحلة خاصة ليوم كامل من أثينا إلى أديرة ميتيورا. مرسيدس Mercedes Vito VIP فاخرة، استقبال من الفندق، مواعيد مرنة وبرنامج مبني على أولوياتكم.",
       imageAlt:
         "رسم توضيحي لمرسيدس Mercedes Vito VIP سوداء تتجه نحو أديرة ميتيورا على أعمدة حجر رملي عند الغروب",
-      metaTitle: "رحلة خاصة إلى ميتيورا من أثينا – Mercedes Vito VIP | H&A VIP Tours",
+      metaTitle: "رحلة خاصة إلى ميتيورا من أثينا – Mercedes Vito VIP | H&A",
       metaDescription:
         "رحلة يومية خاصة مع سائق من أثينا إلى ميتيورا بـMercedes Vito VIP فاخرة. استقبال من الفندق، زيارة الأديرة، مواعيد مرنة وحجز عبر واتساب على مدار الساعة.",
       sections: [
@@ -3785,7 +3785,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         "מסע פרטי של יום שלם מאתונה למנזרי מטאורה. מרצדס Mercedes Vito VIP יוקרתית, איסוף מהמלון, זמנים גמישים ותוכנית שנבנית סביב סדרי העדיפויות שלכם.",
       imageAlt:
         "איור של מרצדס Mercedes Vito VIP שחורה נוסעת לעבר מנזרי מטאורה על עמודי אבן חול בשקיעה",
-      metaTitle: "טיול פרטי למטאורה מאתונה – Mercedes Vito VIP | H&A VIP Tours",
+      metaTitle: "טיול פרטי למטאורה מאתונה – Mercedes Vito VIP | H&A",
       metaDescription:
         "טיול יום פרטי עם נהג מאתונה למטאורה ב-Mercedes Vito VIP יוקרתית. איסוף מהמלון, ביקור במנזרים, זמנים גמישים והזמנה בוואטסאפ 24/7.",
       sections: [

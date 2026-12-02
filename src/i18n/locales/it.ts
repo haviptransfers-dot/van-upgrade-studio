@@ -172,21 +172,21 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "Trasferimenti VIP Atene | Transfer Privati Aeroporto e Porti | H&A",
+  "homeTitle": "Trasferimenti VIP Atene | Aeroporto e Porti | H&A",
   "homeDescription": "Transfer VIP privati e tour ad Atene: aeroporto ATH e Pireo, Mercedes Vito VIP fino a 7 passeggeri, seggiolini inclusi su richiesta. Contatto WhatsApp.",
   "homeH1": "Trasferimenti VIP ad Atene",
-  "piraeusTitle": "Transfer Porto del Pireo | Transfer Privato per l’Aeroporto di Atene",
+  "piraeusTitle": "Transfer Porto del Pireo | Per l’Aeroporto di Atene | H&A",
   "piraeusDescription": "Transfer privati dal Pireo all’aeroporto di Atene, hotel e centro. Mercedes Vito VIP fino a 7 passeggeri, accoglienza e seggiolini inclusi su richiesta.",
   "piraeusH1": "Trasferimenti Privati al Porto del Pireo",
   "piraeusIntro": "Transfer VIP privati dal porto del Pireo in Mercedes Vito VIP: dal terminal crociere e dai varchi dei traghetti all’Aeroporto di Atene, agli hotel del centro città e alla Riviera di Atene, per un massimo di 7 passeggeri.",
   "piraeusAirportLabel": "Aeroporto Internazionale di Atene (ATH)",
   "piraeusRelated": "Per maggiori dettagli, consulta le nostre guide su [come andare dall’Aeroporto di Atene al porto del Pireo](/blog/athens-airport-to-piraeus-port-transport-options/), [un transfer privato dal porto del Pireo all’Aeroporto di Atene](/blog/private-transfer-piraeus-port-to-athens-airport/) e [i transfer crociere del Pireo](/blog/piraeus-cruise-transfer/).",
-  "privacyTitle": "Informativa sulla Privacy | H&A VIP Tours Atene",
+  "privacyTitle": "Informativa sulla Privacy | H&A",
   "privacyDescription": "Come H&A VIP Tours raccoglie, utilizza e protegge i tuoi dati personali: cookie, analisi e diritti previsti dal GDPR.",
   "passengerLabel": "Fino a 7 passeggeri",
   "maxPax": "Mercedes Vito VIP · Fino a 7 passeggeri",
   "familyHeading": "Transfer per famiglie con seggiolini",
-  "childTitle": "Seggiolini inclusi su richiesta",
+  "childTitle": "Seggiolini per transfer privati ad Atene",
   "childDescription": "Comunica l’età dei bambini e richiedi i seggiolini, inclusi su richiesta, quando organizzi il transfer. Conferma i seggiolini prima della prenotazione.",
   "relatedHeading": "Tour e guide di viaggio correlati",
   "vehicleAlt": "Interni del Mercedes Vito VIP con sedili contrapposti in configurazione salotto per fino a 7 passeggeri, escluso il conducente",
@@ -295,9 +295,12 @@ export default {
     }
   ],
   "aboutParagraphs": [
-    "H&A VIP Tours è un’azienda autorizzata a conduzione familiare di trasferimenti privati e tour con sede ad Atene, in Grecia. Siamo specializzati nel trasporto di lusso in Mercedes Vito VIP per trasferimenti aeroportuali, prelievi ai porti, arrivi agli hotel e tour privati giornalieri nelle destinazioni più rappresentative della Grecia.",
-    "Con anni di esperienza al servizio di viaggiatori da tutto il mondo, la nostra missione è semplice: offrire viaggi sicuri, confortevoli e senza stress, con un tocco personale. Ogni corsa include un autista professionista che parla inglese, Wi-Fi gratuito, acqua in bottiglia e monitoraggio del volo o della nave quando necessario.",
-    "Che tu visiti Atene per lavoro o per piacere, siamo a disposizione 24 ore su 24, 7 giorni su 7, per rendere il tuo viaggio indimenticabile."
+    "H&A EE VIP Tours è un'azienda autorizzata di transfer e tour privati con sede ad Atene, in Grecia, che opera come H&A Tours EE (licenza ΜΗΤΕ 0261E60000128500). Siamo specializzati in transfer privati da e per l'aeroporto, prelievi al porto, transfer verso gli hotel e tour privati di un giorno in Mercedes Vito VIP, con autisti professionisti che parlano inglese.",
+    "Siamo un'azienda locale a conduzione familiare. Ogni corsa è privata e solo per il vostro gruppo, non una navetta condivisa. Un transfer tipico include un autista professionista, Wi-Fi gratuito, acqua in bottiglia e monitoraggio del volo o della nave. I seggiolini per bambini sono inclusi su richiesta: indicateci l'età dei vostri bambini su WhatsApp o via email al momento della prenotazione.",
+    "Siamo operativi 24/7, anche al mattino presto, a tarda sera e nei giorni festivi, da un arrivo notturno all'aeroporto di Atene (ATH) a un prelievo al porto del Pireo o a un tour di un'intera giornata. La Mercedes Vito VIP è adatta a famiglie, coppie e piccoli gruppi fino a 7 passeggeri, con spazio per i bagagli.",
+    "Organizziamo anche tour privati da Atene verso i luoghi più belli della città, Capo Sounion, Delfi, Nauplia e Meteora, sempre solo per il vostro gruppo. Che veniate per lavoro, in vacanza, per uno scalo crociera, un matrimonio o una serata fuori, vi preleviamo all'aeroporto, al porto, in hotel o a qualsiasi indirizzo e vi riaccompagniamo.",
+    "Contattateci in qualsiasi momento, giorno e notte.",
+    "H&A EE VIP Tours, Via Afroditis 66, Elliniko 167 77, Grecia. Telefono: +30 694 939 3700. Email: info@haviptransfers.gr"
   ],
   "privacySections": [
     {
@@ -606,13 +609,13 @@ export default {
     },
   },
   seo: {
-    airport: { title: "Transfer Aeroporto di Atene (ATH) – Mercedes Vito VIP | H&A VIP Tours", description: "Transfer privati dall'aeroporto di Atene (ATH) con Mercedes Vito VIP. Accoglienza, monitoraggio del volo, prezzo fisso concordato prima. Prenota su WhatsApp." },
-    piraeus: { title: "Transfer Porto del Pireo da Atene e Aeroporto | H&A VIP Tours", description: "Transfer privati di lusso da e per i porti del Pireo, Rafina e Lavrio. Ideale per crociere e traghetti. Mercedes Vito VIP, 7 passeggeri, prezzi fissi." },
-    athens: { title: "Tour Privato di Atene – Acropoli e Attrazioni | H&A VIP Tours", description: "Tour privato della città di Atene con autista professionista. Visita l'Acropoli, Plaka, Syntagma e lo Stadio Panatenaico con una Mercedes Vito VIP." },
-    delphi: { title: "Tour Privato a Delfi da Atene | H&A VIP Tours", description: "Tour privato di un'intera giornata da Atene a Delfi, l'antico Oracolo di Apollo. Mercedes Vito VIP di lusso con autista anglofono. Sosta ad Arachova." },
-    meteora: { title: "Tour Privato a Meteora da Atene | H&A VIP Tours", description: "Tour privato ai monasteri UNESCO di Meteora da Atene con Mercedes Vito VIP. Viaggio comodo di una giornata intera con autista professionista." },
-    nafplio: { title: "Tour Privato a Nafplio da Atene | H&A VIP Tours", description: "Tour privato di un giorno da Atene a Nafplio, Micene ed Epidauro. Scopri la prima capitale della Grecia in Mercedes Vito VIP." },
-    sounion: { title: "Tour a Capo Sounion – Tempio di Poseidone | H&A VIP Tours", description: "Tour privato al tramonto da Atene a Capo Sounion e al Tempio di Poseidone. Percorso panoramico sulla Riviera Ateniese in Mercedes Vito VIP." },
+    airport: { title: "Transfer Aeroporto di Atene (ATH) – Mercedes Vito VIP | H&A", description: "Transfer privati dall'aeroporto di Atene (ATH) con Mercedes Vito VIP. Accoglienza, monitoraggio del volo, prezzo fisso concordato prima. Prenota su WhatsApp." },
+    piraeus: { title: "Transfer Porto del Pireo da Atene e Aeroporto", description: "Transfer privati di lusso da e per i porti del Pireo, Rafina e Lavrio. Ideale per crociere e traghetti. Mercedes Vito VIP, 7 passeggeri, prezzi fissi." },
+    athens: { title: "Tour Privato di Atene – Acropoli e Attrazioni | H&A", description: "Tour privato della città di Atene con autista professionista. Visita l'Acropoli, Plaka, Syntagma e lo Stadio Panatenaico con una Mercedes Vito VIP." },
+    delphi: { title: "Tour Privato a Delfi da Atene | H&A", description: "Tour privato di un'intera giornata da Atene a Delfi, l'antico Oracolo di Apollo. Mercedes Vito VIP di lusso con autista anglofono. Sosta ad Arachova." },
+    meteora: { title: "Tour Privato a Meteora da Atene | H&A", description: "Tour privato ai monasteri UNESCO di Meteora da Atene con Mercedes Vito VIP. Viaggio comodo di una giornata intera con autista professionista." },
+    nafplio: { title: "Tour Privato a Nafplio da Atene | H&A", description: "Tour privato di un giorno da Atene a Nafplio, Micene ed Epidauro. Scopri la prima capitale della Grecia in Mercedes Vito VIP." },
+    sounion: { title: "Tour a Capo Sounion – Tempio di Poseidone | H&A", description: "Tour privato al tramonto da Atene a Capo Sounion e al Tempio di Poseidone. Percorso panoramico sulla Riviera Ateniese in Mercedes Vito VIP." },
   },
   delphiTour: {
     badge: "Esperienza VIP Esclusivamente Privata",
@@ -789,11 +792,11 @@ export default {
     ctaTitle: "Pronto a Prenotare?",
     ctaDesc: "Scrivici su WhatsApp e confermiamo in pochi minuti.",
     ctaWhatsapp: "Prenota via WhatsApp",
-    metaTitle: "Guide di Viaggio e Blog | H&A VIP Transfers Atene",
+    metaTitle: "Guide di Viaggio e Blog | H&A",
     metaDescription: "Guide di viaggio, consigli e informazioni utili per trasferimenti aeroporto, porto e tour privati in Grecia.",
   },
   preferredSources: {
-    aboutTitle: "Chi siamo - H&A VIP Tours",
+    aboutTitle: "Chi siamo - H&A EE VIP Tours",
     metaDescription: "H&A VIP Tours è un'azienda di trasferimenti locale e a conduzione familiare ad Atene. Transfer e tour privati in Mercedes Vito VIP.",
   },
   music: {
@@ -904,5 +907,40 @@ export default {
     ],
     "ctaTitle": "Pronti a prenotare?",
     "ctaText": "Scriveteci su WhatsApp al [+30 694 939 3700](https://wa.me/306949393700) o via e-mail a [info@haviptransfers.gr](mailto:info@haviptransfers.gr) e confermeremo il vostro transfer dall'aeroporto di Atene."
+  },
+  childSeatsPage: {
+    "lead": "Inclusi su richiesta per il vostro transfer o tour privato.",
+    "intro": "Forniamo seggiolini per bambini certificati per tutte le età, così la vostra famiglia può viaggiare serena in Mercedes Vito VIP. Indicateci l'età dei bambini al momento della prenotazione e avremo pronti i seggiolini giusti.",
+    "safeTitle": "Sicuri per ogni età",
+    "safe": "Scegliete il tipo di seggiolino adatto al vostro bambino, o indicateci semplicemente l'età. I seggiolini sono puliti, ben mantenuti e montati dall'autista prima della corsa.",
+    "comfortTitle": "Comfort dal primo minuto",
+    "comfort": "La vostra famiglia viaggia in Mercedes Vito VIP con spazio per adulti, bambini e bagagli, dall'aeroporto di Atene (ATH), dal porto del Pireo, dal vostro hotel o da qualsiasi indirizzo.",
+    "howTitle": "Come richiedere un seggiolino",
+    "steps": [
+      "Scegliete il transfer o il tour sul nostro sito, oppure scriveteci.",
+      "Indicateci su WhatsApp o via email al momento della prenotazione il numero di bambini e la loro età.",
+      "Confermiamo i seggiolini prima della corsa."
+    ],
+    "stepsNote": "Potete scriverci anche dopo la prenotazione.",
+    "faqTitle": "Domande frequenti",
+    "closing": "Prenotate oggi il vostro transfer per la famiglia – seggiolini inclusi su richiesta.",
+    "faq": [
+      {
+        "q": "I seggiolini hanno un costo aggiuntivo?",
+        "a": "No. I seggiolini sono inclusi su richiesta con ogni transfer e tour privato."
+      },
+      {
+        "q": "Come richiedo un seggiolino?",
+        "a": "Indicateci su WhatsApp o via email al momento della prenotazione l'età dei vostri bambini."
+      },
+      {
+        "q": "Posso richiedere più di un seggiolino?",
+        "a": "Sì. Indicateci quanti seggiolini vi servono e l'età di ogni bambino."
+      },
+      {
+        "q": "I seggiolini sono sicuri?",
+        "a": "Sì. Sono certificati, puliti, ben mantenuti e montati dall'autista."
+      }
+    ]
   },
 };
