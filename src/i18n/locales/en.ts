@@ -275,7 +275,7 @@ export default {
     },
     {
       "question": "How much does a private Piraeus transfer cost?",
-      "answer": "From the Athens city centre to Piraeus Port from €55. From Athens Airport to Piraeus Port from €100, or €110 for 5–7 passengers. For an exact quote, use the price calculator on this page."
+      "answer": "From the Athens city centre to Piraeus Port from €55. From Athens Airport to Piraeus Port from €100, or €110 for 5–7 passengers. For an exact quote, use the price calculator on this page. A night rate of +€20 applies between 00:00 and 05:00."
     },
     {
       "question": "What are the waiting arrangements at Piraeus?",

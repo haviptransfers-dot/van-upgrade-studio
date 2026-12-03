@@ -22,6 +22,16 @@ const guidePaths = [
   "/blog/piraeus-cruise-transfer/",
 ];
 const oneHour: Record<string, string> = { en: "1 hour", el: "1 ώρα", de: "1 Stunde", es: "1 hora", fr: "1 heure", it: "1 ora", he: "שעה אחת", ar: "ساعة واحدة" };
+const nightSentences: Record<string, string> = {
+  en: "A night rate of +€20 applies between 00:00 and 05:00.",
+  el: "Ισχύει νυχτερινή χρέωση +€20 μεταξύ 00:00 και 05:00.",
+  de: "Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20.",
+  es: "Entre las 00:00 y las 05:00 se aplica un suplemento nocturno de +€20.",
+  fr: "Un supplément de nuit de +€20 s’applique entre 00:00 et 05:00.",
+  it: "Tra le 00:00 e le 05:00 si applica un supplemento notturno di +€20.",
+  he: "בין 00:00 ל-05:00 חל תעריף לילה של +€20.",
+  ar: "تُطبَّق رسوم ليلية بقيمة +€20 بين 00:00 و05:00.",
+};
 
 describe.each(Object.entries(locales))("Piraeus page content in %s", (language, locale) => {
   it("contains the localized introduction, prices, inclusions, six FAQs and three guide links", () => {
@@ -41,6 +51,12 @@ describe.each(Object.entries(locales))("Piraeus page content in %s", (language, 
     expect(content.piraeusFaq[1].answer).toContain("55");
     expect(content.piraeusFaq[1].answer).toContain("100");
     expect(content.piraeusFaq[1].answer).toContain("110");
+    expect(content.piraeusFaq[1].answer.endsWith(nightSentences[language])).toBe(true);
+    expect(content.piraeusFaq[1].answer).toContain("€55");
+    expect(content.piraeusFaq[1].answer).toContain("+€20");
+    expect(content.piraeusFaq[1].answer).toContain("00:00");
+    expect(content.piraeusFaq[1].answer).toContain("05:00");
+    expect(JSON.stringify(content.piraeusFaq)).not.toMatch(/1[–-]4 passengers|LTD/i);
     expect(content.piraeusFaq[2].answer).toContain(oneHour[language]);
     expect(content.piraeusFaq[3].answer).toContain("E11");
     expect(content.piraeusFaq[3].answer).toContain("E12");
@@ -87,6 +103,7 @@ describe.each(Object.entries(locales))("Piraeus page content in %s", (language, 
     expect(hrefs).not.toContain(`${prefix}/piraeus-port-transfer/`);
     expect(container.querySelector('a[href="#calculator"]')?.textContent).toBe(locale.seoContent.piraeusSections[2].quoteLink);
   });
+
 });
 
 describe("English Piraeus wording", () => {
@@ -100,7 +117,7 @@ describe("English Piraeus wording", () => {
       items: ["Meet & greet with a name sign", "Flight and ship tracking for delays", "1 hour of free waiting at the airport and at the port", "Help with luggage", "Free child seats on request"],
     });
     expect(en.seoContent.piraeusFaq.slice(1)).toEqual([
-      { question: "How much does a private Piraeus transfer cost?", answer: "From the Athens city centre to Piraeus Port from €55. From Athens Airport to Piraeus Port from €100, or €110 for 5–7 passengers. For an exact quote, use the price calculator on this page." },
+      { question: "How much does a private Piraeus transfer cost?", answer: "From the Athens city centre to Piraeus Port from €55. From Athens Airport to Piraeus Port from €100, or €110 for 5–7 passengers. For an exact quote, use the price calculator on this page. A night rate of +€20 applies between 00:00 and 05:00." },
       { question: "What are the waiting arrangements at Piraeus?", answer: "We include 1 hour of free waiting at the port and at the airport, and we track flights and ships for delays. The meeting point is confirmed when you book." },
       { question: "Do you pick up at the cruise terminal and the ferry gates?", answer: "Yes. Cruise ships usually arrive around gates E11 and E12, and ferries to the Cyclades and Aegina often use gates E6 to E8. Tell us your ship or ferry company name." },
       { question: "Can you take us to Piraeus for the ferry to Aegina?", answer: "Yes. We drive you from your hotel or Athens Airport to the right ferry gate at Piraeus, and pick you up when you return." },

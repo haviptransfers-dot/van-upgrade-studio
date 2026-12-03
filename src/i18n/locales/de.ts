@@ -275,7 +275,7 @@ export default {
     },
     {
       "question": "Was kostet ein privater Transfer ab Piräus?",
-      "answer": "Vom Athener Stadtzentrum zum Hafen Piräus ab €55. Vom Flughafen Athen zum Hafen Piräus ab €100 oder €110 für 5–7 Fahrgäste. Für ein genaues Angebot nutzen Sie den Preisrechner auf dieser Seite."
+      "answer": "Vom Athener Stadtzentrum zum Hafen Piräus ab €55. Vom Flughafen Athen zum Hafen Piräus ab €100 oder €110 für 5–7 Fahrgäste. Für ein genaues Angebot nutzen Sie den Preisrechner auf dieser Seite. Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20."
     },
     {
       "question": "Welche Wartebedingungen gelten in Piräus?",

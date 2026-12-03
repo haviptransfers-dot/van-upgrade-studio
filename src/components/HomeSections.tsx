@@ -130,7 +130,7 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
       <DeferredSection anchor="gallery" placeholderClass="min-h-[1100px]"><Gallery home={home} /></DeferredSection>
       <DeferredSection placeholderClass="min-h-[100px]"><PaymentMethods /></DeferredSection>
       <DeferredSection><ReviewsComponent /></DeferredSection>
-      <DeferredSection><FAQ home={home} /></DeferredSection>
+      {!port && <DeferredSection><FAQ home={home} /></DeferredSection>}
 
       {/* Why Choose Us */}
       <section id="about" className="relative py-16 md:py-24 px-4 overflow-hidden">
