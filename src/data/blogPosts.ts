@@ -324,7 +324,7 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         paragraphs: [
-          "Landing at Athens International Airport (ATH) and heading straight to Piraeus Port for a cruise or ferry? The journey is approximately 45 km, with four main transport options. As local drivers who make this route every day in our Mercedes Vito VIP, here is our honest 2026 comparison.",
+          "Landing at Athens International Airport (ATH) and heading straight to Piraeus Port for a cruise or ferry? The journey is approximately 45 km, with four main transport options. As local drivers who make this route every day in our Mercedes Vito VIP, here is our honest 2026 comparison. For a fixed price from €100 (€110 for 5–7 passengers) in a Mercedes Vito VIP, see our [airport to Piraeus transfer](https://haviptransfers.gr/piraeus-port-transfer/).",
         ],
       },
       {
@@ -333,7 +333,7 @@ export const blogPosts: BlogPost[] = [
           "Metro (Line 3 + Line 1): 90–110 minutes, €10 per person, difficult with cruise luggage",
           "Bus X96: 90–120 minutes, €6 per person, very limited luggage space",
           "Taxi sedan: 45–70 minutes, €54–€75 plus possible extras, maximum 3 suitcases; groups need 2 taxis",
-          "Private Mercedes Vito VIP — H&A Tours: 45–60 minutes, €100 for 1–4 passengers / €110 for 5–7 passengers, one large suitcase per person plus hand luggage",
+          "Private Mercedes Vito VIP — H&A EE VIP Tours: 45–60 minutes, €100 / €110 for 5–7 passengers, one large suitcase per person plus hand luggage",
           "Night rate (00:00–05:00): +€20 per trip",
         ],
       },
@@ -364,11 +364,11 @@ export const blogPosts: BlogPost[] = [
           "Door-to-gate service: we drop you exactly at your ship's gate, not merely at the port entrance. Piraeus stretches for roughly 2 km, and gate E12 is far from E2.",
           "Fits all your luggage: our Mercedes Vito VIP is configured for cruise travel — up to 7 passengers, with one large 23 kg suitcase per person plus cabin bags.",
           "No stress on arrival: your driver waits in Arrivals with your name, flight tracking is included, you receive 60 minutes of free waiting time, and flight delays carry no extra charge.",
-          "Fixed and clear price: €100 for 1–4 passengers and €110 for 5–7 passengers. There are no hidden fees and tolls are included. The night rate is +€20 per trip.",
+          "Fixed and clear price: €100 and €110 for 5–7 passengers. There are no hidden fees and tolls are included. The night rate is +€20 per trip (00:00–05:00).",
         ],
       },
       {
-        heading: "H&A Tours local tip",
+        heading: "H&A EE VIP Tours local tip",
         paragraphs: [
           "For cruises departing after 17:00, leave Athens Airport at least four hours before departure. The highway can be heavily congested between 16:00 and 19:00. Always confirm your exact gate — E12, E7, or another terminal — with your cruise company before you land.",
         ],
