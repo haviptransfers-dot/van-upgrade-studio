@@ -54,3 +54,6 @@
 - [done] Organization schema image/logo serve from https://haviptransfers.gr/logo.png; the owner's high-resolution logo replaced the small source.
 - [done] Dedicated /airport-transfer-athens/ page in 8 languages (own H1, description, body, FAQ schema). Not published.
 - [done] llms.txt rewritten with owner-supplied business details, services, tours, example Piraeus price and AI notes; served at /llms.txt as text/plain with no redirect and robots.txt open. 6 discovery checks + 542 tests pass; typecheck clean. Not published.
+
+- [done] Dec 3: updated only airport-to-hotel article descriptions and FAQ in eight languages; five FAQs using the shared accordion and matching JSON-LD. Protected article fields and all other articles unchanged. 607 tests pass; eight-language interactive FAQ/metadata checks and desktop/mobile screenshots verified. Not published.
+- [open] Dec 3 airport-to-hotel mobile PageSpeed >=90 confirmation: requires publishing the changes and a fresh external lab measurement; no new dependencies, images, fonts or tracking added.

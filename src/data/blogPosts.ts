@@ -888,7 +888,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle:
       "Private Transfer from Athens Airport to Hotel | H&A",
     metaDescription:
-      "Private transfer from Athens Airport to city-centre hotels (Syntagma, Plaka, Monastiraki, Koukaki) or the Riviera. Mercedes Vito VIP, up to 7 passengers.",
+      "Private transfer from Athens Airport to city-centre hotels from €85. Mercedes Vito VIP, fixed price, free child seats on request. Book on WhatsApp.",
     sections: [
       {
         paragraphs: [
@@ -956,9 +956,9 @@ export const blogPosts: BlogPost[] = [
       },
       {
         faq: true,
-        subheading: "Do you also go to hotels in Glyfada or Vouliagmeni?",
+        subheading: "Do you go to hotels in Glyfada or Vouliagmeni as well?",
         paragraphs: [
-          "Yes. After city-centre hotels, we also take guests to the Athens Riviera, including Glyfada and Vouliagmeni. Tell us your hotel address and flight details and we will arrange the pickup.",
+          "Yes. H&A EE VIP Tours also transfers guests from Athens Airport to hotels on the Athens Riviera, including Glyfada and Vouliagmeni, in a Mercedes Vito VIP. Message us on WhatsApp for a fixed price for your hotel.",
         ],
       },
       {
@@ -966,6 +966,20 @@ export const blogPosts: BlogPost[] = [
         subheading: "How do I book a private transfer from Athens Airport to my hotel?",
         paragraphs: [
           "Send your name, flight number, date and time, hotel address, and the number of passengers and suitcases via WhatsApp or email. If you are travelling with a child, ask for a child seat in advance. Free child seats on request.",
+        ],
+      },
+      {
+        faq: true,
+        subheading: "How much is a private transfer from Athens Airport to a city-centre hotel?",
+        paragraphs: [
+          "A private transfer from Athens Airport (ATH) to a city-centre hotel starts from €85, or €100 for 5–7 passengers, in a Mercedes Vito VIP. The price is fixed and agreed in advance. A night rate of +€20 applies between 00:00 and 05:00.",
+        ],
+      },
+      {
+        faq: true,
+        subheading: "Do you provide child seats?",
+        paragraphs: [
+          "Yes, free child seats on request. Tell us the child's age and how many seats you need when you book.",
         ],
       },
     ],

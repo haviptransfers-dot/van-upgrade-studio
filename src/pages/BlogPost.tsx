@@ -12,6 +12,7 @@ import logoImg from "@/assets/logo.webp";
 import { organization } from "@/data/structuredData";
 import { showTwitterDescription } from "@/lib/twitterDescription";
 import { linkPath } from "@/lib/languagePaths";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 /** Renders plain text with optional [label](url) markdown links as real anchors. */
 function LinkedText({ text, bold = false }: { text: string; bold?: boolean }) {
@@ -137,6 +138,18 @@ const BlogPost = () => {
         <article className="space-y-10">
           {post.sections.map((section, i) => (
             <section key={i}>
+              {post.slug === "private-transfer-athens-airport-to-hotel" && section.faq ? (
+                <Accordion type="single" collapsible>
+                  <AccordionItem value={`faq-${i}`}>
+                    <AccordionTrigger className="font-display text-xl font-semibold text-start gap-3">
+                      {section.subheading}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-foreground/80 leading-relaxed text-base">
+                      {section.paragraphs?.map((p, j) => <p key={j}><LinkedText text={p} /></p>)}
+                    </AccordionContent>
+                  </AccordionItem>
+                </Accordion>
+              ) : <>
               {section.heading && (
                 <h2 className="font-display text-2xl md:text-3xl font-bold mb-4 text-primary">{section.heading}</h2>
               )}
@@ -170,6 +183,7 @@ const BlogPost = () => {
                   className="w-full rounded-lg shadow-xl mt-6 border border-border"
                 />
               )}
+              </>}
             </section>
           ))}
         </article>
