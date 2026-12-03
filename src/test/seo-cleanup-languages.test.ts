@@ -15,6 +15,14 @@ const locales = { en, el, de, es, fr, it: itLocale, he, ar };
 const excluded = ["child-car-seats-private-transfers-greece"];
 
 describe("multilingual SEO clean-up", () => {
+  it.each(Object.entries(locales))("%s Piraeus title stays under 60 characters", (_, locale) => {
+    expect(locale.seoContent.piraeusTitle.length).toBeLessThan(60);
+  });
+
+  it.each(Object.entries(locales))("%s Piraeus description stays under 155 characters", (_, locale) => {
+    expect(locale.seoContent.piraeusDescription.length).toBeLessThan(155);
+  });
+
   it.each(["de", "es", "fr", "it", "he", "ar"])("keeps every %s blog description at or under 160 characters", (lang) => {
     for (const post of blogPosts.filter((p) => !excluded.includes(p.slug))) {
       expect(localizePost(post, lang).metaDescription.length, post.slug).toBeLessThanOrEqual(160);
