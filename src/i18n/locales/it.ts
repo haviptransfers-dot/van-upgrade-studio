@@ -634,7 +634,7 @@ export default {
     delphi: { title: "Tour Privato a Delfi da Atene | H&A", description: "Tour privato di un'intera giornata da Atene a Delfi, l'antico Oracolo di Apollo. Mercedes Vito VIP di lusso con autista anglofono. Sosta ad Arachova." },
     meteora: { title: "Tour Privato a Meteora da Atene | H&A", description: "Tour privato ai monasteri UNESCO di Meteora da Atene con Mercedes Vito VIP. Viaggio comodo di una giornata intera con autista professionista." },
     nafplio: { title: "Tour Privato a Nafplio da Atene | H&A", description: "Tour privato di un giorno da Atene a Nafplio, Micene ed Epidauro. Scopri la prima capitale della Grecia in Mercedes Vito VIP." },
-    sounion: { title: "Tour a Capo Sounion – Tempio di Poseidone | H&A", description: "Tour privato al tramonto da Atene a Capo Sounion e al Tempio di Poseidone. Percorso panoramico sulla Riviera Ateniese in Mercedes Vito VIP." },
+    sounion: { title: "Tour al tramonto a Capo Sounion da €350 | Privato | H&A", description: "Tour privato al tramonto a Capo Sounion da Atene, €350 per veicolo. Tempio di Poseidone e Riviera in Mercedes Vito VIP. Circa 5 ore." },
   },
   delphiTour: {
     badge: "Esperienza VIP Esclusivamente Privata",
@@ -705,7 +705,7 @@ export default {
     badge: "Esperienza VIP Privata",
     title: "Tour a Capo Sounion",
     heroHeading: "La magia dell'Egeo in un viaggio indimenticabile",
-    heroText: "Scopri il percorso costiero più impressionante dell'Attica con comfort e privacy. Il Tour a Capo Sounion di H&A Tours combina storia antica, acque cristalline e paesaggi mozzafiato — che tu lo scelga per un'escursione mattutina o per il magico tramonto a Sounion.",
+    heroText: "Scopri il percorso costiero più impressionante dell'Attica con comfort e privacy. Il Tour a Capo Sounion di H&A EE VIP Tours combina storia antica, acque cristalline e paesaggi mozzafiato — che tu lo scelga per un'escursione mattutina o per il magico tramonto a Sounion.",
     includesTitle: "Cosa include il tour",
     includes: {
       temple: { title: "Tempio di Poseidone a Capo Sounion", desc: "Uno dei monumenti più iconici della Grecia antica, costruito sul bordo della scogliera sopra l'Egeo" },

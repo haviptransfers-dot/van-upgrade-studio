@@ -2,6 +2,7 @@
 // Scoped per language so unreviewed pages keep their current head tags.
 const TWITTER_DESCRIPTION_PAGES: Record<string, readonly string[]> = {
   en: [
+    "/cape-sounion-tour",
     "/about",
     "/blog/athens-private-tour-with-driver",
     "/blog/bachelor-bachelorette-party-transfers-greece",
@@ -16,6 +17,7 @@ const TWITTER_DESCRIPTION_PAGES: Record<string, readonly string[]> = {
     "/nafplio-private-tour",
   ],
   el: [
+    "/cape-sounion-tour",
     "/about",
     "/blog/athens-private-tour-with-driver",
     "/blog/athens-to-nafplio-private-tour",
@@ -30,12 +32,14 @@ const TWITTER_DESCRIPTION_PAGES: Record<string, readonly string[]> = {
     "/blog/private-transfer-athens-to-cape-sounio",
   ],
   ar: [
+    "/cape-sounion-tour",
     "/blog/athens-private-tour-with-driver",
     "/blog/athens-to-nafplio-private-tour",
     "/blog/bachelor-bachelorette-party-transfers-greece",
     "/blog/private-transfer-athens-airport-to-hotel",
   ],
   de: [
+    "/cape-sounion-tour",
     "/about",
     "/blog/athens-private-tour-with-driver",
     "/blog/athens-to-nafplio-private-tour",
@@ -50,6 +54,7 @@ const TWITTER_DESCRIPTION_PAGES: Record<string, readonly string[]> = {
     "/blog/wedding-transfers-greece-mercedes-vito-vip",
   ],
   es: [
+    "/cape-sounion-tour",
     "/blog/athens-private-tour-with-driver",
     "/blog/athens-to-nafplio-private-tour",
     "/blog/bachelor-bachelorette-party-transfers-greece",
@@ -63,6 +68,7 @@ const TWITTER_DESCRIPTION_PAGES: Record<string, readonly string[]> = {
     "/blog/wedding-transfers-greece-mercedes-vito-vip",
   ],
   fr: [
+    "/cape-sounion-tour",
     "/about",
     "/athens-city-tour",
     "/blog/athens-private-tour-with-driver",
@@ -79,10 +85,12 @@ const TWITTER_DESCRIPTION_PAGES: Record<string, readonly string[]> = {
     "/blog/private-transfer-athens-airport-to-hotel",
   ],
   he: [
+    "/cape-sounion-tour",
     "/blog/bachelor-bachelorette-party-transfers-greece",
     "/blog/private-transfer-athens-airport-to-hotel",
   ],
   it: [
+    "/cape-sounion-tour",
     "/about",
     "/blog/athens-private-tour-with-driver",
     "/blog/athens-to-nafplio-private-tour",

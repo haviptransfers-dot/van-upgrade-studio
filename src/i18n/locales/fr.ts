@@ -634,7 +634,7 @@ export default {
     delphi: { title: "Excursion Privée à Delphes depuis Athènes | H&A", description: "Excursion privée d'une journée depuis Athènes à Delphes, l'ancien Oracle d'Apollon. Mercedes Vito VIP de luxe avec chauffeur anglophone. Arrêt à Arachova." },
     meteora: { title: "Excursion Privée aux Météores depuis Athènes | H&A", description: "Excursion privée aux monastères UNESCO des Météores depuis Athènes en Mercedes Vito VIP. Journée complète confortable avec chauffeur professionnel." },
     nafplio: { title: "Excursion Privée à Nauplie depuis Athènes | H&A", description: "Excursion privée d'une journée depuis Athènes à Nauplie, Mycènes et Épidaure. Découvrez la première capitale de la Grèce en Mercedes Vito VIP." },
-    sounion: { title: "Excursion au Cap Sounion – Temple de Poséidon | H&A", description: "Excursion privée au coucher du soleil depuis Athènes au Cap Sounion et au Temple de Poséidon. Route panoramique de la Riviera athénienne en Mercedes Vito VIP." },
+    sounion: { title: "Cap Sounion au coucher du soleil dès €350 | Privé | H&A", description: "Excursion privée au Cap Sounion au coucher du soleil, €350 par véhicule. Temple de Poséidon et Riviera en Mercedes Vito VIP. Environ 5 heures." },
   },
   delphiTour: {
     badge: "Expérience VIP Exclusivement Privée",
@@ -705,7 +705,7 @@ export default {
     badge: "Expérience VIP Privée",
     title: "Tour du Cap Sounion",
     heroHeading: "La magie de l'Égée sur un voyage inoubliable",
-    heroText: "Découvrez la route côtière la plus impressionnante de l'Attique dans le confort et l'intimité. Le Tour du Cap Sounion par H&A Tours combine histoire antique, eaux cristallines et paysages à couper le souffle — que vous le choisissiez pour une excursion matinale ou pour le coucher de soleil magique à Sounion.",
+    heroText: "Découvrez la route côtière la plus impressionnante de l'Attique dans le confort et l'intimité. Le Tour du Cap Sounion par H&A EE VIP Tours combine histoire antique, eaux cristallines et paysages à couper le souffle — que vous le choisissiez pour une excursion matinale ou pour le coucher de soleil magique à Sounion.",
     includesTitle: "Ce que comprend le tour",
     includes: {
       temple: { title: "Temple de Poséidon au Cap Sounion", desc: "L'un des monuments les plus emblématiques de la Grèce antique, construit au bord de la falaise surplombant la mer Égée" },

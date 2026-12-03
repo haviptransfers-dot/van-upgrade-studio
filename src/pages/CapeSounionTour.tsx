@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { MessageCircle, Clock, Users, MapPin, Wallet, Check, ArrowLeft } from "lucide-react";
+import { showTwitterDescription } from "@/lib/twitterDescription";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import tourSounio from "@/assets/tour-sounio.webp";
 
@@ -68,6 +69,8 @@ const CapeSounionTour = () => {
 
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
+        <meta name="twitter:title" content={title} />
+        {showTwitterDescription("/cape-sounion-tour", i18n.language) && <meta name="twitter:description" content={description} />}
         <meta property="og:type" content="website" />
         <meta property="og:image" content={`${SITE_URL}${tourSounio}`} />
         <script type="application/ld+json">

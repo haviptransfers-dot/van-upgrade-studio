@@ -634,7 +634,7 @@ export default {
     delphi: { title: "Delphi Private Day Tour from Athens | H&A", description: "Private full-day tour from Athens to Delphi, the ancient Oracle of Apollo. Luxury Mercedes Vito VIP with English-speaking driver. Stop at Arachova village." },
     meteora: { title: "Meteora Private Tour from Athens | H&A", description: "Private tour to Meteora's UNESCO monasteries from Athens in a Mercedes Vito VIP. Comfortable full-day journey with professional driver and panoramic stops." },
     nafplio: { title: "Nafplio Private Day Tour from Athens | H&A", description: "Private day tour from Athens to Nafplio, Mycenae & Epidaurus in a Mercedes Vito VIP, with a professional English-speaking driver. Greece's first capital." },
-    sounion: { title: "Cape Sounion Sunset Tour – Temple of Poseidon | H&A", description: "Private sunset tour from Athens to Cape Sounion and the Temple of Poseidon. Scenic Athens Riviera drive in a luxury Mercedes Vito VIP. Approx. 4–5 hours." },
+    sounion: { title: "Cape Sounion Sunset Tour from €350 | Private | H&A", description: "Private Cape Sounion sunset tour from Athens, €350 per vehicle. Temple of Poseidon and Athens Riviera drive in a Mercedes Vito VIP. About 5 hours." },
   },
   delphiTour: {
     badge: "Private VIP Experience",
@@ -705,7 +705,7 @@ export default {
     badge: "Private VIP Experience",
     title: "Cape Sounion Tour",
     heroHeading: "The magic of the Aegean on an unforgettable journey",
-    heroText: "Discover the most impressive coastal route of Attica with comfort and privacy. The Cape Sounion Tour by H&A Tours combines ancient history, crystal-clear waters and breathtaking scenery — whether you choose it for a morning excursion or for the magical sunset at Sounion.",
+    heroText: "Discover the most impressive coastal route of Attica with comfort and privacy. The Cape Sounion Tour by H&A EE VIP Tours combines ancient history, crystal-clear waters and breathtaking scenery — whether you choose it for a morning excursion or for the magical sunset at Sounion.",
     includesTitle: "What the tour includes",
     includes: {
       temple: { title: "Temple of Poseidon at Sounion", desc: "One of the most iconic monuments of ancient Greece, built on the edge of the cliff above the Aegean" },

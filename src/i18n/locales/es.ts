@@ -634,7 +634,7 @@ export default {
     delphi: { title: "Tour Privado a Delfos desde Atenas | H&A", description: "Excursión privada de día completo desde Atenas a Delfos, el antiguo Oráculo de Apolo. Mercedes Vito VIP de lujo con conductor angloparlante. Parada en Arachova." },
     meteora: { title: "Tour Privado a Meteora desde Atenas | H&A", description: "Tour privado a los monasterios de Meteora (UNESCO) desde Atenas en Mercedes Vito VIP. Viaje cómodo de día completo con conductor profesional." },
     nafplio: { title: "Tour Privado a Nafplio desde Atenas | H&A", description: "Excursión privada de un día desde Atenas a Nafplio, Micenas y Epidauro. Descubre la primera capital de Grecia en un Mercedes Vito VIP." },
-    sounion: { title: "Tour al Cabo Sunión – Templo de Poseidón | H&A", description: "Tour privado al atardecer desde Atenas al Cabo Sunión y el Templo de Poseidón. Recorrido escénico por la Riviera Ateniense en Mercedes Vito VIP." },
+    sounion: { title: "Tour atardecer Cabo Sunión desde €350 | Privado | H&A", description: "Tour privado al atardecer en Cabo Sunión desde Atenas, €350 por vehículo. Templo de Poseidón y Riviera en Mercedes Vito VIP. Unas 5 horas." },
   },
   delphiTour: {
     badge: "Experiencia VIP Exclusivamente Privada",
@@ -705,7 +705,7 @@ export default {
     badge: "Experiencia VIP Privada",
     title: "Tour al Cabo Sunión",
     heroHeading: "La magia del Egeo en un viaje inolvidable",
-    heroText: "Descubre la ruta costera más impresionante del Ática con comodidad y privacidad. El Tour al Cabo Sunión de H&A Tours combina historia antigua, aguas cristalinas y paisajes de ensueño — ya sea que lo elijas para una excursión matutina o para la mágica puesta de sol en Sunión.",
+    heroText: "Descubre la ruta costera más impresionante del Ática con comodidad y privacidad. El Tour al Cabo Sunión de H&A EE VIP Tours combina historia antigua, aguas cristalinas y paisajes de ensueño — ya sea que lo elijas para una excursión matutina o para la mágica puesta de sol en Sunión.",
     includesTitle: "Qué incluye el tour",
     includes: {
       temple: { title: "Templo de Poseidón en el Cabo Sunión", desc: "Uno de los monumentos más emblemáticos de la Grecia antigua, construido al borde del acantilado sobre el Egeo" },

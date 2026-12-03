@@ -634,7 +634,7 @@ export default {
     delphi: { title: "Private Tagestour nach Delphi ab Athen | H&A", description: "Private Ganztagestour von Athen nach Delphi, dem antiken Orakel des Apollo. Luxuriöse Mercedes Vito VIP mit englischsprachigem Fahrer. Stopp in Arachova." },
     meteora: { title: "Private Meteora-Tour ab Athen | H&A", description: "Private Tour zu den UNESCO-Klöstern von Meteora ab Athen in einer Mercedes Vito VIP. Komfortable Ganztagesreise mit professionellem Fahrer." },
     nafplio: { title: "Private Tagestour nach Nafplio ab Athen | H&A", description: "Private Tagestour von Athen nach Nafplio, Mykene und Epidauros. Entdecken Sie Griechenlands erste Hauptstadt in einer Mercedes Vito VIP." },
-    sounion: { title: "Kap Sounion Sonnenuntergangstour – Poseidon-Tempel | H&A", description: "Private Sonnenuntergangstour von Athen zum Kap Sounion und dem Poseidon-Tempel. Malerische Fahrt entlang der athenischen Riviera in einer Mercedes Vito VIP." },
+    sounion: { title: "Kap Sounion Sunset-Tour ab €350 | Privat | H&A", description: "Private Kap-Sounion-Sonnenuntergangstour ab Athen, €350 pro Fahrzeug. Poseidon-Tempel und Riviera-Fahrt im Mercedes Vito VIP. Etwa 5 Stunden." },
   },
   delphiTour: {
     badge: "Exklusiv Private VIP-Erfahrung",
@@ -705,7 +705,7 @@ export default {
     badge: "Private VIP-Erfahrung",
     title: "Kap Sounion Tour",
     heroHeading: "Die Magie der Ägäis auf einer unvergesslichen Reise",
-    heroText: "Entdecken Sie die beeindruckendste Küstenroute Attikas in Komfort und Privatsphäre. Die Kap Sounion Tour von H&A Tours verbindet antike Geschichte, kristallklares Wasser und atemberaubende Landschaften — ob Sie sich für eine morgendliche Exkursion oder den magischen Sonnenuntergang in Sounion entscheiden.",
+    heroText: "Entdecken Sie die beeindruckendste Küstenroute Attikas in Komfort und Privatsphäre. Die Kap Sounion Tour von H&A EE VIP Tours verbindet antike Geschichte, kristallklares Wasser und atemberaubende Landschaften — ob Sie sich für eine morgendliche Exkursion oder den magischen Sonnenuntergang in Sounion entscheiden.",
     includesTitle: "Was die Tour beinhaltet",
     includes: {
       temple: { title: "Poseidon-Tempel auf Kap Sounion", desc: "Eines der bekanntesten Monumente des antiken Griechenlands, erbaut am Rande der Klippe über der Ägäis" },
