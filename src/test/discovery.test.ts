@@ -42,8 +42,11 @@ describe("public AI discovery", () => {
     expect(llms).toContain("Mercedes Vito VIP");
     expect(llms).toContain("+30 694 939 3700");
     expect(llms).toContain("66 Afroditis str, Elliniko 167 77, Greece");
-    expect(llms).toContain("from €85 (1–4 passengers), €100 (5–7 passengers)");
-    expect(llms).toContain("Free child seats on request");
+    expect(llms).toContain("from €85, €100 for 5–7 passengers");
+    expect(llms).toContain("Night rate +€20 (00:00–05:00)");
+    expect(llms).toContain("Athens centre to Piraeus €55, Airport to Piraeus €100 (€110 for 5–7 passengers)");
+    expect(llms).not.toMatch(/1[–-]4 (passengers|people)/);
+    expect(llms).toContain("free child seats on request");
     expect(llms).not.toMatch(/free of charge/i);
     expect(llms).toContain("info@haviptransfers.gr");
     expect(llms).not.toContain("h.a.viptransfers@gmail.com");
@@ -62,7 +65,7 @@ describe("public AI discovery", () => {
 
   it("lists only public pages that exist in the sitemap", () => {
     const sitemap = readPublic("sitemap.xml");
-    const links = [...readPublic("llms.txt").matchAll(/(https:\/\/haviptransfers\.gr\/\S*)/g)].map((match) => match[1]);
+    const links = [...readPublic("llms.txt").matchAll(/(https:\/\/haviptransfers\.gr\/[^)\s]*)/g)].map((match) => match[1]);
     expect(links.length).toBeGreaterThanOrEqual(5);
     for (const link of links) {
       expect(sitemap).toContain(`<loc>${link}</loc>`);
