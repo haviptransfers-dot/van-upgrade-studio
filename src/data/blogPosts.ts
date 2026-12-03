@@ -949,9 +949,9 @@ export const blogPosts: BlogPost[] = [
       },
       {
         faq: true,
-        subheading: "Do you provide a private transfer from Athens Airport to hotels in the city centre?",
+        subheading: "How much is a private transfer from Athens Airport to a city-centre hotel?",
         paragraphs: [
-          "Yes. H&A EE VIP Tours provides a private transfer from Athens Airport to hotels in the Athens city centre, including Syntagma, Plaka, Monastiraki, Koukaki and Kolonaki, in a Mercedes Vito VIP for up to 7 passengers. Share your hotel name or address when you book.",
+          "A private transfer from Athens Airport (ATH) to a city-centre hotel starts from €85, or €100 for 5–7 passengers, in a Mercedes Vito VIP. The price is fixed and agreed in advance. A night rate of +€20 applies between 00:00 and 05:00.",
         ],
       },
       {
@@ -959,20 +959,6 @@ export const blogPosts: BlogPost[] = [
         subheading: "Do you go to hotels in Glyfada or Vouliagmeni as well?",
         paragraphs: [
           "Yes. H&A EE VIP Tours also transfers guests from Athens Airport to hotels on the Athens Riviera, including Glyfada and Vouliagmeni, in a Mercedes Vito VIP. Message us on WhatsApp for a fixed price for your hotel.",
-        ],
-      },
-      {
-        faq: true,
-        subheading: "How do I book a private transfer from Athens Airport to my hotel?",
-        paragraphs: [
-          "Send your name, flight number, date and time, hotel address, and the number of passengers and suitcases via WhatsApp or email. If you are travelling with a child, ask for a child seat in advance. Free child seats on request.",
-        ],
-      },
-      {
-        faq: true,
-        subheading: "How much is a private transfer from Athens Airport to a city-centre hotel?",
-        paragraphs: [
-          "A private transfer from Athens Airport (ATH) to a city-centre hotel starts from €85, or €100 for 5–7 passengers, in a Mercedes Vito VIP. The price is fixed and agreed in advance. A night rate of +€20 applies between 00:00 and 05:00.",
         ],
       },
       {

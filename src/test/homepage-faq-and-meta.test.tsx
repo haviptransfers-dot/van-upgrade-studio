@@ -1,0 +1,113 @@
+import { createInstance } from "i18next";
+import { I18nextProvider } from "react-i18next";
+import { renderToString } from "react-dom/server";
+import { describe, expect, it } from "vitest";
+import FAQ from "@/components/FAQ";
+import en from "@/i18n/locales/en";
+import el from "@/i18n/locales/el";
+import de from "@/i18n/locales/de";
+import es from "@/i18n/locales/es";
+import fr from "@/i18n/locales/fr";
+import itLocale from "@/i18n/locales/it";
+import he from "@/i18n/locales/he";
+import ar from "@/i18n/locales/ar";
+
+const locales = { en, el, de, es, fr, it: itLocale, he, ar } as Record<string, any>;
+
+const items = (locale: any) =>
+  [1, 2, 3, 4, 5, 6].map((i) => ({
+    question: locale.homeFaq.items[`q${i}`],
+    answer: locale.homeFaq.items[`a${i}`],
+  }));
+
+async function renderHomeFaq(language: string, locale: any, home: boolean) {
+  const i18n = createInstance();
+  await i18n.init({
+    lng: language,
+    fallbackLng: false,
+    resources: { [language]: { translation: locale } },
+    interpolation: { escapeValue: false },
+  });
+  const html = renderToString(
+    <I18nextProvider i18n={i18n}>
+      <FAQ home={home} />
+    </I18nextProvider>,
+  );
+  const container = document.createElement("div");
+  container.innerHTML = html;
+  const scripts = Array.from(container.querySelectorAll('script[type="application/ld+json"]')).map(
+    (script) => JSON.parse(script.textContent ?? "{}"),
+  );
+  return {
+    container,
+    faqGraphs: scripts.filter((graph) => graph["@type"] === "FAQPage"),
+    questions: Array.from(container.querySelectorAll("h3")).map((item) => item.textContent),
+    answers: Array.from(container.querySelectorAll("[data-prerendered-answer]")).map(
+      (item) => item.textContent,
+    ),
+  };
+}
+
+describe("homepage FAQ and metadata in eight languages", () => {
+  for (const [language, locale] of Object.entries(locales)) {
+    it(`${language}: six approved Q&As, title ≤60 and description ≤155`, () => {
+      const list = items(locale);
+      expect(list.every((entry) => entry.question && entry.answer)).toBe(true);
+      expect(Object.keys(locale.homeFaq.items)).toHaveLength(12);
+      expect(locale.seoContent.homeTitle.length).toBeLessThanOrEqual(60);
+      expect(locale.seoContent.homeDescription.length).toBeLessThanOrEqual(155);
+
+      const haystack = JSON.stringify([locale.seoContent.homeTitle, locale.seoContent.homeDescription, locale.homeFaq]);
+      expect(haystack).not.toMatch(/1[–-]4/);
+      expect(haystack).not.toMatch(/LTD|Ltd/);
+      expect(haystack).toContain("Mercedes Vito VIP");
+
+      const [price, airport, piraeus, included, seats, always] = list;
+      expect(price.answer).toContain("€85");
+      expect(price.answer).toContain("€55");
+      expect(price.answer).toContain("+€20");
+      expect(price.answer).toContain("00:00");
+      expect(price.answer).toContain("05:00");
+      expect(airport.answer).toContain("€85");
+      expect(airport.answer).toContain("€100");
+      expect(piraeus.answer).toContain("€55");
+      expect(piraeus.answer).toContain("€110");
+      expect(included.answer).toMatch(/free|δωρεάν|kostenlose|gratis|gratuits|gratuiti|חינם|مجانية/i);
+      expect(seats.answer).toMatch(/free|δωρεάν|kostenlose|gratis|gratuits|gratuiti|חינם|مجانية/i);
+      expect(always.answer).toContain("H&A EE VIP Tours");
+      expect(always.answer).toContain("+€20");
+    });
+
+    it(`${language}: the homepage renders exactly those six Q&As in one FAQ graph`, async () => {
+      const list = items(locale);
+      const rendered = await renderHomeFaq(language, locale, true);
+      expect(rendered.faqGraphs).toHaveLength(1);
+      expect(rendered.faqGraphs[0].mainEntity).toEqual(
+        list.map((entry) => ({
+          "@type": "Question",
+          name: entry.question,
+          acceptedAnswer: { "@type": "Answer", text: entry.answer },
+        })),
+      );
+      expect(rendered.questions).toEqual(list.map((entry) => entry.question));
+      expect(rendered.answers).toEqual(list.map((entry) => entry.answer));
+    });
+
+    it(`${language}: other pages keep the shared eight Q&As`, async () => {
+      const rendered = await renderHomeFaq(language, locale, false);
+      expect(rendered.faqGraphs).toHaveLength(1);
+      expect(rendered.faqGraphs[0].mainEntity).toHaveLength(8);
+      expect(rendered.questions).toHaveLength(8);
+      expect(rendered.questions).toEqual(
+        [1, 2, 3, 4, 5, 6, 7, 8].map((i) => locale.faq.items[`q${i}`]),
+      );
+    });
+  }
+
+  it("English homepage title and description are exact", () => {
+    expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | Fixed Price | Book Now");
+    expect(en.seoContent.homeDescription).toBe(
+      "VIP transfers in Athens at a fixed price. Airport from €85, centre to Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. Book on WhatsApp.",
+    );
+  });
+});

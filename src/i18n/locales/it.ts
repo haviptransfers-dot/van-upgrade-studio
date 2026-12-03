@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "Trasferimenti VIP Atene | Aeroporto e Porti | H&A",
-  "homeDescription": "Transfer VIP privati e tour ad Atene: aeroporto ATH e Pireo, Mercedes Vito VIP fino a 7 passeggeri, seggiolini gratuiti su richiesta. Contatto WhatsApp.",
+  "homeTitle": "Transfer VIP Atene da €85 | Prezzo fisso | Prenota",
+  "homeDescription": "Transfer VIP ad Atene a prezzo fisso. Aeroporto da €85, centro–Pireo €55. Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. Scrivici su WhatsApp.",
   "homeH1": "Trasferimenti VIP ad Atene",
   "piraeusTitle": "Transfer Porto del Pireo da €55 | Aeroporto da €100 | H&A",
   "piraeusDescription": "Pireo a prezzo fisso: centro da €55, aeroporto da €100 (€110 per 5–7). Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. Prenota ora.",
@@ -586,6 +586,24 @@ export default {
     rateLimited: "Hai raggiunto il limite — potrai chiedere di nuovo tra {{time}}, oppure continua ora su WhatsApp per un preventivo immediato.",
     rateLimitedDone: "Ora puoi chiedere di nuovo — oppure continua su WhatsApp per un preventivo immediato.",
     whatsappCta: "Chatta su WhatsApp",
+  },
+  homeFaq: {
+    eyebrow: "Domande Frequenti",
+    title: "FAQ",
+    items: {
+      q1: "Quanto costa un transfer VIP ad Atene?",
+      a1: "Dall'aeroporto di Atene al centro da €85 (€100 per 5–7 passeggeri). Centro al Pireo €55. Aeroporto al Pireo €100 (€110 per 5–7 passeggeri). Tra 00:00 e 05:00 si applica una tariffa notturna di +€20. Il prezzo è fisso e concordato in anticipo.",
+      q2: "Quanto costa un transfer dall'aeroporto di Atene?",
+      a2: "Un transfer privato dall'aeroporto di Atene (ATH) al centro parte da €85, o €100 per 5–7 passeggeri, in un Mercedes Vito VIP. Il prezzo è fisso, senza costi nascosti.",
+      q3: "Quanto costa un transfer tra il centro e il Pireo?",
+      a3: "Dal centro al Pireo €55, prezzo fisso, in un Mercedes Vito VIP. Dall'aeroporto al Pireo €100, o €110 per 5–7 passeggeri.",
+      q4: "Cosa include il prezzo?",
+      a4: "Il prezzo fisso include pedaggi, acqua in bottiglia, Wi-Fi gratuito, monitoraggio del volo o della nave e meet & greet in aeroporto o al porto. Seggiolini gratuiti su richiesta.",
+      q5: "Fornite seggiolini per bambini?",
+      a5: "Sì, seggiolini gratuiti su richiesta. Indichi l'età del bambino e quanti seggiolini servono quando prenota.",
+      q6: "Lavorate 24/7?",
+      a6: "Sì. H&A EE VIP Tours effettua transfer privati a qualsiasi ora, in un Mercedes Vito VIP. I prelievi tra 00:00 e 05:00 hanno una tariffa notturna di +€20.",
+    },
   },
   faq: {
     eyebrow: "Domande Frequenti",

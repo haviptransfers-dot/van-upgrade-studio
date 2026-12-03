@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "Traslados VIP Atenas | Aeropuerto y Puerto | H&A",
-  "homeDescription": "Traslados VIP privados y tours en Atenas: aeropuerto ATH y Pireo, Mercedes Vito VIP hasta 7 pasajeros, sillas infantiles gratuitas bajo petición. WhatsApp.",
+  "homeTitle": "Transfer VIP Atenas desde €85 | Precio fijo | Reservar",
+  "homeDescription": "Transfers VIP en Atenas a precio fijo. Aeropuerto desde €85, centro–Pirseo €55. Mercedes Vito VIP, 24/7, sillas infantiles gratis bajo petición. WhatsApp.",
   "homeH1": "Traslados VIP en Atenas",
   "piraeusTitle": "Traslado Puerto del Pireo de €55 | Aeropuerto de €100 | H&A",
   "piraeusDescription": "Pireo a precio fijo: centro desde €55, aeropuerto desde €100 (€110 para 5–7). Mercedes Vito VIP, 24/7, sillas infantiles gratis bajo petición. Reserve ya.",
@@ -586,6 +586,24 @@ export default {
     rateLimited: "Has alcanzado el límite — puedes volver a preguntar en {{time}}, o continuar ahora por WhatsApp para un presupuesto al instante.",
     rateLimitedDone: "Ya puedes volver a preguntar — o continúa por WhatsApp para un presupuesto al instante.",
     whatsappCta: "Chatear por WhatsApp",
+  },
+  homeFaq: {
+    eyebrow: "Preguntas Frecuentes",
+    title: "FAQ",
+    items: {
+      q1: "¿Cuánto cuesta un transfer VIP en Atenas?",
+      a1: "Del aeropuerto de Atenas al centro desde €85 (€100 para 5–7 pasajeros). Centro a El Pireo €55. Aeropuerto a El Pireo €100 (€110 para 5–7 pasajeros). Entre 00:00 y 05:00 se aplica una tarifa nocturna de +€20. El precio es fijo y se acuerda por adelantado.",
+      q2: "¿Cuánto cuesta un transfer desde el aeropuerto de Atenas?",
+      a2: "Un transfer privado del aeropuerto de Atenas (ATH) al centro comienza desde €85, o €100 para 5–7 pasajeros, en un Mercedes Vito VIP. El precio es fijo, sin cargos ocultos.",
+      q3: "¿Cuánto cuesta un transfer entre el centro y El Pireo?",
+      a3: "Del centro a El Pireo €55, precio fijo, en un Mercedes Vito VIP. Del aeropuerto a El Pireo €100, o €110 para 5–7 pasajeros.",
+      q4: "¿Qué incluye el precio?",
+      a4: "El precio fijo incluye peajes, agua embotellada, Wi-Fi gratuito, seguimiento de vuelo o barco y meet & greet en el aeropuerto o el puerto. Sillas infantiles gratis bajo petición.",
+      q5: "¿Ofrecen sillas infantiles?",
+      a5: "Sí, sillas infantiles gratis bajo petición. Indíquenos la edad del niño y cuántas sillas necesita al reservar.",
+      q6: "¿Operan 24/7?",
+      a6: "Sí. H&A EE VIP Tours realiza transfers privados a cualquier hora, en un Mercedes Vito VIP. Las recogidas entre 00:00 y 05:00 tienen una tarifa nocturna de +€20.",
+    },
   },
   faq: {
     eyebrow: "Preguntas Frecuentes",

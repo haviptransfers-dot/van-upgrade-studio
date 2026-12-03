@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "VIP-Transfers Athen | Flughafen- & Hafentransfers | H&A",
-  "homeDescription": "Private VIP-Transfers und Touren in Athen: Flughafen ATH und Piräus, Mercedes Vito VIP für bis zu 7 Fahrgäste, kostenlose Kindersitze auf Anfrage. WhatsApp.",
+  "homeTitle": "VIP Transfer Athen ab €85 | Festpreis | Jetzt buchen",
+  "homeDescription": "VIP-Transfers in Athen zum Festpreis: Flughafen ab €85, Zentrum–Piräus €55. Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. Per WhatsApp.",
   "homeH1": "VIP-Transfers in Athen",
   "piraeusTitle": "Hafentransfer Piräus ab €55 | Flughafen ab €100 | H&A",
   "piraeusDescription": "Piräus zum Festpreis: Zentrum ab €55, Flughafen ab €100 (€110 für 5–7). Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. Jetzt buchen.",
@@ -586,6 +586,24 @@ export default {
     rateLimited: "Sie haben das Limit erreicht — Sie können in {{time}} wieder fragen, oder jetzt per WhatsApp ein sofortiges Angebot erhalten.",
     rateLimitedDone: "Sie können jetzt wieder fragen — oder per WhatsApp ein sofortiges Angebot erhalten.",
     whatsappCta: "Auf WhatsApp chatten",
+  },
+  homeFaq: {
+    eyebrow: "Häufige Fragen",
+    title: "FAQ",
+    items: {
+      q1: "Was kostet ein VIP-Transfer in Athen?",
+      a1: "Vom Flughafen Athen ins Zentrum ab €85 (€100 für 5–7 Passagiere). Zentrum nach Piräus €55. Flughafen nach Piräus €100 (€110 für 5–7 Passagiere). Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20. Der Preis ist fest und wird vorab vereinbart.",
+      q2: "Was kostet ein Transfer vom Flughafen Athen?",
+      a2: "Ein privater Transfer vom Flughafen Athen (ATH) ins Zentrum startet ab €85, oder €100 für 5–7 Passagiere, im Mercedes Vito VIP. Der Preis ist fest, ohne versteckte Kosten.",
+      q3: "Was kostet ein Transfer zwischen Zentrum und Piräus?",
+      a3: "Zentrum nach Piräus €55, Festpreis, im Mercedes Vito VIP. Flughafen nach Piräus €100, oder €110 für 5–7 Passagiere.",
+      q4: "Was ist im Preis enthalten?",
+      a4: "Der Festpreis enthält Maut, Wasser, kostenloses Wi-Fi, Flug- oder Schiffsverfolgung sowie Meet & Greet am Flughafen oder Hafen. Kostenlose Kindersitze auf Anfrage.",
+      q5: "Stellen Sie Kindersitze bereit?",
+      a5: "Ja, kostenlose Kindersitze auf Anfrage. Teilen Sie uns das Alter des Kindes und die Anzahl der Sitze bei der Buchung mit.",
+      q6: "Sind Sie 24/7 im Einsatz?",
+      a6: "Ja. H&A EE VIP Tours bietet private Transfers zu jeder Uhrzeit im Mercedes Vito VIP. Abholungen zwischen 00:00 und 05:00 haben einen Nachtzuschlag von +€20.",
+    },
   },
   faq: {
     eyebrow: "Häufige Fragen",

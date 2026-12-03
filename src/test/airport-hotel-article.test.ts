@@ -6,10 +6,10 @@ const post = blogPosts.find((p) => p.slug === "private-transfer-athens-airport-t
 if (!post) throw new Error("Missing airport-to-hotel article");
 
 describe("airport-to-hotel article (all 8 languages)", () => {
-  it.each(["en", "el", "de", "es", "fr", "it", "he", "ar"])("%s has five FAQs, two hotel sections and four links", (lang) => {
+  it.each(["en", "el", "de", "es", "fr", "it", "he", "ar"])("%s has three FAQs, two hotel sections and four links", (lang) => {
     const p = localizePost(post, lang);
-    expect(p.sections.filter((s) => s.faq)).toHaveLength(5);
-    expect(p.metaDescription.length).toBeLessThanOrEqual(160);
+    expect(p.sections.filter((s) => s.faq)).toHaveLength(3);
+    expect(p.metaDescription.length).toBeLessThanOrEqual(155);
     const text = JSON.stringify(p.sections);
     for (const path of ["airport-transfer-athens/", "piraeus-port-transfer/", "blog/mercedes-vito-vip-chauffeur-service-athens/"]) {
       expect(text).toContain(`(https://haviptransfers.gr/${path})`);

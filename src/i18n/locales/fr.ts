@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "Transferts VIP Athènes | Aéroport et Ports | H&A",
-  "homeDescription": "Transferts VIP et visites à Athènes : aéroport ATH et Pirée, Mercedes Vito VIP jusqu’à 7 passagers, sièges enfants gratuits sur demande. Contact WhatsApp.",
+  "homeTitle": "Transfert VIP Athènes dès €85 | Prix fixe | Réserver",
+  "homeDescription": "Transferts VIP à Athènes à prix fixe. Aéroport dès €85, centre–Le Pirée €55. Mercedes Vito VIP, 24/7, sièges enfants gratuits sur demande. WhatsApp.",
   "homeH1": "Transferts VIP à Athènes",
   "piraeusTitle": "Transfert Port du Pirée dès €55 | Aéroport dès €100 | H&A",
   "piraeusDescription": "Pirée à prix fixe : centre dès €55, aéroport dès €100 (€110 pour 5–7). Mercedes Vito VIP, 24/7, sièges enfants gratuits sur demande. Réservez maintenant.",
@@ -586,6 +586,24 @@ export default {
     rateLimited: "Vous avez atteint la limite — vous pourrez reposer une question dans {{time}}, ou continuer maintenant sur WhatsApp pour un devis immédiat.",
     rateLimitedDone: "Vous pouvez à nouveau poser une question — ou continuer sur WhatsApp pour un devis immédiat.",
     whatsappCta: "Discuter sur WhatsApp",
+  },
+  homeFaq: {
+    eyebrow: "Questions Fréquentes",
+    title: "FAQ",
+    items: {
+      q1: "Combien coûte un transfert VIP à Athènes ?",
+      a1: "De l'aéroport d'Athènes au centre à partir de €85 (€100 pour 5–7 passagers). Centre vers Le Pirée €55. Aéroport vers Le Pirée €100 (€110 pour 5–7 passagers). Entre 00:00 et 05:00, un tarif de nuit de +€20 s'applique. Le prix est fixe et convenu à l'avance.",
+      q2: "Combien coûte un transfert depuis l'aéroport d'Athènes ?",
+      a2: "Un transfert privé de l'aéroport d'Athènes (ATH) vers le centre démarre à €85, ou €100 pour 5–7 passagers, en Mercedes Vito VIP. Le prix est fixe, sans frais cachés.",
+      q3: "Combien coûte un transfert entre le centre et Le Pirée ?",
+      a3: "Du centre au Pirée €55, prix fixe, en Mercedes Vito VIP. De l'aéroport au Pirée €100, ou €110 pour 5–7 passagers.",
+      q4: "Qu'est-ce qui est inclus dans le prix ?",
+      a4: "Le prix fixe comprend les péages, l'eau en bouteille, le Wi-Fi gratuit, le suivi du vol ou du navire et l'accueil à l'aéroport ou au port. Sièges enfants gratuits sur demande.",
+      q5: "Proposez-vous des sièges enfants ?",
+      a5: "Oui, sièges enfants gratuits sur demande. Indiquez l'âge de l'enfant et le nombre de sièges nécessaires lors de la réservation.",
+      q6: "Fonctionnez-vous 24/7 ?",
+      a6: "Oui. H&A EE VIP Tours assure des transferts privés à toute heure, en Mercedes Vito VIP. Les prises en charge entre 00:00 et 05:00 ont un tarif de nuit de +€20.",
+    },
   },
   faq: {
     eyebrow: "Questions Fréquentes",

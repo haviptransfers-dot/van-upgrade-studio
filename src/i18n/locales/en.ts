@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "VIP Transfers Athens | Airport & Port Transfers | H&A",
-  "homeDescription": "Private VIP transfers and tours in Athens: ATH airport and Piraeus, Mercedes Vito VIP for up to 7 passengers, free child seats on request. WhatsApp us.",
+  "homeTitle": "VIP Transfer Athens from €85 | Fixed Price | Book Now",
+  "homeDescription": "VIP transfers in Athens at a fixed price. Airport from €85, centre to Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. Book on WhatsApp.",
   "homeH1": "VIP Transfers in Athens",
   "piraeusTitle": "Piraeus Port Transfer from €55 | Airport from €100 | H&A",
   "piraeusDescription": "Piraeus transfers at a fixed price: centre from €55, Airport from €100 (€110 for 5–7). Mercedes Vito VIP, 24/7, free child seats on request. Book now.",
@@ -586,6 +586,24 @@ export default {
     rateLimited: "You've reached the limit — you can ask again in {{time}}, or continue now on WhatsApp for an instant quote.",
     rateLimitedDone: "You can ask again now — or continue on WhatsApp for an instant quote.",
     whatsappCta: "Chat on WhatsApp",
+  },
+  homeFaq: {
+    eyebrow: "Common Questions",
+    title: "Frequently Asked Questions",
+    items: {
+      q1: "How much does a VIP transfer in Athens cost?",
+      a1: "Athens Airport to the centre starts from €85 (€100 for 5–7 passengers). Centre to Piraeus is €55. Airport to Piraeus is €100 (€110 for 5–7 passengers). A night rate of +€20 applies between 00:00 and 05:00. The price is fixed and agreed in advance.",
+      q2: "How much is an Athens Airport transfer?",
+      a2: "A private transfer from Athens Airport (ATH) to the centre starts from €85, or €100 for 5–7 passengers, in a Mercedes Vito VIP. The price is fixed, with no hidden charges.",
+      q3: "How much is a transfer between the centre and Piraeus?",
+      a3: "Centre to Piraeus is €55, fixed price, in a Mercedes Vito VIP. Airport to Piraeus is €100, or €110 for 5–7 passengers.",
+      q4: "What is included in the price?",
+      a4: "The fixed price includes tolls, bottled water, complimentary Wi-Fi, flight or ship tracking, and meet & greet at the airport or port. Free child seats on request.",
+      q5: "Do you provide child seats?",
+      a5: "Yes, free child seats on request. Tell us the child's age and how many seats you need when you book.",
+      q6: "Do you operate 24/7?",
+      a6: "Yes. H&A EE VIP Tours provides private transfers at any hour, in a Mercedes Vito VIP. Pickups between 00:00 and 05:00 have a night rate of +€20.",
+    },
   },
   faq: {
     eyebrow: "Common Questions",

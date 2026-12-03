@@ -37,7 +37,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       metaTitle:
         "Ιδιωτική Μεταφορά Αεροδρόμιο Αθηνών–Ξενοδοχείο | H&A",
       metaDescription:
-        "Ιδιωτική μεταφορά αεροδρόμιο Αθηνών–ξενοδοχεία κέντρου από €85. Mercedes Vito VIP, σταθερή τιμή, δωρεάν παιδικά καθίσματα κατόπιν αιτήματος. Κλείστε: WhatsApp.",
+        "Ιδιωτική μεταφορά αεροδρόμιο Αθηνών–ξενοδοχεία κέντρου από €85. Mercedes Vito VIP, σταθερή τιμή, δωρεάν παιδικά καθίσματα κατόπιν αιτήματος. WhatsApp.",
       sections: [
         {
           paragraphs: [
@@ -98,9 +98,9 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         },
         {
           faq: true,
-          subheading: "Παρέχετε ιδιωτική μεταφορά από το αεροδρόμιο της Αθήνας σε ξενοδοχεία στο κέντρο;",
+          subheading: "Πόσο κοστίζει μια ιδιωτική μεταφορά από το αεροδρόμιο της Αθήνας σε ξενοδοχείο στο κέντρο;",
           paragraphs: [
-            "Ναι. Η H&A EE VIP Tours παρέχει ιδιωτική μεταφορά από το αεροδρόμιο της Αθήνας σε ξενοδοχεία στο κέντρο της Αθήνας, όπως στο Σύνταγμα, την Πλάκα, το Μοναστηράκι, το Κουκάκι και το Κολωνάκι, με Mercedes Vito VIP έως 7 επιβάτες. Πείτε μας το όνομα ή τη διεύθυνση του ξενοδοχείου όταν κάνετε κράτηση.",
+            "Η ιδιωτική μεταφορά από το αεροδρόμιο της Αθήνας (ATH) σε ξενοδοχείο στο κέντρο ξεκινά από €85, ή €100 για 5–7 επιβάτες, με Mercedes Vito VIP. Η τιμή είναι σταθερή και συμφωνείται εκ των προτέρων. Ισχύει νυχτερινή προσαύξηση +€20 μεταξύ 00:00 και 05:00.",
           ],
         },
         {
@@ -108,20 +108,6 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           subheading: "Πηγαίνετε και σε ξενοδοχεία στη Γλυφάδα ή τη Βουλιαγμένη;",
           paragraphs: [
             "Ναι. Η H&A EE VIP Tours μεταφέρει επίσης επισκέπτες από το αεροδρόμιο της Αθήνας σε ξενοδοχεία στην Αθηναϊκή Ριβιέρα, όπως στη Γλυφάδα και τη Βουλιαγμένη, με Mercedes Vito VIP. Στείλτε μας μήνυμα στο WhatsApp για σταθερή τιμή για το ξενοδοχείο σας.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "Πώς κλείνω ιδιωτική μεταφορά από το αεροδρόμιο της Αθήνας στο ξενοδοχείο μου;",
-          paragraphs: [
-            "Στείλτε μας το όνομά σας, τον αριθμό πτήσης, την ημερομηνία και την ώρα, τη διεύθυνση του ξενοδοχείου και τον αριθμό επιβατών και αποσκευών μέσω WhatsApp ή email. Αν ταξιδεύετε με παιδί, ζητήστε παιδικό κάθισμα εκ των προτέρων. Δωρεάν παιδικά καθίσματα κατόπιν αιτήματος.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "Πόσο κοστίζει μια ιδιωτική μεταφορά από το αεροδρόμιο της Αθήνας σε ξενοδοχείο στο κέντρο;",
-          paragraphs: [
-            "Η ιδιωτική μεταφορά από το αεροδρόμιο της Αθήνας (ATH) σε ξενοδοχείο στο κέντρο ξεκινά από €85, ή €100 για 5–7 επιβάτες, με Mercedes Vito VIP. Η τιμή είναι σταθερή και συμφωνείται εκ των προτέρων. Ισχύει νυχτερινή προσαύξηση +€20 μεταξύ 00:00 και 05:00.",
           ],
         },
         {
@@ -203,9 +189,9 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         },
         {
           faq: true,
-          subheading: "Offrite un trasferimento privato dall'aeroporto di Atene agli hotel del centro?",
+          subheading: "Quanto costa un transfer privato dall'aeroporto di Atene a un hotel in centro?",
           paragraphs: [
-            "Sì. H&A EE VIP Tours offre un trasferimento privato dall'aeroporto di Atene agli hotel del centro di Atene, tra cui Syntagma, Plaka, Monastiraki, Koukaki e Kolonaki, in Mercedes Vito VIP fino a 7 passeggeri. Indica il nome o l'indirizzo dell'hotel al momento della prenotazione.",
+            "Un transfer privato dall'aeroporto di Atene (ATH) a un hotel in centro parte da €85, o €100 per 5–7 passeggeri, in Mercedes Vito VIP. Il prezzo è fisso e concordato in anticipo. Si applica una tariffa notturna di +€20 tra le 00:00 e le 05:00.",
           ],
         },
         {
@@ -213,20 +199,6 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           subheading: "Andate anche negli hotel di Glyfada o Vouliagmeni?",
           paragraphs: [
             "Sì. H&A EE VIP Tours accompagna anche gli ospiti dall'aeroporto di Atene agli hotel sulla Riviera di Atene, inclusi Glyfada e Vouliagmeni, in Mercedes Vito VIP. Scrivici su WhatsApp per un prezzo fisso per il tuo hotel.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "Come prenoto un trasferimento privato dall'aeroporto di Atene al mio hotel?",
-          paragraphs: [
-            "Inviaci il tuo nome, il numero di volo, la data e l'ora, l'indirizzo dell'hotel e il numero di passeggeri e valigie via WhatsApp o e-mail. Se viaggi con un bambino, richiedi un seggiolino in anticipo. Seggiolini gratuiti su richiesta.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "Quanto costa un transfer privato dall'aeroporto di Atene a un hotel in centro?",
-          paragraphs: [
-            "Un transfer privato dall'aeroporto di Atene (ATH) a un hotel in centro parte da €85, o €100 per 5–7 passeggeri, in Mercedes Vito VIP. Il prezzo è fisso e concordato in anticipo. Si applica una tariffa notturna di +€20 tra le 00:00 e le 05:00.",
           ],
         },
         {
@@ -247,7 +219,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
       metaTitle:
         "Traslado Privado Aeropuerto de Atenas – Hotel | H&A",
       metaDescription:
-        "Traslado privado aeropuerto Atenas–hoteles del centro desde €85. Mercedes Vito VIP, precio fijo, sillas infantiles gratuitas bajo petición. Reserve en WhatsApp.",
+        "Traslado privado aeropuerto Atenas–hoteles del centro desde €85. Mercedes Vito VIP, precio fijo, sillas infantiles gratuitas bajo petición. WhatsApp.",
       sections: [
         {
           paragraphs: [
@@ -308,9 +280,9 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         },
         {
           faq: true,
-          subheading: "¿Ofrecen un traslado privado del aeropuerto de Atenas a hoteles del centro?",
+          subheading: "¿Cuánto cuesta un traslado privado del Aeropuerto de Atenas a un hotel del centro?",
           paragraphs: [
-            "Sí. H&A EE VIP Tours ofrece un traslado privado del aeropuerto de Atenas a hoteles del centro de Atenas, incluidos Syntagma, Plaka, Monastiraki, Koukaki y Kolonaki, en un Mercedes Vito VIP para hasta 7 pasajeros. Indica el nombre o la dirección del hotel al reservar.",
+            "Un traslado privado del Aeropuerto de Atenas (ATH) a un hotel del centro cuesta desde €85, o €100 para 5–7 pasajeros, en un Mercedes Vito VIP. El precio es fijo y se acuerda de antemano. Se aplica una tarifa nocturna de +€20 entre las 00:00 y las 05:00.",
           ],
         },
         {
@@ -318,20 +290,6 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           subheading: "¿También van a hoteles en Glyfada o Vouliagmeni?",
           paragraphs: [
             "Sí. H&A EE VIP Tours también traslada huéspedes del Aeropuerto de Atenas a hoteles de la Riviera de Atenas, incluidos Glyfada y Vouliagmeni, en un Mercedes Vito VIP. Escríbanos por WhatsApp para un precio fijo para su hotel.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "¿Cómo reservo un traslado privado del aeropuerto de Atenas a mi hotel?",
-          paragraphs: [
-            "Envíanos tu nombre, número de vuelo, fecha y hora, la dirección del hotel y el número de pasajeros y maletas por WhatsApp o email. Si viajas con un niño, solicita una silla infantil con antelación. Sillas infantiles gratuitas bajo petición.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "¿Cuánto cuesta un traslado privado del Aeropuerto de Atenas a un hotel del centro?",
-          paragraphs: [
-            "Un traslado privado del Aeropuerto de Atenas (ATH) a un hotel del centro cuesta desde €85, o €100 para 5–7 pasajeros, en un Mercedes Vito VIP. El precio es fijo y se acuerda de antemano. Se aplica una tarifa nocturna de +€20 entre las 00:00 y las 05:00.",
           ],
         },
         {
@@ -413,9 +371,9 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         },
         {
           faq: true,
-          subheading: "Proposez-vous un transfert privé de l'aéroport d'Athènes vers des hôtels du centre-ville ?",
+          subheading: "Combien coûte un transfert privé de l'aéroport d'Athènes à un hôtel du centre-ville ?",
           paragraphs: [
-            "Oui. H&A EE VIP Tours propose un transfert privé de l'aéroport d'Athènes vers des hôtels du centre-ville d'Athènes, notamment Syntagma, Plaka, Monastiraki, Koukaki et Kolonaki, en Mercedes Vito VIP pour jusqu'à 7 passagers. Indiquez le nom ou l'adresse de l'hôtel lors de la réservation.",
+            "Un transfert privé de l'aéroport d'Athènes (ATH) à un hôtel du centre-ville coûte à partir de €85, ou €100 pour 5–7 passagers, en Mercedes Vito VIP. Le prix est fixe et convenu à l'avance. Un supplément de nuit de +€20 s'applique entre 00:00 et 05:00.",
           ],
         },
         {
@@ -423,20 +381,6 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           subheading: "Allez-vous aussi dans les hôtels de Glyfada ou de Vouliagmeni ?",
           paragraphs: [
             "Oui. H&A EE VIP Tours transporte également les voyageurs de l'aéroport d'Athènes vers les hôtels de la Riviera d'Athènes, notamment à Glyfada et à Vouliagmeni, en Mercedes Vito VIP. Écrivez-nous sur WhatsApp pour un prix fixe pour votre hôtel.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "Comment réserver un transfert privé de l'aéroport d'Athènes vers mon hôtel ?",
-          paragraphs: [
-            "Envoyez-nous votre nom, le numéro de vol, la date et l'heure, l'adresse de l'hôtel et le nombre de passagers et de valises via WhatsApp ou e-mail. Si vous voyagez avec un enfant, demandez un siège enfant à l'avance. Sièges enfant gratuits sur demande.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "Combien coûte un transfert privé de l'aéroport d'Athènes à un hôtel du centre-ville ?",
-          paragraphs: [
-            "Un transfert privé de l'aéroport d'Athènes (ATH) à un hôtel du centre-ville coûte à partir de €85, ou €100 pour 5–7 passagers, en Mercedes Vito VIP. Le prix est fixe et convenu à l'avance. Un supplément de nuit de +€20 s'applique entre 00:00 et 05:00.",
           ],
         },
         {
@@ -518,9 +462,9 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         },
         {
           faq: true,
-          subheading: "Bieten Sie einen privaten Transfer vom Flughafen Athen zu Hotels im Stadtzentrum an?",
+          subheading: "Was kostet ein privater Transfer vom Flughafen Athen zu einem Hotel im Stadtzentrum?",
           paragraphs: [
-            "Ja. H&A EE VIP Tours bietet einen privaten Transfer vom Flughafen Athen zu Hotels im Athener Stadtzentrum an, darunter Syntagma, Plaka, Monastiraki, Koukaki und Kolonaki, im Mercedes Vito VIP für bis zu 7 Fahrgäste. Nennen Sie bei der Buchung den Hotelnamen oder die Adresse.",
+            "Ein privater Transfer vom Flughafen Athen (ATH) zu einem Hotel im Stadtzentrum kostet ab €85, oder €100 für 5–7 Fahrgäste, im Mercedes Vito VIP. Der Preis ist fest und wird im Voraus vereinbart. Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20.",
           ],
         },
         {
@@ -528,20 +472,6 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           subheading: "Fahren Sie auch zu Hotels in Glyfada oder Vouliagmeni?",
           paragraphs: [
             "Ja. H&A EE VIP Tours bringt Gäste auch vom Flughafen Athen zu Hotels an der Athener Riviera, einschließlich Glyfada und Vouliagmeni, im Mercedes Vito VIP. Schreiben Sie uns auf WhatsApp für einen Festpreis für Ihr Hotel.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "Wie buche ich einen privaten Transfer vom Flughafen Athen zu meinem Hotel?",
-          paragraphs: [
-            "Senden Sie uns Ihren Namen, Flugnummer, Datum und Uhrzeit, die Hoteladresse sowie die Anzahl der Fahrgäste und Koffer per WhatsApp oder E-Mail. Wenn Sie mit einem Kind reisen, fragen Sie im Voraus nach einem Kindersitz. Kostenlose Kindersitze auf Anfrage.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "Was kostet ein privater Transfer vom Flughafen Athen zu einem Hotel im Stadtzentrum?",
-          paragraphs: [
-            "Ein privater Transfer vom Flughafen Athen (ATH) zu einem Hotel im Stadtzentrum kostet ab €85, oder €100 für 5–7 Fahrgäste, im Mercedes Vito VIP. Der Preis ist fest und wird im Voraus vereinbart. Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20.",
           ],
         },
         {
@@ -623,9 +553,9 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         },
         {
           faq: true,
-          subheading: "هل تقدّمون نقلاً خاصًا من مطار أثينا إلى فنادق وسط المدينة؟",
+          subheading: "كم يكلف النقل الخاص من مطار أثينا إلى فندق في وسط المدينة؟",
           paragraphs: [
-            "نعم. تقدّم H&A EE VIP Tours نقلاً خاصًا من مطار أثينا إلى فنادق وسط مدينة أثينا، بما في ذلك سينتاغما وبلاكا وموناستيراكي وكوكاكي وكولوناكي، بمرسيدس Mercedes Vito VIP حتى 7 ركاب. أخبرونا باسم الفندق أو بعنوانه عند الحجز.",
+            "يبدأ النقل الخاص من مطار أثينا (ATH) إلى فندق في وسط المدينة من €85، أو €100 لعدد 5–7 ركاب، في Mercedes Vito VIP. السعر ثابت ومتفق عليه مسبقًا. تُطبَّق زيادة ليلية قدرها +€20 بين 00:00 و05:00.",
           ],
         },
         {
@@ -633,20 +563,6 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           subheading: "هل تذهبون أيضًا إلى فنادق في غليفادا أو فولياغميني؟",
           paragraphs: [
             "نعم. تنقل H&A EE VIP Tours الضيوف أيضًا من مطار أثينا إلى فنادق ريفييرا أثينا، بما فيها غليفادا وفولياغميني، في Mercedes Vito VIP. راسلونا عبر واتساب للحصول على سعر ثابت لفندقكم.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "كيف أحجز نقلاً خاصًا من مطار أثينا إلى فندقي؟",
-          paragraphs: [
-            "أرسلوا إلينا الاسم ورقم الرحلة والتاريخ والوقت وعنوان الفندق وعدد الركاب والحقائب عبر واتساب أو البريد الإلكتروني. إذا كنتم تسافرون مع طفل، اطلبوا مقعد أطفال مسبقًا. مقاعد الأطفال مجانية عند الطلب.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "كم يكلف النقل الخاص من مطار أثينا إلى فندق في وسط المدينة؟",
-          paragraphs: [
-            "يبدأ النقل الخاص من مطار أثينا (ATH) إلى فندق في وسط المدينة من €85، أو €100 لعدد 5–7 ركاب، في Mercedes Vito VIP. السعر ثابت ومتفق عليه مسبقًا. تُطبَّق زيادة ليلية قدرها +€20 بين 00:00 و05:00.",
           ],
         },
         {
@@ -728,9 +644,9 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
         },
         {
           faq: true,
-          subheading: "האם אתם מספקים הסעה פרטית מנמל התעופה של אתונה למלונות במרכז העיר?",
+          subheading: "כמה עולה הסעה פרטית מנמל התעופה של אתונה למלון במרכז העיר?",
           paragraphs: [
-            "כן. H&A EE VIP Tours מספקת הסעה פרטית מנמל התעופה של אתונה למלונות במרכז העיר אתונה, כולל סינטגמה, פלאקה, מונסטיראקי, קוקאקי וקולונאקי, במרצדס Mercedes Vito VIP עד 7 נוסעים. ציינו את שם המלון או את הכתובת בעת ההזמנה.",
+            "הסעה פרטית מנמל התעופה של אתונה (ATH) למלון במרכז העיר מתחילה ב־€85, או €100 עבור 5–7 נוסעים, ב־Mercedes Vito VIP. המחיר קבוע ומוסכם מראש. תוספת לילה של +€20 חלה בין 00:00 ל־05:00.",
           ],
         },
         {
@@ -738,20 +654,6 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           subheading: "האם אתם מגיעים גם למלונות בגליפאדה או בווליאגמני?",
           paragraphs: [
             "כן. H&A EE VIP Tours מסיעה גם אורחים מנמל התעופה של אתונה למלונות בריוויירה של אתונה, כולל גליפאדה וווליאגמני, ב־Mercedes Vito VIP. שלחו לנו הודעה בוואטסאפ לקבלת מחיר קבוע למלון שלכם.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "איך מזמינים הסעה פרטית מנמל התעופה של אתונה למלון שלי?",
-          paragraphs: [
-            "שלחו לנו את השם, מספר הטיסה, התאריך והשעה, כתובת המלון ואת מספר הנוסעים והמזוודות בוואטסאפ או באימייל. אם אתם נוסעים עם ילד, בקשו מושב בטיחות מראש. מושבי בטיחות לילדים בחינם לפי בקשה.",
-          ],
-        },
-        {
-          faq: true,
-          subheading: "כמה עולה הסעה פרטית מנמל התעופה של אתונה למלון במרכז העיר?",
-          paragraphs: [
-            "הסעה פרטית מנמל התעופה של אתונה (ATH) למלון במרכז העיר מתחילה ב־€85, או €100 עבור 5–7 נוסעים, ב־Mercedes Vito VIP. המחיר קבוע ומוסכם מראש. תוספת לילה של +€20 חלה בין 00:00 ל־05:00.",
           ],
         },
         {

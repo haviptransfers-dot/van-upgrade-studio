@@ -21,6 +21,7 @@ describe("homepage extra copy", () => {
     });
   }
   it("English meta is exact", () => {
-    expect(en.seoContent.homeDescription).toBe("Private VIP transfers and tours in Athens: ATH airport and Piraeus, Mercedes Vito VIP for up to 7 passengers, free child seats on request. WhatsApp us.");
+    expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | Fixed Price | Book Now");
+    expect(en.seoContent.homeDescription).toBe("VIP transfers in Athens at a fixed price. Airport from €85, centre to Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. Book on WhatsApp.");
   });
 });
