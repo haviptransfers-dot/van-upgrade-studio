@@ -38,7 +38,7 @@ type ServicePage = {
 
 export const servicePages: ServicePage[] = [
   { path: "/airport-transfer-athens", name: "Athens Airport Private Transfer", type: "Private airport transfer", areas: ["Athens", "Athens International Airport"], prices: [85, 100], tiered: true, offerNames: ["From €85", "€100 for 5–7 passengers"] },
-  { path: "/piraeus-port-transfer", name: "Piraeus Port Private Transfer", type: "Private port transfer", areas: ["Athens", "Piraeus"], prices: [55, 100], tiered: false, offerNames: ["Athens city centre ↔ Piraeus Port", "Athens Airport ↔ Piraeus Port"], arrangedBy: "H&A Tours ΕΕ" },
+  { path: "/piraeus-port-transfer", name: "Piraeus Port Private Transfer", type: "Private port transfer", areas: ["Athens", "Piraeus"], prices: [55, 100], tiered: false, offerNames: ["Athens ↔ Piraeus Port", "Athens Airport ↔ Piraeus Port"], arrangedBy: "H&A Tours ΕΕ" },
   { path: "/athens-city-tour", name: "Athens City Private Tour", type: "Private sightseeing tour", areas: ["Athens"], prices: [180], tiered: false },
   { path: "/cape-sounion-tour", name: "Cape Sounion Private Tour", type: "Private sightseeing tour", areas: ["Athens", "Cape Sounion", "Athens Riviera"], prices: [350], tiered: false },
   { path: "/delphi-private-tour", name: "Delphi Private Tour from Athens", type: "Private sightseeing tour", areas: ["Athens", "Delphi", "Arachova"], prices: [500], tiered: false },

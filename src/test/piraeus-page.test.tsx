@@ -127,12 +127,12 @@ describe("English Piraeus wording", () => {
 });
 
 describe("Piraeus structured offers", () => {
-  it("publishes separate city-centre and airport prices with the approved brand", () => {
+  it("publishes separate Athens and airport prices with the approved brand", () => {
     const graph = (structuredDataForPath("/piraeus-port-transfer", false)?.["@graph"] ?? []) as any[];
     const service = graph.find((item) => item["@type"] === "Service");
     const trip = graph.find((item) => item["@type"] === "TouristTrip");
     expect(service?.offers.map((offer: any) => ({ price: offer.price, currency: offer.priceCurrency, name: offer.name }))).toEqual([
-      { price: 55, currency: "EUR", name: "Athens city centre ↔ Piraeus Port" },
+      { price: 55, currency: "EUR", name: "Athens ↔ Piraeus Port" },
       { price: 100, currency: "EUR", name: "Athens Airport ↔ Piraeus Port" },
     ]);
     expect(trip?.description).toContain("arranged by H&A Tours ΕΕ");

@@ -44,7 +44,7 @@ describe("public AI discovery", () => {
     expect(llms).toContain("66 Afroditis str, Elliniko 167 77, Greece");
     expect(llms).toContain("from €85, €100 for 5–7 passengers");
     expect(llms).toContain("Night rate +€20 (00:00–05:00)");
-    expect(llms).toContain("Athens centre to Piraeus €55, Airport to Piraeus €100 (€110 for 5–7 passengers)");
+    expect(llms).toContain("Athens ↔ Piraeus €55, Airport to Piraeus €100 (€110 for 5–7 passengers)");
     expect(llms).not.toMatch(/1[–-]4 (passengers|people)/);
     expect(llms).toContain("free child seats on request");
     expect(llms).not.toMatch(/free of charge/i);
