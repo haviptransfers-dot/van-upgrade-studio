@@ -117,7 +117,7 @@ describe("English Piraeus wording", () => {
       items: ["Meet & greet with a name sign", "Flight and ship tracking for delays", "1 hour of free waiting at the airport and at the port", "Help with luggage", "Free child seats on request"],
     });
     expect(en.seoContent.piraeusFaq.slice(1)).toEqual([
-      { question: "How much does a private Piraeus transfer cost?", answer: "From the Athens city centre to Piraeus Port €55. From Athens Airport to Piraeus Port from €100, or €110 for 5–7 passengers. For an exact quote, use the price calculator on this page. A night rate of +€20 applies between 00:00 and 05:00." },
+      { question: "How much does a private Piraeus transfer cost?", answer: "Athens–Piraeus Port €55. From Athens Airport to Piraeus Port from €100, or €110 for 5–7 passengers. For an exact quote, use the price calculator on this page. A night rate of +€20 applies between 00:00 and 05:00." },
       { question: "What are the waiting arrangements at Piraeus?", answer: "We include 1 hour of free waiting at the port and at the airport, and we track flights and ships for delays. The meeting point is confirmed when you book." },
       { question: "Do you pick up at the cruise terminal and the ferry gates?", answer: "Yes. Cruise ships usually arrive around gates E11 and E12, and ferries to the Cyclades and Aegina often use gates E6 to E8. Tell us your ship or ferry company name." },
       { question: "Can you take us to Piraeus for the ferry to Aegina?", answer: "Yes. We drive you from your hotel or Athens Airport to the right ferry gate at Piraeus, and pick you up when you return." },
