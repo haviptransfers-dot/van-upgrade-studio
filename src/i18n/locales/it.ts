@@ -173,10 +173,10 @@ export default {
 },
   seoContent: {
   "homeTitle": "Transfer VIP Atene da €85 | H&A Tours ΕΕ",
-  "homeDescription": "Transfer Atene a prezzo fisso. Aeroporto da €85 (€100 per 5–7), centro–Pireo €55. Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. WhatsApp.",
+  "homeDescription": "Transfer Atene a prezzo fisso. Aeroporto da €85 (€100 per 5–7), Atene–Pireo €55. Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. WhatsApp.",
   "homeH1": "Trasferimenti VIP ad Atene",
   "piraeusTitle": "Transfer Porto del Pireo €55 | H&A Tours ΕΕ",
-  "piraeusDescription": "Pireo a prezzo fisso: centro €55, aeroporto da €100 (€110 per 5–7). Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. Prenota ora.",
+  "piraeusDescription": "Pireo a prezzo fisso: Atene–Pireo €55, aeroporto da €100 (€110 per 5–7). Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. Prenota ora.",
   "piraeusH1": "Trasferimenti Privati al Porto del Pireo",
   "piraeusIntro": "Transfer VIP privati dal porto del Pireo in Mercedes Vito VIP: dal terminal crociere e dai varchi dei traghetti all’Aeroporto di Atene, agli hotel del centro città e alla Riviera di Atene, per un massimo di 7 passeggeri.",
   "piraeusAirportLabel": "Aeroporto Internazionale di Atene (ATH)",
@@ -240,7 +240,7 @@ export default {
     {
         "heading": "Prezzi dei transfer del Pireo",
         "paragraphs": [
-            "Centro di Atene ↔ Porto del Pireo: €55. Aeroporto di Atene ↔ Porto del Pireo: da €100 (€110 per 5–7 passeggeri)."
+            "Atene ↔ Porto del Pireo: €55. Aeroporto di Atene ↔ Porto del Pireo: da €100 (€110 per 5–7 passeggeri)."
         ],
         "quoteLink": "Per un preventivo esatto, usa il calcolatore dei prezzi.",
         "listHeading": "Cosa è incluso",
@@ -276,7 +276,7 @@ export default {
     },
     {
       "question": "Quanto costa un transfer privato dal Pireo?",
-      "answer": "Dal centro di Atene al porto del Pireo €55. Dall’Aeroporto di Atene al porto del Pireo da €100 o €110 per 5–7 passeggeri. Per un preventivo esatto, usa il calcolatore dei prezzi su questa pagina. Tra le 00:00 e le 05:00 si applica un supplemento notturno di +€20."
+      "answer": "Atene–porto del Pireo €55. Dall’Aeroporto di Atene al porto del Pireo da €100 o €110 per 5–7 passeggeri. Per un preventivo esatto, usa il calcolatore dei prezzi su questa pagina. Tra le 00:00 e le 05:00 si applica un supplemento notturno di +€20."
     },
     {
       "question": "Quali sono le condizioni di attesa al Pireo?",
@@ -515,9 +515,9 @@ export default {
       airport_to_port: "Aeroporto al Pireo",
       port_to_airport: "Pireo all'Aeroporto",
       sounio: "Capo Sounion (5 ore)",
-      athens_sights: "Tour della città di Atene (Giornata intera)",
+      athens_sights: "Tour della città di Atene (3 ore)",
     },
-    priceList: {"airportAthens": "Aeroporto ↔ Atene", "centrePiraeus": "Atene ↔ Pireo", "airportPiraeus": "Aeroporto ↔ Pireo", "night": "Tariffa notturna", "athens": "Tour della città di Atene", "sounion": "Capo Sounion", "nafplio": "Nauplia", "delphi": "Delfi", "meteora": "Meteora", "from": "da", "forFiveToSeven": "per 5–7", "allTours": "Scopri tutti i tour VIP", "title": "Prezzi e percorsi", "transfers": "Transfer", "tours": "Tour", "pax": "fino a 7 passeggeri", "book": "Prenota su WhatsApp", "waMsg": "Salve, vorrei prenotare {{item}} ({{price}})", "nightNote": "* Tariffa notturna (00:00–05:00) +€20/tratta", "fullDay": "Giornata intera", "fiveHours": "5 ore"},
+    priceList: {"airportAthens": "Aeroporto ↔ Atene", "centrePiraeus": "Atene ↔ Pireo", "airportPiraeus": "Aeroporto ↔ Pireo", "night": "Tariffa notturna", "athens": "Tour della città di Atene", "sounion": "Capo Sounion", "nafplio": "Nauplia", "delphi": "Delfi", "meteora": "Meteora", "from": "da", "forFiveToSeven": "per 5–7", "allTours": "Scopri tutti i tour VIP", "title": "Prezzi e percorsi", "transfers": "Transfer", "tours": "Tour", "pax": "fino a 7 passeggeri", "book": "Prenota su WhatsApp", "waMsg": "Salve, vorrei prenotare {{item}} ({{price}})", "nightNote": "* Tariffa notturna (00:00–05:00) +€20/tratta", "fullDay": "Giornata intera", "fiveHours": "5 ore", "threeHours": "3 ore"},
     childSeatsLink: "Seggiolini gratuiti su richiesta",
     includes: ["Accoglienza", "Tracciamento Volo", "Attesa Gratis", "WiFi Gratis", "Seggiolini"],
   },
@@ -595,11 +595,11 @@ export default {
     title: "FAQ",
     items: {
       q1: "Quanto costa un transfer VIP ad Atene?",
-      a1: "Dall'aeroporto di Atene al centro da €85 (€100 per 5–7 passeggeri). Centro al Pireo €55. Aeroporto al Pireo €100 (€110 per 5–7 passeggeri). Tra 00:00 e 05:00 si applica una tariffa notturna di +€20. Il prezzo è fisso e concordato in anticipo.",
+      a1: "Dall'aeroporto di Atene al centro da €85 (€100 per 5–7 passeggeri). Atene–Pireo €55. Aeroporto al Pireo €100 (€110 per 5–7 passeggeri). Tra 00:00 e 05:00 si applica una tariffa notturna di +€20. Il prezzo è fisso e concordato in anticipo.",
       q2: "Quanto costa un transfer dall'aeroporto di Atene?",
       a2: "Un transfer privato dall'aeroporto di Atene (ATH) al centro parte da €85, o €100 per 5–7 passeggeri, in un Mercedes Vito VIP. Il prezzo è fisso, senza costi nascosti.",
-      q3: "Quanto costa un transfer tra il centro e il Pireo?",
-      a3: "Dal centro al Pireo €55, prezzo fisso, in un Mercedes Vito VIP. Dall'aeroporto al Pireo €100, o €110 per 5–7 passeggeri.",
+      q3: "Quanto costa un transfer tra Atene e il Pireo?",
+      a3: "Atene–Pireo €55, prezzo fisso, in un Mercedes Vito VIP. Dall'aeroporto al Pireo €100, o €110 per 5–7 passeggeri.",
       q4: "Cosa include il prezzo?",
       a4: "Il prezzo fisso include pedaggi, acqua in bottiglia, Wi-Fi gratuito, monitoraggio del volo o della nave e meet & greet in aeroporto o al porto. Seggiolini gratuiti su richiesta.",
       q5: "Fornite seggiolini per bambini?",

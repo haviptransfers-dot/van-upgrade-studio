@@ -173,10 +173,10 @@ export default {
 },
   seoContent: {
   "homeTitle": "VIP Transfer Athen ab €85 | H&A Tours ΕΕ",
-  "homeDescription": "Transfers Athen, Festpreis. Flughafen ab €85 (€100 für 5–7), Zentrum–Piräus €55. Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. WhatsApp.",
+  "homeDescription": "Transfers Athen, Festpreis. Flughafen ab €85 (€100 für 5–7), Athen–Piräus €55. Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. WhatsApp.",
   "homeH1": "VIP-Transfers in Athen",
   "piraeusTitle": "Hafentransfer Piräus €55 | H&A Tours ΕΕ",
-  "piraeusDescription": "Piräus zum Festpreis: Zentrum €55, Flughafen ab €100 (€110 für 5–7). Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. Jetzt buchen.",
+  "piraeusDescription": "Piräus zum Festpreis: Athen–Piräus €55, Flughafen ab €100 (€110 für 5–7). Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. Jetzt buchen.",
   "piraeusH1": "Private Transfers am Hafen Piräus",
   "piraeusIntro": "Private VIP-Transfers vom Hafen Piräus im Mercedes Vito VIP: vom Kreuzfahrtterminal und den Fährtoren zum Flughafen Athen, zu Hotels im Stadtzentrum und an die Athener Riviera, für bis zu 7 Fahrgäste.",
   "piraeusAirportLabel": "internationalen Flughafen Athen (ATH)",
@@ -240,7 +240,7 @@ export default {
     {
         "heading": "Preise für Transfers ab Piräus",
         "paragraphs": [
-            "Athener Stadtzentrum ↔ Hafen Piräus: €55. Flughafen Athen ↔ Hafen Piräus: ab €100 (€110 für 5–7 Fahrgäste)."
+            "Athen ↔ Hafen Piräus: €55. Flughafen Athen ↔ Hafen Piräus: ab €100 (€110 für 5–7 Fahrgäste)."
         ],
         "quoteLink": "Für ein genaues Angebot nutzen Sie den Preisrechner.",
         "listHeading": "Was ist inklusive",
@@ -276,7 +276,7 @@ export default {
     },
     {
       "question": "Was kostet ein privater Transfer ab Piräus?",
-      "answer": "Vom Athener Stadtzentrum zum Hafen Piräus €55. Vom Flughafen Athen zum Hafen Piräus ab €100 oder €110 für 5–7 Fahrgäste. Für ein genaues Angebot nutzen Sie den Preisrechner auf dieser Seite. Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20."
+      "answer": "Athen–Hafen Piräus €55. Vom Flughafen Athen zum Hafen Piräus ab €100 oder €110 für 5–7 Fahrgäste. Für ein genaues Angebot nutzen Sie den Preisrechner auf dieser Seite. Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20."
     },
     {
       "question": "Welche Wartebedingungen gelten in Piräus?",
@@ -515,9 +515,9 @@ export default {
       airport_to_port: "Flughafen nach Piräus",
       port_to_airport: "Piräus zum Flughafen",
       sounio: "Kap Sounion (5 Std.)",
-      athens_sights: "Stadttour Athen (Ganztägig)",
+      athens_sights: "Stadttour Athen (3 Std.)",
     },
-    priceList: {"airportAthens": "Flughafen ↔ Athen", "centrePiraeus": "Athen ↔ Piräus", "airportPiraeus": "Flughafen ↔ Piräus", "night": "Nachttarif", "athens": "Stadttour Athen", "sounion": "Kap Sounion", "nafplio": "Nafplio", "delphi": "Delphi", "meteora": "Meteora", "from": "ab", "forFiveToSeven": "für 5–7", "allTours": "Alle VIP-Touren ansehen", "title": "Preise & Strecken", "transfers": "Transfers", "tours": "Touren", "pax": "bis zu 7 Fahrgäste", "book": "Über WhatsApp buchen", "waMsg": "Hallo, ich möchte {{item}} ({{price}}) buchen", "nightNote": "* Nachttarif (00:00–05:00) +€20/Fahrt", "fullDay": "Ganztägig", "fiveHours": "5 Std."},
+    priceList: {"airportAthens": "Flughafen ↔ Athen", "centrePiraeus": "Athen ↔ Piräus", "airportPiraeus": "Flughafen ↔ Piräus", "night": "Nachttarif", "athens": "Stadttour Athen", "sounion": "Kap Sounion", "nafplio": "Nafplio", "delphi": "Delphi", "meteora": "Meteora", "from": "ab", "forFiveToSeven": "für 5–7", "allTours": "Alle VIP-Touren ansehen", "title": "Preise & Strecken", "transfers": "Transfers", "tours": "Touren", "pax": "bis zu 7 Fahrgäste", "book": "Über WhatsApp buchen", "waMsg": "Hallo, ich möchte {{item}} ({{price}}) buchen", "nightNote": "* Nachttarif (00:00–05:00) +€20/Fahrt", "fullDay": "Ganztägig", "fiveHours": "5 Std.", "threeHours": "3 Std."},
     childSeatsLink: "Kostenlose Kindersitze auf Anfrage",
     includes: ["Empfang", "Flugverfolgung", "Freie Wartezeit", "Gratis WLAN", "Kindersitze"],
   },
@@ -595,11 +595,11 @@ export default {
     title: "FAQ",
     items: {
       q1: "Was kostet ein VIP-Transfer in Athen?",
-      a1: "Vom Flughafen Athen ins Zentrum ab €85 (€100 für 5–7 Passagiere). Zentrum nach Piräus €55. Flughafen nach Piräus €100 (€110 für 5–7 Passagiere). Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20. Der Preis ist fest und wird vorab vereinbart.",
+      a1: "Vom Flughafen Athen ins Zentrum ab €85 (€100 für 5–7 Passagiere). Athen–Piräus €55. Flughafen nach Piräus €100 (€110 für 5–7 Passagiere). Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20. Der Preis ist fest und wird vorab vereinbart.",
       q2: "Was kostet ein Transfer vom Flughafen Athen?",
       a2: "Ein privater Transfer vom Flughafen Athen (ATH) ins Zentrum startet ab €85, oder €100 für 5–7 Passagiere, im Mercedes Vito VIP. Der Preis ist fest, ohne versteckte Kosten.",
-      q3: "Was kostet ein Transfer zwischen Zentrum und Piräus?",
-      a3: "Zentrum nach Piräus €55, Festpreis, im Mercedes Vito VIP. Flughafen nach Piräus €100, oder €110 für 5–7 Passagiere.",
+      q3: "Was kostet ein Transfer zwischen Athen und Piräus?",
+      a3: "Athen–Piräus €55, Festpreis, im Mercedes Vito VIP. Flughafen nach Piräus €100, oder €110 für 5–7 Passagiere.",
       q4: "Was ist im Preis enthalten?",
       a4: "Der Festpreis enthält Maut, Wasser, kostenloses Wi-Fi, Flug- oder Schiffsverfolgung sowie Meet & Greet am Flughafen oder Hafen. Kostenlose Kindersitze auf Anfrage.",
       q5: "Stellen Sie Kindersitze bereit?",
