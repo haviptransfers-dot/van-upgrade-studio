@@ -39,7 +39,6 @@
 - Publish twitter:description on Helmet-owned pages only for paths listed per language in src/lib/twitterDescription.ts; owner-reviewed metadata rolls out page by page without altering unreviewed pages.
 - Keep About meta text in preferredSources.metaDescription independently of the visible page paragraphs; removed source-promotion text must not become a metadata fallback.
 - Build internal and language-switch hrefs with linkPath (localized, exactly one trailing slash) so links match canonical URLs; keep localizedPath slashless because route matching and static generation depend on it.
-- Accordion content renders a hidden answer copy so closed FAQ answers stay in server-rendered HTML without design changes.
 - Airport route: Index header + AirportTransferContent (`airportPage` locale) + SiteFooter/booking form, no homepage sections; its sole FAQPage comes from that copy.
 - VIP tours hub: seoRoutes entry on Index's dedicated-body layout; label in tiny vipToursLink.ts so homepage skips hub copy.
-- homepageFares.ts is the single fare source: homepage "Prices & Routes" cards and calculator prices derive from it, so displayed and calculated fares cannot drift.
+- homepageFares.ts is the sole fare source for homepage cards and calculator, so prices cannot drift.
