@@ -173,7 +173,7 @@ export default {
 },
   seoContent: {
   "homeTitle": "Transfer VIP Atene da €85 | Prezzo fisso | Prenota",
-  "homeDescription": "Transfer VIP ad Atene a prezzo fisso. Aeroporto da €85, centro–Pireo €55. Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. Scrivici su WhatsApp.",
+  "homeDescription": "Transfer Atene a prezzo fisso. Aeroporto da €85 (€100 per 5–7), centro–Pireo €55. Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. WhatsApp.",
   "homeH1": "Trasferimenti VIP ad Atene",
   "piraeusTitle": "Transfer Porto del Pireo da €55 | Aeroporto da €100 | H&A",
   "piraeusDescription": "Pireo a prezzo fisso: centro da €55, aeroporto da €100 (€110 per 5–7). Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. Prenota ora.",
@@ -516,6 +516,7 @@ export default {
       sounio: "Sounion – Tempio di Poseidone (5h)",
       athens_sights: "Tour di Atene (3h)",
     },
+    childSeatsLink: "Seggiolini gratuiti su richiesta",
     includes: ["Accoglienza", "Tracciamento Volo", "Attesa Gratis", "WiFi Gratis", "Seggiolini"],
   },
   childSeats: {
@@ -628,7 +629,7 @@ export default {
     },
   },
   seo: {
-    airport: { title: "Transfer Aeroporto di Atene (ATH) – Mercedes Vito VIP | H&A", description: "Transfer privati dall'aeroporto di Atene (ATH) con Mercedes Vito VIP. Accoglienza, monitoraggio del volo, prezzo fisso concordato prima. Prenota su WhatsApp." },
+    airport: { title: "Transfer Aeroporto di Atene (ATH) – Mercedes Vito VIP | H&A", description: "Transfer aeroporto Atene da €85, o €100 per 5–7 passeggeri. Mercedes Vito VIP, accoglienza, monitoraggio voli, prezzo fisso. WhatsApp." },
     piraeus: { title: "Transfer Porto del Pireo da Atene e Aeroporto", description: "Transfer privati di lusso da e per i porti del Pireo, Rafina e Lavrio. Ideale per crociere e traghetti. Mercedes Vito VIP, 7 passeggeri, prezzi fissi." },
     athens: { title: "Tour Privato di Atene – Acropoli e Attrazioni | H&A", description: "Tour privato della città di Atene con autista professionista. Visita l'Acropoli, Plaka, Syntagma e lo Stadio Panatenaico con una Mercedes Vito VIP." },
     delphi: { title: "Tour Privato a Delfi da Atene | H&A", description: "Tour privato di un'intera giornata da Atene a Delfi, l'antico Oracolo di Apollo. Mercedes Vito VIP di lusso con autista anglofono. Sosta ad Arachova." },
@@ -840,6 +841,7 @@ export default {
     close: "Chiudi",
   },
   airportPage: {
+    fareNames: ["Da €85", "€100 per 5–7 passeggeri"],
     "h1": "Transfer aeroporto di Atene (ATH) con Mercedes Vito VIP",
     "intro": "Atterrare all'Athens International Airport Eleftherios Venizelos dovrebbe essere rilassante, non complicato. Con H&A EE VIP Tours, un autista professionista di lingua inglese vi aspetta agli arrivi, e il prezzo è stato concordato prima ancora dell'imbarco. Che siate diretti a un hotel in città, a un porto o a una gita sulla terraferma, il vostro viaggio inizia nel momento in cui varcate le porte.",
     "sections": [
@@ -859,7 +861,7 @@ export default {
       {
         "title": "Prezzo fisso, concordato in anticipo",
         "paragraphs": [
-          "Per ogni transfer aeroportuale indichiamo un prezzo fisso prima della partenza. I transfer aeroportuali partono da €85 per 1–4 passeggeri e da €100 per 5–7 passeggeri. Nessun costo nascosto. Il prezzo include pedaggi, acqua in bottiglia e Wi-Fi gratuito. Potete ottenere una stima immediata con il modulo di prenotazione in questa pagina, oppure scriverci su WhatsApp per un preventivo esatto in base al percorso e alle dimensioni del gruppo.",
+          "Per ogni transfer aeroportuale indichiamo un prezzo fisso prima della partenza. I transfer aeroportuali partono da €85, o €100 per 5–7 passeggeri. Nessun costo nascosto. Il prezzo include pedaggi, acqua in bottiglia e Wi-Fi gratuito. Potete ottenere una stima immediata con il modulo di prenotazione in questa pagina, oppure scriverci su WhatsApp per un preventivo esatto in base al percorso e alle dimensioni del gruppo.",
           "Potete pagare in contanti (euro), con carta sul nostro terminale POS portatile (Visa e Mastercard) o con bonifico bancario. Può essere richiesto un acconto del 20% tramite bonifico bancario, ma non è obbligatorio per i transfer standard."
         ]
       },
@@ -909,7 +911,7 @@ export default {
       },
       {
         "q": "Il prezzo è fisso e cosa include?",
-        "a": "Sì. Concordiamo con voi un prezzo fisso in anticipo, senza costi nascosti: i transfer aeroportuali partono da €85 per 1–4 passeggeri e da €100 per 5–7 passeggeri. Il prezzo include pedaggi, acqua in bottiglia, Wi-Fi gratuito e monitoraggio del volo."
+        "a": "Sì. Concordiamo con voi un prezzo fisso in anticipo, senza costi nascosti: i transfer aeroportuali partono da €85, o €100 per 5–7 passeggeri. Il prezzo include pedaggi, acqua in bottiglia, Wi-Fi gratuito e monitoraggio del volo."
       },
       {
         "q": "Quanti passeggeri e valigie entrano nel veicolo?",

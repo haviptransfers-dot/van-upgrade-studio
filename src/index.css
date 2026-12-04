@@ -4,6 +4,9 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Retain homepage answers inside their panels without exposing collapsed text. */
+[data-force-mounted][data-state="closed"] { display: none; }
+
 @layer base {
   :root {
     --background: 0 0% 5%;

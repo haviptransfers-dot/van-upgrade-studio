@@ -173,7 +173,7 @@ export default {
 },
   seoContent: {
   "homeTitle": "Transfert VIP Athènes dès €85 | Prix fixe | Réserver",
-  "homeDescription": "Transferts VIP à Athènes à prix fixe. Aéroport dès €85, centre–Le Pirée €55. Mercedes Vito VIP, 24/7, sièges enfants gratuits sur demande. WhatsApp.",
+  "homeDescription": "Transferts Athènes, prix fixe. Aéroport dès €85 (€100 pour 5–7), centre–Pirée €55. Mercedes Vito VIP, 24/7, sièges enfants gratuits sur demande. WhatsApp.",
   "homeH1": "Transferts VIP à Athènes",
   "piraeusTitle": "Transfert Port du Pirée dès €55 | Aéroport dès €100 | H&A",
   "piraeusDescription": "Pirée à prix fixe : centre dès €55, aéroport dès €100 (€110 pour 5–7). Mercedes Vito VIP, 24/7, sièges enfants gratuits sur demande. Réservez maintenant.",
@@ -516,6 +516,7 @@ export default {
       sounio: "Sounion – Temple de Poséidon (5h)",
       athens_sights: "Tour d'Athènes (3h)",
     },
+    childSeatsLink: "Sièges enfants gratuits sur demande",
     includes: ["Accueil", "Suivi de Vol", "Attente Gratuite", "WiFi Gratuit", "Sièges Enfants"],
   },
   childSeats: {
@@ -628,7 +629,7 @@ export default {
     },
   },
   seo: {
-    airport: { title: "Transfert Aéroport d'Athènes (ATH) – Mercedes Vito VIP | H&A", description: "Transferts privés depuis l'aéroport d'Athènes (ATH) en Mercedes Vito VIP. Accueil, suivi du vol, prix fixe convenu à l'avance. Réservez sur WhatsApp." },
+    airport: { title: "Transfert Aéroport Athènes (ATH) – Mercedes Vito VIP | H&A", description: "Transfert aéroport Athènes dès €85, ou €100 pour 5–7 passagers. Mercedes Vito VIP, accueil, suivi du vol, prix fixe. Réservez sur WhatsApp." },
     piraeus: { title: "Transfert Port du Pirée depuis Athènes et l'Aéroport", description: "Transferts privés de luxe vers et depuis les ports du Pirée, Rafina et Lavrio. Idéal pour les voyageurs en croisière et ferry. Mercedes Vito VIP, 7 passagers, prix fixes." },
     athens: { title: "Visite Privée d'Athènes – Acropole et Sites Majeurs | H&A", description: "Visite privée d'Athènes avec chauffeur professionnel. Acropole, Plaka, Syntagma et Stade Panathénaïque en Mercedes Vito VIP. Itinéraire personnalisable." },
     delphi: { title: "Excursion Privée à Delphes depuis Athènes | H&A", description: "Excursion privée d'une journée depuis Athènes à Delphes, l'ancien Oracle d'Apollon. Mercedes Vito VIP de luxe avec chauffeur anglophone. Arrêt à Arachova." },
@@ -840,6 +841,7 @@ export default {
     close: "Fermer",
   },
   airportPage: {
+    fareNames: ["Dès €85", "€100 pour 5–7 passagers"],
     "h1": "Transfert aéroport d'Athènes (ATH) en Mercedes Vito VIP",
     "intro": "Atterrir à l'Athens International Airport Eleftherios Venizelos doit être un moment serein, pas compliqué. Avec H&A EE VIP Tours, un chauffeur professionnel anglophone vous attend dans le hall des arrivées, et le prix a été convenu avant même votre embarquement. Que vous alliez à un hôtel en ville, dans un port ou en excursion sur le continent, votre voyage commence dès que vous franchissez les portes.",
     "sections": [
@@ -859,7 +861,7 @@ export default {
       {
         "title": "Prix fixe, convenu à l'avance",
         "paragraphs": [
-          "Chaque transfert aéroport fait l'objet d'un prix fixe avant votre voyage. Les transferts aéroport commencent à partir de 85 € pour 1–4 passagers et de 100 € pour 5–7 passagers. Aucun frais caché. Le prix comprend les péages, l'eau en bouteille et le Wi-Fi gratuit. Obtenez une estimation instantanée avec le formulaire de réservation de cette page, ou écrivez-nous sur WhatsApp pour un devis exact selon votre trajet et la taille de votre groupe.",
+          "Chaque transfert aéroport fait l'objet d'un prix fixe avant votre voyage. Les transferts aéroport commencent à partir de €85, ou €100 pour 5–7 passagers. Aucun frais caché. Le prix comprend les péages, l'eau en bouteille et le Wi-Fi gratuit. Obtenez une estimation instantanée avec le formulaire de réservation de cette page, ou écrivez-nous sur WhatsApp pour un devis exact selon votre trajet et la taille de votre groupe.",
           "Vous pouvez payer en espèces (euros), par carte sur notre terminal de paiement portable (Visa et Mastercard) ou par virement bancaire. Un acompte de 20 % par virement bancaire peut être demandé, mais il n'est pas obligatoire pour les transferts standard."
         ]
       },
@@ -909,7 +911,7 @@ export default {
       },
       {
         "q": "Le prix est-il fixe et que comprend-il ?",
-        "a": "Oui. Nous convenons avec vous d'un prix fixe à l'avance, sans frais cachés : les transferts aéroport commencent à partir de 85 € pour 1–4 passagers et de 100 € pour 5–7 passagers. Le prix comprend les péages, l'eau en bouteille, le Wi-Fi gratuit et le suivi du vol."
+        "a": "Oui. Nous convenons avec vous d'un prix fixe à l'avance, sans frais cachés : les transferts aéroport commencent à partir de €85, ou €100 pour 5–7 passagers. Le prix comprend les péages, l'eau en bouteille, le Wi-Fi gratuit et le suivi du vol."
       },
       {
         "q": "Combien de passagers et de valises le véhicule peut-il accueillir ?",

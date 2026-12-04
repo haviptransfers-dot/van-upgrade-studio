@@ -56,4 +56,11 @@
 /he/family-transfers-athens-child-seats/   /he/child-seats/   301!
 /ar/family-transfers-athens-child-seats   /ar/child-seats/   301!
 /ar/family-transfers-athens-child-seats/   /ar/child-seats/   301!
-/*    /index.html   200
+/el/*    /el/404.html   404
+/de/*    /de/404.html   404
+/es/*    /es/404.html   404
+/fr/*    /fr/404.html   404
+/it/*    /it/404.html   404
+/he/*    /he/404.html   404
+/ar/*    /ar/404.html   404
+/*    /404.html   404

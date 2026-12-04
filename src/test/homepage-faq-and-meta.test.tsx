@@ -42,7 +42,7 @@ async function renderHomeFaq(language: string, locale: any, home: boolean) {
     container,
     faqGraphs: scripts.filter((graph) => graph["@type"] === "FAQPage"),
     questions: Array.from(container.querySelectorAll("h3")).map((item) => item.textContent),
-    answers: Array.from(container.querySelectorAll("[data-prerendered-answer]")).map(
+    answers: Array.from(container.querySelectorAll(home ? '[role="region"]' : "[data-prerendered-answer]")).map(
       (item) => item.textContent,
     ),
   };
@@ -91,6 +91,8 @@ describe("homepage FAQ and metadata in eight languages", () => {
       );
       expect(rendered.questions).toEqual(list.map((entry) => entry.question));
       expect(rendered.answers).toEqual(list.map((entry) => entry.answer));
+      expect(rendered.container.querySelectorAll('[role="region"][data-state="closed"]')).toHaveLength(6);
+      expect(rendered.container.querySelector("[data-prerendered-answer]")).toBeNull();
     });
 
     it(`${language}: other pages keep the shared eight Q&As`, async () => {
@@ -107,7 +109,7 @@ describe("homepage FAQ and metadata in eight languages", () => {
   it("English homepage title and description are exact", () => {
     expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | Fixed Price | Book Now");
     expect(en.seoContent.homeDescription).toBe(
-      "VIP transfers in Athens at a fixed price. Airport from €85, centre to Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. Book on WhatsApp.",
+      "VIP transfers Athens, fixed prices. Airport from €85 (€100 for 5–7), centre–Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. WhatsApp.",
     );
   });
 });

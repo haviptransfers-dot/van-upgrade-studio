@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { MessageCircle, Minus, Plus, Moon, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { calculatorEmailUrl, isNightPickup } from "@/lib/calculatorBooking";
+import { linkPath } from "@/lib/languagePaths";
 
 type ServiceKey =
   | "airport_to_athens"
@@ -47,9 +48,9 @@ const COMPACT_DESIGN_WIDTH = 470;
 const useIsomorphicLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 // The airport page omits the child-seat chip (its owner brief bans child-seat mentions there); the chip is always last.
-const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean }) => {
-  const { t } = useTranslation();
-  const [service, setService] = useState<ServiceKey>("airport_to_athens");
+const PriceCalculator = ({ hideChildSeats = false, initialService = "airport_to_athens", home = false }: { hideChildSeats?: boolean; initialService?: ServiceKey; home?: boolean }) => {
+  const { t, i18n } = useTranslation();
+  const [service, setService] = useState<ServiceKey>(initialService);
   const [pax, setPax] = useState(2);
   const [night, setNight] = useState(false);
   const [pickupTime, setPickupTime] = useState("");
@@ -272,11 +273,12 @@ const PriceCalculator = ({ hideChildSeats = false }: { hideChildSeats?: boolean 
                 <a href={emailUrl}><Mail className="w-4 h-4 shrink-0" /><span className="min-w-0">{t("calc.bookEmail")}</span></a>
               </Button>
               <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 mt-4">
-                {(t("calc.includes", { returnObjects: true }) as string[]).slice(0, hideChildSeats ? -1 : undefined).map((item) => (
+                {(t("calc.includes", { returnObjects: true }) as string[]).slice(0, hideChildSeats || home ? -1 : undefined).map((item) => (
                   <span key={item} className="text-[9px] tracking-[0.15em] uppercase text-muted-foreground">
                     <span className="text-primary">✓</span> {item}
                   </span>
                 ))}
+                {home && !hideChildSeats && <a href={linkPath("/child-seats", i18n.language)} className="text-[9px] text-primary hover:text-primary/80 underline underline-offset-2">{t("calc.childSeatsLink")}</a>}
                 <a
                   href={`https://wa.me/306949393700?text=${encodeURIComponent(t("calc.askOtherMsg"))}`}
                   target="_blank"

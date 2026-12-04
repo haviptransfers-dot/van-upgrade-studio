@@ -21,10 +21,10 @@ beforeEach(() => vi.stubGlobal("IntersectionObserver", class {
 }));
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
-async function calculator(lang: keyof typeof locales = "en") {
+async function calculator(lang: keyof typeof locales = "en", props: React.ComponentProps<typeof PriceCalculator> = {}) {
   const instance = createInstance();
   await instance.init({ lng: lang, resources: { [lang]: { translation: locales[lang] } }, interpolation: { escapeValue: false } });
-  render(<I18nextProvider i18n={instance}><PriceCalculator /></I18nextProvider>);
+  render(<I18nextProvider i18n={instance}><PriceCalculator {...props} /></I18nextProvider>);
 }
 
 describe("unchanged calculator fares and customer-initiated email drafts", () => {
@@ -87,6 +87,21 @@ describe("unchanged calculator fares and customer-initiated email drafts", () =>
   });
 
   for (const [lang, locale] of Object.entries(locales)) {
+    it(`${lang}: Piraeus opens at Athens to Piraeus for €55`, async () => {
+      await calculator(lang as keyof typeof locales, { initialService: "athens_to_port" });
+      expect(screen.getByText("€55")).toBeInTheDocument();
+      const email = new URL(screen.getByRole("link", { name: locale.calc.bookEmail }).getAttribute("href") ?? "");
+      expect(email.searchParams.get("subject")).toBe(`${locale.calc.email.subject}: ${locale.calc.services.athens_to_port}`);
+    });
+    it(`${lang}: homepage stays on Airport to Athens and links free child seats`, async () => {
+      await calculator(lang as keyof typeof locales, { home: true });
+      expect(screen.getByText("€85")).toBeInTheDocument();
+      const email = new URL(screen.getByRole("link", { name: locale.calc.bookEmail }).getAttribute("href") ?? "");
+      expect(email.searchParams.get("subject")).toBe(`${locale.calc.email.subject}: ${locale.calc.services.airport_to_athens}`);
+      const link = screen.getByRole("link", { name: locale.calc.childSeatsLink });
+      expect(link.getAttribute("href")).toBe(lang === "en" ? "/child-seats/" : `/${lang}/child-seats/`);
+      expect(link.hasAttribute("target")).toBe(false);
+    });
     it(`${lang}: drafts a localized mail to the current company recipient with the current selection`, () => {
       const service = locale.calc.services.airport_to_athens;
       const href = new URL(calculatorEmailUrl({ service, passengers: 5, night: true, total: 150 }, locale.calc.email));

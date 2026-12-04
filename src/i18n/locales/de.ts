@@ -173,7 +173,7 @@ export default {
 },
   seoContent: {
   "homeTitle": "VIP Transfer Athen ab €85 | Festpreis | Jetzt buchen",
-  "homeDescription": "VIP-Transfers in Athen zum Festpreis: Flughafen ab €85, Zentrum–Piräus €55. Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. Per WhatsApp.",
+  "homeDescription": "Transfers Athen, Festpreis. Flughafen ab €85 (€100 für 5–7), Zentrum–Piräus €55. Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. WhatsApp.",
   "homeH1": "VIP-Transfers in Athen",
   "piraeusTitle": "Hafentransfer Piräus ab €55 | Flughafen ab €100 | H&A",
   "piraeusDescription": "Piräus zum Festpreis: Zentrum ab €55, Flughafen ab €100 (€110 für 5–7). Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. Jetzt buchen.",
@@ -516,6 +516,7 @@ export default {
       sounio: "Sounion – Poseidon-Tempel (5Std)",
       athens_sights: "Athen Sightseeing (3Std)",
     },
+    childSeatsLink: "Kostenlose Kindersitze auf Anfrage",
     includes: ["Empfang", "Flugverfolgung", "Freie Wartezeit", "Gratis WLAN", "Kindersitze"],
   },
   childSeats: {
@@ -628,7 +629,7 @@ export default {
     },
   },
   seo: {
-    airport: { title: "Athen Flughafentransfer (ATH) – Mercedes Vito VIP | H&A", description: "Private Transfers vom Flughafen Athen (ATH) im Mercedes Vito VIP. Empfang, Flugüberwachung, im Voraus vereinbarter Festpreis. Buchung per WhatsApp." },
+    airport: { title: "Athen Flughafentransfer (ATH) – Mercedes Vito VIP | H&A", description: "Flughafentransfer Athen ab €85, oder €100 für 5–7 Passagiere. Mercedes Vito VIP, Empfang, Flugüberwachung, Festpreise. Per WhatsApp buchen." },
     piraeus: { title: "Hafentransfer Piräus von Athen & Flughafen", description: "Luxuriöse private Transfers zu und von den Häfen Piräus, Rafina und Lavrio. Perfekt für Kreuzfahrt- und Fährreisende. Mercedes Vito VIP, 7 Passagiere, Festpreise." },
     athens: { title: "Private Stadtführung Athen – Akropolis & Highlights | H&A", description: "Private Stadttour durch Athen mit professionellem Fahrer. Besuchen Sie Akropolis, Plaka, Syntagma & Panathenäisches Stadion in einer Mercedes Vito VIP." },
     delphi: { title: "Private Tagestour nach Delphi ab Athen | H&A", description: "Private Ganztagestour von Athen nach Delphi, dem antiken Orakel des Apollo. Luxuriöse Mercedes Vito VIP mit englischsprachigem Fahrer. Stopp in Arachova." },
@@ -840,6 +841,7 @@ export default {
     close: "Schließen",
   },
   airportPage: {
+    fareNames: ["Ab €85", "€100 für 5–7 Passagiere"],
     "h1": "Flughafentransfer Athen (ATH) im Mercedes Vito VIP",
     "intro": "Die Landung am Athens International Airport Eleftherios Venizelos sollte entspannt sein, nicht kompliziert. Bei H&A EE VIP Tours erwartet Sie ein professioneller, Englisch sprechender Fahrer in der Ankunftshalle, und der Preis wurde vereinbart, bevor Sie überhaupt eingestiegen sind. Ob Sie zu einem Hotel in der Stadt, zu einem Hafen oder zu einem Tagesausflug auf dem Festland fahren – Ihre Reise beginnt in dem Moment, in dem Sie durch die Türen gehen.",
     "sections": [
@@ -859,7 +861,7 @@ export default {
       {
         "title": "Festpreis, im Voraus vereinbart",
         "paragraphs": [
-          "Für jeden Flughafentransfer nennen wir Ihnen vor der Reise einen Festpreis. Flughafentransfers kosten ab €85 für 1–4 Passagiere und ab €100 für 5–7 Passagiere. Es gibt keine versteckten Gebühren. Im Preis enthalten sind Mautgebühren, Wasser in Flaschen und kostenloses WLAN. Mit dem Buchungsformular auf dieser Seite erhalten Sie sofort eine Preisschätzung, oder Sie schreiben uns auf WhatsApp für einen genauen Preis für Ihre Strecke und Gruppengröße.",
+          "Für jeden Flughafentransfer nennen wir Ihnen vor der Reise einen Festpreis. Flughafentransfers kosten ab €85, oder €100 für 5–7 Passagiere. Es gibt keine versteckten Gebühren. Im Preis enthalten sind Mautgebühren, Wasser in Flaschen und kostenloses WLAN. Mit dem Buchungsformular auf dieser Seite erhalten Sie sofort eine Preisschätzung, oder Sie schreiben uns auf WhatsApp für einen genauen Preis für Ihre Strecke und Gruppengröße.",
           "Sie können bar (Euro), mit Karte über unser mobiles POS-Terminal (Visa und Mastercard) oder per Banküberweisung bezahlen. Eine Anzahlung von 20 % per Banküberweisung kann angefragt werden, ist bei Standardtransfers aber nicht verpflichtend."
         ]
       },
@@ -909,7 +911,7 @@ export default {
       },
       {
         "q": "Ist der Preis fest, und was ist enthalten?",
-        "a": "Ja. Wir vereinbaren mit Ihnen im Voraus einen Festpreis ohne versteckte Gebühren: Flughafentransfers kosten ab €85 für 1–4 Passagiere und ab €100 für 5–7 Passagiere. Im Preis enthalten sind Mautgebühren, Wasser in Flaschen, kostenloses WLAN und Flugüberwachung."
+        "a": "Ja. Wir vereinbaren mit Ihnen im Voraus einen Festpreis ohne versteckte Gebühren: Flughafentransfers kosten ab €85, oder €100 für 5–7 Passagiere. Im Preis enthalten sind Mautgebühren, Wasser in Flaschen, kostenloses WLAN und Flugüberwachung."
       },
       {
         "q": "Wie viele Passagiere und Koffer passen in das Fahrzeug?",

@@ -93,7 +93,7 @@ export default function FAQ({ home = false }: { home?: boolean }) {
                       </span>
                     </div>
                   </AccordionTrigger>
-                  <AccordionContent className="text-muted-foreground leading-relaxed pl-8 text-sm md:text-base">
+                  <AccordionContent forceMount={home ? true : undefined} className="text-muted-foreground leading-relaxed pl-8 text-sm md:text-base">
                     {item.a}
                   </AccordionContent>
                 </AccordionItem>

@@ -173,7 +173,7 @@ export default {
 },
   seoContent: {
   "homeTitle": "Transfer VIP Atenas desde €85 | Precio fijo | Reservar",
-  "homeDescription": "Transfers VIP en Atenas a precio fijo. Aeropuerto desde €85, centro–Pirseo €55. Mercedes Vito VIP, 24/7, sillas infantiles gratis bajo petición. WhatsApp.",
+  "homeDescription": "Transfers Atenas a precio fijo. Aeropuerto desde €85 (€100 para 5–7), centro–Pireo €55. Mercedes Vito VIP, 24/7, sillas gratis bajo petición. WhatsApp.",
   "homeH1": "Traslados VIP en Atenas",
   "piraeusTitle": "Traslado Puerto del Pireo de €55 | Aeropuerto de €100 | H&A",
   "piraeusDescription": "Pireo a precio fijo: centro desde €55, aeropuerto desde €100 (€110 para 5–7). Mercedes Vito VIP, 24/7, sillas infantiles gratis bajo petición. Reserve ya.",
@@ -516,6 +516,7 @@ export default {
       sounio: "Sounion – Templo de Poseidón (5h)",
       athens_sights: "Tour Atenas (3h)",
     },
+    childSeatsLink: "Sillas infantiles gratis bajo petición",
     includes: ["Recepción", "Seguimiento de Vuelo", "Espera Gratis", "WiFi Gratis", "Sillas Infantiles"],
   },
   childSeats: {
@@ -628,7 +629,7 @@ export default {
     },
   },
   seo: {
-    airport: { title: "Traslado Aeropuerto de Atenas – Mercedes Vito VIP | H&A", description: "Traslados privados desde el Aeropuerto de Atenas (ATH) en Mercedes Vito VIP. Recepción, seguimiento del vuelo y precio fijo acordado. Reserve por WhatsApp." },
+    airport: { title: "Traslado Aeropuerto de Atenas – Mercedes Vito VIP | H&A", description: "Traslado aeropuerto Atenas desde €85, o €100 para 5–7 pasajeros. Mercedes Vito VIP, bienvenida, seguimiento de vuelo, precio fijo. WhatsApp." },
     piraeus: { title: "Traslado Puerto del Pireo desde Atenas y Aeropuerto", description: "Traslados privados de lujo a y desde los puertos del Pireo, Rafina y Lavrio. Ideal para cruceros y ferris. Mercedes Vito VIP, 7 pasajeros, precios fijos." },
     athens: { title: "Tour Privado por Atenas – Acrópolis y Monumentos | H&A", description: "Tour privado por la ciudad de Atenas con conductor profesional. Visita la Acrópolis, Plaka, Syntagma y el Estadio Panatenaico en un Mercedes Vito VIP." },
     delphi: { title: "Tour Privado a Delfos desde Atenas | H&A", description: "Excursión privada de día completo desde Atenas a Delfos, el antiguo Oráculo de Apolo. Mercedes Vito VIP de lujo con conductor angloparlante. Parada en Arachova." },
@@ -840,6 +841,7 @@ export default {
     close: "Cerrar",
   },
   airportPage: {
+    fareNames: ["Desde €85", "€100 para 5–7 pasajeros"],
     "h1": "Traslado al Aeropuerto de Atenas (ATH) en Mercedes Vito VIP",
     "intro": "Aterrizar en el Athens International Airport Eleftherios Venizelos debería ser tranquilo, no complicado. Con H&A EE VIP Tours, un conductor profesional de habla inglesa le espera en llegadas, y el precio quedó acordado antes incluso de embarcar. Tanto si se dirige a un hotel en la ciudad como a un puerto o a una excursión por la Grecia continental, su viaje comienza en el momento en que cruza las puertas.",
     "sections": [
@@ -859,7 +861,7 @@ export default {
       {
         "title": "Precio fijo, acordado de antemano",
         "paragraphs": [
-          "Cada traslado al aeropuerto se presupuesta con un precio fijo antes de viajar. Los traslados al aeropuerto cuestan desde €85 para 1–4 pasajeros y desde €100 para 5–7 pasajeros. No hay cargos ocultos. El precio incluye peajes, agua embotellada y Wi-Fi gratuito. Puede obtener una estimación al instante con el formulario de reserva de esta página o escribirnos por WhatsApp para recibir un presupuesto exacto según su ruta y el tamaño de su grupo.",
+          "Cada traslado al aeropuerto se presupuesta con un precio fijo antes de viajar. Los traslados al aeropuerto cuestan desde €85, o €100 para 5–7 pasajeros. No hay cargos ocultos. El precio incluye peajes, agua embotellada y Wi-Fi gratuito. Puede obtener una estimación al instante con el formulario de reserva de esta página o escribirnos por WhatsApp para recibir un presupuesto exacto según su ruta y el tamaño de su grupo.",
           "Puede pagar en efectivo (euros), con tarjeta en nuestro terminal POS portátil (Visa y Mastercard) o por transferencia bancaria. Es posible que se solicite un depósito del 20 % por transferencia bancaria, pero no es obligatorio para los traslados estándar."
         ]
       },
@@ -909,7 +911,7 @@ export default {
       },
       {
         "q": "¿El precio es fijo y qué incluye?",
-        "a": "Sí. Acordamos con usted un precio fijo de antemano, sin cargos ocultos: los traslados al aeropuerto cuestan desde €85 para 1–4 pasajeros y desde €100 para 5–7 pasajeros. El precio incluye peajes, agua embotellada, Wi-Fi gratuito y seguimiento del vuelo."
+        "a": "Sí. Acordamos con usted un precio fijo de antemano, sin cargos ocultos: los traslados al aeropuerto cuestan desde €85, o €100 para 5–7 pasajeros. El precio incluye peajes, agua embotellada, Wi-Fi gratuito y seguimiento del vuelo."
       },
       {
         "q": "¿Cuántos pasajeros y maletas caben en el vehículo?",

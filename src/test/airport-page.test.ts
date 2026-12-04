@@ -8,6 +8,7 @@ import fr from "@/i18n/locales/fr";
 import itLocale from "@/i18n/locales/it";
 import he from "@/i18n/locales/he";
 import ar from "@/i18n/locales/ar";
+import { structuredDataForPath } from "@/data/structuredData";
 
 const locales = { en, el, de, es, fr, it: itLocale, he, ar };
 const childSeatWords = /\bchild|baby|booster|famil|kinder|kids|sill(a|as) (infantil|para beb)|siège(s)? (enfant|bébé)|rehausseur|seggiolin|παιδικ|βρεφικ|οικογ|ילד|תינוק|משפח|طفل|أطفال|رضيع|عائل/i;
@@ -19,12 +20,12 @@ describe("dedicated Athens airport transfer page", () => {
   it("keeps the existing English title and uses the owner's English H1 and description", () => {
     expect(en.seo.airport.title).toBe("Athens Airport Transfer (ATH) – Mercedes Vito VIP | H&A");
     expect(en.airportPage.h1).toBe("Athens Airport Transfer (ATH) in a Mercedes Vito VIP");
-    expect(en.seo.airport.description).toBe("Private Athens Airport (ATH) transfers in a Mercedes Vito VIP. Meet & greet, flight monitoring, fixed price agreed in advance. Book on WhatsApp.");
+    expect(en.seo.airport.description).toBe("Athens Airport transfers from €85, or €100 for 5–7 passengers. Mercedes Vito VIP, meet & greet, flight tracking, fixed prices. Book on WhatsApp.");
   });
 
   it.each(Object.entries(locales))("%s: description of 160 characters or fewer, six FAQs and required names", (_, locale) => {
     const page = locale.airportPage;
-    expect(locale.seo.airport.description.length).toBeLessThanOrEqual(160);
+    expect(locale.seo.airport.description.length).toBeLessThan(155);
     expect(page.faq).toHaveLength(6);
     expect(page.sections).toHaveLength(6);
     expect(page.h1).toContain("Mercedes Vito VIP");
@@ -45,6 +46,14 @@ describe("dedicated Athens airport transfer page", () => {
     expect(new Set(prices)).toEqual(new Set(["85", "100"]));
     expect(all).toContain("60");
     expect(all).toContain("20");
+    expect(all).not.toMatch(/1[–-]4/);
+    expect(locale.seo.airport.description).toContain("€85");
+    expect(locale.seo.airport.description).toContain("€100");
+    expect(locale.seo.airport.description).toContain("5–7");
+    expect(locale.seo.airport.title.length).toBeLessThan(60);
+    const schema = structuredDataForPath("/airport-transfer-athens", false, locale.airportPage.fareNames);
+    expect(JSON.stringify(schema)).not.toMatch(/1[–-]4/);
+    for (const fare of locale.airportPage.fareNames) expect(JSON.stringify(schema)).toContain(fare);
   });
 
   it.each(Object.entries(locales))("%s: internal links point to existing pages", (_, locale) => {

@@ -1,5 +1,8 @@
 # Roadmap
 
+- [done] Dec 4: airport fare wording/meta/schema and homepage airport tier/meta in eight languages; localized homepage child-seat link; Piraeus calculator opens at Athens to Piraeus (€55), homepage stays Airport to Athens (€85); homepage answers remain inside closed panels with matching FAQPage. Script-free localized 404 documents and Netlify fallback rules added; all eight development language routes return 404 for unknown/malformed URLs. Browser flows pass at mobile and desktop; 697 tests pass. No new runtime scripts/widgets/dependencies; not published.
+- [open] Dec 4: verify custom-domain 404 responses and mobile PageSpeed ≥90 after deployment; blocked on publishing and an external production speed measurement. Lovable hosting does not process the Netlify 404 rules.
+
 - [done] Dec 3: removed only the general FAQ/schema from all eight Piraeus pages and appended the localized +€20 night-rate sentence to each Piraeus price FAQ. Full prerendered-page checks confirm six visible FAQs and one word-for-word FAQPage schema per language; 664 tests pass. Sitemap dates changed only for the eight edited URLs. Not published.
 
 - [done] Nov 26: updated only the Piraeus Port Transfer page in all eight languages (intro, prices/inclusions, practical port guidance, six FAQs/schema, internal links and two offers) and the shared transfer starting-price FAQ from €85 to €55. Titles, H1s, controls, calculator and unrelated content preserved; lastmod changed only for the 16 affected homepage/Piraeus URLs. 522 tests and typecheck pass; normal navigation, all eight rendered versions, both RTL layouts, calculator anchor and visible shared FAQ verified. Not published.

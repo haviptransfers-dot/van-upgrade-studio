@@ -173,7 +173,7 @@ export default {
 },
   seoContent: {
   "homeTitle": "VIP Transfer Athens from €85 | Fixed Price | Book Now",
-  "homeDescription": "VIP transfers in Athens at a fixed price. Airport from €85, centre to Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. Book on WhatsApp.",
+  "homeDescription": "VIP transfers Athens, fixed prices. Airport from €85 (€100 for 5–7), centre–Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. WhatsApp.",
   "homeH1": "VIP Transfers in Athens",
   "piraeusTitle": "Piraeus Port Transfer from €55 | Airport from €100 | H&A",
   "piraeusDescription": "Piraeus transfers at a fixed price: centre from €55, Airport from €100 (€110 for 5–7). Mercedes Vito VIP, 24/7, free child seats on request. Book now.",
@@ -516,6 +516,7 @@ export default {
       sounio: "Sounion – Temple of Poseidon (5h)",
       athens_sights: "Athens Sights Tour (3h)",
     },
+    childSeatsLink: "Free child seats on request",
     includes: ["Meet & Greet", "Flight Tracking", "Free Wait", "Free WiFi", "Child Seats"],
   },
   childSeats: {
@@ -628,7 +629,7 @@ export default {
     },
   },
   seo: {
-    airport: { title: "Athens Airport Transfer (ATH) – Mercedes Vito VIP | H&A", description: "Private Athens Airport (ATH) transfers in a Mercedes Vito VIP. Meet & greet, flight monitoring, fixed price agreed in advance. Book on WhatsApp." },
+    airport: { title: "Athens Airport Transfer (ATH) – Mercedes Vito VIP | H&A", description: "Athens Airport transfers from €85, or €100 for 5–7 passengers. Mercedes Vito VIP, meet & greet, flight tracking, fixed prices. Book on WhatsApp." },
     piraeus: { title: "Piraeus Port Transfer from Athens & Airport", description: "Luxury private transfers to and from Piraeus, Rafina & Lavrio ports. Perfect for cruise and ferry travelers. Mercedes Vito VIP, 7 passengers, fixed prices." },
     athens: { title: "Athens Private City Tour – Acropolis & Highlights | H&A", description: "Private Athens city tour with a professional driver. Visit the Acropolis, Plaka, Syntagma & Panathenaic Stadium in a Mercedes Vito VIP. Customizable itinerary." },
     delphi: { title: "Delphi Private Day Tour from Athens | H&A", description: "Private full-day tour from Athens to Delphi, the ancient Oracle of Apollo. Luxury Mercedes Vito VIP with English-speaking driver. Stop at Arachova village." },
@@ -840,6 +841,7 @@ export default {
     close: "Close",
   },
   airportPage: {
+    fareNames: ["From €85", "€100 for 5–7 passengers"],
     "h1": "Athens Airport Transfer (ATH) in a Mercedes Vito VIP",
     "intro": "Landing at Athens International Airport Eleftherios Venizelos should feel calm, not complicated. With H&A EE VIP Tours, a professional English-speaking driver is waiting for you in arrivals, and the price was agreed before you even boarded. Whether you are heading to a city hotel, a port or a day out on the mainland, your journey begins the moment you walk through the doors.",
     "sections": [
@@ -859,7 +861,7 @@ export default {
       {
         "title": "Fixed price, agreed in advance",
         "paragraphs": [
-          "Every airport transfer is quoted as a fixed price before you travel. Airport transfers start from €85 for 1–4 passengers and from €100 for 5–7 passengers. There are no hidden fees. The price includes tolls, bottled water and complimentary Wi-Fi. You can get an instant estimate with the booking form on this page, or message us on WhatsApp for an exact quote for your route and group size.",
+          "Every airport transfer is quoted as a fixed price before you travel. Airport transfers start from €85, or €100 for 5–7 passengers. There are no hidden fees. The price includes tolls, bottled water and complimentary Wi-Fi. You can get an instant estimate with the booking form on this page, or message us on WhatsApp for an exact quote for your route and group size.",
           "You can pay in cash (euro), by card on our portable POS terminal (Visa and Mastercard), or by bank transfer. A 20% deposit by bank transfer may be requested, but it is not mandatory for standard transfers."
         ]
       },
@@ -909,7 +911,7 @@ export default {
       },
       {
         "q": "Is the price fixed, and what does it include?",
-        "a": "Yes. We agree a fixed price with you in advance, with no hidden fees: airport transfers start from €85 for 1–4 passengers and from €100 for 5–7 passengers. The price includes tolls, bottled water, complimentary Wi-Fi and flight tracking."
+        "a": "Yes. We agree a fixed price with you in advance, with no hidden fees: airport transfers start from €85, or €100 for 5–7 passengers. The price includes tolls, bottled water, complimentary Wi-Fi and flight tracking."
       },
       {
         "q": "How many passengers and suitcases fit in the vehicle?",
