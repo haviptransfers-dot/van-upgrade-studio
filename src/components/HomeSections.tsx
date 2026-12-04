@@ -248,8 +248,8 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
               },
               {
                 label: "Instagram",
-                value: "@antonhs_ieronymakhs",
-                href: "https://instagram.com/antonhs_ieronymakhs",
+                value: "@hatoursee",
+                href: "https://www.instagram.com/hatoursee/",
                 icon: (
                   <svg viewBox="0 0 24 24" className="w-10 h-10" aria-hidden="true">
                     <defs>
@@ -269,7 +269,7 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
               },
               {
                 label: "YouTube",
-                value: "H&A Tours EE | Athens Transfers",
+                value: "@HATOURSATHENS",
                 href: "https://www.youtube.com/@HATOURSATHENS",
                 icon: (
                   <svg viewBox="0 0 24 24" className="w-10 h-10" aria-hidden="true">

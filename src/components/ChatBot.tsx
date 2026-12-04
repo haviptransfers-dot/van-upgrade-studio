@@ -95,7 +95,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
         {
           role: "assistant",
           content:
-            "👋 Welcome to **H&A EE VIP Tours**! I'm your concierge for luxury transfers in Athens — airport, port, private tours and more.\n\nHow can I help you today?",
+            "👋 Welcome to **H&A Tours ΕΕ**! I'm your concierge for luxury transfers in Athens — airport, port, private tours and more.\n\nHow can I help you today?",
         },
       ]);
     }
@@ -220,7 +220,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
 
   const buildBookingText = () => {
     return (
-      `New booking request from H&A website:\n\n` +
+      `New booking request from H&A Tours ΕΕ website:\n\n` +
       `Name: ${booking.name}\n` +
       `Email: ${booking.email}\n` +
       `Phone / WhatsApp: ${booking.phone}\n` +
@@ -306,7 +306,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
               </motion.div>
             ) : (
               <motion.div key="van" initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.8, opacity: 0 }} className="absolute inset-0">
-                <OptimizedImage src={vanIcon} alt="H&A Van" className="w-full h-full object-cover" loading="lazy" decoding="async" />
+                <OptimizedImage src={vanIcon} alt="H&A Tours ΕΕ Mercedes Vito VIP" className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </motion.div>
             )}
           </AnimatePresence>
@@ -351,7 +351,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
             {/* Header */}
             <div className="bg-gradient-to-br from-primary/20 to-card border-b border-primary/20 p-4 flex items-center gap-3">
               <div className="w-10 h-10 rounded-full ring-1 ring-primary/30 overflow-hidden flex-shrink-0">
-                <OptimizedImage src={vanIcon} alt="H&A Van" className="w-full h-full object-cover" loading="lazy" decoding="async" />
+                <OptimizedImage src={vanIcon} alt="H&A Tours ΕΕ Mercedes Vito VIP" className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </div>
               <div className="flex-1">
                 <p className="font-display font-bold text-sm text-foreground">{t("chat.title")}</p>

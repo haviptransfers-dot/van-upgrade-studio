@@ -6,6 +6,8 @@ import { MessageCircle, Minus, Plus, Moon, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { calculatorEmailUrl, isNightPickup } from "@/lib/calculatorBooking";
 import { linkPath } from "@/lib/languagePaths";
+import { homepageFares } from "@/data/homepageFares";
+import { VIP_TOURS_PATH } from "@/lib/vipToursLink";
 
 type ServiceKey =
   | "airport_to_athens"
@@ -273,12 +275,12 @@ const PriceCalculator = ({ hideChildSeats = false, initialService = "airport_to_
                 <a href={emailUrl}><Mail className="w-4 h-4 shrink-0" /><span className="min-w-0">{t("calc.bookEmail")}</span></a>
               </Button>
               <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 mt-4">
-                {(t("calc.includes", { returnObjects: true }) as string[]).slice(0, hideChildSeats || home ? -1 : undefined).map((item) => (
+                {(t("calc.includes", { returnObjects: true }) as string[]).slice(0, -1).map((item) => (
                   <span key={item} className="text-[9px] tracking-[0.15em] uppercase text-muted-foreground">
                     <span className="text-primary">✓</span> {item}
                   </span>
                 ))}
-                {home && !hideChildSeats && <a href={linkPath("/child-seats", i18n.language)} className="text-[9px] text-primary hover:text-primary/80 underline underline-offset-2">{t("calc.childSeatsLink")}</a>}
+                {!hideChildSeats && <a href={linkPath("/child-seats", i18n.language)} className="text-[9px] text-primary hover:text-primary/80 underline underline-offset-2">{t("calc.childSeatsLink")}</a>}
                 <a
                   href={`https://wa.me/306949393700?text=${encodeURIComponent(t("calc.askOtherMsg"))}`}
                   target="_blank"
@@ -292,6 +294,14 @@ const PriceCalculator = ({ hideChildSeats = false, initialService = "airport_to_
             </div>
           </div>
         </div>
+        {home && <div data-homepage-fares className="mt-6 text-sm leading-relaxed text-foreground/80 space-y-1">
+          {homepageFares.map((fare) => {
+            const label = t(`calc.priceList.${fare.key}`);
+            const amount = `${"from" in fare ? `${t("calc.priceList.from")} ` : ""}${"night" in fare ? "+" : ""}€${fare.price}${"upperPrice" in fare ? ` (€${fare.upperPrice} ${t("calc.priceList.forFiveToSeven")})` : ""}${"perVehicle" in fare ? ` ${t("calc.perVehicle")}` : ""}${"night" in fare ? " (00:00–05:00)" : ""}`;
+            return <p key={fare.key}>{"path" in fare ? <a href={linkPath(fare.path, i18n.language)} className="text-primary underline underline-offset-2 hover:text-primary/80">{label}</a> : label} <bdi dir="ltr">{amount}</bdi></p>;
+          })}
+          <p><a href={linkPath(VIP_TOURS_PATH, i18n.language)} className="text-primary underline underline-offset-2 hover:text-primary/80">{t("calc.priceList.allTours")}</a></p>
+        </div>}
       </div>
     </section>
   );

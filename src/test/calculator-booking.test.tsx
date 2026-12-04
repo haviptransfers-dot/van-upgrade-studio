@@ -92,6 +92,7 @@ describe("unchanged calculator fares and customer-initiated email drafts", () =>
       expect(screen.getByText("€55")).toBeInTheDocument();
       const email = new URL(screen.getByRole("link", { name: locale.calc.bookEmail }).getAttribute("href") ?? "");
       expect(email.searchParams.get("subject")).toBe(`${locale.calc.email.subject}: ${locale.calc.services.athens_to_port}`);
+      expect(screen.getByRole("link", { name: locale.calc.childSeatsLink }).getAttribute("href")).toBe(lang === "en" ? "/child-seats/" : `/${lang}/child-seats/`);
     });
     it(`${lang}: homepage stays on Airport to Athens and links free child seats`, async () => {
       await calculator(lang as keyof typeof locales, { home: true });

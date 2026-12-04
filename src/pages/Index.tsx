@@ -118,7 +118,7 @@ const Index = ({ routeKey }: IndexProps) => {
       <nav className="home-navigation fixed top-0 left-0 right-0 z-50 bg-header">
         <div className="container mx-auto relative flex min-h-[72px] flex-wrap items-center justify-between py-1 md:min-h-[84px] md:py-1.5 px-4">
           <div className="absolute left-1/2 top-0 flex h-[72px] -translate-x-1/2 items-center gap-2 md:static md:h-auto md:translate-x-0 md:flex-none md:justify-start md:gap-3">
-            <img src={headerLogo} alt="H&A Tours" className="h-16 w-auto object-contain flex-shrink-0 md:h-[72px]" width={224} height={216} loading="eager" decoding="async" />
+            <img src={headerLogo} alt="H&A Tours ΕΕ" className="h-16 w-auto object-contain flex-shrink-0 md:h-[72px]" width={224} height={216} loading="eager" decoding="async" />
             <p className="hidden sm:block text-[10px] uppercase tracking-[0.2em] text-muted-foreground">{t("nav.tagline")}</p>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm font-medium">

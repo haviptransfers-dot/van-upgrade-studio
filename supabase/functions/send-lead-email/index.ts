@@ -8,7 +8,7 @@ const GATEWAY_URL = "https://connector-gateway.lovable.dev/resend";
 const NOTIFY_EMAIL = "haviptransfers@gmail.com";
 // onboarding@resend.dev only delivers to the Resend account owner.
 // To email any address, verify a domain in Resend and change this sender.
-const FROM_EMAIL = "H&A Tours Website <onboarding@resend.dev>";
+const FROM_EMAIL = "H&A Tours ΕΕ Website <onboarding@resend.dev>";
 
 // Same contact rules as src/lib/contactValidation.ts.
 const nameField = z.string().trim().min(2).max(200);

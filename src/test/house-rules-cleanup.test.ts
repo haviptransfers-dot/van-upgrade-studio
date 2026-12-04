@@ -28,8 +28,8 @@ describe.each(Object.entries(locales))("house-rules clean-up in %s", (_lang, loc
 
 describe("house-rules clean-up: owner-specified strings", () => {
   it("shortens the Greek and Spanish airport titles", () => {
-    expect(el.seo.airport.title).toBe("Μεταφορά Αεροδρόμιο Αθηνών – Mercedes Vito VIP | H&A");
-    expect(es.seo.airport.title).toBe("Traslado Aeropuerto de Atenas – Mercedes Vito VIP | H&A");
+    expect(el.seo.airport.title).toBe("Μεταφορά Αεροδρόμιο Αθηνών | H&A Tours ΕΕ");
+    expect(es.seo.airport.title).toBe("Traslado Aeropuerto de Atenas | H&A Tours ΕΕ");
   });
   it("says child seats are free on request in the Nafplio article FAQ", () => {
     expect(JSON.stringify(post("athens-to-nafplio-private-tour", "en"))).toContain("Yes, free child seats on request.");

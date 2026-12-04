@@ -9,7 +9,7 @@ export default function NotFound() {
   const copy = notFoundCopy[language];
   return <main className="min-h-screen bg-background px-6 py-24 text-center">
     <Helmet>
-      <title>404 – {copy.title} | H&A</title>
+      <title>404 – {copy.title} | H&A Tours ΕΕ</title>
       <meta name="robots" content="noindex, nofollow" />
     </Helmet>
     <h1 className="font-display text-3xl text-primary mb-4">404 – {copy.title}</h1>

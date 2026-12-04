@@ -15,5 +15,5 @@ export const notFoundCopy: Record<SiteLanguage, { title: string; text: string; h
 export function notFoundDocument(path: string): string {
   const language = languageFromPath(path);
   const copy = notFoundCopy[language];
-  return `<!doctype html><html lang="${language}" dir="${language === "he" || language === "ar" ? "rtl" : "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>404 – ${copy.title} | H&A</title></head><body><main><h1>404 – ${copy.title}</h1><p>${copy.text}</p><a href="${linkPath("/", language)}">${copy.home}</a></main></body></html>`;
+  return `<!doctype html><html lang="${language}" dir="${language === "he" || language === "ar" ? "rtl" : "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>404 – ${copy.title} | H&A Tours ΕΕ</title></head><body><main><h1>404 – ${copy.title}</h1><p>${copy.text}</p><a href="${linkPath("/", language)}">${copy.home}</a></main></body></html>`;
 }

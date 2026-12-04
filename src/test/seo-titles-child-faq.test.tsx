@@ -17,7 +17,7 @@ describe("owner SEO text rules", () => {
     const page = locales[lang].childSeatsPage;
     expect(page.faq).toHaveLength(4);
     expect(JSON.stringify(page)).not.toMatch(/free of charge|booking form/i);
-    expect(`${locales[lang].seoContent.childTitle} | H&A`.length).toBeLessThanOrEqual(60);
+    expect(locales[lang].seoContent.childMetaTitle.length).toBeLessThanOrEqual(60);
   });
 
   it("FAQPage schema on the child seats page is built from the visible questions", () => {

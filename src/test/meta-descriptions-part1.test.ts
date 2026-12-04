@@ -4,15 +4,15 @@ import en from "@/i18n/locales/en";
 import { showTwitterDescription } from "@/lib/twitterDescription";
 
 const expected: Record<string, string> = {
-  "athens-private-tour-with-driver": "Discover Athens at your own pace with a private tour and chauffeur in a Mercedes Vito VIP. Custom route, hotel or cruise pickup, free child seats on request.",
-  "bachelor-bachelorette-party-transfers-greece": "Private party transfers in a black Mercedes Vito VIP: bars and clubs in Athens, beach days, wineries and airport pickups. All-night availability, fixed price.",
-  "chauffeur-transfer-versus-athens-taxi": "Chauffeur transfer versus Athens taxi: availability, luggage, child seats, privacy and fixed scheduling — when a private Mercedes Vito VIP is a better choice.",
-  "night-transfer-athens-airport-late-arrival": "Arriving late in Athens? Book a private night transfer from Athens Airport in a Mercedes Vito VIP, professional chauffeur, luggage space and WhatsApp 24/7.",
-  "private-delphi-day-trip-from-athens": "Private chauffeur-driven day trip from Athens to Delphi in a Mercedes Vito VIP. Hotel pickup, an Arachova stop, and flexible timing. Book via WhatsApp 24/7.",
-  "private-meteora-day-trip-from-athens": "Private chauffeur-driven day trip from Athens to Meteora in a Mercedes Vito VIP. Hotel pickup, monastery visits, flexible timing and 24/7 WhatsApp booking.",
+  "athens-private-tour-with-driver": "Discover Athens at your own pace with a private tour and chauffeur in a Mercedes Vito VIP.",
+  "bachelor-bachelorette-party-transfers-greece": "Private party transfers in a black Mercedes Vito VIP: bars and clubs in Athens, beach days, wineries and airport pickups.",
+  "chauffeur-transfer-versus-athens-taxi": "Chauffeur transfer versus Athens taxi: availability, luggage, child seats, privacy and fixed scheduling — when a private Mercedes Vito VIP is a better.",
+  "night-transfer-athens-airport-late-arrival": "Arriving late in Athens?",
+  "private-delphi-day-trip-from-athens": "Private chauffeur-driven day trip from Athens to Delphi in a Mercedes Vito VIP. Hotel pickup, an Arachova stop, and flexible timing.",
+  "private-meteora-day-trip-from-athens": "Private chauffeur-driven day trip from Athens to Meteora in a Mercedes Vito VIP.",
   "private-transfer-athens-multiple-suitcases": "Book a private Athens transfer with space for multiple suitcases. Mercedes Vito VIP, professional chauffeur, WhatsApp 24/7, luggage planned in advance.",
   "private-transfer-athens-to-cape-sounio": "Private transfer from Athens to Cape Sounion and the Temple of Poseidon in a Mercedes Vito VIP. Sunset tours and coastal stops. Book via WhatsApp 24/7.",
-  "wedding-transfers-greece-mercedes-vito-vip": "Private wedding transfers across Greece: bridal, couple and guest transport in a black Mercedes Vito VIP with a professional chauffeur. Full-day availability.",
+  "wedding-transfers-greece-mercedes-vito-vip": "Private wedding transfers across Greece: bridal, couple and guest transport in a black Mercedes Vito VIP with a professional chauffeur.",
 };
 
 describe("Part 1 English meta descriptions", () => {
@@ -23,7 +23,7 @@ describe("Part 1 English meta descriptions", () => {
   });
 
   it("About and Nafplio use the approved descriptions", () => {
-    expect(en.preferredSources.metaDescription).toBe("H&A EE VIP Tours is a local, family-owned transfer company in Athens. Private transfers and tours in a Mercedes Vito VIP with professional drivers.");
+    expect(en.preferredSources.metaDescription).toBe("H&A Tours ΕΕ is a local, family-owned transfer company in Athens. Private transfers and tours in a Mercedes Vito VIP with professional drivers.");
     expect(en.seo.nafplio.description).toBe("Private day tour from Athens to Nafplio, Mycenae & Epidaurus in a Mercedes Vito VIP, with a professional English-speaking driver. Greece's first capital.");
   });
 

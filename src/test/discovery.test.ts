@@ -18,7 +18,7 @@ describe("public AI discovery", () => {
     expect(JSON.parse(readPublic(".well-known/ai-catalog.json"))).toEqual({
       specVersion: "1.0",
       host: {
-        displayName: "H&A VIP Tours",
+        displayName: "H&A Tours ΕΕ",
         identifier: "haviptransfers.gr",
       },
       entries: [],
@@ -37,7 +37,7 @@ describe("public AI discovery", () => {
 
   it("ships llms.txt as plain-text AI discovery content with the current business details", () => {
     const llms = readPublic("llms.txt");
-    expect(llms.startsWith("# H&A EE VIP Tours\n")).toBe(true);
+    expect(llms.startsWith("# H&A Tours ΕΕ\n")).toBe(true);
     expect(llms).not.toMatch(/[\u0000\uFEFF]/);
     expect(llms).toContain("Mercedes Vito VIP");
     expect(llms).toContain("+30 694 939 3700");

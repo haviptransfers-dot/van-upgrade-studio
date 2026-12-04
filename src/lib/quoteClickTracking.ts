@@ -18,7 +18,7 @@ export function trackRateLimitWhatsAppClick(): void {
       destination: "whatsapp",
       page_location: window.location.origin,
       page_referrer: "",
-      page_title: "H&A Tours",
+      page_title: "H&A Tours ΕΕ",
       transport_type: "beacon",
     });
   } catch {

@@ -49,13 +49,13 @@ describe("privacy policy pages", () => {
       "Τα δικαιώματά σας (GDPR)",
     ]);
     const text = textOf(el);
-    expect(text).toContain("Η H&A EE VIP Tours (H&A Tours \u0395\u0395, Ετερόρρυθμη Εταιρεία) είναι ο υπεύθυνος επεξεργασίας.");
+    expect(text).toContain("Η H&A Tours ΕΕ ( Ετερόρρυθμη Εταιρεία) είναι ο υπεύθυνος επεξεργασίας.");
     expect(text).toContain("Έχετε επίσης δικαίωμα να υποβάλετε καταγγελία στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα, Λεωφ. Κηφισίας 1-3, 115 23 Αθήνα, www.dpa.gr, τηλ. +30 210 6475 600.");
   });
 
-  it("dates the eight changed privacy URLs to November 24", () => {
+  it("dates the eight brand-updated privacy URLs to December 4", () => {
     const urls = ["/privacy-policy/", ...["el", "de", "es", "fr", "it", "he", "ar"].map((l) => `/${l}/privacy-policy/`)];
-    for (const u of urls) expect((pageLastmod as Record<string, string>)[u]).toBe("2026-11-24");
+    for (const u of urls) expect((pageLastmod as Record<string, string>)[u]).toBe("2026-12-04");
   });
 });
 

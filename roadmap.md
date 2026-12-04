@@ -1,5 +1,8 @@
 # Roadmap
 
+- [done] Dec 4 branding brief: exact business name and Instagram/YouTube across eight languages, homepage-only Private Tours destinations, shared calculator child-seat link, plain-text linked homepage fares; 709 tests pass, preview build OK, eight-language calculator/browser flows verified with mobile/desktop screenshots and no runtime errors. Review quotes untouched. No scripts/widgets/dependencies added; not published. Backend brand strings saved without deploying functions.
+- [open] Apply saved chat/email brand strings to live functions: awaits owner approval for deployment; shared preview/production backend was not changed. Mobile PageSpeed ≥90 remains unmeasured pending approved publishing and an external lab test.
+
 - [done] Dec 4: airport fare wording/meta/schema and homepage airport tier/meta in eight languages; localized homepage child-seat link; Piraeus calculator opens at Athens to Piraeus (€55), homepage stays Airport to Athens (€85); homepage answers remain inside closed panels with matching FAQPage. Script-free localized 404 documents and Netlify fallback rules added; all eight development language routes return 404 for unknown/malformed URLs. Browser flows pass at mobile and desktop; 697 tests pass. No new runtime scripts/widgets/dependencies; not published.
 - [open] Dec 4: verify custom-domain 404 responses and mobile PageSpeed ≥90 after deployment; blocked on publishing and an external production speed measurement. Lovable hosting does not process the Netlify 404 rules.
 

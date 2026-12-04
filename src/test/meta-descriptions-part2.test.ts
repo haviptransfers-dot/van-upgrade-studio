@@ -4,17 +4,17 @@ import el from "@/i18n/locales/el";
 import { showTwitterDescription } from "@/lib/twitterDescription";
 
 const expected: Record<string, string> = {
-  "athens-private-tour-with-driver": "Ιδιωτική ξενάγηση στην Αθήνα με σοφέρ σε Mercedes Vito VIP. Δικό σας πρόγραμμα, παραλαβή ξενοδοχείου ή κρουαζιέρας, δωρεάν παιδικά καθίσματα κατόπιν αιτήματος.",
-  "athens-to-nafplio-private-tour": "Ιδιωτική περιήγηση στο Ναύπλιο από την Αθήνα με Mercedes Vito VIP. Κόρινθος, Μυκήνες, Επίδαυρος. WhatsApp 24/7, παιδικά καθίσματα, παραλαβή από ξενοδοχείο.",
+  "athens-private-tour-with-driver": "Ιδιωτική ξενάγηση στην Αθήνα με σοφέρ σε Mercedes Vito VIP.",
+  "athens-to-nafplio-private-tour": "Ιδιωτική περιήγηση στο Ναύπλιο από την Αθήνα με Mercedes Vito VIP. Κόρινθος, Μυκήνες, Επίδαυρος.",
   "bachelor-bachelorette-party-transfers-greece": "Ιδιωτικές μεταφορές πάρτι με μαύρη Mercedes Vito VIP: μπαράκια και κλαμπ στην Αθήνα, παραλίες, οινοποιεία και το αεροδρόμιο. Όλο το βράδυ, σταθερή τιμή.",
   "mercedes-vito-vip-chauffeur-service-athens": "Κλείστε υπηρεσία σοφέρ Mercedes Vito VIP στην Αθήνα. Μεταφορές αεροδρομίου, λιμανιού και ξενοδοχείου, και ιδιωτικές περιηγήσεις με επαγγελματία οδηγό.",
   "night-transfer-athens-airport-late-arrival": "Άφιξη αργά στην Αθήνα; Κλείστε ιδιωτική βραδινή μεταφορά από το αεροδρόμιο με Mercedes Vito VIP, επαγγελματία σοφέρ, χώρο αποσκευών και WhatsApp 24/7.",
-  "piraeus-cruise-transfer": "Προκρατημένη ιδιωτική μεταφορά κρουαζιέρας από το λιμάνι του Πειραιά προς ξενοδοχείο, αεροδρόμιο ή Αθήνα. Mercedes Vito VIP, συντονισμός αποβίβασης, WhatsApp.",
+  "piraeus-cruise-transfer": "Προκρατημένη ιδιωτική μεταφορά κρουαζιέρας από το λιμάνι του Πειραιά προς ξενοδοχείο, αεροδρόμιο ή Αθήνα.",
   "private-delphi-day-trip-from-athens": "Ιδιωτική ημερήσια εκδρομή με οδηγό από την Αθήνα στους Δελφούς με Mercedes Vito VIP. Παραλαβή ξενοδοχείου, στάση Αράχωβα, ευέλικτο ωράριο. WhatsApp 24/7.",
   "private-meteora-day-trip-from-athens": "Ιδιωτική ημερήσια εκδρομή από την Αθήνα στα Μετέωρα με Mercedes Vito VIP. Παραλαβή ξενοδοχείου, επίσκεψη σε μοναστήρια, ευέλικτο πρόγραμμα. WhatsApp 24/7.",
   "private-transfer-athens-airport-to-hotel": "Ιδιωτική μεταφορά αεροδρόμιο Αθηνών–ξενοδοχεία κέντρου από €85. Mercedes Vito VIP, σταθερή τιμή, δωρεάν παιδικά καθίσματα κατόπιν αιτήματος. WhatsApp.",
   "private-transfer-athens-multiple-suitcases": "Ιδιωτική μεταφορά στην Αθήνα με χώρο για πολλές βαλίτσες. Mercedes Vito VIP, επαγγελματίας οδηγός, WhatsApp 24/7, αποσκευές σχεδιασμένες εκ των προτέρων.",
-  "private-transfer-athens-to-cape-sounio": "Ιδιωτική μεταφορά με οδηγό από την Αθήνα στο Σούνιο και τον Ναό του Ποσειδώνα με Mercedes Vito VIP. Ηλιοβασίλεμα, παράκτιες στάσεις. Κράτηση WhatsApp 24/7.",
+  "private-transfer-athens-to-cape-sounio": "Ιδιωτική μεταφορά με οδηγό από την Αθήνα στο Σούνιο και τον Ναό του Ποσειδώνα με Mercedes Vito VIP. Ηλιοβασίλεμα, παράκτιες στάσεις.",
 };
 
 describe("Part 2 Greek meta descriptions", () => {
@@ -25,7 +25,7 @@ describe("Part 2 Greek meta descriptions", () => {
   });
 
   it("About, Child Seats and Piraeus use the approved Greek descriptions", () => {
-    expect(el.preferredSources.metaDescription).toBe("Οι H&A EE VIP Tours είναι μια τοπική, οικογενειακή εταιρεία μεταφορών στην Αθήνα. Ιδιωτικές μεταφορές και εκδρομές με Mercedes Vito VIP.");
+    expect(el.preferredSources.metaDescription).toBe("Οι H&A Tours ΕΕ είναι μια τοπική, οικογενειακή εταιρεία μεταφορών στην Αθήνα. Ιδιωτικές μεταφορές και εκδρομές με Mercedes Vito VIP.");
     expect(el.seoContent.childDescription).toBe("Πείτε μας τις ηλικίες των παιδιών και ζητήστε δωρεάν παιδικά καθίσματα κατόπιν αιτήματος. Επιβεβαιώστε τα καθίσματα πριν από την κράτηση.");
     expect(el.seoContent.piraeusDescription).toBe("Πειραιάς, σταθερή τιμή: κέντρο από €55, αεροδρόμιο από €100 (€110 για 5–7). Mercedes Vito VIP, 24/7, δωρεάν παιδικά καθίσματα κατόπιν αιτήματος. Κλείστε.");
   });

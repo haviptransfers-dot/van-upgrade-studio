@@ -74,7 +74,7 @@ describe("homepage FAQ and metadata in eight languages", () => {
       expect(piraeus.answer).toContain("€110");
       expect(included.answer).toMatch(/free|δωρεάν|kostenlose|gratis|gratuits|gratuiti|חינם|مجانية/i);
       expect(seats.answer).toMatch(/free|δωρεάν|kostenlose|gratis|gratuits|gratuiti|חינם|مجانية/i);
-      expect(always.answer).toContain("H&A EE VIP Tours");
+      expect(always.answer).toContain("H&A Tours ΕΕ");
       expect(always.answer).toContain("+€20");
     });
 
@@ -107,7 +107,7 @@ describe("homepage FAQ and metadata in eight languages", () => {
   }
 
   it("English homepage title and description are exact", () => {
-    expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | Fixed Price | Book Now");
+    expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | H&A Tours ΕΕ");
     expect(en.seoContent.homeDescription).toBe(
       "VIP transfers Athens, fixed prices. Airport from €85 (€100 for 5–7), centre–Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. WhatsApp.",
     );

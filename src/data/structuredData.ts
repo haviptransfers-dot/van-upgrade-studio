@@ -6,7 +6,6 @@ export const organization = {
   "@type": ["Organization", "LocalBusiness", "TaxiService"],
   "@id": `${SITE_URL}/#organization`,
   name: "H&A Tours ΕΕ",
-  alternateName: "H&A EE VIP Tours",
   url: `${SITE_URL}/`,
   telephone: ["+306949393700", "+302109925244"],
   priceRange: "€€€",
@@ -23,7 +22,7 @@ export const organization = {
   address: { "@type": "PostalAddress", streetAddress: "Afroditis 66", addressLocality: "Elliniko", postalCode: "167 77", addressCountry: "GR" },
   areaServed: [{ "@type": "City", name: "Athens" }, { "@type": "Country", name: "Greece" }],
   aggregateRating: { "@type": "AggregateRating", ratingValue: RATING, bestRating: 5, worstRating: 1, reviewCount: REVIEW_COUNT, ratingCount: REVIEW_COUNT },
-  sameAs: ["https://maps.google.com/maps?cid=7557080036042762342", "https://www.youtube.com/@HATOURSATHENS", "https://www.instagram.com/antonhs_ieronymakhs", "https://www.facebook.com/profile.php?id=61590718264708", "https://www.tiktok.com/@hatoursathens"],
+  sameAs: ["https://maps.google.com/maps?cid=7557080036042762342", "https://www.youtube.com/@HATOURSATHENS", "https://www.instagram.com/hatoursee/", "https://www.facebook.com/profile.php?id=61590718264708", "https://www.tiktok.com/@hatoursathens"],
 };
 
 type ServicePage = {
@@ -39,7 +38,7 @@ type ServicePage = {
 
 export const servicePages: ServicePage[] = [
   { path: "/airport-transfer-athens", name: "Athens Airport Private Transfer", type: "Private airport transfer", areas: ["Athens", "Athens International Airport"], prices: [85, 100], tiered: true, offerNames: ["From €85", "€100 for 5–7 passengers"] },
-  { path: "/piraeus-port-transfer", name: "Piraeus Port Private Transfer", type: "Private port transfer", areas: ["Athens", "Piraeus"], prices: [55, 100], tiered: false, offerNames: ["Athens city centre ↔ Piraeus Port", "Athens Airport ↔ Piraeus Port"], arrangedBy: "H&A VIP Tours" },
+  { path: "/piraeus-port-transfer", name: "Piraeus Port Private Transfer", type: "Private port transfer", areas: ["Athens", "Piraeus"], prices: [55, 100], tiered: false, offerNames: ["Athens city centre ↔ Piraeus Port", "Athens Airport ↔ Piraeus Port"], arrangedBy: "H&A Tours ΕΕ" },
   { path: "/athens-city-tour", name: "Athens City Private Tour", type: "Private sightseeing tour", areas: ["Athens"], prices: [180], tiered: false },
   { path: "/cape-sounion-tour", name: "Cape Sounion Private Tour", type: "Private sightseeing tour", areas: ["Athens", "Cape Sounion", "Athens Riviera"], prices: [350], tiered: false },
   { path: "/delphi-private-tour", name: "Delphi Private Tour from Athens", type: "Private sightseeing tour", areas: ["Athens", "Delphi", "Arachova"], prices: [500], tiered: false },
@@ -63,7 +62,7 @@ export function structuredDataForPath(path: string, includeOrganization = true, 
       // The displayed Google score is for the business, not a separate rating of every tour.
       ...(includeOrganization ? [organization] : []),
       { "@type": "Service", "@id": `${url}#service`, url, name: page.name, serviceType: page.type, provider: { "@id": organization["@id"] }, areaServed: places, offers },
-      { "@type": "TouristTrip", "@id": `${url}#trip`, url, name: page.name, description: `${page.type} in a private Mercedes Vito VIP, arranged by ${page.arrangedBy ?? "H&A Tours"}.`, provider: { "@id": organization["@id"] }, itinerary: { "@type": "ItemList", itemListElement: places.map((item, index) => ({ "@type": "ListItem", position: index + 1, item })) }, offers },
+      { "@type": "TouristTrip", "@id": `${url}#trip`, url, name: page.name, description: `${page.type} in a private Mercedes Vito VIP, arranged by ${page.arrangedBy ?? "H&A Tours ΕΕ"}.`, provider: { "@id": organization["@id"] }, itinerary: { "@type": "ItemList", itemListElement: places.map((item, index) => ({ "@type": "ListItem", position: index + 1, item })) }, offers },
     ],
   };
 }

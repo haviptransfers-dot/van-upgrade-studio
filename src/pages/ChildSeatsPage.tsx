@@ -22,9 +22,9 @@ export default function ChildSeatsPage() {
     mainEntity: copy.faq.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })),
   };
   return <div className="min-h-screen bg-background">
-    <PageHead title={`${t("seoContent.childTitle")} | H&A`} description={t("seoContent.childDescription")} />
+    <PageHead title={t("seoContent.childMetaTitle")} description={t("seoContent.childDescription")} />
     <Helmet><script type="application/ld+json">{JSON.stringify(faqSchema)}</script></Helmet>
-    <header className="px-4 py-4 border-b border-border"><div className="container mx-auto flex flex-wrap gap-4 items-center justify-between"><Link to="/" className="text-primary">H&A TOURS</Link><LanguageSwitcher /></div></header>
+    <header className="px-4 py-4 border-b border-border"><div className="container mx-auto flex flex-wrap gap-4 items-center justify-between"><Link to="/" className="text-primary">H&A Tours ΕΕ</Link><LanguageSwitcher /></div></header>
     <h1 className="font-display text-3xl md:text-5xl text-center px-4 pt-12">{t("seoContent.childTitle")}</h1>
     <p className="text-center px-4 pt-4 text-foreground/80 md:text-lg">{copy.lead}</p>
     <ChildSeats />

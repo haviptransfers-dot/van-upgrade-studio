@@ -21,7 +21,7 @@ describe("Athens tour article image alts", () => {
   it("use the H&A EE VIP Tours brand instead of the old names", () => {
     const source = readFileSync("src/data/blogPostTranslations.ts", "utf8");
     expect(source).not.toMatch(/H&A (VIP Tours|VIP Transfers|Tours Ltd)/);
-    expect(JSON.stringify(blogPostTranslations).match(/H&A EE VIP Tours/g)?.length ?? 0).toBeGreaterThanOrEqual(7);
+    expect(JSON.stringify(blogPostTranslations).match(/H&A Tours ΕΕ/g)?.length ?? 0).toBeGreaterThanOrEqual(7);
   });
 
   it("keeps the Facebook page name in the Contact section unchanged", () => {
