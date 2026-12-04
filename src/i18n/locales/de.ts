@@ -175,8 +175,8 @@ export default {
   "homeTitle": "VIP Transfer Athen ab €85 | H&A Tours ΕΕ",
   "homeDescription": "Transfers Athen, Festpreis. Flughafen ab €85 (€100 für 5–7), Zentrum–Piräus €55. Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. WhatsApp.",
   "homeH1": "VIP-Transfers in Athen",
-  "piraeusTitle": "Hafentransfer Piräus ab €55 | H&A Tours ΕΕ",
-  "piraeusDescription": "Piräus zum Festpreis: Zentrum ab €55, Flughafen ab €100 (€110 für 5–7). Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. Jetzt buchen.",
+  "piraeusTitle": "Hafentransfer Piräus €55 | H&A Tours ΕΕ",
+  "piraeusDescription": "Piräus zum Festpreis: Zentrum €55, Flughafen ab €100 (€110 für 5–7). Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. Jetzt buchen.",
   "piraeusH1": "Private Transfers am Hafen Piräus",
   "piraeusIntro": "Private VIP-Transfers vom Hafen Piräus im Mercedes Vito VIP: vom Kreuzfahrtterminal und den Fährtoren zum Flughafen Athen, zu Hotels im Stadtzentrum und an die Athener Riviera, für bis zu 7 Fahrgäste.",
   "piraeusAirportLabel": "internationalen Flughafen Athen (ATH)",
@@ -240,7 +240,7 @@ export default {
     {
         "heading": "Preise für Transfers ab Piräus",
         "paragraphs": [
-            "Athener Stadtzentrum ↔ Hafen Piräus: ab €55. Flughafen Athen ↔ Hafen Piräus: ab €100 (€110 für 5–7 Fahrgäste)."
+            "Athener Stadtzentrum ↔ Hafen Piräus: €55. Flughafen Athen ↔ Hafen Piräus: ab €100 (€110 für 5–7 Fahrgäste)."
         ],
         "quoteLink": "Für ein genaues Angebot nutzen Sie den Preisrechner.",
         "listHeading": "Was ist inklusive",
@@ -276,7 +276,7 @@ export default {
     },
     {
       "question": "Was kostet ein privater Transfer ab Piräus?",
-      "answer": "Vom Athener Stadtzentrum zum Hafen Piräus ab €55. Vom Flughafen Athen zum Hafen Piräus ab €100 oder €110 für 5–7 Fahrgäste. Für ein genaues Angebot nutzen Sie den Preisrechner auf dieser Seite. Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20."
+      "answer": "Vom Athener Stadtzentrum zum Hafen Piräus €55. Vom Flughafen Athen zum Hafen Piräus ab €100 oder €110 für 5–7 Fahrgäste. Für ein genaues Angebot nutzen Sie den Preisrechner auf dieser Seite. Zwischen 00:00 und 05:00 gilt ein Nachtzuschlag von +€20."
     },
     {
       "question": "Welche Wartebedingungen gelten in Piräus?",
@@ -504,9 +504,9 @@ export default {
     askOther: "Andere Fahrten & Touren anfragen",
     askOtherMsg: "Hallo! Ich möchte mich nach weiteren Fahrten und Touren erkundigen.",
     services: {
-      nafplio: "Nafplio-Tour",
-      meteora: "Meteora-Tour",
-      delphi: "Delphi-Tour",
+      nafplio: "Nafplio-Tour (Ganztägig)",
+      meteora: "Meteora-Tour (Ganztägig)",
+      delphi: "Delphi-Tour (Ganztägig)",
 
       airport_to_athens: "Flughafen nach Athen",
       athens_to_airport: "Athen zum Flughafen",
@@ -514,10 +514,10 @@ export default {
       athens_to_port: "Athen nach Piräus",
       airport_to_port: "Flughafen nach Piräus",
       port_to_airport: "Piräus zum Flughafen",
-      sounio: "Sounion – Poseidon-Tempel (5Std)",
-      athens_sights: "Athen Sightseeing (3Std)",
+      sounio: "Kap Sounion (5 Std.)",
+      athens_sights: "Stadttour Athen (Ganztägig)",
     },
-    priceList: {"airportAthens": "Flughafen ↔ Athen", "centrePiraeus": "Zentrum ↔ Piräus", "airportPiraeus": "Flughafen ↔ Piräus", "night": "Nachttarif", "athens": "Stadttour Athen", "sounion": "Kap Sounion", "nafplio": "Nafplio", "delphi": "Delphi", "meteora": "Meteora", "from": "ab", "forFiveToSeven": "für 5–7", "allTours": "Alle VIP-Touren ansehen"},
+    priceList: {"airportAthens": "Flughafen ↔ Athen", "centrePiraeus": "Athen ↔ Piräus", "airportPiraeus": "Flughafen ↔ Piräus", "night": "Nachttarif", "athens": "Stadttour Athen", "sounion": "Kap Sounion", "nafplio": "Nafplio", "delphi": "Delphi", "meteora": "Meteora", "from": "ab", "forFiveToSeven": "für 5–7", "allTours": "Alle VIP-Touren ansehen", "title": "Preise & Strecken", "transfers": "Transfers", "tours": "Touren", "pax": "bis zu 7 Fahrgäste", "book": "Über WhatsApp buchen", "waMsg": "Hallo, ich möchte {{item}} ({{price}}) buchen", "nightNote": "* Nachttarif (00:00–05:00) +€20/Fahrt", "fullDay": "Ganztägig", "fiveHours": "5 Std."},
     childSeatsLink: "Kostenlose Kindersitze auf Anfrage",
     includes: ["Empfang", "Flugverfolgung", "Freie Wartezeit", "Gratis WLAN", "Kindersitze"],
   },

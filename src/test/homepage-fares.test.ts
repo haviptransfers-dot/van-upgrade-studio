@@ -10,7 +10,7 @@ describe("owner-confirmed homepage fares", () => {
     expect(homepageFares.find(fare => fare.key === "centrePiraeus")?.price).toBe(55);
   });
   it("keeps Airport ↔ Piraeus at €100 / €110 for 5–7", () => {
-    expect(homepageFares.find(fare => fare.key === "airportPiraeus")).toEqual({ key: "airportPiraeus", path: "/piraeus-port-transfer", price: 100, upperPrice: 110 });
+    expect(homepageFares.find(fare => fare.key === "airportPiraeus")).toEqual({ key: "airportPiraeus", path: "/piraeus-port-transfer", price: 100, upperPrice: 110, from: true });
   });
   it("lists a flat €20 night surcharge", () => {
     expect(homepageFares.find(fare => fare.key === "night")).toEqual({ key: "night", price: 20, night: true });
@@ -34,5 +34,14 @@ describe("business identity in structured data", () => {
     const graph = structuredDataForPath("/delphi-private-tour", false)?.["@graph"];
     const trip = graph?.find(item => item["@type"] === "TouristTrip");
     expect(trip && "description" in trip ? trip.description : undefined).toContain("arranged by H&A Tours ΕΕ.");
+  });
+});
+import { calculatorFixedPrices, calculatorTieredPrices } from "@/data/homepageFares";
+describe("shared fares feed the calculator", () => {
+  it("uses the card prices", () => {
+    expect(calculatorFixedPrices.athens_to_port).toBe(55);
+    expect(calculatorFixedPrices.athens_sights).toBe(180);
+    expect(calculatorTieredPrices.airport_to_port).toEqual({ upTo4: 100, fiveToSeven: 110 });
+    expect(calculatorTieredPrices.airport_to_athens).toEqual({ upTo4: 85, fiveToSeven: 100 });
   });
 });

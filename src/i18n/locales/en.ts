@@ -175,8 +175,8 @@ export default {
   "homeTitle": "VIP Transfer Athens from €85 | H&A Tours ΕΕ",
   "homeDescription": "VIP transfers Athens, fixed prices. Airport from €85 (€100 for 5–7), centre–Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. WhatsApp.",
   "homeH1": "VIP Transfers in Athens",
-  "piraeusTitle": "Piraeus Port Transfer from €55 | H&A Tours ΕΕ",
-  "piraeusDescription": "Piraeus transfers at a fixed price: centre from €55, Airport from €100 (€110 for 5–7). Mercedes Vito VIP, 24/7, free child seats on request. Book now.",
+  "piraeusTitle": "Piraeus Port Transfer €55 | H&A Tours ΕΕ",
+  "piraeusDescription": "Piraeus transfers at a fixed price: centre €55, Airport from €100 (€110 for 5–7). Mercedes Vito VIP, 24/7, free child seats on request. Book now.",
   "piraeusH1": "Private Piraeus Port Transfers",
   "piraeusIntro": "Private VIP transfers from Piraeus Port in a Mercedes Vito VIP: cruise terminal and ferry gates to Athens Airport, hotels in the city centre and the Athens Riviera, for up to 7 passengers.",
   "piraeusAirportLabel": "Athens International Airport (ATH)",
@@ -240,7 +240,7 @@ export default {
     {
         "heading": "Piraeus transfer prices",
         "paragraphs": [
-            "Athens city centre ↔ Piraeus Port: from €55. Athens Airport ↔ Piraeus Port: from €100 (€110 for 5–7 passengers)."
+            "Athens city centre ↔ Piraeus Port: €55. Athens Airport ↔ Piraeus Port: from €100 (€110 for 5–7 passengers)."
         ],
         "quoteLink": "For an exact quote, use the price calculator.",
         "listHeading": "What's included",
@@ -276,7 +276,7 @@ export default {
     },
     {
       "question": "How much does a private Piraeus transfer cost?",
-      "answer": "From the Athens city centre to Piraeus Port from €55. From Athens Airport to Piraeus Port from €100, or €110 for 5–7 passengers. For an exact quote, use the price calculator on this page. A night rate of +€20 applies between 00:00 and 05:00."
+      "answer": "From the Athens city centre to Piraeus Port €55. From Athens Airport to Piraeus Port from €100, or €110 for 5–7 passengers. For an exact quote, use the price calculator on this page. A night rate of +€20 applies between 00:00 and 05:00."
     },
     {
       "question": "What are the waiting arrangements at Piraeus?",
@@ -504,9 +504,9 @@ export default {
     askOther: "Ask for other rides & tours",
     askOtherMsg: "Hi! I'd like to ask about other rides and tours you offer.",
     services: {
-      nafplio: "Nafplio Tour",
-      meteora: "Meteora Tour",
-      delphi: "Delphi Tour",
+      nafplio: "Nafplio Tour (Full day)",
+      meteora: "Meteora Tour (Full day)",
+      delphi: "Delphi Tour (Full day)",
 
       airport_to_athens: "Airport to Athens",
       athens_to_airport: "Athens to Airport",
@@ -514,10 +514,10 @@ export default {
       athens_to_port: "Athens to Piraeus",
       airport_to_port: "Airport to Piraeus",
       port_to_airport: "Piraeus to Airport",
-      sounio: "Sounion – Temple of Poseidon (5h)",
-      athens_sights: "Athens Sights Tour (3h)",
+      sounio: "Cape Sounion (5H)",
+      athens_sights: "Athens City Tour (Full day)",
     },
-    priceList: {"airportAthens": "Airport ↔ Athens", "centrePiraeus": "Centre ↔ Piraeus", "airportPiraeus": "Airport ↔ Piraeus", "night": "Night rate", "athens": "Athens City Tour", "sounion": "Cape Sounion", "nafplio": "Nafplio", "delphi": "Delphi", "meteora": "Meteora", "from": "from", "forFiveToSeven": "for 5–7", "allTours": "See all VIP tours"},
+    priceList: {"airportAthens": "Airport ↔ Athens", "centrePiraeus": "Athens ↔ Piraeus", "airportPiraeus": "Airport ↔ Piraeus", "night": "Night rate", "athens": "Athens City Tour", "sounion": "Cape Sounion", "nafplio": "Nafplio", "delphi": "Delphi", "meteora": "Meteora", "from": "from", "forFiveToSeven": "for 5–7", "allTours": "See all VIP tours", "title": "Prices & Routes", "transfers": "Transfers", "tours": "Tours", "pax": "up to 7 passengers", "book": "Book on WhatsApp", "waMsg": "Hi, I'd like to book {{item}} ({{price}})", "nightNote": "* Night rate (00:00–05:00) +€20/trip", "fullDay": "Full day", "fiveHours": "5H"},
     childSeatsLink: "Free child seats on request",
     includes: ["Meet & Greet", "Flight Tracking", "Free Wait", "Free WiFi", "Child Seats"],
   },

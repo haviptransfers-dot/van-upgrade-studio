@@ -175,8 +175,8 @@ export default {
   "homeTitle": "Transfer VIP Atene da €85 | H&A Tours ΕΕ",
   "homeDescription": "Transfer Atene a prezzo fisso. Aeroporto da €85 (€100 per 5–7), centro–Pireo €55. Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. WhatsApp.",
   "homeH1": "Trasferimenti VIP ad Atene",
-  "piraeusTitle": "Transfer Porto del Pireo da €55 | H&A Tours ΕΕ",
-  "piraeusDescription": "Pireo a prezzo fisso: centro da €55, aeroporto da €100 (€110 per 5–7). Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. Prenota ora.",
+  "piraeusTitle": "Transfer Porto del Pireo €55 | H&A Tours ΕΕ",
+  "piraeusDescription": "Pireo a prezzo fisso: centro €55, aeroporto da €100 (€110 per 5–7). Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. Prenota ora.",
   "piraeusH1": "Trasferimenti Privati al Porto del Pireo",
   "piraeusIntro": "Transfer VIP privati dal porto del Pireo in Mercedes Vito VIP: dal terminal crociere e dai varchi dei traghetti all’Aeroporto di Atene, agli hotel del centro città e alla Riviera di Atene, per un massimo di 7 passeggeri.",
   "piraeusAirportLabel": "Aeroporto Internazionale di Atene (ATH)",
@@ -240,7 +240,7 @@ export default {
     {
         "heading": "Prezzi dei transfer del Pireo",
         "paragraphs": [
-            "Centro di Atene ↔ Porto del Pireo: da €55. Aeroporto di Atene ↔ Porto del Pireo: da €100 (€110 per 5–7 passeggeri)."
+            "Centro di Atene ↔ Porto del Pireo: €55. Aeroporto di Atene ↔ Porto del Pireo: da €100 (€110 per 5–7 passeggeri)."
         ],
         "quoteLink": "Per un preventivo esatto, usa il calcolatore dei prezzi.",
         "listHeading": "Cosa è incluso",
@@ -276,7 +276,7 @@ export default {
     },
     {
       "question": "Quanto costa un transfer privato dal Pireo?",
-      "answer": "Dal centro di Atene al porto del Pireo da €55. Dall’Aeroporto di Atene al porto del Pireo da €100 o €110 per 5–7 passeggeri. Per un preventivo esatto, usa il calcolatore dei prezzi su questa pagina. Tra le 00:00 e le 05:00 si applica un supplemento notturno di +€20."
+      "answer": "Dal centro di Atene al porto del Pireo €55. Dall’Aeroporto di Atene al porto del Pireo da €100 o €110 per 5–7 passeggeri. Per un preventivo esatto, usa il calcolatore dei prezzi su questa pagina. Tra le 00:00 e le 05:00 si applica un supplemento notturno di +€20."
     },
     {
       "question": "Quali sono le condizioni di attesa al Pireo?",
@@ -504,9 +504,9 @@ export default {
     askOther: "Chiedi altri viaggi e tour",
     askOtherMsg: "Ciao! Vorrei chiedere informazioni su altri viaggi e tour.",
     services: {
-      nafplio: "Tour di Nafplio",
-      meteora: "Tour di Meteora",
-      delphi: "Tour di Delfi",
+      nafplio: "Tour di Nafplio (Giornata intera)",
+      meteora: "Tour di Meteora (Giornata intera)",
+      delphi: "Tour di Delfi (Giornata intera)",
 
       airport_to_athens: "Aeroporto ad Atene",
       athens_to_airport: "Atene all'Aeroporto",
@@ -514,10 +514,10 @@ export default {
       athens_to_port: "Atene al Pireo",
       airport_to_port: "Aeroporto al Pireo",
       port_to_airport: "Pireo all'Aeroporto",
-      sounio: "Sounion – Tempio di Poseidone (5h)",
-      athens_sights: "Tour di Atene (3h)",
+      sounio: "Capo Sounion (5 ore)",
+      athens_sights: "Tour della città di Atene (Giornata intera)",
     },
-    priceList: {"airportAthens": "Aeroporto ↔ Atene", "centrePiraeus": "Centro ↔ Pireo", "airportPiraeus": "Aeroporto ↔ Pireo", "night": "Tariffa notturna", "athens": "Tour della città di Atene", "sounion": "Capo Sounion", "nafplio": "Nauplia", "delphi": "Delfi", "meteora": "Meteora", "from": "da", "forFiveToSeven": "per 5–7", "allTours": "Scopri tutti i tour VIP"},
+    priceList: {"airportAthens": "Aeroporto ↔ Atene", "centrePiraeus": "Atene ↔ Pireo", "airportPiraeus": "Aeroporto ↔ Pireo", "night": "Tariffa notturna", "athens": "Tour della città di Atene", "sounion": "Capo Sounion", "nafplio": "Nauplia", "delphi": "Delfi", "meteora": "Meteora", "from": "da", "forFiveToSeven": "per 5–7", "allTours": "Scopri tutti i tour VIP", "title": "Prezzi e percorsi", "transfers": "Transfer", "tours": "Tour", "pax": "fino a 7 passeggeri", "book": "Prenota su WhatsApp", "waMsg": "Salve, vorrei prenotare {{item}} ({{price}})", "nightNote": "* Tariffa notturna (00:00–05:00) +€20/tratta", "fullDay": "Giornata intera", "fiveHours": "5 ore"},
     childSeatsLink: "Seggiolini gratuiti su richiesta",
     includes: ["Accoglienza", "Tracciamento Volo", "Attesa Gratis", "WiFi Gratis", "Seggiolini"],
   },

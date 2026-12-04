@@ -29,7 +29,7 @@ describe.each(Object.entries(locales))("owner-confirmed facts in %s", (_language
   it("uses 3 hours for the same Athens/Acropolis tour", () => {
     expect(hours(locale.athensTour.durationVal)).toBe(3);
     expect(lastHours(locale.tours.items.acropolis.long)).toBe(3);
-    expect(hours(locale.calc.services.athens_sights)).toBe(3);
+    expect(locale.calc.services.athens_sights).toContain(`(${locale.calc.priceList.fullDay})`);
   });
   it("uses 5 hours for the complete Sounion tour", () => {
     expect(hours(locale.sounionTour.durationVal)).toBe(5);

@@ -175,8 +175,8 @@ export default {
   "homeTitle": "Transfert VIP Athènes dès €85 | H&A Tours ΕΕ",
   "homeDescription": "Transferts Athènes, prix fixe. Aéroport dès €85 (€100 pour 5–7), centre–Pirée €55. Mercedes Vito VIP, 24/7, sièges enfants gratuits sur demande. WhatsApp.",
   "homeH1": "Transferts VIP à Athènes",
-  "piraeusTitle": "Transfert Port du Pirée dès €55 | H&A Tours ΕΕ",
-  "piraeusDescription": "Pirée à prix fixe : centre dès €55, aéroport dès €100 (€110 pour 5–7). Mercedes Vito VIP, 24/7, sièges enfants gratuits sur demande. Réservez maintenant.",
+  "piraeusTitle": "Transfert Port du Pirée €55 | H&A Tours ΕΕ",
+  "piraeusDescription": "Pirée à prix fixe : centre €55, aéroport dès €100 (€110 pour 5–7). Mercedes Vito VIP, 24/7, sièges enfants gratuits sur demande. Réservez maintenant.",
   "piraeusH1": "Transferts Privés au Port du Pirée",
   "piraeusIntro": "Transferts VIP privés depuis le port du Pirée en Mercedes Vito VIP : du terminal de croisière et des portes des ferries vers l’aéroport d’Athènes, les hôtels du centre-ville et la Riviera d’Athènes, pour jusqu’à 7 passagers.",
   "piraeusAirportLabel": "aéroport international d’Athènes (ATH)",
@@ -240,7 +240,7 @@ export default {
     {
         "heading": "Prix des transferts du Pirée",
         "paragraphs": [
-            "Centre d’Athènes ↔ Port du Pirée : à partir de 55 €. Aéroport d’Athènes ↔ Port du Pirée : à partir de 100 € (110 € pour 5–7 passagers)."
+            "Centre d’Athènes ↔ Port du Pirée : €55. Aéroport d’Athènes ↔ Port du Pirée : à partir de 100 € (110 € pour 5–7 passagers)."
         ],
         "quoteLink": "Pour un devis exact, utilisez le calculateur de prix.",
         "listHeading": "Ce qui est inclus",
@@ -276,7 +276,7 @@ export default {
     },
     {
       "question": "Quel est le prix d’un transfert privé du Pirée ?",
-      "answer": "Du centre d’Athènes au port du Pirée à partir de €55. De l’aéroport d’Athènes au port du Pirée à partir de €100, ou €110 pour 5–7 passagers. Pour un devis exact, utilisez le calculateur de prix sur cette page. Un supplément de nuit de +€20 s’applique entre 00:00 et 05:00."
+      "answer": "Du centre d’Athènes au port du Pirée €55. De l’aéroport d’Athènes au port du Pirée à partir de €100, ou €110 pour 5–7 passagers. Pour un devis exact, utilisez le calculateur de prix sur cette page. Un supplément de nuit de +€20 s’applique entre 00:00 et 05:00."
     },
     {
       "question": "Quelles sont les modalités d’attente au Pirée ?",
@@ -504,9 +504,9 @@ export default {
     askOther: "Demander d'autres trajets & tours",
     askOtherMsg: "Bonjour ! Je voudrais me renseigner sur d'autres trajets et tours.",
     services: {
-      nafplio: "Excursion à Nauplie",
-      meteora: "Excursion aux Météores",
-      delphi: "Excursion à Delphes",
+      nafplio: "Excursion à Nauplie (Journée complète)",
+      meteora: "Excursion aux Météores (Journée complète)",
+      delphi: "Excursion à Delphes (Journée complète)",
 
       airport_to_athens: "Aéroport vers Athènes",
       athens_to_airport: "Athènes vers Aéroport",
@@ -514,10 +514,10 @@ export default {
       athens_to_port: "Athènes vers Le Pirée",
       airport_to_port: "Aéroport vers Le Pirée",
       port_to_airport: "Le Pirée vers l'Aéroport",
-      sounio: "Sounion – Temple de Poséidon (5h)",
-      athens_sights: "Tour d'Athènes (3h)",
+      sounio: "Cap Sounion (5 h)",
+      athens_sights: "Visite d’Athènes (Journée complète)",
     },
-    priceList: {"airportAthens": "Aéroport ↔ Athènes", "centrePiraeus": "Centre ↔ Pirée", "airportPiraeus": "Aéroport ↔ Pirée", "night": "Tarif de nuit", "athens": "Visite d’Athènes", "sounion": "Cap Sounion", "nafplio": "Nauplie", "delphi": "Delphes", "meteora": "Météores", "from": "dès", "forFiveToSeven": "pour 5–7", "allTours": "Voir toutes les excursions VIP"},
+    priceList: {"airportAthens": "Aéroport ↔ Athènes", "centrePiraeus": "Athènes ↔ Pirée", "airportPiraeus": "Aéroport ↔ Pirée", "night": "Tarif de nuit", "athens": "Visite d’Athènes", "sounion": "Cap Sounion", "nafplio": "Nauplie", "delphi": "Delphes", "meteora": "Météores", "from": "dès", "forFiveToSeven": "pour 5–7", "allTours": "Voir toutes les excursions VIP", "title": "Prix et trajets", "transfers": "Transferts", "tours": "Excursions", "pax": "jusqu’à 7 passagers", "book": "Réserver sur WhatsApp", "waMsg": "Bonjour, je souhaite réserver {{item}} ({{price}})", "nightNote": "* Tarif de nuit (00:00–05:00) +€20/trajet", "fullDay": "Journée complète", "fiveHours": "5 h"},
     childSeatsLink: "Sièges enfants gratuits sur demande",
     includes: ["Accueil", "Suivi de Vol", "Attente Gratuite", "WiFi Gratuit", "Sièges Enfants"],
   },

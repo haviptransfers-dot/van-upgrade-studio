@@ -42,3 +42,4 @@
 - Accordion content renders a hidden answer copy so closed FAQ answers stay in server-rendered HTML without design changes.
 - Airport route: Index header + AirportTransferContent (`airportPage` locale) + SiteFooter/booking form, no homepage sections; its sole FAQPage comes from that copy.
 - VIP tours hub: seoRoutes entry on Index's dedicated-body layout; label in tiny vipToursLink.ts so homepage skips hub copy.
+- homepageFares.ts is the single fare source: homepage "Prices & Routes" cards and calculator prices derive from it, so displayed and calculated fares cannot drift.

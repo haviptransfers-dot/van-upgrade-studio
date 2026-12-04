@@ -6,7 +6,7 @@ import { MessageCircle, Minus, Plus, Moon, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { calculatorEmailUrl, isNightPickup } from "@/lib/calculatorBooking";
 import { linkPath } from "@/lib/languagePaths";
-import { homepageFares } from "@/data/homepageFares";
+import { homepageFares, calculatorFixedPrices, calculatorTieredPrices, NIGHT_SURCHARGE } from "@/data/homepageFares";
 import { VIP_TOURS_PATH } from "@/lib/vipToursLink";
 
 type ServiceKey =
@@ -22,23 +22,9 @@ type ServiceKey =
   | "meteora"
   | "delphi";
 
-const fixedPrices: Partial<Record<ServiceKey, number>> = {
-  sounio: 350,
-  athens_sights: 180,
-  port_to_athens: 55,
-  athens_to_port: 55,
-  nafplio: 500,
-  meteora: 800,
-  delphi: 500,
-};
-
+const fixedPrices: Partial<Record<ServiceKey, number>> = calculatorFixedPrices;
 // Passenger-tier pricing: price depends on head count (up to 4 vs 5+).
-const tieredPrices: Partial<Record<ServiceKey, { upTo4: number; fiveToSeven: number }>> = {
-  airport_to_athens: { upTo4: 85, fiveToSeven: 100 },
-  athens_to_airport: { upTo4: 85, fiveToSeven: 100 },
-  airport_to_port: { upTo4: 100, fiveToSeven: 110 },
-  port_to_airport: { upTo4: 100, fiveToSeven: 110 },
-};
+const tieredPrices: Partial<Record<ServiceKey, { upTo4: number; fiveToSeven: number }>> = calculatorTieredPrices;
 
 // The form is laid out once at this width (the desktop proportions) and scaled down to fit narrower
 // screens, so every screen keeps the same side-by-side arrangement instead of stacking.
@@ -110,7 +96,7 @@ const PriceCalculator = ({ hideChildSeats = false, initialService = "airport_to_
       const tier = tieredPrices[service];
       baseVal = tier ? (pax <= 4 ? tier.upTo4 : tier.fiveToSeven) : 0;
     }
-    const nExtra = night ? 20 : 0;
+    const nExtra = night ? NIGHT_SURCHARGE : 0;
     return { base: baseVal, nightExtra: nExtra, total: baseVal + nExtra };
   }, [service, pax, night, isFixed]);
 
@@ -294,13 +280,37 @@ const PriceCalculator = ({ hideChildSeats = false, initialService = "airport_to_
             </div>
           </div>
         </div>
-        {home && <div data-homepage-fares className="mt-6 text-sm leading-relaxed text-foreground/80 space-y-1">
-          {homepageFares.map((fare) => {
-            const label = t(`calc.priceList.${fare.key}`);
-            const amount = `${"from" in fare ? `${t("calc.priceList.from")} ` : ""}${"night" in fare ? "+" : ""}€${fare.price}${"upperPrice" in fare ? ` (€${fare.upperPrice} ${t("calc.priceList.forFiveToSeven")})` : ""}${"perVehicle" in fare ? ` ${t("calc.perVehicle")}` : ""}${"night" in fare ? " (00:00–05:00)" : ""}`;
-            return <p key={fare.key}>{"path" in fare ? <a href={linkPath(fare.path, i18n.language)} className="text-primary underline underline-offset-2 hover:text-primary/80">{label}</a> : label} <bdi dir="ltr">{amount}</bdi></p>;
-          })}
-          <p><a href={linkPath(VIP_TOURS_PATH, i18n.language)} className="text-primary underline underline-offset-2 hover:text-primary/80">{t("calc.priceList.allTours")}</a></p>
+        {home && <div data-homepage-fares className="mt-10">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-center mb-6">{t("calc.priceList.title")}</h2>
+          {([["transfers", homepageFares.filter((f) => "path" in f && !("perVehicle" in f))], ["tours", homepageFares.filter((f) => "perVehicle" in f)]] as const).map(([group, fares]) => (
+            <div key={group} className="mb-8">
+              <h3 className="text-primary uppercase tracking-[0.2em] text-xs md:text-sm mb-4">{t(`calc.priceList.${group}`)}{group === "tours" ? ` (${t("calc.perVehicle")})` : ""}</h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {fares.map((fare) => {
+                  const label = t(`calc.priceList.${fare.key}`);
+                  const price = `${"from" in fare ? `${t("calc.priceList.from")} ` : ""}€${fare.price}`;
+                  const upper = "upperPrice" in fare ? `(€${fare.upperPrice} ${t("calc.priceList.forFiveToSeven")})` : "";
+                  const msg = t("calc.priceList.waMsg", { item: label, price: [price, upper].filter(Boolean).join(" ") });
+                  return (
+                    <div key={fare.key} className="flex flex-col rounded-lg border border-primary/20 bg-background p-5">
+                      <div className="flex items-start justify-between gap-3">
+                        <h4 className="font-display text-lg font-semibold">{"duration" in fare ? <a href={linkPath(fare.path, i18n.language)} className="hover:text-primary underline-offset-2 hover:underline">{label}</a> : label}</h4>
+                        {"duration" in fare && <span className="shrink-0 rounded-full border border-primary px-2 py-0.5 text-[10px] uppercase tracking-wider text-primary">{t(`calc.priceList.${fare.duration}`)}</span>}
+                      </div>
+                      <p className="mt-3 font-display text-3xl font-bold text-primary"><bdi dir="ltr">{price}</bdi></p>
+                      {upper && <p className="text-sm text-primary/80"><bdi dir="ltr">{upper}</bdi></p>}
+                      <p className="mt-3 mb-4 text-xs text-muted-foreground">Mercedes Vito VIP • {t("calc.priceList.pax")} • <a href={linkPath("/child-seats", i18n.language)} className="text-primary underline underline-offset-2">{t("calc.childSeatsLink")}</a></p>
+                      <a href={`https://wa.me/306949393700?text=${encodeURIComponent(msg)}`} target="_blank" rel="noopener noreferrer" className="mt-auto flex w-full items-center justify-center gap-2 rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90">
+                        <MessageCircle className="w-4 h-4" />{t("calc.priceList.book")}
+                      </a>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+          <p className="text-sm text-foreground/80"><bdi>{t("calc.priceList.nightNote")}</bdi></p>
+          <p className="mt-2 text-sm"><a href={linkPath(VIP_TOURS_PATH, i18n.language)} className="text-primary underline underline-offset-2 hover:text-primary/80">{t("calc.priceList.allTours")}</a></p>
         </div>}
       </div>
     </section>
