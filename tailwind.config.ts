@@ -3,7 +3,7 @@ import type { Config } from "tailwindcss";
 export default {
   darkMode: ["class"],
   // Only shipped UI contributes utilities; unused template controls and tests do not.
-  content: ["./src/**/*.{ts,tsx}", "!./src/test/**", "!./src/**/*.test.{ts,tsx}", "!./src/components/ui/**",
+  content: ["./src/**/*.{ts,tsx}", "!./src/test/**", "!./src/**/*.test.{ts,tsx}", "!./src/components/ui/!(button|accordion|dialog|dropdown-menu|calendar|popover).tsx",
     "./src/components/ui/{button,accordion,dialog,dropdown-menu,calendar,popover}.tsx"],
   prefix: "",
   theme: {
