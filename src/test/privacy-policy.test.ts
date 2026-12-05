@@ -11,7 +11,7 @@ import ar from "../i18n/locales/ar";
 import pageLastmod from "../data/pageLastmod.json";
 
 const locales = { en, el, de, es, fr, it: itLocale, he, ar } as const;
-const LEGAL_NAME = "H&A Tours \u0395\u0395"; // Greek capital Epsilon x2
+const LEGAL_NAME = "H&A Tours EE"; // Latin capital E x2
 const textOf = (l: (typeof locales)[keyof typeof locales]) =>
   l.seoContent.privacySections.map((s) => [s.heading, ...s.paragraphs].join("\n")).join("\n");
 
@@ -21,7 +21,7 @@ describe("privacy policy pages", () => {
       expect(locale.seoContent.privacySections).toHaveLength(8);
     });
 
-    it(`${lang}: names the controller only as H&A Tours ΕΕ`, () => {
+    it(`${lang}: names the controller only as H&A Tours EE`, () => {
       const text = textOf(locale);
       expect(text).toContain(LEGAL_NAME);
       expect(text).not.toMatch(/\bLtd\b|\bLLC\b|\bIKE\b|ΙΚΕ|\bEPE\b|ΕΠΕ|\bO\.?E\.?\b|\bS\.?A\.?\b|GmbH|\bSARL\b|S\.r\.l\./);
@@ -49,13 +49,13 @@ describe("privacy policy pages", () => {
       "Τα δικαιώματά σας (GDPR)",
     ]);
     const text = textOf(el);
-    expect(text).toContain("Η H&A Tours ΕΕ ( Ετερόρρυθμη Εταιρεία) είναι ο υπεύθυνος επεξεργασίας.");
+    expect(text).toContain("Η H&A Tours EE ( Ετερόρρυθμη Εταιρεία) είναι ο υπεύθυνος επεξεργασίας.");
     expect(text).toContain("Έχετε επίσης δικαίωμα να υποβάλετε καταγγελία στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα, Λεωφ. Κηφισίας 1-3, 115 23 Αθήνα, www.dpa.gr, τηλ. +30 210 6475 600.");
   });
 
-  it("dates the eight brand-updated privacy URLs to December 4", () => {
+  it("dates the eight brand-updated privacy URLs to December 5", () => {
     const urls = ["/privacy-policy/", ...["el", "de", "es", "fr", "it", "he", "ar"].map((l) => `/${l}/privacy-policy/`)];
-    for (const u of urls) expect((pageLastmod as Record<string, string>)[u]).toBe("2026-12-04");
+    for (const u of urls) expect((pageLastmod as Record<string, string>)[u]).toBe("2026-12-05");
   });
 });
 

@@ -18,7 +18,7 @@ const text = (page: typeof en.airportPage) => JSON.stringify(page);
 
 describe("dedicated Athens airport transfer page", () => {
   it("keeps the existing English title and uses the owner's English H1 and description", () => {
-    expect(en.seo.airport.title).toBe("Athens Airport Transfer (ATH) | H&A Tours ΕΕ");
+    expect(en.seo.airport.title).toBe("Athens Airport Transfer (ATH) | H&A Tours EE");
     expect(en.airportPage.h1).toBe("Athens Airport Transfer (ATH) in a Mercedes Vito VIP");
     expect(en.seo.airport.description).toBe("Athens Airport transfers from €85, or €100 for 5–7 passengers. Mercedes Vito VIP, meet & greet, flight tracking, fixed prices. Book on WhatsApp.");
   });
@@ -30,7 +30,7 @@ describe("dedicated Athens airport transfer page", () => {
     expect(page.sections).toHaveLength(6);
     expect(page.h1).toContain("Mercedes Vito VIP");
     expect(page.h1).toContain("ATH");
-    for (const fixed of ["Athens International Airport Eleftherios Venizelos", "H&A Tours ΕΕ", "+30 694 939 3700", "+30 210 992 5244", "info@haviptransfers.gr"]) expect(text(page)).toContain(fixed);
+    for (const fixed of ["Athens International Airport Eleftherios Venizelos", "H&A Tours EE", "+30 694 939 3700", "+30 210 992 5244", "info@haviptransfers.gr"]) expect(text(page)).toContain(fixed);
   });
 
   it.each(Object.entries(locales))("%s: no child seats, other models, offers or islands", (_, locale) => {

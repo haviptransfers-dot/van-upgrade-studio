@@ -54,7 +54,7 @@ describe.each(Object.keys(sentences))("airport-to-Piraeus article in %s", (langu
     expect(articleText).toContain("€110");
     expect(articleText).toContain("+€20");
     expect(articleText).toContain("00:00–05:00");
-    expect(articleText).toContain("H&A Tours ΕΕ");
+    expect(articleText).toContain("H&A Tours EE");
     expect(articleText).not.toContain("H&A EE VIP Tours");
     expect(articleText).not.toContain("LTD");
 

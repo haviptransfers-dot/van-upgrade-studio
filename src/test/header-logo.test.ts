@@ -32,15 +32,15 @@ const logoImg = page.match(/<img src=\{headerLogo\}[^>]*>/)?.[0] ?? "";
 const controlsWrap = page.match(/<div className="([^"]*flex-shrink-0[^"]*)">\s*<a href=\{whatsappUrl\}/)?.[1] ?? "";
 const snapshotNav = snapshot.match(/<nav class="home-navigation[\s\S]*?<\/nav>/)?.[0] ?? "";
 const snapshotRow = snapshotNav.match(/<div class="([^"]*)"/)?.[1] ?? "";
-const snapshotLogoImg = snapshot.match(/<img alt="H&amp;A Tours ΕΕ"[^>]*>/)?.[0] ?? "";
-const snapshotBrand = snapshot.match(/<div class="([^"]*)">\s*<img alt="H&amp;A Tours ΕΕ"/)?.[1] ?? "";
+const snapshotLogoImg = snapshot.match(/<img alt="H&amp;A Tours EE"[^>]*>/)?.[0] ?? "";
+const snapshotBrand = snapshot.match(/<div class="([^"]*)">\s*<img alt="H&amp;A Tours EE"/)?.[1] ?? "";
 const snapshotControls = snapshot.match(/<div class="([^"]*flex-shrink-0[^"]*)">/)?.[1] ?? "";
 
 describe("homepage header logo", () => {
   it("shows the uploaded logo image instead of the brand text", () => {
     expect(page).toContain('import headerLogo from "@/assets/logo-header.webp"');
     expect(logoImg).not.toBe("");
-    expect(logoImg).toContain('alt="H&A Tours ΕΕ"');
+    expect(logoImg).toContain('alt="H&A Tours EE"');
     expect(page).not.toContain(">H&A TOURS<");
     expect(page).not.toContain("logoImg");
   });

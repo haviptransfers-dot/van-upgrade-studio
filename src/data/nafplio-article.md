@@ -56,7 +56,7 @@ Do not try to fit every Peloponnese highlight into a single day. Nafplion deserv
 
 ## Private Travel That Feels Effortless
 
-H&A Tours ΕΕ provides premium private transfers and custom tours in Mercedes Vito VIP vehicles for guests who want an attentive, polished way to travel from Athens. Your day can begin at your hotel, residence, airport, or port, with service shaped around your schedule and your preferred stops.
+H&A Tours EE provides premium private transfers and custom tours in Mercedes Vito VIP vehicles for guests who want an attentive, polished way to travel from Athens. Your day can begin at your hotel, residence, airport, or port, with service shaped around your schedule and your preferred stops.
 
 Direct 24/7 WhatsApp access keeps planning simple, particularly when travel details change or you would like to confirm arrangements before arrival. Rather than treating transportation as an afterthought, a private chauffeur service turns the journey into part of the experience: quiet, spacious, punctual, and entirely centered on your party.
 

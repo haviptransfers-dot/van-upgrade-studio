@@ -25,7 +25,7 @@ describe("Part 2 Greek meta descriptions", () => {
   });
 
   it("About, Child Seats and Piraeus use the approved Greek descriptions", () => {
-    expect(el.preferredSources.metaDescription).toBe("Οι H&A Tours ΕΕ είναι μια τοπική, οικογενειακή εταιρεία μεταφορών στην Αθήνα. Ιδιωτικές μεταφορές και εκδρομές με Mercedes Vito VIP.");
+    expect(el.preferredSources.metaDescription).toBe("Οι H&A Tours EE είναι μια τοπική, οικογενειακή εταιρεία μεταφορών στην Αθήνα. Ιδιωτικές μεταφορές και εκδρομές με Mercedes Vito VIP.");
     expect(el.seoContent.childDescription).toBe("Πείτε μας τις ηλικίες των παιδιών και ζητήστε δωρεάν παιδικά καθίσματα κατόπιν αιτήματος. Επιβεβαιώστε τα καθίσματα πριν από την κράτηση.");
     expect(el.seoContent.piraeusDescription).toBe(el.seoContent.piraeusDescription); expect(el.seoContent.piraeusDescription).toContain("Αθήνα–Πειραιάς €55");
   });

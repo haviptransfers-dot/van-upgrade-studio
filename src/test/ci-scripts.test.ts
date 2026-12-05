@@ -81,7 +81,7 @@ describe("CI script regressions", () => {
   });
 
   it("accepts Organization in a JSON-LD graph with reordered script attributes", () => {
-    const blocks = jsonLdBlocks(`<script data-extra="yes" type='application/ld+json'>{"@graph":[{"@type":["Organization"],"name":"H&A Tours ΕΕ"}]}</script>`);
+    const blocks = jsonLdBlocks(`<script data-extra="yes" type='application/ld+json'>{"@graph":[{"@type":["Organization"],"name":"H&A Tours EE"}]}</script>`);
     expect(hasOrganization(blocks)).toBe(true);
     expect(hasOrganization([{ "@type": "Service" }])).toBe(false);
     expect(() => jsonLdBlocks(`<script type="application/ld+json">invalid</script>`)).toThrow();

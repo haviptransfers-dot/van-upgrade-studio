@@ -24,7 +24,7 @@ describe("owner-confirmed homepage fares", () => {
 
 describe("business identity in structured data", () => {
   it("uses exactly the legal brand without an alternate name", () => {
-    expect(organization.name).toBe("H&A Tours ΕΕ");
+    expect(organization.name).toBe("H&A Tours EE");
     expect("alternateName" in organization).toBe(false);
   });
   it("identifies the new Instagram profile", () => {
@@ -33,7 +33,7 @@ describe("business identity in structured data", () => {
   it("arranges TouristTrips under the same business identity", () => {
     const graph = structuredDataForPath("/delphi-private-tour", false)?.["@graph"];
     const trip = graph?.find(item => item["@type"] === "TouristTrip");
-    expect(trip && "description" in trip ? trip.description : undefined).toContain("arranged by H&A Tours ΕΕ.");
+    expect(trip && "description" in trip ? trip.description : undefined).toContain("arranged by H&A Tours EE.");
   });
 });
 import { calculatorFixedPrices, calculatorTieredPrices } from "@/data/homepageFares";

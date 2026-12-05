@@ -50,6 +50,11 @@ async function renderHomeFaq(language: string, locale: any, home: boolean) {
 
 describe("homepage FAQ and metadata in eight languages", () => {
   for (const [language, locale] of Object.entries(locales)) {
+    it.each([[0, 13], [9, 18], [15, 36]])(`${language}: preserves the confirmed %i–%i kg seat group`, (min, max) => {
+      const ranges = (text: string) => Array.from(text.matchAll(/(\d+)–(\d+) kg/g), match => [Number(match[1]), Number(match[2])]);
+      expect(ranges(locale.homeFaq.items.a5)).toContainEqual([min, max]);
+      expect(ranges(locale.seoContent.homeSections[3].paragraphs[0])).toContainEqual([min, max]);
+    });
     it(`${language}: six approved Q&As, title ≤60 and description ≤155`, () => {
       const list = items(locale);
       expect(list.every((entry) => entry.question && entry.answer)).toBe(true);
@@ -74,7 +79,7 @@ describe("homepage FAQ and metadata in eight languages", () => {
       expect(piraeus.answer).toContain("€110");
       expect(included.answer).toMatch(/free|δωρεάν|kostenlose|gratis|gratuits|gratuiti|חינם|مجانية/i);
       expect(seats.answer).toMatch(/free|δωρεάν|kostenlose|gratis|gratuits|gratuiti|חינם|مجانية/i);
-      expect(always.answer).toContain("H&A Tours ΕΕ");
+      expect(always.answer).toContain("H&A Tours EE");
       expect(always.answer).toContain("+€20");
     });
 
@@ -107,7 +112,7 @@ describe("homepage FAQ and metadata in eight languages", () => {
   }
 
   it("English homepage title and description are exact", () => {
-    expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | H&A Tours ΕΕ");
+    expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | H&A Tours EE");
     expect(en.seoContent.homeDescription).toBe(
       "VIP transfers Athens, fixed prices. Airport from €85 (€100 for 5–7), Athens–Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. WhatsApp.",
     );

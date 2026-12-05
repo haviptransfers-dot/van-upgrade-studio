@@ -11,8 +11,8 @@ export default function SiteFooter() {
     <footer className="border-t border-border py-8 px-4">
       <div className="container mx-auto max-w-6xl flex flex-col md:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-2">
-          <OptimizedImage src={logoImg} alt="H&A Tours ΕΕ" className="h-8 w-8 object-contain" width={32} height={32} sizes="32px" loading="lazy" />
-          <span className="font-display text-sm font-bold text-primary">H&A Tours ΕΕ</span>
+          <OptimizedImage src={logoImg} alt="H&A Tours EE" className="h-8 w-8 object-contain" width={32} height={32} sizes="32px" loading="lazy" />
+          <span className="font-display text-sm font-bold text-primary">H&A Tours EE</span>
         </div>
         <div className="flex flex-col md:flex-row items-center gap-3 md:gap-6">
           <Link to={VIP_TOURS_PATH} className="text-xs text-muted-foreground hover:text-primary transition-colors">
@@ -22,7 +22,7 @@ export default function SiteFooter() {
             {t("footer.privacy")}
           </Link>
         </div>
-        <p className="text-muted-foreground text-xs">© {new Date().getFullYear()} H&A Tours ΕΕ. {t("footer.rights")}</p>
+        <p className="text-muted-foreground text-xs">© {new Date().getFullYear()} H&A Tours EE. {t("footer.rights")}</p>
       </div>
     </footer>
   );

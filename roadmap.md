@@ -67,3 +67,5 @@
 
 - [done] Dec 3: updated only airport-to-hotel article descriptions and FAQ in eight languages; five FAQs using the shared accordion and matching JSON-LD. Protected article fields and all other articles unchanged. 607 tests pass; eight-language interactive FAQ/metadata checks and desktop/mobile screenshots verified. Not published.
 - [open] Dec 3 airport-to-hotel mobile PageSpeed >=90 confirmation: requires publishing the changes and a fresh external lab measurement; no new dependencies, images, fonts or tracking added.
+
+- [done] Dec 5: Latin EE brand site-wide; eight-language homepage family/FAQ/fleet/tours/booking wording and child-seat trust check. Prices/calculator/design preserved, 734 tests pass, mobile homepage and privacy verified in all eight languages plus desktop €55/€75 night-rate WhatsApp draft; metadata under strict 60/155 limits, preview build OK. No scripts/libraries or publishing; mobile PageSpeed ≥90 unmeasured. Live chat/email functions still await deployment approval under the existing blocker.

@@ -266,7 +266,7 @@ const PriceCalculator = ({ hideChildSeats = false, initialService = "airport_to_
                     <span className="text-primary">✓</span> {item}
                   </span>
                 ))}
-                {!hideChildSeats && <a href={linkPath("/child-seats", i18n.language)} className="text-[9px] text-primary hover:text-primary/80 underline underline-offset-2">{t("calc.childSeatsLink")}</a>}
+                {!hideChildSeats && <a href={linkPath("/child-seats", i18n.language)} className="text-[9px] text-primary hover:text-primary/80 underline underline-offset-2"><span aria-hidden="true" className="text-primary">✓</span> {t("calc.childSeatsLink")}</a>}
                 <a
                   href={`https://wa.me/306949393700?text=${encodeURIComponent(t("calc.askOtherMsg"))}`}
                   target="_blank"

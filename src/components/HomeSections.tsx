@@ -280,7 +280,7 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
               },
               {
                 label: "Facebook",
-                value: "H&A Tours ΕΕ",
+                value: "H&A Tours EE",
                 href: "https://www.facebook.com/profile.php?id=61590718264708",
                 icon: (
                   <svg viewBox="0 0 24 24" className="w-10 h-10" aria-hidden="true">

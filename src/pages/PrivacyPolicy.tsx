@@ -29,7 +29,7 @@ const PrivacyPolicy = () => {
   <main className="min-h-screen bg-background text-foreground px-4 py-16 md:py-24">
     <PageHead title={t("seoContent.privacyTitle")} description={t("seoContent.privacyDescription")} />
     <div className="container mx-auto max-w-2xl">
-      <p className="text-primary uppercase tracking-[0.2em] text-xs mb-3">H&A Tours ΕΕ</p>
+      <p className="text-primary uppercase tracking-[0.2em] text-xs mb-3">H&A Tours EE</p>
       <LanguageSwitcher />
       <h1 className="font-display text-3xl md:text-4xl font-bold mb-8">{t("seoContent.privacyTitle").split("|")[0]}</h1>
       <div className="space-y-8">

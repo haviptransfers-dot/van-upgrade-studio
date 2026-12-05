@@ -7,7 +7,7 @@ const hosted = hostedImageUrl;
 export const nafplioPost = {
   slug: "athens-to-nafplio-private-tour",
   title: "Nafplio Private Tour from Athens",
-  metaTitle: "Nafplio Private Tour from Athens | H&A Tours ΕΕ",
+  metaTitle: "Nafplio Private Tour from Athens | H&A Tours EE",
   metaDescription: "Private Nafplio tour from Athens in Mercedes Vito VIP. Corinth Canal, Mycenae, Epidaurus stops. 24/7 WhatsApp, child seats, hotel/port pickup.",
   keywords: "nafplio private tour, athens to nafplio transfer, private day trip nafplio",
   excerpt: "A private Mercedes Vito VIP day journey from Athens to Nafplio, with a relaxed old-town visit and optional Corinth Canal, Mycenae and Epidaurus stops.",

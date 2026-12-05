@@ -31,7 +31,7 @@ describe("existing child-seat article rules", () => {
     expect(text).toContain("+30 694 939 3700");
     expect(text).toContain("info@haviptransfers.gr");
     expect(text).toContain("Mercedes Vito VIP");
-    expect(text).toContain("H&A Tours ΕΕ");
+    expect(text).toContain("H&A Tours EE");
     expect(text).not.toMatch(/BeSafe|i-Size|V-Class|starry sky/i);
   });
 });

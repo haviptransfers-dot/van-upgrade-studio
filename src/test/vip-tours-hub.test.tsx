@@ -16,7 +16,7 @@ describe("VIP tours hub", () => {
     expect(page.priceNote).toContain("](/#calculator)");
     const text = JSON.stringify(page);
     expect(text).toContain("Mercedes Vito VIP");
-    expect(text).toContain("H&A Tours ΕΕ");
+    expect(text).toContain("H&A Tours EE");
     expect(text).not.toMatch(/V-Class|\bLTD\b|golf|€/i);
   });
 });

@@ -135,11 +135,11 @@ describe("Piraeus structured offers", () => {
       { price: 55, currency: "EUR", name: "Athens ↔ Piraeus Port" },
       { price: 100, currency: "EUR", name: "Athens Airport ↔ Piraeus Port" },
     ]);
-    expect(trip?.description).toContain("arranged by H&A Tours ΕΕ");
+    expect(trip?.description).toContain("arranged by H&A Tours EE");
   });
 
   it("does not change the arranged-by wording on other service pages", () => {
     const graph = (structuredDataForPath("/athens-city-tour", false)?.["@graph"] ?? []) as any[];
-    expect(graph.find((item) => item["@type"] === "TouristTrip")?.description).toContain("arranged by H&A Tours ΕΕ");
+    expect(graph.find((item) => item["@type"] === "TouristTrip")?.description).toContain("arranged by H&A Tours EE");
   });
 });

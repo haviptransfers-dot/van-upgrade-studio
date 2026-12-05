@@ -21,7 +21,7 @@ describe("homepage extra copy", () => {
     });
   }
   it("English meta is exact", () => {
-    expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | H&A Tours ΕΕ");
+    expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | H&A Tours EE");
     expect(en.seoContent.homeDescription).toBe("VIP transfers Athens, fixed prices. Airport from €85 (€100 for 5–7), Athens–Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. WhatsApp.");
   });
 });
