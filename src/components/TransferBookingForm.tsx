@@ -23,7 +23,7 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
   const selectedCountry = phoneCountries.find(item => item.country === phoneCountry) ?? phoneCountries[0];
   const countryNames = new Intl.DisplayNames([i18n.language], {type: 'region'});
   const countries = phoneCountries.map(item => ({...item, label: countryNames.of(item.country) ?? item.country})).sort((a, b) => a.label.localeCompare(b.label, i18n.language));
-  const [fields, setFields] = useState({date: '', time: '', name: '', email: '', phone: '', pickup: '', flight: '', requests: ''});
+  const [fields, setFields] = useState({date: '', time: '', name: '', email: '', phone: '', pickup: '', dropoff: '', flight: '', requests: ''});
   const fullPhone = internationalBookingPhone(fields.phone, selectedCountry.dialCode, selectedCountry.country);
   const [honeypot, setHoneypot] = useState('');
   const [reference, setReference] = useState('');
@@ -36,11 +36,12 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
   const summary = [
     [t('calc.selectService'), serviceLabel], [copy.date, fields.date], [t('calc.pickupTime'), fields.time],
     [t('calc.passengers'), String(passengers)], [t('calc.nightRate'), t(night ? 'calc.email.yes' : 'calc.email.no')],
+    [copy.pickup, fields.pickup], [copy.dropoff, fields.dropoff],
     [t('calc.email.price'), `€${total}`], [copy.seats, `${seats.length}${seatDescription ? ` — ${seatDescription}` : ''}`], [copy.luggage, String(luggage)],
   ];
   const message = [t('calc.priceList.waMsg', {item: serviceLabel, price: `€${total}`}), ...summary.slice(1).map(([key, value]) => `${key}: ${value}`),
     `${t('chat.bookingName')}: ${fields.name}`, `${t('chat.bookingEmail')}: ${fields.email}`, `${t('chat.bookingPhone')}: ${fullPhone}`,
-    `${copy.pickup}: ${fields.pickup}`, `${copy.flight}: ${fields.flight}`, `${copy.requests}: ${fields.requests}`,
+    `${copy.flight}: ${fields.flight}`, `${copy.requests}: ${fields.requests}`,
     ...(reference ? [`${copy.reference}: ${reference}`] : []),
   ].join('\n');
   const whatsappUrl = `https://wa.me/306949393700?text=${encodeURIComponent(message)}`;
@@ -92,7 +93,7 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
       <p className="font-display text-xl leading-relaxed mb-6">{copy.success.replace('{{reference}}', reference)}</p>
       <h3 className="text-xs text-primary uppercase tracking-wider mb-3">{copy.summary}</h3>
       <dl className="space-y-3 text-sm">{summary.map(([key, value]) => <div key={key} className="flex flex-wrap justify-between gap-2 border-b border-border pb-2"><dt className="text-muted-foreground">{key}</dt><dd className="break-words"><bdi>{value}</bdi></dd></div>)}</dl>
-      <Button variant="outline" className="mt-6 w-full" onClick={() => {setStatus('idle'); setReference(''); setFields({date: '', time: '', name: '', email: '', phone: '', pickup: '', flight: '', requests: ''}); setSeats([]); setLuggage(2); setNight(false); setPassengers(2);}}>{copy.again}</Button>
+      <Button variant="outline" className="mt-6 w-full" onClick={() => {setStatus('idle'); setReference(''); setFields({date: '', time: '', name: '', email: '', phone: '', pickup: '', dropoff: '', flight: '', requests: ''}); setSeats([]); setLuggage(2); setNight(false); setPassengers(2);}}>{copy.again}</Button>
     </div> : <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" onSubmit={submit} noValidate className="space-y-3 md:space-y-5" aria-label={t('chat.bookingTitle')}>
       <input type="hidden" name="form-name" value="booking" />
       <p hidden aria-hidden="true"><label>Leave this empty <input name="bot-field" value={honeypot} onChange={event => setHoneypot(event.target.value)} tabIndex={-1} autoComplete="off" /></label></p>
@@ -128,6 +129,7 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
           {errors.phone && <p id="booking-phone-error" role="alert" className="mt-1.5 text-xs text-destructive">{errors.phone}</p>}
         </div></div>
         {input('pickup', 'pickup-address', copy.pickup, 'text', true, copy.addressPlaceholder)}
+        {input('dropoff', 'dropoff-address', copy.dropoff, 'text', true, copy.addressPlaceholder)}
         {input('flight', 'flight-ship', copy.flight, 'text', false, undefined, 100)}
         <div className="pt-2"><h3 className="font-display text-lg">{copy.seats}</h3><p className="text-xs text-primary mt-1">{copy.freeSeats}</p>
           {numericButtons(copy.seats, 5, seats.length, count => setSeats(previous => Array.from({length: count}, (_, index) => previous[index] ?? 'infant')), 'grid-cols-5')}
@@ -138,7 +140,7 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
         {status === 'preview' && <p role="alert" className="text-sm text-primary leading-relaxed">{copy.preview}</p>}{status === 'failed' && <p role="alert" className="text-sm text-destructive">{copy.failure}</p>}
         <div className="space-y-3 pt-2">
           <Button type="submit" disabled={status === 'sending'} className="w-full min-h-12 h-auto whitespace-normal px-4 py-3 font-bold">{status === 'sending' && <Loader2 className="animate-spin" />}{status === 'sending' ? copy.sending : copy.bookNow}</Button>
-          <Button asChild className="w-full min-h-11 h-auto whitespace-normal px-4 py-3"><a href={whatsappUrl} target="_blank" rel="noopener noreferrer"><MessageCircle />{t('calc.bookWhatsapp')}</a></Button>
+          <Button asChild variant="outline" className="w-full min-h-11 h-auto whitespace-normal px-4 py-3 border-primary text-primary hover:bg-primary/10 hover:text-primary"><a href={whatsappUrl} target="_blank" rel="noopener noreferrer"><MessageCircle />{t('calc.bookWhatsapp')}</a></Button>
           <Button asChild variant="outline" className="w-full min-h-11 h-auto whitespace-normal px-4 py-3 border-foreground/20 text-foreground hover:bg-foreground/10"><a href={emailUrl}><Mail />{t('calc.bookEmail')}</a></Button>
         </div>
       </fieldset>

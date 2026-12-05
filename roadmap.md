@@ -1,5 +1,7 @@
 # Roadmap
 
+- [done] Dec 5: localized required drop-off field added to existing booking form, Netlify inventory/submission, WhatsApp/email drafts and confirmation summary. BOOK NOW remains gold; WhatsApp is black with gold outline. All 810 tests pass; desktop English and mobile Greek/Arabic verified without overflow/runtime errors. No real Netlify submissions or publishing; live field delivery requires owner-approved deployment.
+
 - [done] Dec 5 booking preview and follow-ups: every existing calculator uses the eleven-option dropdown, full-width passengers/night, paired date/time, live unchanged fares, required contact/pickup fields, up to four typed child seats and seven suitcases, optional requests, Netlify-only BOOK NOW with browser reference and static detection form. WhatsApp/email/trust line preserved; mobile compact with paired email/phone. All eight languages and homepage/Piraeus/airport flows verified, no overflow/runtime errors; full suite 792 tests passed and 60 focused tests passed after final RTL fix. No new dependencies, no stored backup, no real external submissions or publishing.
 - [open] Booking delivery and confirmation email: needs owner-approved Netlify deployment with Forms detection enabled and owner notification settings; the preview blocks fake success. Actual Netlify receipt and email confirmation are not verified. Mobile PageSpeed >=90 requires a fresh external measurement after approved deployment.
 

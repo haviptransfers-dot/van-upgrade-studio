@@ -29,7 +29,7 @@ export const transferBookingSchema = z.object({
   service: z.enum(bookingServices), passengers: z.number().int().min(1).max(7), night: z.boolean(),
   date: z.string().refine(validBookingDate).refine(value => value >= localDate()), time: z.string().refine(validBookingTime),
   name: z.string().trim().refine(isValidName), email: z.string().trim().email().max(200), phone: z.string().trim().refine(isValidPhone),
-  pickup: z.string().trim().min(2).max(300), flight: z.string().trim().max(100), requests: z.string().trim().max(2000),
+  pickup: z.string().trim().min(2).max(300), dropoff: z.string().trim().min(2).max(300), flight: z.string().trim().max(100), requests: z.string().trim().max(2000),
   seats: z.array(z.enum(seatTypes)).max(4), luggage: z.number().int().min(0).max(7),
 });
 export type TransferBooking = z.infer<typeof transferBookingSchema>;
@@ -37,13 +37,13 @@ export function bookingReference(now = new Date(), random = globalThis.crypto) {
   const suffix = Array.from(random.getRandomValues(new Uint8Array(4)), value => '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'[value % 36]).join('');
   return `HA-${localDate(now).slice(2).replace(/-/g, '')}-${suffix}`;
 }
-export const netlifyBookingFields = ['service', 'date', 'time', 'passengers', 'night-rate', 'total-price', 'name', 'email', 'phone', 'pickup-address', 'flight-ship', 'child-seats', 'child-seat-types', 'luggage', 'special-requests', 'booking-reference', 'language'] as const;
+export const netlifyBookingFields = ['service', 'date', 'time', 'passengers', 'night-rate', 'total-price', 'name', 'email', 'phone', 'pickup-address', 'dropoff-address', 'flight-ship', 'child-seats', 'child-seat-types', 'luggage', 'special-requests', 'booking-reference', 'language'] as const;
 export function netlifyBookingBody(booking: TransferBooking, reference: string, serviceLabel: string, language: string, honeypot = '') {
   const valid = transferBookingSchema.parse(booking);
   return new URLSearchParams({
     'form-name': 'booking', 'bot-field': honeypot, service: serviceLabel, date: valid.date, time: valid.time,
     passengers: String(valid.passengers), 'night-rate': valid.night ? 'Yes' : 'No', 'total-price': `€${bookingFare(valid.service, valid.passengers, valid.night)}`,
-    name: valid.name, email: valid.email, phone: valid.phone, 'pickup-address': valid.pickup, 'flight-ship': valid.flight,
+    name: valid.name, email: valid.email, phone: valid.phone, 'pickup-address': valid.pickup, 'dropoff-address': valid.dropoff, 'flight-ship': valid.flight,
     'child-seats': String(valid.seats.length), 'child-seat-types': valid.seats.map(type => `${type} (${seatWeights[type]})`).join(', '),
     luggage: String(valid.luggage), 'special-requests': valid.requests, 'booking-reference': reference, language,
   });

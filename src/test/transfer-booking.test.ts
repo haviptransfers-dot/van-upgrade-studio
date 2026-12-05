@@ -1,7 +1,7 @@
 import {describe, expect, it, vi} from 'vitest';
 import {bookingDefaults, bookingFare, bookingReference, bookingServices, netlifyBookingBody, nightBookingTime, seatWeights, transferBookingSchema, type TransferBooking} from '@/lib/transferBooking';
 
-const booking: TransferBooking = {service: 'airport_to_athens', passengers: 2, night: false, date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', pickup: 'Example Hotel', flight: '', seats: [], luggage: 2, requests: ''};
+const booking: TransferBooking = {service: 'airport_to_athens', passengers: 2, night: false, date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', pickup: 'Athens Airport', dropoff: 'Example Hotel', flight: '', seats: [], luggage: 2, requests: ''};
 describe('calculator booking rules', () => {
   it('accepts December 7, not past July 12 or impossible dates, on December 5 2026', () => {
     vi.useFakeTimers({toFake: ['Date']});
@@ -20,7 +20,7 @@ describe('calculator booking rules', () => {
   it('allows zero to four child seats', () => {expect(transferBookingSchema.safeParse({...booking, seats: Array(4).fill('infant')}).success).toBe(true); expect(transferBookingSchema.safeParse({...booking, seats: Array(5).fill('infant')}).success).toBe(false);});
   it('allows zero to seven suitcases', () => {expect(transferBookingSchema.safeParse({...booking, luggage: 0}).success).toBe(true); expect(transferBookingSchema.safeParse({...booking, luggage: 7}).success).toBe(true); expect(transferBookingSchema.safeParse({...booking, luggage: 8}).success).toBe(false);});
   it('preserves the three owner-specified weight groups', () => expect(seatWeights).toEqual({infant: '0–13 kg', child: '9–18 kg', booster: '15–36 kg'}));
-  it.each(['date', 'time', 'name', 'email', 'phone', 'pickup'] as const)('requires %s', field => expect(transferBookingSchema.safeParse({...booking, [field]: ''}).success).toBe(false));
+  it.each(['date', 'time', 'name', 'email', 'phone', 'pickup', 'dropoff'] as const)('requires %s', field => expect(transferBookingSchema.safeParse({...booking, [field]: ''}).success).toBe(false));
   it('allows flight and special requests to be empty', () => expect(transferBookingSchema.safeParse(booking).success).toBe(true));
   it('charges airport fares at €85 and €100 for five to seven passengers', () => {expect(bookingFare('airport_to_athens', 2, false)).toBe(85); expect(bookingFare('airport_to_athens', 5, false)).toBe(100);});
   it('adds exactly €20 per trip at night, not per passenger', () => {expect(bookingFare('airport_to_athens', 2, true)).toBe(105); expect(bookingFare('airport_to_athens', 7, true)).toBe(120);});
@@ -29,6 +29,6 @@ describe('calculator booking rules', () => {
   it('generates the requested reference with local submission date', () => {const random = {getRandomValues: (values: Uint8Array) => {values.set([10, 11, 12, 13]); return values;}} as Crypto; expect(bookingReference(new Date(2026, 11, 5), random)).toBe('HA-261205-ABCD');});
   it('includes every selection and contact field in the Netlify submission', () => {
     const body = netlifyBookingBody({...booking, time: '01:00', night: true, seats: ['infant', 'child', 'booster'], luggage: 7, flight: 'EX123', requests: 'Extra stop'}, 'HA-261205-ABCD', 'Airport to Athens', 'en');
-    expect(Object.fromEntries(body)).toEqual({'form-name': 'booking', 'bot-field': '', service: 'Airport to Athens', date: '2099-12-12', time: '01:00', passengers: '2', 'night-rate': 'Yes', 'total-price': '€105', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', 'pickup-address': 'Example Hotel', 'flight-ship': 'EX123', 'child-seats': '3', 'child-seat-types': 'infant (0–13 kg), child (9–18 kg), booster (15–36 kg)', luggage: '7', 'special-requests': 'Extra stop', 'booking-reference': 'HA-261205-ABCD', language: 'en'});
+    expect(Object.fromEntries(body)).toEqual({'form-name': 'booking', 'bot-field': '', service: 'Airport to Athens', date: '2099-12-12', time: '01:00', passengers: '2', 'night-rate': 'Yes', 'total-price': '€105', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', 'pickup-address': 'Athens Airport', 'dropoff-address': 'Example Hotel', 'flight-ship': 'EX123', 'child-seats': '3', 'child-seat-types': 'infant (0–13 kg), child (9–18 kg), booster (15–36 kg)', luggage: '7', 'special-requests': 'Extra stop', 'booking-reference': 'HA-261205-ABCD', language: 'en'});
   });
 });
