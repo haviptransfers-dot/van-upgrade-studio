@@ -380,9 +380,10 @@ export default {
     }
   ]
 },
+  bookingInfo: {"cancellationTitle": "Stornierungsbedingungen", "cancellationText": "Kostenlose Stornierung bis {{transferHours}} Stunden vor der Abholung bei Transfers und bis {{dayTripHours}} Stunden vorher bei Tagesausflügen.", "meetingPoint": "Treffpunkt: Ihr Fahrer wartet in der Ankunftshalle mit einem Schild mit Ihrem Namen. {{waitingHours}} Stunde kostenlose Wartezeit.", "luggage": "Gepäck: bis zu {{suitcases}} Koffer", "tourIncludes": "Der Preis beinhaltet das private Fahrzeug, den Fahrer und Kraftstoff. Eintrittskarten sind nicht enthalten. Ihr Fahrer ist kein lizenzierter Reiseleiter."},
   nav: {
     services: "Leistungen",
-    tagline: "VIP Transfers",
+    tagline: "H&A Tours EE",
     fleet: "Flotte",
     gallery: "Galerie",
     about: "Über uns",
@@ -395,7 +396,7 @@ export default {
     title1: "Luxustransfers",
     title2: "in Athen",
     subtitle: "Erleben Sie Griechenland mit Stil in unserem Mercedes Vito VIP. Flughafentransfers, Hafenabholungen, Privattouren & VIP-Transport.",
-    whatsapp: "Angebot per WhatsApp",
+    whatsapp: "Auf WhatsApp buchen",
     call: "Anrufen",
     exploreTours: "Entdecken Sie unsere Touren",
   },

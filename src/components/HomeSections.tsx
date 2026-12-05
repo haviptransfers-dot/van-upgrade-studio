@@ -1,3 +1,5 @@
+import CancellationPolicy from "@/components/CancellationPolicy";
+import { bookingPolicy } from "@/data/bookingPolicy";
 import { useHomeExtra } from "@/lib/homeExtra";
 import { lazy, useEffect, type ReactNode } from "react";
 import { motion } from "framer-motion";
@@ -66,7 +68,7 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
     { icon: Star, title: t("why.items.rated.title"), desc: t("why.items.rated.desc", { count: REVIEW_COUNT, rating: RATING.toFixed(1).replace(".", t("why.ratingDecimal")) }) },
   ];
 
-  const fleetFeatures = t("fleet.features", { returnObjects: true }) as string[];
+  const fleetFeatures = [...(t("fleet.features", { returnObjects: true }) as string[]), t("bookingInfo.luggage", { suitcases: bookingPolicy.maxSuitcases })];
 
   return <>
       {/* Services */}
@@ -177,6 +179,7 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
               </Button>
             </a>
           </div>
+          <CancellationPolicy />
           <div className="mt-5 flex justify-center">
             <TrustBadge />
           </div>

@@ -1,3 +1,5 @@
+import CancellationPolicy from "@/components/CancellationPolicy";
+import { cancellationFaq } from "@/data/bookingPolicy";
 import { useTranslation } from "react-i18next";
 import { HelpCircle, MessageCircle } from "lucide-react";
 import Link from "@/components/LocalizedLink";
@@ -13,10 +15,11 @@ const paragraphClass = "text-muted-foreground text-sm md:text-base leading-relax
 export default function VipToursContent() {
   const { t, i18n } = useTranslation();
   const page = vipToursCopy(i18n.language);
+  const faqItems = [...page.faq, cancellationFaq(t)];
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: page.faq.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })),
+    mainEntity: faqItems.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })),
   };
   return <main>
     <section className="px-4 pt-28 md:pt-36 pb-10 md:pb-14 bg-background">
@@ -36,6 +39,7 @@ export default function VipToursContent() {
         </div>
         <p className={paragraphClass}><RichText text={page.priceNote} /></p>
         <p className={paragraphClass}>{page.included}</p>
+        <p className={paragraphClass}>{t("bookingInfo.tourIncludes")}</p>
         <p className="flex flex-wrap gap-x-6 gap-y-3 text-sm">
           {page.links.map((link) => <Link key={link.to} to={link.to} className="text-primary underline underline-offset-4 hover:text-primary/80">{link.label}</Link>)}
         </p>
@@ -46,7 +50,7 @@ export default function VipToursContent() {
       <div className="container mx-auto max-w-3xl">
         <h2 className="font-display text-3xl md:text-5xl font-bold text-center mb-10 md:mb-14">{page.faqTitle}</h2>
         <Accordion type="single" collapsible className="w-full">
-          {page.faq.map((item, i) => <AccordionItem key={item.q} value={`item-${i}`} className="border-b border-border">
+          {faqItems.map((item, i) => <AccordionItem key={item.q} value={`item-${i}`} className="border-b border-border">
             <AccordionTrigger className="text-start py-4 md:py-5 hover:no-underline group">
               <div className="flex items-start gap-3">
                 <HelpCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
@@ -66,6 +70,7 @@ export default function VipToursContent() {
             {t("cta.whatsapp")}
           </Button>
         </a>
+        <CancellationPolicy />
       </div>
     </section>
   </main>;

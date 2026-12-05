@@ -14,6 +14,8 @@ import ar from "@/i18n/locales/ar";
 
 const locales = { en, el, de, es, fr, it: itLocale, he, ar } as Record<string, any>;
 
+const policy = (locale: any) => ({ question: locale.bookingInfo.cancellationTitle, answer: locale.bookingInfo.cancellationText.replace("{{transferHours}}", "24").replace("{{dayTripHours}}", "48") });
+
 const items = (locale: any) =>
   [1, 2, 3, 4, 5, 6].map((i) => ({
     question: locale.homeFaq.items[`q${i}`],
@@ -84,7 +86,7 @@ describe("homepage FAQ and metadata in eight languages", () => {
     });
 
     it(`${language}: the homepage renders exactly those six Q&As in one FAQ graph`, async () => {
-      const list = items(locale);
+      const list = [...items(locale), policy(locale)];
       const rendered = await renderHomeFaq(language, locale, true);
       expect(rendered.faqGraphs).toHaveLength(1);
       expect(rendered.faqGraphs[0].mainEntity).toEqual(
@@ -96,17 +98,17 @@ describe("homepage FAQ and metadata in eight languages", () => {
       );
       expect(rendered.questions).toEqual(list.map((entry) => entry.question));
       expect(rendered.answers).toEqual(list.map((entry) => entry.answer));
-      expect(rendered.container.querySelectorAll('[role="region"][data-state="closed"]')).toHaveLength(6);
+      expect(rendered.container.querySelectorAll('[role="region"][data-state="closed"]')).toHaveLength(7);
       expect(rendered.container.querySelector("[data-prerendered-answer]")).toBeNull();
     });
 
     it(`${language}: other pages keep the shared eight Q&As`, async () => {
       const rendered = await renderHomeFaq(language, locale, false);
       expect(rendered.faqGraphs).toHaveLength(1);
-      expect(rendered.faqGraphs[0].mainEntity).toHaveLength(8);
-      expect(rendered.questions).toHaveLength(8);
+      expect(rendered.faqGraphs[0].mainEntity).toHaveLength(9);
+      expect(rendered.questions).toHaveLength(9);
       expect(rendered.questions).toEqual(
-        [1, 2, 3, 4, 5, 6, 7, 8].map((i) => locale.faq.items[`q${i}`]),
+        [...[1, 2, 3, 4, 5, 6, 7, 8].map((i) => locale.faq.items[`q${i}`]), policy(locale).question],
       );
     });
   }

@@ -1,3 +1,4 @@
+import CancellationPolicy from "@/components/CancellationPolicy";
 import OptimizedImage from "@/components/OptimizedImage";
 import { useState } from "react";
 import { motion } from "framer-motion";
@@ -68,6 +69,7 @@ const PrivateTours = () => {
           <motion.p variants={fadeUp} custom={2} className="text-muted-foreground mt-4 max-w-2xl mx-auto text-sm md:text-base px-2">
             {t("tours.subtitle")}
           </motion.p>
+          <p className="text-muted-foreground mt-3 max-w-2xl mx-auto text-sm leading-relaxed">{t("bookingInfo.tourIncludes")}</p>
         </motion.div>
         <motion.div
           initial="hidden"
@@ -118,6 +120,7 @@ const PrivateTours = () => {
                 {t("tours.cta")}
               </Button>
           </a>
+          <CancellationPolicy />
         </motion.div>
       </div>
 
@@ -159,6 +162,7 @@ const PrivateTours = () => {
                     {t("tours.cta")}
                   </Button>
                 </a>
+                <CancellationPolicy />
               </div>
             </>
           )}

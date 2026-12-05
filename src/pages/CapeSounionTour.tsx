@@ -1,3 +1,5 @@
+import CancellationPolicy from "@/components/CancellationPolicy";
+import { cancellationFaq } from "@/data/bookingPolicy";
 import SiteFooter from "@/components/SiteFooter";
 import RelatedTravelLinks from "@/components/RelatedTravelLinks";
 import PageHead from "@/components/PageHead";
@@ -42,7 +44,7 @@ const CapeSounionTour = () => {
   const faqItems = (t("seoUi.tourFaqs.sounionTour", { returnObjects: true }) as { q: string; a: string }[]).map((item, index) => index === 1 ? {
     q: t("sounionTour.durationQuestion", { tour: t("sounionTour.title") }),
     a: t("sounionTour.durationAnswer", { duration: t("sounionTour.durationVal") }),
-  } : item);
+  } : item).concat(cancellationFaq(t));
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -186,6 +188,7 @@ const CapeSounionTour = () => {
                 </li>
               ))}
             </ul>
+            <p className="mt-4 text-sm text-muted-foreground leading-relaxed">{t("bookingInfo.tourIncludes")}</p>
           </div>
         </section>
 
@@ -225,6 +228,7 @@ const CapeSounionTour = () => {
                   {t("sounionTour.cta")}
                 </Button>
               </a>
+              <CancellationPolicy />
             </div>
           </div>
         </section>
@@ -272,6 +276,7 @@ const CapeSounionTour = () => {
                 {t("sounionTour.cta")}
               </Button>
             </a>
+            <CancellationPolicy />
           </div>
         </section>
         <RelatedTravelLinks current={url.replace(SITE_URL, "")} />

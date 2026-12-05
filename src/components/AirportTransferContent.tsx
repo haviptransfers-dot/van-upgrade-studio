@@ -1,3 +1,5 @@
+import CancellationPolicy from "@/components/CancellationPolicy";
+import { cancellationFaq } from "@/data/bookingPolicy";
 import { Fragment, lazy, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import { HelpCircle, MessageCircle } from "lucide-react";
@@ -37,10 +39,11 @@ export default function AirportTransferContent() {
   const { t } = useTranslation();
   const page = t("airportPage", { returnObjects: true }) as AirportPage;
   if (!page || typeof page !== "object" || !Array.isArray(page.sections)) return null;
+  const faqItems = [...page.faq, cancellationFaq(t)];
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: page.faq.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })),
+    mainEntity: faqItems.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })),
   };
   const bookingIndex = page.sections.length - 1;
   return <main>
@@ -68,7 +71,7 @@ export default function AirportTransferContent() {
       <div className="container mx-auto max-w-3xl">
         <h2 className="font-display text-3xl md:text-5xl font-bold text-center mb-10 md:mb-14">{page.faqTitle}</h2>
         <Accordion type="single" collapsible className="w-full">
-          {page.faq.map((item, i) => <AccordionItem key={item.q} value={`item-${i}`} className="border-b border-border">
+          {faqItems.map((item, i) => <AccordionItem key={item.q} value={`item-${i}`} className="border-b border-border">
             <AccordionTrigger className="text-start py-4 md:py-5 hover:no-underline group">
               <div className="flex items-start gap-3">
                 <HelpCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
@@ -90,6 +93,7 @@ export default function AirportTransferContent() {
             {t("cta.whatsapp")}
           </Button>
         </a>
+        <CancellationPolicy />
       </div>
     </section>
   </main>;

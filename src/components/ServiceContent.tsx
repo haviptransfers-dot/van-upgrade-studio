@@ -1,3 +1,4 @@
+import { cancellationFaq } from "@/data/bookingPolicy";
 import { useHomeExtra } from "@/lib/homeExtra";
 import { useTranslation } from "react-i18next";
 import Link from "./LocalizedLink";
@@ -19,8 +20,12 @@ export default function ServiceContent({ port = false, home = false }: { port?: 
   const { t } = useTranslation();
   const homeExtra = useHomeExtra(home);
   const sections = t(`seoContent.${port ? "piraeusSections" : "homeSections"}`, { returnObjects: true }) as ServiceSection[];
-  const piraeusFaq = port ? t("seoContent.piraeusFaq", { returnObjects: true }) as { question: string; answer: string }[] : [];
+  const piraeusFaq = port ? [...(t("seoContent.piraeusFaq", { returnObjects: true }) as { question: string; answer: string }[])] : [];
   if (!Array.isArray(sections)) return null;
+  if (port) {
+    const policy = cancellationFaq(t);
+    piraeusFaq.push({ question: policy.q, answer: policy.a });
+  }
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",

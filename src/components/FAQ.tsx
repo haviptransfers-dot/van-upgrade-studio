@@ -1,3 +1,4 @@
+import { cancellationFaq } from "@/data/bookingPolicy";
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import { HelpCircle } from "lucide-react";
@@ -17,7 +18,7 @@ const fadeUp = {
   }),
 };
 
-/** The homepage shows its own six approved Q&As; every other page keeps the shared eight. */
+/** Existing page FAQs plus the shared owner-confirmed cancellation policy. */
 const HOME_KEYS = ["q1", "a1", "q2", "a2", "q3", "a3", "q4", "a4", "q5", "a5", "q6", "a6"];
 const SHARED_KEYS = ["q1", "a1", "q2", "a2", "q3", "a3", "q4", "a4", "q5", "a5", "q6", "a6", "q7", "a7", "q8", "a8"];
 
@@ -30,6 +31,8 @@ export default function FAQ({ home = false }: { home?: boolean }) {
   for (let i = 0; i < keys.length; i += 2) {
     faqItems.push({ q: t(`${prefix}.items.${keys[i]}`), a: t(`${prefix}.items.${keys[i + 1]}`) });
   }
+
+  faqItems.push(cancellationFaq(t));
 
   const jsonLd = {
     "@context": "https://schema.org",

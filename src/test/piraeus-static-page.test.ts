@@ -11,6 +11,8 @@ import itLocale from "@/i18n/locales/it";
 import he from "@/i18n/locales/he";
 import ar from "@/i18n/locales/ar";
 
+const policy = (locale: any) => ({ question: locale.bookingInfo.cancellationTitle, answer: locale.bookingInfo.cancellationText.replace("{{transferHours}}", "24").replace("{{dayTripHours}}", "48") });
+
 const locales = { en, el, de, es, fr, it: itLocale, he, ar } as Record<string, any>;
 
 describe.each(Object.entries(locales))("prerendered Piraeus page in %s", (language, locale) => {
@@ -23,7 +25,7 @@ describe.each(Object.entries(locales))("prerendered Piraeus page in %s", (langua
       .filter((graph) => graph["@type"] === "FAQPage");
 
     expect(faqGraphs).toHaveLength(1);
-    expect(faqGraphs[0].mainEntity).toEqual(locale.seoContent.piraeusFaq.map((item: any) => ({
+    expect(faqGraphs[0].mainEntity).toEqual([...locale.seoContent.piraeusFaq, policy(locale)].map((item: any) => ({
       "@type": "Question",
       name: item.question,
       acceptedAnswer: { "@type": "Answer", text: item.answer },

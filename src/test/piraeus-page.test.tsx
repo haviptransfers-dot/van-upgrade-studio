@@ -15,6 +15,8 @@ import itLocale from "@/i18n/locales/it";
 import he from "@/i18n/locales/he";
 import ar from "@/i18n/locales/ar";
 
+const policy = (locale: any) => ({ question: locale.bookingInfo.cancellationTitle, answer: locale.bookingInfo.cancellationText.replace("{{transferHours}}", "24").replace("{{dayTripHours}}", "48") });
+
 const locales = { en, el, de, es, fr, it: itLocale, he, ar } as Record<string, any>;
 const guidePaths = [
   "/blog/athens-airport-to-piraeus-port-transport-options/",
@@ -86,11 +88,11 @@ describe.each(Object.entries(locales))("Piraeus page content in %s", (language, 
     const container = document.createElement("div");
     container.innerHTML = html;
 
-    const visibleQuestions = Array.from(container.querySelectorAll("h3")).slice(-6).map((item) => item.textContent);
-    expect(visibleQuestions).toEqual(locale.seoContent.piraeusFaq.map((item: any) => item.question));
+    const visibleQuestions = Array.from(container.querySelectorAll("h3")).slice(-7).map((item) => item.textContent);
+    expect(visibleQuestions).toEqual([...locale.seoContent.piraeusFaq, policy(locale)].map((item: any) => item.question));
     const schema = JSON.parse(container.querySelector('script[type="application/ld+json"]')?.textContent ?? "{}");
     expect(schema["@type"]).toBe("FAQPage");
-    expect(schema.mainEntity).toEqual(locale.seoContent.piraeusFaq.map((item: any) => ({
+    expect(schema.mainEntity).toEqual([...locale.seoContent.piraeusFaq, policy(locale)].map((item: any) => ({
       "@type": "Question",
       name: item.question,
       acceptedAnswer: { "@type": "Answer", text: item.answer },

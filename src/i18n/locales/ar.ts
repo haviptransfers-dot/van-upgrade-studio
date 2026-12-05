@@ -380,9 +380,10 @@ export default {
     }
   ]
 },
+  bookingInfo: {"cancellationTitle": "سياسة الإلغاء", "cancellationText": "إلغاء مجاني حتى {{transferHours}} ساعة قبل الاستلام لخدمات النقل، وحتى {{dayTripHours}} ساعة قبل الاستلام للرحلات اليومية.", "meetingPoint": "نقطة اللقاء: ينتظرك السائق في صالة الوصول حاملاً لافتة باسمك. {{waitingHours}} ساعة انتظار مجانية.", "luggage": "الأمتعة: حتى {{suitcases}} حقائب سفر", "tourIncludes": "يشمل السعر المركبة الخاصة والسائق والوقود. تذاكر الدخول غير مشمولة. سائقك ليس مرشداً سياحياً مرخصاً."},
   nav: {
     services: "الخدمات",
-    tagline: "نقل VIP",
+    tagline: "H&A Tours EE",
     fleet: "الأسطول",
     gallery: "المعرض",
     about: "من نحن",
@@ -395,7 +396,7 @@ export default {
     title1: "نقل فاخر",
     title2: "في أثينا",
     subtitle: "اختبر اليونان بأناقة مع مرسيدس Vito VIP. خدمات نقل من المطار والميناء وجولات خاصة ونقل VIP.",
-    whatsapp: "عرض سعر عبر واتساب",
+    whatsapp: "احجز عبر WhatsApp",
     call: "اتصل بنا",
     exploreTours: "استكشف جولاتنا",
   },

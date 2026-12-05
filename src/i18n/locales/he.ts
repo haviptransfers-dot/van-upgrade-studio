@@ -380,9 +380,10 @@ export default {
     }
   ]
 },
+  bookingInfo: {"cancellationTitle": "מדיניות ביטול", "cancellationText": "ביטול חינם עד {{transferHours}} שעות לפני האיסוף להסעות, ועד {{dayTripHours}} שעות לפני האיסוף לטיולי יום.", "meetingPoint": "נקודת מפגש: הנהג ממתין באולם הנוסעים הנכנסים עם שלט הנושא את שמכם. {{waitingHours}} שעה של המתנה חינם.", "luggage": "מטען: עד {{suitcases}} מזוודות", "tourIncludes": "המחיר כולל רכב פרטי, נהג ודלק. כרטיסי כניסה אינם כלולים. הנהג שלכם אינו מדריך מורשה."},
   nav: {
     services: "שירותים",
-    tagline: "העברות VIP",
+    tagline: "H&A Tours EE",
     fleet: "צי רכב",
     gallery: "גלריה",
     about: "אודות",
@@ -395,7 +396,7 @@ export default {
     title1: "הסעות יוקרה",
     title2: "באתונה",
     subtitle: "חוו את יוון בסטייל עם מרצדס Vito VIP שלנו. הסעות משדה התעופה, מהנמל, סיורים פרטיים והסעות VIP.",
-    whatsapp: "הצעת מחיר בוואטסאפ",
+    whatsapp: "הזמינו דרך WhatsApp",
     call: "התקשרו אלינו",
     exploreTours: "גלה את הסיורים שלנו",
   },

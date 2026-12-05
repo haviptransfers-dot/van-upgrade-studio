@@ -1,5 +1,7 @@
 # Roadmap
 
+- [done] Dec 5 workspace brief: menu brand, booking button wording, transfer per-vehicle heading, arrivals meeting point, luggage capacity, tour inclusions and matching cancellation FAQ/booking text in eight languages. 766 tests pass; eight mobile homepages and transfer/tour HTML verified; real 01:30 calculator pickup stays €105 with matching WhatsApp draft. Preview build OK. No new scripts/widgets/forms/dependencies, prices unchanged, not published.
+
 - [done] Dec 4 focused wording: Greek Athens duration “3 ώρες” in calculator/cards/WhatsApp, shared Piraeus €55 offer name, and llms.txt route/tour prices. Titles, brand and dependencies unchanged. 144 focused tests pass; mobile Greek booking links, all eight rendered Piraeus offer graphs and served llms.txt verified; preview build OK. Not published; mobile PageSpeed ≥90 remains unmeasured.
 
 - [done] Dec 4 branding brief: exact business name and Instagram/YouTube across eight languages, homepage-only Private Tours destinations, shared calculator child-seat link, plain-text linked homepage fares; 709 tests pass, preview build OK, eight-language calculator/browser flows verified with mobile/desktop screenshots and no runtime errors. Review quotes untouched. No scripts/widgets/dependencies added; not published. Backend brand strings saved without deploying functions.

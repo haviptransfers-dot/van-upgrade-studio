@@ -380,9 +380,10 @@ export default {
     }
   ]
 },
+  bookingInfo: {"cancellationTitle": "Política de cancelación", "cancellationText": "Cancelación gratuita hasta {{transferHours}} horas antes de la recogida para traslados y hasta {{dayTripHours}} horas antes para excursiones de un día.", "meetingPoint": "Punto de encuentro: tu conductor espera en la sala de llegadas con un cartel con tu nombre. {{waitingHours}} hora de espera gratuita.", "luggage": "Equipaje: hasta {{suitcases}} maletas", "tourIncludes": "El precio incluye el vehículo privado, el conductor y el combustible. Las entradas no están incluidas. Tu conductor no es un guía autorizado."},
   nav: {
     services: "Servicios",
-    tagline: "Traslados VIP",
+    tagline: "H&A Tours EE",
     fleet: "Flota",
     gallery: "Galería",
     about: "Nosotros",
@@ -395,7 +396,7 @@ export default {
     title1: "Transfers de Lujo",
     title2: "en Atenas",
     subtitle: "Vive Grecia con estilo en nuestro Mercedes Vito VIP. Traslados al aeropuerto, recogidas en puerto, tours privados y transporte VIP.",
-    whatsapp: "Presupuesto por WhatsApp",
+    whatsapp: "Reservar por WhatsApp",
     call: "Llámanos",
     exploreTours: "Descubra Nuestros Tours",
   },
