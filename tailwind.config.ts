@@ -4,7 +4,7 @@ export default {
   darkMode: ["class"],
   // Only shipped UI contributes utilities; unused template controls and tests do not.
   content: ["./src/**/*.{ts,tsx}", "!./src/test/**", "!./src/**/*.test.{ts,tsx}", "!./src/components/ui/**",
-    "./src/components/ui/{button,accordion,dialog,dropdown-menu}.tsx"],
+    "./src/components/ui/{button,accordion,dialog,dropdown-menu,calendar,popover}.tsx"],
   prefix: "",
   theme: {
     container: {

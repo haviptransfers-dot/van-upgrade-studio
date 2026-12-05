@@ -8,6 +8,7 @@ import { bookingDefaults, bookingFare, bookingServices, bookingReference, netlif
 import { calculatorEmailUrl } from '@/lib/calculatorBooking';
 import { linkPath } from '@/lib/languagePaths';
 import CancellationPolicy from '@/components/CancellationPolicy';
+import BookingDatePicker from '@/components/BookingDatePicker';
 import { phoneCountries, phoneCountryLabels, internationalBookingPhone } from '@/data/phoneCountries';
 
 export default function TransferBookingForm({hideChildSeats = false}: {hideChildSeats?: boolean}) {
@@ -65,7 +66,8 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
       }
       setErrors(next);
       const first = Object.keys(next)[0];
-      document.getElementById(`booking-${first}`)?.focus();
+      const focusId = first === 'date' && window.innerWidth < 768 ? 'booking-date-mobile' : `booking-${first}`;
+      document.getElementById(focusId)?.focus();
       return;
     }
     if (honeypot) return;
@@ -107,7 +109,7 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
           </div>
           <div className="flex items-center justify-between gap-4"><span className="text-xs text-muted-foreground flex items-start gap-2"><Moon className="text-primary w-4 h-4 shrink-0" />{t('calc.nightRate').replace(/00:00\s*[–-]\s*05:00/, '\u206600:00–05:00\u2069').replace('+€20', '\u2066+€20\u2069')}</span><Button type="button" role="switch" aria-checked={night} aria-label={t('calc.nightRate')} onClick={() => setNight(value => !value)} className={`relative h-6 w-12 p-0 rounded-full shrink-0 ${night ? 'bg-primary' : 'bg-muted hover:bg-muted/80'}`}><span className={`absolute top-0.5 start-0.5 h-5 w-5 rounded-full bg-foreground transition-transform ${night ? 'translate-x-6 rtl:-translate-x-6' : ''}`} /></Button></div>
         </div>
-        <div className="grid grid-cols-2 gap-3 min-w-0">{input('date', 'date', copy.date, 'date')}{input('time', 'time', t('calc.pickupTime'), 'time')}</div>
+        <div className="grid grid-cols-2 gap-3 min-w-0"><BookingDatePicker value={fields.date} onChange={value => update('date', value)} label={copy.date} language={i18n.language} error={errors.date} />{input('time', 'time', t('calc.pickupTime'), 'time')}</div>
         <div className="border border-primary/60 rounded-md px-4 py-3 md:px-5 md:py-5 text-center bg-primary/5" aria-live="polite" aria-atomic="true">
           <p className="font-display text-4xl md:text-5xl font-bold text-primary leading-none"><bdi>€{total}</bdi></p><p className="mt-2 text-[11px] text-muted-foreground">{t('calc.fixedPrice')} · {t('calc.perVehicle')}</p>{night && <p className="mt-2 text-xs text-primary">{t('calc.nightIncluded')}</p>}
         </div>

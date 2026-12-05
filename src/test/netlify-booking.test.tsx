@@ -51,7 +51,7 @@ describe('Netlify booking destination', () => {
     await renderForm();
     fireEvent.change(screen.getByRole('combobox', {name: 'Phone country'}), {target: {value: 'GB'}});
     for (const [id, value] of Object.entries({date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '07700 900123', pickup: 'Example Hotel'})) {
-      const input = document.getElementById(`booking-${id}`);
+      const input = document.getElementById(id === 'date' ? 'booking-date-mobile' : `booking-${id}`);
       if (!input) throw new Error(`Missing input: ${id}`);
       fireEvent.change(input, {target: {value}});
     }
@@ -69,7 +69,7 @@ describe('Netlify booking destination', () => {
     const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
     await renderForm();
     for (const [id, value] of Object.entries({date: '2099-12-12', time: '01:30', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', pickup: 'Example Hotel'})) {
-      const input = document.getElementById(`booking-${id}`);
+      const input = document.getElementById(id === 'date' ? 'booking-date-mobile' : `booking-${id}`);
       if (!input) throw new Error(`Missing input: ${id}`);
       fireEvent.change(input, {target: {value}});
     }
@@ -90,5 +90,23 @@ describe('Netlify booking destination', () => {
     time.showPicker = showPicker;
     fireEvent.click(time);
     expect(showPicker).toHaveBeenCalledTimes(1);
+  });
+  it('uses a calendar-selected desktop date in the booking and WhatsApp draft', async () => {
+    const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
+    await renderForm();
+    fireEvent.click(screen.getByRole('button', {name: 'Date'}));
+    fireEvent.click(screen.getByRole('button', {name: 'Go to next month'}));
+    fireEvent.click(screen.getByRole('gridcell', {name: '15'}));
+    const expected = booking.localDate(new Date(new Date().getFullYear(), new Date().getMonth() + 1, 15));
+    for (const [id, value] of Object.entries({time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', pickup: 'Example Hotel'})) {
+      const input = document.getElementById(`booking-${id}`);
+      if (!input) throw new Error(`Missing input: ${id}`);
+      fireEvent.change(input, {target: {value}});
+    }
+    const href = screen.getByRole('link', {name: /BOOK VIA WHATSAPP/i}).getAttribute('href');
+    expect(new URL(href ?? '').searchParams.get('text')).toContain(expected);
+    fireEvent.click(screen.getByRole('button', {name: 'BOOK NOW'}));
+    await waitFor(() => expect(send).toHaveBeenCalled());
+    expect(send.mock.calls[0]?.[0].get('date')).toBe(expected);
   });
 });
