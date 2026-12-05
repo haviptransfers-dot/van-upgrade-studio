@@ -46,6 +46,25 @@ describe('Netlify booking destination', () => {
     expect(send).not.toHaveBeenCalled();
     expect(screen.getAllByRole('alert')).toHaveLength(6);
   });
+  it('uses the selected country code in WhatsApp, email and the submitted booking', async () => {
+    const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
+    await renderForm();
+    fireEvent.change(screen.getByRole('combobox', {name: 'Phone country'}), {target: {value: 'GB'}});
+    for (const [id, value] of Object.entries({date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '07700 900123', pickup: 'Example Hotel'})) {
+      const input = document.getElementById(`booking-${id}`);
+      if (!input) throw new Error(`Missing input: ${id}`);
+      fireEvent.change(input, {target: {value}});
+    }
+    for (const name of [/BOOK VIA WHATSAPP/i, /Book by email/i]) {
+      const href = screen.getByRole('link', {name}).getAttribute('href');
+      expect(href).toBeTruthy();
+      const url = new URL(href ?? '');
+      expect(url.searchParams.get(name.source.includes('WHATSAPP') ? 'text' : 'body')).toContain('+44 7700 900123');
+    }
+    fireEvent.click(screen.getByRole('button', {name: 'BOOK NOW'}));
+    await waitFor(() => expect(send).toHaveBeenCalled());
+    expect(send.mock.calls[0]?.[0].get('phone')).toBe('+44 7700 900123');
+  });
   it('keeps requests and the reference in the summary after an accepted submission', async () => {
     const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
     await renderForm();

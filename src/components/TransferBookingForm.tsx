@@ -8,6 +8,7 @@ import { bookingDefaults, bookingFare, bookingServices, bookingReference, netlif
 import { calculatorEmailUrl } from '@/lib/calculatorBooking';
 import { linkPath } from '@/lib/languagePaths';
 import CancellationPolicy from '@/components/CancellationPolicy';
+import { phoneCountries, phoneCountryLabels, internationalBookingPhone } from '@/data/phoneCountries';
 
 export default function TransferBookingForm({hideChildSeats = false}: {hideChildSeats?: boolean}) {
   const {t, i18n} = useTranslation();
@@ -17,7 +18,12 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
   const [night, setNight] = useState(false);
   const [seats, setSeats] = useState<SeatType[]>([]);
   const [luggage, setLuggage] = useState(bookingDefaults.luggage);
+  const [phoneCountry, setPhoneCountry] = useState('GR');
+  const selectedCountry = phoneCountries.find(item => item.country === phoneCountry) ?? phoneCountries[0];
+  const countryNames = new Intl.DisplayNames([i18n.language], {type: 'region'});
+  const countries = phoneCountries.map(item => ({...item, label: countryNames.of(item.country) ?? item.country})).sort((a, b) => a.label.localeCompare(b.label, i18n.language));
   const [fields, setFields] = useState({date: '', time: '', name: '', email: '', phone: '', pickup: '', flight: '', requests: ''});
+  const fullPhone = internationalBookingPhone(fields.phone, selectedCountry.dialCode, selectedCountry.country);
   const [honeypot, setHoneypot] = useState('');
   const [reference, setReference] = useState('');
   const [errors, setErrors] = useState<Record<string, string>>({});
@@ -32,7 +38,7 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
     [t('calc.email.price'), `€${total}`], [copy.seats, `${seats.length}${seatDescription ? ` — ${seatDescription}` : ''}`], [copy.luggage, String(luggage)],
   ];
   const message = [t('calc.priceList.waMsg', {item: serviceLabel, price: `€${total}`}), ...summary.slice(1).map(([key, value]) => `${key}: ${value}`),
-    `${t('chat.bookingName')}: ${fields.name}`, `${t('chat.bookingEmail')}: ${fields.email}`, `${t('chat.bookingPhone')}: ${fields.phone}`,
+    `${t('chat.bookingName')}: ${fields.name}`, `${t('chat.bookingEmail')}: ${fields.email}`, `${t('chat.bookingPhone')}: ${fullPhone}`,
     `${copy.pickup}: ${fields.pickup}`, `${copy.flight}: ${fields.flight}`, `${copy.requests}: ${fields.requests}`,
     ...(reference ? [`${copy.reference}: ${reference}`] : []),
   ].join('\n');
@@ -49,7 +55,7 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (status === 'sending') return;
-    const parsed = transferBookingSchema.safeParse({...fields, service, passengers, night, seats, luggage});
+    const parsed = transferBookingSchema.safeParse({...fields, phone: fullPhone, service, passengers, night, seats, luggage});
     if (!parsed.success) {
       const next: Record<string, string> = {};
       for (const issue of parsed.error.issues) {
@@ -106,7 +112,19 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
           <p className="font-display text-4xl md:text-5xl font-bold text-primary leading-none"><bdi>€{total}</bdi></p><p className="mt-2 text-[11px] text-muted-foreground">{t('calc.fixedPrice')} · {t('calc.perVehicle')}</p>{night && <p className="mt-2 text-xs text-primary">{t('calc.nightIncluded')}</p>}
         </div>
         {input('name', 'name', t('chat.bookingName'), 'text', true, undefined, 200)}
-        <div className="grid grid-cols-2 gap-3">{input('email', 'email', t('chat.bookingEmail'), 'email', true, undefined, 200)}{input('phone', 'phone', t('chat.bookingPhone'), 'tel', true, '+30 …', 50)}</div>
+        <div className="grid grid-cols-2 gap-3">{input('email', 'email', t('chat.bookingEmail'), 'email', true, undefined, 200)}<div className="min-w-0">
+          <label htmlFor="booking-phone" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{t('chat.bookingPhone')} *</label>
+          <div className="flex min-w-0 gap-1.5" dir="ltr">
+            <div className="relative w-20 md:w-24 shrink-0 rounded-md focus-within:ring-2 focus-within:ring-ring">
+              <select id="booking-phone-country" aria-label={phoneCountryLabels[i18n.language.split('-')[0]] ?? phoneCountryLabels.en} value={phoneCountry} onChange={event => setPhoneCountry(event.target.value)} className="absolute inset-0 z-10 w-full h-full opacity-0 cursor-pointer" autoComplete="tel-country-code">
+                {countries.map(item => <option key={item.country} value={item.country}>{item.label} ({item.dialCode})</option>)}
+              </select>
+              <div className="h-10 md:h-11 flex items-center gap-1 rounded-md border border-input bg-background px-2 text-xs" aria-hidden="true"><span className="min-w-0 flex-1">{selectedCountry.dialCode}</span><ChevronDown className="w-3 h-3 shrink-0 text-primary" /></div>
+            </div>
+            <Input id="booking-phone" name="phone" type="tel" inputMode="tel" value={fields.phone} onChange={event => update('phone', event.target.value)} required maxLength={50} autoComplete="tel-national" placeholder="…" aria-invalid={Boolean(errors.phone)} aria-describedby={errors.phone ? 'booking-phone-error' : undefined} className={`h-10 md:h-11 min-w-0 flex-1 px-2 ${errors.phone ? 'border-destructive' : ''}`} />
+          </div>
+          {errors.phone && <p id="booking-phone-error" role="alert" className="mt-1.5 text-xs text-destructive">{errors.phone}</p>}
+        </div></div>
         {input('pickup', 'pickup-address', copy.pickup, 'text', true, copy.addressPlaceholder)}
         {input('flight', 'flight-ship', copy.flight, 'text', false, undefined, 100)}
         <div className="pt-2"><h3 className="font-display text-lg">{copy.seats}</h3><p className="text-xs text-primary mt-1">{copy.freeSeats}</p>
