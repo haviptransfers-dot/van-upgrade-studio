@@ -1,0 +1,133 @@
+import { useState, type FormEvent } from 'react';
+import { useTranslation } from 'react-i18next';
+import { CheckCircle2, ChevronDown, Loader2, MessageCircle, Minus, Moon, Plus, Mail } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { bookingFormCopy } from '@/data/bookingFormCopy';
+import { bookingDefaults, bookingFare, bookingServices, bookingReference, netlifyBookingBody, NetlifyPreviewError, nightBookingTime, seatTypes, seatWeights, submitNetlifyBooking, transferBookingSchema, localDate, type BookingService, type SeatType } from '@/lib/transferBooking';
+import { calculatorEmailUrl } from '@/lib/calculatorBooking';
+import { linkPath } from '@/lib/languagePaths';
+import CancellationPolicy from '@/components/CancellationPolicy';
+
+export default function TransferBookingForm({hideChildSeats = false}: {hideChildSeats?: boolean}) {
+  const {t, i18n} = useTranslation();
+  const copy = bookingFormCopy(i18n.language);
+  const [service, setService] = useState<BookingService>(bookingDefaults.service);
+  const [passengers, setPassengers] = useState(bookingDefaults.passengers);
+  const [night, setNight] = useState(false);
+  const [seats, setSeats] = useState<SeatType[]>([]);
+  const [luggage, setLuggage] = useState(bookingDefaults.luggage);
+  const [fields, setFields] = useState({date: '', time: '', name: '', email: '', phone: '', pickup: '', flight: '', requests: ''});
+  const [honeypot, setHoneypot] = useState('');
+  const [reference, setReference] = useState('');
+  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [status, setStatus] = useState<'idle' | 'sending' | 'saved' | 'failed' | 'preview'>('idle');
+  const total = bookingFare(service, passengers, night);
+  const tour = bookingServices.indexOf(service) >= 6;
+  const serviceLabel = t(`calc.services.${service}`);
+  const seatDescription = seats.map(type => `${copy[type]} (${seatWeights[type]})`).join(', ');
+  const summary = [
+    [t('calc.selectService'), serviceLabel], [copy.date, fields.date], [t('calc.pickupTime'), fields.time],
+    [t('calc.passengers'), String(passengers)], [t('calc.nightRate'), t(night ? 'calc.email.yes' : 'calc.email.no')],
+    [t('calc.email.price'), `€${total}`], [copy.seats, `${seats.length}${seatDescription ? ` — ${seatDescription}` : ''}`], [copy.luggage, String(luggage)],
+  ];
+  const message = [t('calc.priceList.waMsg', {item: serviceLabel, price: `€${total}`}), ...summary.slice(1).map(([key, value]) => `${key}: ${value}`),
+    `${t('chat.bookingName')}: ${fields.name}`, `${t('chat.bookingEmail')}: ${fields.email}`, `${t('chat.bookingPhone')}: ${fields.phone}`,
+    `${copy.pickup}: ${fields.pickup}`, `${copy.flight}: ${fields.flight}`, `${copy.requests}: ${fields.requests}`,
+    ...(reference ? [`${copy.reference}: ${reference}`] : []),
+  ].join('\n');
+  const whatsappUrl = `https://wa.me/306949393700?text=${encodeURIComponent(message)}`;
+  const emailDraft = new URL(calculatorEmailUrl({service: serviceLabel, passengers, night, total, time: fields.time}, t('calc.email', {returnObjects: true}) as Parameters<typeof calculatorEmailUrl>[1]));
+  emailDraft.searchParams.set('body', message);
+  const emailUrl = emailDraft.toString();
+  const update = (key: keyof typeof fields, value: string) => {
+    setFields(previous => ({...previous, [key]: value}));
+    setErrors(previous => {const next = {...previous}; delete next[key]; return next;});
+    if (key === 'time') setNight(nightBookingTime(value));
+    if (status === 'failed' || status === 'preview') setStatus('idle');
+  };
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (status === 'sending') return;
+    const parsed = transferBookingSchema.safeParse({...fields, service, passengers, night, seats, luggage});
+    if (!parsed.success) {
+      const next: Record<string, string> = {};
+      for (const issue of parsed.error.issues) {
+        const key = String(issue.path[0]);
+        const value = fields[key as keyof typeof fields];
+        next[key] = !value?.trim() ? copy.required : key === 'date' ? copy.invalidDate : key === 'time' ? copy.invalidTime : key === 'name' ? t('chat.bookingErrName') : key === 'email' ? t('chat.bookingErrEmail') : key === 'phone' ? t('chat.bookingErrPhone') : copy.required;
+      }
+      setErrors(next);
+      const first = Object.keys(next)[0];
+      document.getElementById(`booking-${first}`)?.focus();
+      return;
+    }
+    if (honeypot) return;
+    const bookingRef = reference || bookingReference();
+    setReference(bookingRef); setErrors({}); setStatus('sending');
+    try {
+      await submitNetlifyBooking(netlifyBookingBody(parsed.data, bookingRef, serviceLabel, i18n.language, honeypot));
+      setStatus('saved');
+    } catch (error) {setStatus(error instanceof NetlifyPreviewError ? 'preview' : 'failed');}
+  }
+  const input = (key: keyof typeof fields, name: string, label: string, type = 'text', required = true, placeholder?: string, maxLength = 300) => <div className="min-w-0">
+    <label htmlFor={`booking-${key}`} className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{label}{required && ' *'}</label>
+    <Input id={`booking-${key}`} name={name} type={type} value={fields[key]} onChange={event => update(key, event.target.value)} required={required} maxLength={maxLength} placeholder={placeholder} min={type === 'date' ? localDate() : undefined} autoComplete={['name', 'email'].includes(key) ? key : key === 'phone' ? 'tel' : 'off'} aria-invalid={Boolean(errors[key])} aria-describedby={errors[key] ? `booking-${key}-error` : undefined} dir={['time', 'date', 'email', 'phone'].includes(key) ? 'ltr' : undefined} className={`h-10 md:h-11 min-w-0 ${errors[key] ? 'border-destructive' : ''}`} />
+    {errors[key] && <p id={`booking-${key}-error`} role="alert" className="mt-1.5 text-xs text-destructive">{errors[key]}</p>}
+  </div>;
+  const numericButtons = (name: string, count: number, selected: number, onSelect: (number: number) => void, grid: string) => <div className={`grid ${grid} gap-2 mt-3`} role="group" aria-label={name}>
+    {Array.from({length: count}, (_, number) => <Button key={number} type="button" variant="outline" aria-pressed={number === selected} onClick={() => onSelect(number)} className={`h-10 border-primary/60 ${number === selected ? 'bg-primary text-primary-foreground hover:bg-primary/90' : 'bg-background text-primary hover:bg-primary/10'}`}>{number}</Button>)}
+  </div>;
+  return <div data-transfer-booking className="max-w-2xl mx-auto">
+    {status === 'saved' ? <div role="status" className="border border-primary/40 rounded-lg p-6 md:p-8">
+      <CheckCircle2 className="w-10 h-10 text-primary mb-4" />
+      <p className="font-display text-xl leading-relaxed mb-6">{copy.success.replace('{{reference}}', reference)}</p>
+      <h3 className="text-xs text-primary uppercase tracking-wider mb-3">{copy.summary}</h3>
+      <dl className="space-y-3 text-sm">{summary.map(([key, value]) => <div key={key} className="flex flex-wrap justify-between gap-2 border-b border-border pb-2"><dt className="text-muted-foreground">{key}</dt><dd className="break-words"><bdi>{value}</bdi></dd></div>)}</dl>
+      <Button variant="outline" className="mt-6 w-full" onClick={() => {setStatus('idle'); setReference(''); setFields({date: '', time: '', name: '', email: '', phone: '', pickup: '', flight: '', requests: ''}); setSeats([]); setLuggage(2); setNight(false); setPassengers(2);}}>{copy.again}</Button>
+    </div> : <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" onSubmit={submit} noValidate className="space-y-3 md:space-y-5" aria-label={t('chat.bookingTitle')}>
+      <input type="hidden" name="form-name" value="booking" />
+      <p hidden aria-hidden="true"><label>Leave this empty <input name="bot-field" value={honeypot} onChange={event => setHoneypot(event.target.value)} tabIndex={-1} autoComplete="off" /></label></p>
+      <input type="hidden" name="passengers" value={passengers} /><input type="hidden" name="night-rate" value={night ? 'Yes' : 'No'} /><input type="hidden" name="total-price" value={`€${total}`} />
+      <input type="hidden" name="child-seats" value={seats.length} /><input type="hidden" name="child-seat-types" value={seats.map(type => `${type} (${seatWeights[type]})`).join(', ')} />
+      <input type="hidden" name="luggage" value={luggage} /><input type="hidden" name="booking-reference" value={reference} /><input type="hidden" name="language" value={i18n.language} />
+      <fieldset disabled={status === 'sending'} className="space-y-3 md:space-y-5 min-w-0">
+        <div><label htmlFor="booking-service" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{t('calc.selectService')}</label>
+          <div className="relative"><select id="booking-service" name="service" className="appearance-none w-full h-10 md:h-11 min-w-0 rounded-md bg-background border border-input ps-3 pe-10 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" value={service} onChange={event => setService(event.target.value as BookingService)}>{bookingServices.map(key => <option value={key} key={key}>{t(`calc.services.${key}`)}</option>)}</select><ChevronDown className="pointer-events-none absolute end-3 top-3 md:top-3.5 w-4 h-4 text-primary" /></div>
+        </div>
+        <div className="border-y border-border py-3 md:py-4 space-y-3 md:space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-3"><div><p className="text-xs text-muted-foreground">{t('calc.passengers')}</p><p className="text-[11px] text-muted-foreground mt-1">{t('calc.maxPax')}</p></div>
+            <div className="flex items-center gap-3"><Button type="button" variant="outline" size="icon" disabled={passengers <= 1} onClick={() => setPassengers(value => value - 1)} aria-label={t('seoUi.uiTranslations.Decrease passengers')} className="text-primary border-primary/50"><Minus /></Button><output className="font-display text-2xl w-8 text-center" aria-live="polite">{passengers}</output><Button type="button" variant="outline" size="icon" disabled={passengers >= 7} onClick={() => setPassengers(value => value + 1)} aria-label={t('seoUi.uiTranslations.Increase passengers')} className="text-primary border-primary/50"><Plus /></Button></div>
+          </div>
+          <div className="flex items-center justify-between gap-4"><span className="text-xs text-muted-foreground flex items-start gap-2"><Moon className="text-primary w-4 h-4 shrink-0" />{t('calc.nightRate').replace(/00:00\s*[–-]\s*05:00/, '\u206600:00–05:00\u2069').replace('+€20', '\u2066+€20\u2069')}</span><Button type="button" role="switch" aria-checked={night} aria-label={t('calc.nightRate')} onClick={() => setNight(value => !value)} className={`relative h-6 w-12 p-0 rounded-full shrink-0 ${night ? 'bg-primary' : 'bg-muted hover:bg-muted/80'}`}><span className={`absolute top-0.5 start-0.5 h-5 w-5 rounded-full bg-foreground transition-transform ${night ? 'translate-x-6 rtl:-translate-x-6' : ''}`} /></Button></div>
+        </div>
+        <div className="grid grid-cols-2 gap-3 min-w-0">{input('date', 'date', copy.date, 'date')}{input('time', 'time', t('calc.pickupTime'), 'time')}</div>
+        <div className="border border-primary/60 rounded-md px-4 py-3 md:px-5 md:py-5 text-center bg-primary/5" aria-live="polite" aria-atomic="true">
+          <p className="font-display text-4xl md:text-5xl font-bold text-primary leading-none"><bdi>€{total}</bdi></p><p className="mt-2 text-[11px] text-muted-foreground">{t('calc.fixedPrice')} · {t('calc.perVehicle')}</p>{night && <p className="mt-2 text-xs text-primary">{t('calc.nightIncluded')}</p>}
+        </div>
+        {input('name', 'name', t('chat.bookingName'), 'text', true, undefined, 200)}
+        <div className="grid grid-cols-2 gap-3">{input('email', 'email', t('chat.bookingEmail'), 'email', true, undefined, 200)}{input('phone', 'phone', t('chat.bookingPhone'), 'tel', true, '+30 …', 50)}</div>
+        {input('pickup', 'pickup-address', copy.pickup, 'text', true, copy.addressPlaceholder)}
+        {input('flight', 'flight-ship', copy.flight, 'text', false, undefined, 100)}
+        <div className="pt-2"><h3 className="font-display text-lg">{copy.seats}</h3><p className="text-xs text-primary mt-1">{copy.freeSeats}</p>
+          {numericButtons(copy.seats, 5, seats.length, count => setSeats(previous => Array.from({length: count}, (_, index) => previous[index] ?? 'infant')), 'grid-cols-5')}
+          {seats.length > 0 && <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-3">{seats.map((type, index) => <div key={index}><label htmlFor={`booking-seat-${index}`} className="block text-xs text-muted-foreground mb-1">{copy.seat} {index + 1}</label><div className="relative"><select id={`booking-seat-${index}`} value={type} onChange={event => setSeats(previous => previous.map((value, position) => position === index ? event.target.value as SeatType : value))} className="appearance-none w-full h-10 rounded-md bg-background border border-input ps-3 pe-8 text-sm focus-visible:ring-2 focus-visible:ring-ring">{seatTypes.map(seat => <option value={seat} key={seat}>{copy[seat]} ({`\u2066${seatWeights[seat]}\u2069`})</option>)}</select><ChevronDown className="absolute end-3 top-3 h-4 w-4 pointer-events-none text-primary" /></div></div>)}</div>}
+        </div>
+        <div className="pt-2"><h3 className="font-display text-lg">{copy.luggage}</h3><p className="text-xs text-muted-foreground mt-1">{copy.luggageLimit}</p>{numericButtons(copy.luggage, 8, luggage, setLuggage, 'grid-cols-4 sm:grid-cols-8')}</div>
+        <div><label htmlFor="booking-requests" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{copy.requests}</label><textarea id="booking-requests" name="special-requests" value={fields.requests} onChange={event => update('requests', event.target.value)} maxLength={2000} rows={3} placeholder={copy.requestsPlaceholder} className="w-full rounded-md bg-background border border-input px-3 py-2 text-sm placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" /></div>
+        {status === 'preview' && <p role="alert" className="text-sm text-primary leading-relaxed">{copy.preview}</p>}{status === 'failed' && <p role="alert" className="text-sm text-destructive">{copy.failure}</p>}
+        <div className="space-y-3 pt-2">
+          <Button type="submit" disabled={status === 'sending'} className="w-full min-h-12 h-auto whitespace-normal px-4 py-3 font-bold">{status === 'sending' && <Loader2 className="animate-spin" />}{status === 'sending' ? copy.sending : copy.bookNow}</Button>
+          <Button asChild className="w-full min-h-11 h-auto whitespace-normal px-4 py-3"><a href={whatsappUrl} target="_blank" rel="noopener noreferrer"><MessageCircle />{t('calc.bookWhatsapp')}</a></Button>
+          <Button asChild variant="outline" className="w-full min-h-11 h-auto whitespace-normal px-4 py-3 border-foreground/20 text-foreground hover:bg-foreground/10"><a href={emailUrl}><Mail />{t('calc.bookEmail')}</a></Button>
+        </div>
+      </fieldset>
+      <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 text-[10px] text-muted-foreground">
+        {(t('calc.includes', {returnObjects: true}) as string[]).slice(0, -1).map(item => <span key={item}><span className="text-primary">✓</span> {item}</span>)}
+        {!hideChildSeats && <a href={linkPath('/child-seats', i18n.language)} className="text-primary underline underline-offset-2"><span aria-hidden="true">✓</span> {t('calc.childSeatsLink')}</a>}
+        <a href={`https://wa.me/306949393700?text=${encodeURIComponent(t('calc.askOtherMsg'))}`} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">✉ {t('calc.askOther')}</a>
+      </div>
+      <div className="text-center"><CancellationPolicy /></div>
+    </form>}
+  </div>;
+}

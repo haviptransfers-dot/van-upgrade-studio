@@ -12,7 +12,11 @@ export const homepageFares = [
 ] as const;
 
 type FareKey = (typeof homepageFares)[number]["key"];
-const fare = (key: FareKey) => homepageFares.find((f) => f.key === key)!;
+const fare = (key: FareKey) => {
+  const value = homepageFares.find((f) => f.key === key);
+  if (!value) throw new Error(`Missing fare: ${key}`);
+  return value;
+};
 const tier = (key: FareKey) => {
   const f = fare(key) as { price: number; upperPrice: number };
   return { upTo4: f.price, fiveToSeven: f.upperPrice };

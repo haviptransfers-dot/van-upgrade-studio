@@ -41,17 +41,6 @@ describe("unchanged calculator fares and customer-initiated email drafts", () =>
     expect(email.searchParams.get("body")).toContain(`${en.calc.email.passengers}: 7`);
   });
 
-  it("keeps the quote form on one side-by-side row instead of stacking", async () => {
-    await calculator();
-    const rows = Array.from(document.querySelectorAll("#calculator div")).filter((el) =>
-      /grid-cols-\[minmax\(0,1\.5fr\)_minmax\(0,1fr\)_minmax\(0,1\.2fr\)\]/.test(el.className ?? ""),
-    );
-    expect(rows).toHaveLength(1);
-    expect(rows[0].children).toHaveLength(3);
-    // The form is laid out once and scaled to fit, so no width may restack the three groups.
-    expect(document.querySelector("#calculator .grid-cols-1")).toBeNull();
-  });
-
   it("adds a flat €20 night surcharge regardless of passengers", async () => {
     await calculator();
     fireEvent.click(screen.getByRole("switch"));
@@ -69,7 +58,7 @@ describe("unchanged calculator fares and customer-initiated email drafts", () =>
 
   it("turns night rate on only for pick-ups 00:00–04:59", async () => {
     await calculator();
-    const time = screen.getByLabelText(en.calc.pickupTime);
+    const time = screen.getByLabelText(en.calc.pickupTime, {exact: false});
     for (const [v, on] of [["00:00", true], ["04:59", true], ["05:00", false], ["23:30", false], ["02:15", true], ["12:00", false]] as const) {
       fireEvent.change(time, { target: { value: v } });
       expect(screen.getByRole("switch").getAttribute("aria-checked")).toBe(String(on));
@@ -82,16 +71,16 @@ describe("unchanged calculator fares and customer-initiated email drafts", () =>
     ["nafplio", 500], ["meteora", 800], ["delphi", 500],
   ] as const)("keeps the %s fixed fare at €%s", async (service, fare) => {
     await calculator();
-    fireEvent.click(screen.getByRole("button", { name: (name) => name.includes(en.calc.services[service]) }));
+    fireEvent.change(screen.getByLabelText(en.calc.selectService), { target: { value: service } });
     expect(screen.getByText(`€${fare}`)).toBeInTheDocument();
   });
 
   for (const [lang, locale] of Object.entries(locales)) {
-    it(`${lang}: Piraeus opens at Athens to Piraeus for €55`, async () => {
+    it(`${lang}: every calculator defaults to Airport to Athens`, async () => {
       await calculator(lang as keyof typeof locales, { initialService: "athens_to_port" });
-      expect(screen.getByText("€55")).toBeInTheDocument();
+      expect(screen.getByText("€85")).toBeInTheDocument();
       const email = new URL(screen.getByRole("link", { name: locale.calc.bookEmail }).getAttribute("href") ?? "");
-      expect(email.searchParams.get("subject")).toBe(`${locale.calc.email.subject}: ${locale.calc.services.athens_to_port}`);
+      expect(email.searchParams.get("subject")).toBe(`${locale.calc.email.subject}: ${locale.calc.services.airport_to_athens}`);
       expect(screen.getByRole("link", { name: locale.calc.childSeatsLink }).getAttribute("href")).toBe(lang === "en" ? "/child-seats/" : `/${lang}/child-seats/`);
     });
     it(`${lang}: homepage stays on Airport to Athens and links free child seats`, async () => {

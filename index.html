@@ -106,6 +106,28 @@
     <script>if (location.pathname === '/') document.body.classList.add('first-paint');</script>
     <!-- FIRST_SCREEN -->
     <div id="root"></div>
+    <!-- Static field inventory for Netlify Forms build-time detection. -->
+    <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="booking" />
+      <input name="bot-field" />
+      <input name="service" />
+      <input name="date" type="date" />
+      <input name="time" type="time" />
+      <input name="passengers" />
+      <input name="night-rate" />
+      <input name="total-price" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <input name="phone" type="tel" />
+      <input name="pickup-address" />
+      <input name="flight-ship" />
+      <input name="child-seats" />
+      <input name="child-seat-types" />
+      <input name="luggage" />
+      <textarea name="special-requests"></textarea>
+      <input name="booking-reference" />
+      <input name="language" />
+    </form>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
