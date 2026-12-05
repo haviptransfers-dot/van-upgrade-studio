@@ -82,4 +82,13 @@ describe('Netlify booking destination', () => {
     expect(screen.getByRole('status').textContent).toContain(reference);
     expect(screen.getByRole('status').textContent).toContain('€105');
   });
+  it('opens the clock picker when the pick-up time field is tapped', async () => {
+    await renderForm();
+    const time = document.getElementById('booking-time');
+    if (!time) throw new Error('Missing input: time');
+    const showPicker = vi.fn();
+    time.showPicker = showPicker;
+    fireEvent.click(time);
+    expect(showPicker).toHaveBeenCalledTimes(1);
+  });
 });
