@@ -32,7 +32,7 @@ export default function BookingDatePicker({ value, onChange, label, language, er
     <Input id="booking-date-mobile" name="date" type="date" value={value} onChange={event => onChange(event.target.value)} required min={localDate()} aria-invalid={Boolean(error)} aria-describedby={errorId} dir="ltr" className={`md:hidden h-10 min-w-0 ${error ? 'border-destructive' : ''}`} />
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger asChild>
-        <Button id="booking-date" type="button" variant="outline" aria-label={accessibleDate} aria-required="true" aria-invalid={Boolean(error)} aria-describedby={errorId} className={`hidden md:flex h-11 w-full min-w-0 justify-between px-3 font-normal bg-background ${error ? 'border-destructive' : 'border-input'} ${value ? 'text-foreground' : 'text-muted-foreground'}`}>
+        <Button id="booking-date" type="button" variant="outline" aria-label={accessibleDate} aria-describedby={errorId} className={`hidden md:flex h-11 w-full min-w-0 justify-between px-3 font-normal bg-background ${error ? 'border-destructive' : 'border-input'} ${value ? 'text-foreground' : 'text-muted-foreground'}`}>
           <span className="truncate" dir={value ? 'ltr' : undefined}>{display}</span><CalendarIcon className="h-4 w-4 shrink-0 text-primary" />
         </Button>
       </PopoverTrigger>
