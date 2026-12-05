@@ -74,7 +74,7 @@ const Reviews = () => {
                 <span className="w-10 h-10 shrink-0 rounded-full bg-secondary text-primary flex items-center justify-center font-semibold" aria-hidden="true">{review.name.charAt(0)}</span>
                 <div><p className="font-semibold text-sm text-foreground">{review.name}</p>{review.country && <p className="text-xs text-muted-foreground">{review.country}</p>}</div>
               </div>
-              <div className="flex gap-1 mb-4 text-primary" aria-label="5 out of 5 stars">
+              <div className="flex gap-1 mb-4 text-primary" role="img" aria-label="5 out of 5 stars">
                 {Array.from({ length: 5 }, (_, i) => <svg key={i} viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true"><path d="m12 2 3.09 6.26 6.91 1-5 4.88 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.88 6.91-1L12 2Z" /></svg>)}
               </div>
               <blockquote className="text-sm leading-relaxed text-foreground/80 whitespace-pre-line mb-5">“{review.text}”</blockquote>
