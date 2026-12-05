@@ -84,7 +84,7 @@ describe('Netlify booking destination', () => {
   });
   it('opens the clock picker when the pick-up time field is tapped', async () => {
     await renderForm();
-    const time = document.getElementById('booking-time');
+    const time = document.getElementById('booking-time') as HTMLInputElement | null;
     if (!time) throw new Error('Missing input: time');
     const showPicker = vi.fn();
     time.showPicker = showPicker;
