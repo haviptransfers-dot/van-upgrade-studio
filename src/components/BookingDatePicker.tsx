@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { CalendarIcon } from 'lucide-react';
+import { format } from 'date-fns';
 import { arSA, de, el, enGB, es, fr, he, it } from 'date-fns/locale';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -21,7 +22,8 @@ export default function BookingDatePicker({ value, onChange, label, language, er
   const selected = value ? new Date(`${value}T00:00:00`) : undefined;
   const lang = language.split('-')[0];
   const locale = locales[lang as keyof typeof locales] ?? enGB;
-  const display = selected ? new Intl.DateTimeFormat(language, { day: 'numeric', month: 'short', year: 'numeric' }).format(selected) : label;
+  const display = selected ? format(selected, 'dd/MM/yyyy') : label;
+  const accessibleDate = selected ? `${label}: ${new Intl.DateTimeFormat(language, { day: 'numeric', month: 'long', year: 'numeric' }).format(selected)}` : label;
   const errorId = error ? 'booking-date-error' : undefined;
 
   return <div className="min-w-0">
@@ -30,8 +32,8 @@ export default function BookingDatePicker({ value, onChange, label, language, er
     <Input id="booking-date-mobile" name="date" type="date" value={value} onChange={event => onChange(event.target.value)} required min={localDate()} aria-invalid={Boolean(error)} aria-describedby={errorId} dir="ltr" className={`md:hidden h-10 min-w-0 ${error ? 'border-destructive' : ''}`} />
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger asChild>
-        <Button id="booking-date" type="button" variant="outline" aria-label={label} aria-required="true" aria-invalid={Boolean(error)} aria-describedby={errorId} className={`hidden md:flex h-11 w-full min-w-0 justify-between px-3 font-normal bg-background ${error ? 'border-destructive' : 'border-input'} ${value ? 'text-foreground' : 'text-muted-foreground'}`}>
-          <span className="truncate">{display}</span><CalendarIcon className="h-4 w-4 shrink-0 text-primary" />
+        <Button id="booking-date" type="button" variant="outline" aria-label={accessibleDate} aria-required="true" aria-invalid={Boolean(error)} aria-describedby={errorId} className={`hidden md:flex h-11 w-full min-w-0 justify-between px-3 font-normal bg-background ${error ? 'border-destructive' : 'border-input'} ${value ? 'text-foreground' : 'text-muted-foreground'}`}>
+          <span className="truncate" dir={value ? 'ltr' : undefined}>{display}</span><CalendarIcon className="h-4 w-4 shrink-0 text-primary" />
         </Button>
       </PopoverTrigger>
       <PopoverContent aria-label={label} className="w-auto p-0 pointer-events-auto" align="start">

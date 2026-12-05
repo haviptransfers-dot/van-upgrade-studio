@@ -1,8 +1,17 @@
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it, vi} from 'vitest';
 import {bookingDefaults, bookingFare, bookingReference, bookingServices, netlifyBookingBody, nightBookingTime, seatWeights, transferBookingSchema, type TransferBooking} from '@/lib/transferBooking';
 
 const booking: TransferBooking = {service: 'airport_to_athens', passengers: 2, night: false, date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', pickup: 'Example Hotel', flight: '', seats: [], luggage: 2, requests: ''};
 describe('calculator booking rules', () => {
+  it('accepts December 7, not past July 12 or impossible dates, on December 5 2026', () => {
+    vi.useFakeTimers({toFake: ['Date']});
+    vi.setSystemTime(new Date(2026, 11, 5, 13));
+    try {
+      expect(transferBookingSchema.safeParse({...booking, date: '2026-12-07', time: '13:05'}).success).toBe(true);
+      expect(transferBookingSchema.safeParse({...booking, date: '2026-07-12', time: '13:05'}).success).toBe(false);
+      expect(transferBookingSchema.safeParse({...booking, date: '2027-02-31', time: '13:05'}).success).toBe(false);
+    } finally {vi.useRealTimers();}
+  });
   it('starts every form on Airport to Athens', () => expect(bookingDefaults.service).toBe('airport_to_athens'));
   it('keeps the eleven services in their original order', () => expect(bookingServices).toEqual(['airport_to_athens', 'athens_to_airport', 'port_to_athens', 'athens_to_port', 'airport_to_port', 'port_to_airport', 'sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi']));
   it('defaults to no child seats', () => expect(bookingDefaults.seats).toEqual([]));

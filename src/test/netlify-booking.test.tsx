@@ -7,13 +7,37 @@ import TransferBookingForm from '@/components/TransferBookingForm';
 import * as booking from '@/lib/transferBooking';
 import en from '@/i18n/locales/en';
 
-afterEach(() => {cleanup(); vi.restoreAllMocks(); vi.unstubAllGlobals();});
-async function renderForm() {
+afterEach(() => {cleanup(); vi.restoreAllMocks(); vi.unstubAllGlobals(); vi.useRealTimers();});
+async function renderForm(language = 'en') {
   const i18n = createInstance();
-  await i18n.init({lng: 'en', resources: {en: {translation: en}}, interpolation: {escapeValue: false}});
+  const translation = language === 'en' ? en : (await import(`../i18n/locales/${language}.ts`)).default;
+  await i18n.init({lng: language, resources: {[language]: {translation}}, interpolation: {escapeValue: false}});
   render(<I18nextProvider i18n={i18n}><TransferBookingForm /></I18nextProvider>);
 }
 describe('Netlify booking destination', () => {
+  it.each(['en', 'el', 'de', 'fr', 'es', 'it', 'he', 'ar'])('accepts 7 December 2026 at 01:05 PM from the calendar in %s', async language => {
+    vi.useFakeTimers({toFake: ['Date']});
+    vi.setSystemTime(new Date(2026, 11, 5, 13));
+    const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
+    await renderForm(language);
+    const dateButton = document.getElementById('booking-date');
+    if (!dateButton) throw new Error('Missing desktop calendar trigger');
+    fireEvent.click(dateButton);
+    fireEvent.click(screen.getByRole('gridcell', {name: '7'}));
+    for (const [id, value] of Object.entries({time: '13:05', name: 'Date Test', email: 'date@example.com', phone: '6901234567', pickup: 'Athens Hotel'})) {
+      const input = document.getElementById(`booking-${id}`);
+      if (!input) throw new Error(`Missing input: ${id}`);
+      fireEvent.change(input, {target: {value}});
+    }
+    const form = document.querySelector('form[name="booking"]');
+    if (!form) throw new Error('Missing booking form');
+    fireEvent.submit(form);
+    await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
+    expect(send.mock.calls[0]?.[0].get('date')).toBe('2026-12-07');
+    expect(send.mock.calls[0]?.[0].get('time')).toBe('13:05');
+    expect(send.mock.calls[0]?.[0].get('total-price')).toBe('€85');
+    expect(document.getElementById('booking-date-error')).toBeNull();
+  });
   it('registers every posted field in the static Netlify form inventory', () => {
     const document = new DOMParser().parseFromString(readFileSync('index.html', 'utf8'), 'text/html');
     const form = document.querySelector('form[name="booking"][data-netlify="true"]');
