@@ -16,7 +16,7 @@ export function bookingFare(service: BookingService, passengers: number, night: 
   return base + (night ? NIGHT_SURCHARGE : 0);
 }
 export const validBookingTime = (time: string) => /^([01]\d|2[0-3]):[0-5]\d$/.test(time);
-export const nightBookingTime = (time: string) => validBookingTime(time) && Number(time.slice(0, 2)) < 5;
+export const nightBookingTime = (time: string) => validBookingTime(time) && time <= '05:00';
 export function validBookingDate(value: string) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const date = new Date(`${value}T00:00:00Z`);

@@ -6,7 +6,7 @@ export const READY_MSG: Record<string, string> = {
   fr: "votre demande de réservation est prête à être envoyée. Touchez WhatsApp ou e-mail pour la finaliser.",
   it: "la tua richiesta di prenotazione è pronta per l'invio. Tocca WhatsApp o email per completarla.",
   he: "בקשת ההזמנה שלך מוכנה לשליחה. הקישו על WhatsApp או אימייל כדי להשלים אותה.",
-  ar: "طلب الحجز الخاص بك جاهز للإرسال. اضغط على واتساب أو البريد الإلكتروني لإكماله.",
+  ar: "طلب الحجز الخاص بك جاهز للإرسال. اضغط على WhatsApp أو البريد الإلكتروني لإكماله.",
 };
 
 /** Chat booking confirmation in the page language (falls back to English). */

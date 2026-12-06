@@ -115,7 +115,7 @@ export default function TransferBookingForm({hideChildSeats = false}: {hideChild
           <p className="font-display text-4xl md:text-5xl font-bold text-primary leading-none"><bdi>€{total}</bdi></p><p className="mt-2 text-[11px] text-muted-foreground">{t('calc.fixedPrice')} · {t('calc.perVehicle')}</p>{night && <p className="mt-2 text-xs text-primary">{t('calc.nightIncluded')}</p>}
         </div>
         {input('name', 'name', t('chat.bookingName'), 'text', true, undefined, 200)}
-        <div className="grid grid-cols-2 gap-3">{input('email', 'email', t('chat.bookingEmail'), 'email', true, undefined, 200)}<div className="min-w-0">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">{input('email', 'email', t('chat.bookingEmail'), 'email', true, undefined, 200)}<div className="min-w-0">
           <label htmlFor="booking-phone" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{t('chat.bookingPhone')} *</label>
           <div className="flex min-w-0 gap-1.5" dir="ltr">
             <div className="relative w-20 md:w-24 shrink-0 rounded-md focus-within:ring-2 focus-within:ring-ring">

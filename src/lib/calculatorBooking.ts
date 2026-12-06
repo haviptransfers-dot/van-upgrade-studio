@@ -1,3 +1,5 @@
+import { nightBookingTime } from './transferBooking';
+
 type BookingLabels = {
   subject: string;
   service: string;
@@ -37,8 +39,5 @@ export function calculatorEmailUrl(selection: {
   ].join("\n");
   return `mailto:info@haviptransfers.gr?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
-/** Night rate applies to pick-ups from 00:00 to 04:59 ("HH:MM"). */
-export function isNightPickup(time: string) {
-  const h = Number(time.split(":")[0]);
-  return /^\d{2}:\d{2}$/.test(time) && h >= 0 && h < 5;
-}
+/** Night rate applies to pick-ups from 00:00 through 05:00 inclusive ("HH:MM"). */
+export const isNightPickup = nightBookingTime;

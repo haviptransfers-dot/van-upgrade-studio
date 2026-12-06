@@ -64,7 +64,7 @@ export default function AirportTransferContent() {
           {section.after?.map((paragraph) => <p key={paragraph} className={paragraphClass}><RichText text={paragraph} /></p>)}
         </div>
       </section>
-      {index === bookingIndex && <DeferredSection anchor="calculator"><PriceCalculator hideChildSeats /></DeferredSection>}
+      {index === bookingIndex && <DeferredSection anchor="calculator"><PriceCalculator /></DeferredSection>}
     </Fragment>)}
     <section id="faq" className="py-16 md:py-24 px-4 bg-card">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }} />
