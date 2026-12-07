@@ -921,7 +921,7 @@ export const PromptInput = ({
         ref={formRef}
         {...props}
       >
-        <InputGroup className="overflow-hidden">{children}</InputGroup>
+        <InputGroup className="h-auto flex-col overflow-hidden">{children}</InputGroup>
       </form>
     </>
   );
@@ -1095,7 +1095,7 @@ export const PromptInputFooter = ({
 }: PromptInputFooterProps) => (
   <InputGroupAddon
     align="block-end"
-    className={cn("justify-between gap-1", className)}
+    className={cn("flex w-full justify-between gap-1", className)}
     {...props}
   />
 );

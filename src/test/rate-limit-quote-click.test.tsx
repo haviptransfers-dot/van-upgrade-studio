@@ -25,6 +25,12 @@ afterEach(() => {
 });
 
 it("records only consented activations of the WhatsApp link after a 429 response", async () => {
+  // jsdom lacks the browser observer used by the chat transcript.
+  vi.stubGlobal("ResizeObserver", class {
+    observe() {}
+    unobserve() {}
+    disconnect() {}
+  });
   Object.defineProperty(HTMLElement.prototype, "scrollTo", { value: vi.fn(), configurable: true });
   vi.stubGlobal("fetch", vi.fn().mockResolvedValue({ status: 429, json: async () => ({ retryAfterSeconds: 3600 }) }));
   const gtag = vi.fn();

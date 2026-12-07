@@ -1,6 +1,6 @@
 # Roadmap
 
-- [open] Iris concierge: optimize the supplied photo for phone/tablet/desktop, use it in the existing chat, synchronize transfer/tour/FAQ knowledge and refer unrelated questions to WhatsApp/email only. Live chat activation awaits explicit owner approval; no site publishing.
+- [done] Dec 7 Iris concierge: owner approved and deployed the updated live chat function. Optimized full photo (101KB) and face avatar; phone/tablet/desktop and all eight languages checked without overflow or runtime errors. Live endpoint verified €120 at 05:00 / €100 at 05:01 for six airport–Athens passengers, tour prices/durations, FAQ facts and unrelated-question WhatsApp/email referral. Browser requests hit the existing hourly limit, so full live-response readback in the UI remains unverified. All 824 tests pass; changed-file lint has no errors, global lint retains pre-existing errors. Preview build OK, npm ci passed. No website publishing; new appearance needs owner publishing/Netlify deployment.
 
 - [done] Dec 7 mobile hero follow-up: the photo now has a separate bounded area above all homepage/Piraeus hero text and controls, including slideshow slides and the first-paint snapshot. Phone title is 32px (30px on short screens); desktop title/layout remains unchanged. Browser geometry and screenshots passed in all eight languages at 320–412px, short landscape, tablet, desktop and first paint; no overflow/runtime errors. All 818 tests passed and preview build is OK. Header, menu, music, chat and publishing unchanged.
 
