@@ -568,6 +568,7 @@ export default {
     quickPayment: "💳 Πληρωμή",
     newChat: "Νέα συζήτηση",
     deleteMessage: "Διαγραφή μηνύματος",
+    bookingBack: "Πίσω",
     bookingTitle: "Γρήγορη Κράτηση",
     bookingName: "Ονοματεπώνυμο",
     bookingEmail: "Email",

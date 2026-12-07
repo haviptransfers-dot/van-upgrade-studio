@@ -3,12 +3,12 @@ import { useTranslation } from "react-i18next";
 import { MAX_PASSENGERS } from "@/lib/languagePaths";
 import { bookingReadyMessage } from "@/lib/bookingReadyMessage";
 import { AnimatePresence, motion } from "framer-motion";
-import { X, Send, Loader2, MessageCircle, Trash2, RotateCcw } from "lucide-react";
+import { X, Send, Loader2, MessageCircle, Trash2, RotateCcw, ArrowLeft, Mail, Moon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { captureLead } from "@/lib/leadCapture";
 import { validateContact, type ContactErrors } from "@/lib/contactValidation";
-import { formatCountdown } from "@/lib/formatCountdown";
-import { trackRateLimitWhatsAppClick } from "@/lib/quoteClickTracking";
+import { bookingServices, localDate, nightBookingTime } from "@/lib/transferBooking";
+import { NIGHT_SURCHARGE } from "@/data/homepageFares";
 import irisAvatar from "@/assets/iris-face.webp.asset.json";
 import irisPortrait from "@/assets/iris-concierge.webp.asset.json";
 import { hostedImageUrl } from "@/lib/mediaUrl";
@@ -17,39 +17,16 @@ import { Message, MessageContent, MessageResponse } from "@/components/ai-elemen
 import { PromptInput, PromptInputTextarea, PromptInputFooter, PromptInputSubmit } from "@/components/ai-elements/prompt-input";
 import { Shimmer } from "@/components/ai-elements/shimmer";
 
-type Msg = { role: "user" | "assistant"; content: string; rateLimitRetry?: number };
+type Msg = { role: "user" | "assistant"; content: string };
 
 const CHAT_URL = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/chat`;
 const PUBLISHABLE_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
 const WHATSAPP_URL = "https://wa.me/306949393700";
 
-// Shown when the chat rate limit (5 questions/hour) is reached: live countdown
-// until the next question is allowed, plus a WhatsApp shortcut for instant help.
-const RateLimitBubble = ({ retryAfter }: { retryAfter: number }) => {
-  const { t } = useTranslation();
-  const [left, setLeft] = useState(retryAfter);
-  useEffect(() => {
-    if (left <= 0) return;
-    const id = setInterval(() => setLeft((s) => Math.max(0, s - 1)), 1000);
-    return () => clearInterval(id);
-  }, [left]);
-  return (
-    <span className="block">
-      <span className="block">
-        {left > 0 ? t("chat.rateLimited", { time: formatCountdown(left) }) : t("chat.rateLimitedDone")}
-      </span>
-      <a
-        href={WHATSAPP_URL}
-        onClick={trackRateLimitWhatsAppClick}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-1.5 text-xs font-semibold text-primary-foreground hover:opacity-90 transition-opacity"
-      >
-        <MessageCircle className="w-3.5 h-3.5" />
-        {t("chat.whatsappCta")}
-      </a>
-    </span>
-  );
+// Open the native picker anywhere on the field (desktop browsers otherwise
+// only open it from the small icon).
+const openPicker = (e: React.SyntheticEvent<HTMLInputElement>) => {
+  try { e.currentTarget.showPicker?.(); } catch { /* unsupported or not user-initiated */ }
 };
 
 const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
@@ -158,20 +135,6 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
         body: JSON.stringify({ messages: apiMessages }),
       });
 
-      if (resp.status === 429) {
-        let retryAfter = 3600;
-        try {
-          const body = await resp.json();
-          if (typeof body?.retryAfterSeconds === "number" && body.retryAfterSeconds > 0) {
-            retryAfter = Math.ceil(body.retryAfterSeconds);
-          }
-        } catch {
-          /* keep default */
-        }
-        setMessages((prev) => [...prev, { role: "assistant", content: "", rateLimitRetry: retryAfter }]);
-        return;
-      }
-
       if (!resp.ok || !resp.body) throw new Error("stream failed");
 
       const reader = resp.body.getReader();
@@ -221,18 +184,8 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
     }
   };
 
-  const quickAction = (key: "airport" | "port" | "sounio" | "payment") => {
-    if (key === "payment") {
-      setMessages((prev) => [...prev, { role: "assistant", content: t("chat.paymentInfo") }]);
-      return;
-    }
-    const prompts: Record<string, string> = {
-      airport: "Tell me about airport transfers (price, what's included, how to book).",
-      port: "Tell me about Piraeus port transfers (price, what's included).",
-      sounio: "Tell me about Cape Sounion and Athens sights tours.",
-    };
-    sendMessage(prompts[key]);
-  };
+  const serviceLabel = booking.service ? t(`calc.services.${booking.service}`) : "";
+  const nightPickup = nightBookingTime(booking.time);
 
   const buildBookingText = () => {
     return (
@@ -240,11 +193,11 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
       `Name: ${booking.name}\n` +
       `Email: ${booking.email}\n` +
       `Phone / WhatsApp: ${booking.phone}\n` +
-      `Service: ${booking.service}\n` +
+      `Service: ${serviceLabel}\n` +
       `Pickup: ${booking.pickup}\n` +
       `Drop-off: ${booking.dropoff}\n` +
       `Date: ${booking.date}\n` +
-      `Time: ${booking.time}\n` +
+      `Time: ${booking.time}${nightPickup ? ` (night rate +€${NIGHT_SURCHARGE} per trip)` : ""}\n` +
       `Passengers: ${booking.pax}\n` +
       `Flight / Ship #: ${booking.flight}\n` +
       `Notes: ${booking.notes}\n`
@@ -258,7 +211,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
       name: booking.name.trim(),
       email: booking.email.trim(),
       phone: booking.phone.trim(),
-      service: booking.service,
+      service: serviceLabel,
       pickup: booking.pickup,
       dropoff: booking.dropoff,
       travelDate: booking.date,
@@ -387,7 +340,13 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
 
             {showBooking ? (
               <form noValidate onSubmit={submitBooking} className="flex-1 overflow-y-auto p-4 space-y-2 text-sm">
-                <p className="font-display font-bold text-base text-primary mb-2">{t("chat.bookingTitle")}</p>
+                <div className="flex items-center gap-2 mb-2">
+                  <Button type="button" variant="ghost" size="sm" onClick={() => setShowBooking(false)} className="h-8 px-2 gap-1 text-primary shrink-0">
+                    <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
+                    {t("chat.bookingBack")}
+                  </Button>
+                  <p className="font-display font-bold text-base text-primary min-w-0 break-words">{t("chat.bookingTitle")}</p>
+                </div>
                 {([
                   { k: "name", type: "text", autoComplete: "name", placeholder: t("chat.bookingName"), error: t("chat.bookingErrName") },
                   { k: "email", type: "email", autoComplete: "email", placeholder: t("chat.bookingEmail"), error: t("chat.bookingErrEmail") },
@@ -414,54 +373,81 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                     )}
                   </div>
                 ))}
-                {[
-                  { k: "service", req: true },
-                  { k: "pickup", req: true },
-                  { k: "dropoff", req: true },
-                ].map((f) => (
+                <label className="block">
+                  <span className="block text-xs text-muted-foreground mb-1">{t("chat.bookingService")}</span>
+                  <select
+                    required
+                    value={booking.service}
+                    onChange={(e) => setBooking({ ...booking, service: e.target.value })}
+                    className="w-full min-w-0 bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none"
+                  >
+                    <option value="" disabled>{t("chat.bookingService")}</option>
+                    {bookingServices.map((key) => <option key={key} value={key}>{t(`calc.services.${key}`)}</option>)}
+                  </select>
+                </label>
+                {(["pickup", "dropoff"] as const).map((k) => (
                   <input
-                    key={f.k}
-                    required={f.req}
+                    key={k}
+                    required
                     type="text"
-                    placeholder={t(`chat.booking${f.k.charAt(0).toUpperCase() + f.k.slice(1)}`)}
-                    value={booking[f.k as keyof typeof booking]}
-                    onChange={(e) => setBooking({ ...booking, [f.k]: e.target.value })}
+                    aria-label={t(`chat.booking${k.charAt(0).toUpperCase() + k.slice(1)}`)}
+                    placeholder={t(`chat.booking${k.charAt(0).toUpperCase() + k.slice(1)}`)}
+                    value={booking[k]}
+                    onChange={(e) => setBooking({ ...booking, [k]: e.target.value })}
                     className="w-full bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none"
                   />
                 ))}
                 <div className="grid grid-cols-2 gap-2">
-                  <input
-                    required
-                    type="date"
-                    value={booking.date}
-                    onChange={(e) => setBooking({ ...booking, date: e.target.value })}
-                    className="bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none"
-                  />
-                  <input
-                    required
-                    type="time"
-                    value={booking.time}
-                    onChange={(e) => setBooking({ ...booking, time: e.target.value })}
-                    className="bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none"
-                  />
+                  <label className="block min-w-0">
+                    <span className="block text-xs text-muted-foreground mb-1">{t("chat.bookingDate")}</span>
+                    <input
+                      required
+                      type="date"
+                      min={localDate()}
+                      value={booking.date}
+                      onClick={openPicker}
+                      onChange={(e) => setBooking({ ...booking, date: e.target.value })}
+                      className="w-full min-w-0 min-h-[40px] bg-background border border-border rounded px-2 py-2 text-sm text-foreground focus:border-primary outline-none cursor-pointer [color-scheme:dark]"
+                    />
+                  </label>
+                  <label className="block min-w-0">
+                    <span className="block text-xs text-muted-foreground mb-1">{t("chat.bookingTime")}</span>
+                    <input
+                      required
+                      type="time"
+                      step={900}
+                      value={booking.time}
+                      onClick={openPicker}
+                      onChange={(e) => setBooking({ ...booking, time: e.target.value })}
+                      className="w-full min-w-0 min-h-[40px] bg-background border border-border rounded px-2 py-2 text-sm text-foreground focus:border-primary outline-none cursor-pointer [color-scheme:dark]"
+                    />
+                  </label>
                 </div>
+                {nightPickup && (
+                  <p role="status" className="flex items-start gap-2 text-xs text-primary">
+                    <Moon className="w-4 h-4 shrink-0" />
+                    <span className="min-w-0 break-words">{t("calc.nightIncluded")}</span>
+                  </p>
+                )}
                 <div className="grid grid-cols-2 gap-2">
                   <input
                     required
                     type="number"
                     min={1}
                     max={MAX_PASSENGERS}
+                    aria-label={t("chat.bookingPax")}
                     placeholder={t("chat.bookingPax")}
                     value={booking.pax}
                     onChange={(e) => setBooking({ ...booking, pax: e.target.value })}
-                    className="bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none"
+                    className="w-full min-w-0 bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none"
                   />
                   <input
                     type="text"
+                    aria-label={t("chat.bookingFlight")}
                     placeholder={t("chat.bookingFlight")}
                     value={booking.flight}
                     onChange={(e) => setBooking({ ...booking, flight: e.target.value })}
-                    className="bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none"
+                    className="w-full min-w-0 bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none"
                   />
                 </div>
                 <textarea
@@ -473,17 +459,17 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                 />
                 <div className="flex flex-col gap-2 pt-1">
                   <div className="grid grid-cols-2 gap-2">
-                    <Button type="submit" className="bg-primary text-primary-foreground hover:bg-primary/80 gap-1.5">
-                      <Send className="w-3.5 h-3.5" />
-                      {t("chat.bookingSubmit")}
+                    <Button type="submit" className="w-full min-w-0 justify-center bg-primary text-primary-foreground hover:bg-primary/80 gap-1.5">
+                      <Mail className="w-3.5 h-3.5 shrink-0" />
+                      Email
                     </Button>
                     <Button
                       type="button"
                       onClick={sendBookingWhatsapp}
-                      className="bg-whatsapp text-whatsapp-foreground hover:bg-whatsapp-hover gap-1.5"
+                      className="w-full min-w-0 justify-center bg-whatsapp text-whatsapp-foreground hover:bg-whatsapp-hover gap-1.5"
                     >
-                      <MessageCircle className="w-3.5 h-3.5" />
-                      {t("chat.bookingWhatsapp")}
+                      <MessageCircle className="w-3.5 h-3.5 shrink-0" />
+                      WhatsApp
                     </Button>
                   </div>
                   <Button type="button" variant="outline" onClick={() => setShowBooking(false)} className="w-full">
@@ -502,11 +488,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                   {messages.map((m, i) => (
                     <Message key={i} from={m.role}>
                       <MessageContent className="group-[.is-user]:bg-primary group-[.is-user]:text-primary-foreground break-words">
-                        {m.rateLimitRetry != null ? (
-                          <RateLimitBubble retryAfter={m.rateLimitRetry} />
-                        ) : (
-                          m.content ? <MessageResponse isAnimating={loading && i === messages.length - 1}>{m.content}</MessageResponse> : (loading && i === messages.length - 1 ? <Shimmer>Iris…</Shimmer> : "")
-                        )}
+                        {m.content ? <MessageResponse isAnimating={loading && i === messages.length - 1}>{m.content}</MessageResponse> : (loading && i === messages.length - 1 ? <Shimmer>Iris…</Shimmer> : "")}
                       </MessageContent>
                       {m.role === "user" && (
                         <button type="button" onClick={() => deleteMessage(i)} disabled={loading} aria-label={t("chat.deleteMessage")} title={t("chat.deleteMessage")} className="self-end -mt-1 p-1 rounded text-muted-foreground hover:text-destructive disabled:opacity-40">
@@ -519,37 +501,13 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                 <ConversationScrollButton aria-label={t("chat.title")} />
                 </Conversation>
 
-                {/* Quick actions */}
-                <div className="px-3 pb-2 flex flex-wrap gap-1.5 shrink-0">
-                  <Button variant="outline" size="sm"
-                    onClick={() => quickAction("airport")}
-                    className="text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded-full border border-border text-muted-foreground hover:border-primary hover:text-primary transition-colors"
-                  >
-                    {t("chat.quickAirport")}
-                  </Button>
-                  <Button variant="outline" size="sm"
-                    onClick={() => quickAction("port")}
-                    className="text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded-full border border-border text-muted-foreground hover:border-primary hover:text-primary transition-colors"
-                  >
-                    {t("chat.quickPort")}
-                  </Button>
-                  <Button variant="outline" size="sm"
-                    onClick={() => quickAction("sounio")}
-                    className="text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded-full border border-border text-muted-foreground hover:border-primary hover:text-primary transition-colors"
-                  >
-                    {t("chat.quickSounio")}
-                  </Button>
+                {/* Booking */}
+                <div className="px-3 pb-2 flex shrink-0">
                   <Button variant="outline" size="sm"
                     onClick={() => setShowBooking(true)}
                     className="text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded-full bg-primary/15 border border-primary/40 text-primary hover:bg-primary/25 transition-colors"
                   >
                     {t("chat.quickBooking")}
-                  </Button>
-                  <Button variant="outline" size="sm"
-                    onClick={() => quickAction("payment")}
-                    className="text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded-full border border-border text-muted-foreground hover:border-primary hover:text-primary transition-colors"
-                  >
-                    {t("chat.quickPayment")}
                   </Button>
                 </div>
 

@@ -50,10 +50,11 @@ describe("owner-approved live chat rules", () => {
     expect(SYSTEM_PROMPT).toContain(`${tour}: €${price}, ${hours} hours`);
     expect(SYSTEM_PROMPT).toMatch(/Private tours, price per vehicle/);
   });
-  it("makes a possible 20% deposit optional for standard transfers without the superseded 10% requirement", () => {
-    expect(SYSTEM_PROMPT).toMatch(/20% deposit may be requested; not mandatory for standard transfers/);
-    expect(SYSTEM_PROMPT).not.toContain("10%");
-    expect(SYSTEM_PROMPT).not.toContain("Deposit BY PAYMENT LINK");
+  it("asks a payment-link deposit of 20% for transfers and 10% for private tours", () => {
+    expect(SYSTEM_PROMPT).toMatch(/Deposit by payment link: 20% of the total for transfers, 10% of the total for private tours\/day trips/);
+  });
+  it("adds the flat €20 night rate per trip: 2 passengers at 01:00 = €105", () => {
+    expect(SYSTEM_PROMPT).toContain("2 passengers, airport to centre at 01:00 = €85 + €20 = €105");
   });
   it("keeps the 24-hour transfer and 48-hour day-trip cancellation windows", () => {
     expect(SYSTEM_PROMPT).toMatch(/24 hours before pickup for transfers, 48 hours before for day trips/);

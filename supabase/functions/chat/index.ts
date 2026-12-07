@@ -1,5 +1,4 @@
 import { corsHeaders } from "npm:@supabase/supabase-js@2/cors";
-import { createClient } from "npm:@supabase/supabase-js@2";
 import { createOpenAI } from "npm:@ai-sdk/openai";
 import { streamText, type ModelMessage } from "npm:ai";
 import { createLovableAiGatewayRunIdFetch, getLovableAiGatewayRunId } from "./run-id.ts";
@@ -7,8 +6,6 @@ import { SYSTEM_PROMPT } from "./concierge-prompt.ts";
 
 const GATEWAY_URL = "https://ai.gateway.lovable.dev/v1";
 const MODEL = "openai/gpt-6-astra";
-const RATE_LIMIT = 5; // requests per IP per hour
-const RATE_WINDOW_MS = 60 * 60 * 1000;
 
 const jsonError = (status: number, message: string) =>
   new Response(JSON.stringify({ error: message }), {
@@ -24,33 +21,6 @@ Deno.serve(async (req) => {
   try {
     const LOVABLE_API_KEY = Deno.env.get("LOVABLE_API_KEY");
     if (!LOVABLE_API_KEY) throw new Error("LOVABLE_API_KEY not configured");
-
-    // --- Rate limit: 5 requests per IP per hour ---
-    const ip =
-      req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
-      req.headers.get("cf-connecting-ip") ||
-      "unknown";
-    const supabase = createClient(
-      Deno.env.get("SUPABASE_URL")!,
-      Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
-    );
-    // Atomic check-and-record in one database call: an advisory lock per IP
-    // serializes concurrent requests, so the limit holds across instances.
-    const { data: rateResult, error: rateError } = await supabase.rpc("check_chat_rate_limit", {
-      p_ip: ip,
-      p_limit: RATE_LIMIT,
-      p_window_ms: RATE_WINDOW_MS,
-    });
-    if (rateError) console.error("rate limit check failed:", rateError.message);
-    if (rateResult?.allowed === false) {
-      return new Response(
-        JSON.stringify({
-          error: "Too many questions — please try again in a little while, or message us on WhatsApp at +30 694 939 3700.",
-          retryAfterSeconds: rateResult.retry_after_seconds ?? Math.ceil(RATE_WINDOW_MS / 1000),
-        }),
-        { status: 429, headers: { ...corsHeaders, "Content-Type": "application/json" } },
-      );
-    }
 
     // --- Validate input ---
     const { messages } = await req.json();
