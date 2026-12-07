@@ -7,24 +7,34 @@ import itLocale from "../i18n/locales/it";
 import es from "../i18n/locales/es";
 import he from "../i18n/locales/he";
 import ar from "../i18n/locales/ar";
+import { homepageFares } from "../data/homepageFares";
+import { vipToursHub } from "../data/vipToursHub";
 
 const locales = { en, el, de, fr, it: itLocale, es, he, ar };
 const hours = (value: string) => Number(value.match(/\d+/)?.[0]);
 const lastHours = (value: string) => Number(value.match(/\d+(?![\s\S]*\d)/)?.[0]);
 const numericRanges = (value: string) => value.replace(/,/g, ".").match(/\d+(?:\.\d+)?[–-]\d+(?:\.\d+)?/g);
 
-describe.each(Object.entries(locales))("owner-confirmed facts in %s", (_language, locale) => {
+describe.each(Object.entries(locales))("owner-confirmed facts in %s", (language, locale) => {
   it("uses 8 hours for the complete Delphi tour", () => {
     expect(hours(locale.delphiTour.durationVal)).toBe(8);
     expect(lastHours(locale.tours.items.delphi.long)).toBe(8);
   });
-  it("uses 8 hours for the complete Nafplio tour", () => {
-    expect(hours(locale.nafplioTour.durationVal)).toBe(8);
-    expect(lastHours(locale.tours.items.nafplio.long)).toBe(8);
+  it("uses 10 hours for the complete Nafplio tour everywhere", () => {
+    expect(hours(locale.nafplioTour.durationVal)).toBe(10);
+    expect(lastHours(locale.tours.items.nafplio.long)).toBe(10);
+    expect(hours(locale.calc.services.nafplio)).toBe(10);
+    const fare = homepageFares.find((item) => item.key === "nafplio");
+    expect(fare && "duration" in fare ? hours(locale.calc.priceList[fare.duration]) : undefined).toBe(10);
+    expect(lastHours(vipToursHub[language].tours[3].text)).toBe(10);
   });
   it("uses 12 hours for the complete Meteora tour", () => {
     expect(hours(locale.meteoraTour.durationVal)).toBe(12);
     expect(lastHours(locale.tours.items.meteora.long)).toBe(12);
+    expect(hours(locale.calc.services.meteora)).toBe(12);
+    const fare = homepageFares.find((item) => item.key === "meteora");
+    expect(fare && "duration" in fare ? hours(locale.calc.priceList[fare.duration]) : undefined).toBe(12);
+    expect(lastHours(vipToursHub[language].tours[4].text)).toBe(12);
   });
   it("uses 3 hours for the same Athens/Acropolis tour", () => {
     expect(hours(locale.athensTour.durationVal)).toBe(3);

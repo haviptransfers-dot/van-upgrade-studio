@@ -1,5 +1,7 @@
 # Roadmap
 
+- [done] Dec 7: only Nafplio/Meteora durations updated across eight locales; 142 focused tests passed and cards/detail pages/WhatsApp fare drafts verified at desktop/mobile. Longer duration badges wrap within their existing cards. Prices and other tours unchanged; no publishing.
+
 - [done] Dec 6: Latin WhatsApp throughout translations; automatic night rate inclusive of 05:00 (off at 05:01); airport child-seat trust badge; Hebrew Nafplio typo; mobile-only full-width phone row. All 817 tests passed, plus 63 focused tests after sharing the time helper; all eight airport booking flows verified on mobile/desktop with real inputs and WhatsApp drafts, no overflow/runtime errors. Desktop unchanged; no dependencies or publishing.
 
 - [done] Dec 5: localized required drop-off field added to existing booking form, Netlify inventory/submission, WhatsApp/email drafts and confirmation summary. BOOK NOW remains gold; WhatsApp is black with gold outline. All 810 tests pass; desktop English and mobile Greek/Arabic verified without overflow/runtime errors. No real Netlify submissions or publishing; live field delivery requires owner-approved deployment.

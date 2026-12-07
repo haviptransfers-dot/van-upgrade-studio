@@ -34,7 +34,7 @@ const PriceCalculator = ({hideChildSeats = false, home = false}: {hideChildSeats
                       <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
                           <h4 className="font-display text-sm font-semibold leading-tight">{"duration" in fare ? <a href={linkPath(fare.path, i18n.language)} className="hover:text-primary underline-offset-2 hover:underline">{label}</a> : label}</h4>
-                          {"duration" in fare && <span className="shrink-0 rounded-full border border-primary px-1.5 py-px text-[9px] uppercase tracking-wider text-primary">{t(`calc.priceList.${fare.duration}`)}</span>}
+                          {"duration" in fare && <span className={`${fare.key === "nafplio" || fare.key === "meteora" ? "max-w-full whitespace-normal" : "shrink-0"} rounded-full border border-primary px-1.5 py-px text-[9px] uppercase tracking-wider text-primary`}>{t(`calc.priceList.${fare.duration}`)}</span>}
                         </div>
                       </div>
                       <p className="shrink-0 text-end font-display font-bold text-primary leading-tight"><bdi dir="ltr" className="text-base">{price}</bdi>{upper && <span className="block text-[10px] font-normal text-primary/80"><bdi dir="ltr">{upper}</bdi></span>}</p>
