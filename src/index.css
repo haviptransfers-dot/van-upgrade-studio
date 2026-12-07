@@ -130,12 +130,13 @@
  .home-navigation > div > .md\:block { display: none; }
 }
 @media (max-width: 1023px) {
- .home-hero { height: calc(100svh - 64px); min-height: 650px; max-height: 820px; padding: 80px 24px 56px; align-items: flex-end; }
+ .home-hero { height: auto; min-height: 0; max-height: none; padding: calc(80px + 56.25vw) 24px 40px; align-items: flex-start; }
+ .home-hero > .absolute.inset-0 { bottom: auto; height: calc(80px + 56.25vw); }
  .home-hero-content { max-width: 520px; }
  .home-hero-title { font-size: 42px; line-height: 1.1; margin: 10px 0 16px; }
  .home-hero-description { max-width: 440px; font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
  .home-hero-eyebrow { font-size: 13px; }
- .home-hero-photo { object-fit: contain; object-position: center top; padding-top: 60px; }
+ .home-hero-photo { height: 100%; object-fit: contain; object-position: center top; padding-top: 60px; }
  .home-hero-content { padding-bottom: 8px; }
  .home-hero-shade { background: var(--hero-shade-mobile); }
  .home-hero-primary { width: 100%; font-size: 14px; min-height: 48px; }
@@ -146,11 +147,12 @@
  .home-hero-scroll { bottom: 10px; }
  .home-hero-scroll svg { width: 20px; height: 20px; }
 }
-@media (min-width: 768px) and (max-width: 1023px) { .home-hero { height: auto; min-height: 0; max-height: none; padding-top: calc(80px + 56.25vw); } .home-hero-photo { height: calc(60px + 56.25vw); } }
+@media (max-width: 767px) { .home-hero-title { font-size: 32px; } }
 @media (max-height: 700px) and (min-width: 1024px) { .home-hero { min-height: 550px; padding-top: 88px; padding-bottom: 60px; } }
 @media (max-height: 600px) and (max-width: 1023px) {
- .home-hero { min-height: 479px; padding: 72px 24px 24px; }
- .home-hero-title { font-size: 40px; margin: 8px 0 10px; }
+ .home-hero { padding: calc(72px + 56.25vw) 24px 24px; }
+ .home-hero > .absolute.inset-0 { height: calc(72px + 56.25vw); }
+ .home-hero-title { font-size: 30px; margin: 8px 0 10px; }
  .home-hero-description { line-height: 1.5; margin-bottom: 12px; }
  .home-hero-trust { margin-top: 4px; }
  .home-hero-scroll { display: none; }

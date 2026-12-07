@@ -11,7 +11,7 @@ export default function HeroSlideshow({ index, src }: { index: number; src: stri
       transition={{ opacity: { duration: 3, ease: "easeInOut" }, scale: { duration: 16, ease: "linear" } }}
       className="absolute inset-0 will-change-transform"
     >
-      <OptimizedImage src={src} maxWidth={800} alt="" aria-hidden="true" loading="eager" sizes="100vw" className="w-full h-full object-cover" />
+      <OptimizedImage src={src} maxWidth={800} alt="" aria-hidden="true" loading="eager" sizes="100vw" className="home-hero-photo w-full h-full object-cover" />
     </motion.div>
   </AnimatePresence>;
 }
