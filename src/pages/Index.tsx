@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import Link from "@/components/LocalizedLink";
 import { Phone, ChevronDown, MessageCircle, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
+import LanguageSwitcher, { MobileLanguageMenu } from "@/components/LanguageSwitcher";
 import TrustBadge from "@/components/TrustBadge";
 import { heroDelivery, hostedImageUrl } from "@/lib/heroDelivery";
 import DeferredSection from "@/components/DeferredSection";
@@ -117,7 +117,7 @@ const Index = ({ routeKey }: IndexProps) => {
       {/* Navigation */}
       <nav className="home-navigation fixed top-0 left-0 right-0 z-50 bg-header">
         <div className="container mx-auto relative flex min-h-[72px] flex-wrap items-center justify-between py-1 md:min-h-[84px] md:py-1.5 px-4">
-          <div className="absolute left-1/2 top-0 flex h-[72px] -translate-x-1/2 items-center gap-2 md:static md:h-auto md:translate-x-0 md:flex-none md:justify-start md:gap-3">
+          <div className="flex h-[72px] items-center gap-2 md:h-auto md:flex-none md:justify-start md:gap-3">
             <img src={headerLogo} alt="H&A Tours EE" className="h-16 w-auto object-contain flex-shrink-0 md:h-[72px]" width={224} height={216} loading="eager" decoding="async" />
             <p className="hidden sm:block text-[10px] uppercase tracking-[0.2em] text-muted-foreground">{t("nav.tagline")}</p>
           </div>
@@ -136,6 +136,7 @@ const Index = ({ routeKey }: IndexProps) => {
             </Link>
           </div>
           <div className="ml-auto flex items-center gap-2 md:ml-0 md:gap-3 flex-shrink-0">
+            <MobileLanguageMenu className="md:hidden" />
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label={t("seoUi.uiTranslations.Book now via WhatsApp")}>
               <Button size="sm" className="gap-2 bg-primary text-primary-foreground hover:bg-primary/80 md:h-10 md:px-4" aria-label={t("seoUi.uiTranslations.Book now via WhatsApp")}>
                 <MessageCircle className="w-4 h-4" />
@@ -164,7 +165,6 @@ const Index = ({ routeKey }: IndexProps) => {
                 <a href={sectionHref("about")} onClick={() => setMobileMenuOpen(false)} className="text-foreground/80 hover:text-primary">{t("nav.about")}</a>
                 <a href={sectionHref("contact")} onClick={() => setMobileMenuOpen(false)} className="text-foreground/80 hover:text-primary">{t("nav.contact")}</a>
                 <Link to="/blog" onClick={() => setMobileMenuOpen(false)} className="text-foreground/80 hover:text-primary">{t("blog.nav")}</Link>
-                <LanguageSwitcher />
               </div>
             </div>
           )}

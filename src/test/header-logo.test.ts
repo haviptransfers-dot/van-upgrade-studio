@@ -29,7 +29,7 @@ const navTag = page.match(/<nav className="home-navigation[^"]*"/)?.[0] ?? "";
 const navRow = page.match(/<nav className="home-navigation[^"]*">\s*<div className="([^"]*)"/)?.[1] ?? "";
 const brandWrap = page.match(/<div className="([^"]*)">\s*<img src=\{headerLogo\}/)?.[1] ?? "";
 const logoImg = page.match(/<img src=\{headerLogo\}[^>]*>/)?.[0] ?? "";
-const controlsWrap = page.match(/<div className="([^"]*flex-shrink-0[^"]*)">\s*<a href=\{whatsappUrl\}/)?.[1] ?? "";
+const controlsWrap = page.match(/<div className="([^"]*flex-shrink-0[^"]*)">\s*<MobileLanguageMenu/)?.[1] ?? "";
 const snapshotNav = snapshot.match(/<nav class="home-navigation[\s\S]*?<\/nav>/)?.[0] ?? "";
 const snapshotRow = snapshotNav.match(/<div class="([^"]*)"/)?.[1] ?? "";
 const snapshotLogoImg = snapshot.match(/<img alt="H&amp;A Tours EE"[^>]*>/)?.[0] ?? "";
@@ -89,24 +89,26 @@ describe("homepage header logo", () => {
     expect(snapshotLogoImg).toContain("w-auto");
   });
 
-  it("centres the logo on the full header width on mobile and keeps it left on desktop", () => {
-    for (const cls of ["absolute", "left-1/2", "top-0", "h-[72px]", "-translate-x-1/2"]) {
+  it("keeps the logo on the left of the header row on mobile and desktop", () => {
+    for (const cls of ["flex", "h-[72px]", "items-center", "md:h-auto", "md:flex-none", "md:justify-start"]) {
       expect(brandWrap).toContain(cls);
-    }
-    // h-full would stretch the wrapper over the whole expanded nav, so the logo
-    // would float on top of open-menu links such as Gallery or About and block taps.
-    expect(brandWrap).not.toContain("h-full");
-    for (const cls of ["md:static", "md:h-auto", "md:translate-x-0", "md:flex-none", "md:justify-start"]) {
-      expect(brandWrap).toContain(cls);
-    }
-    for (const cls of ["absolute", "left-1/2", "top-0", "h-[72px]", "-translate-x-1/2", "md:static", "md:h-auto", "md:translate-x-0", "md:justify-start"]) {
       expect(snapshotBrand).toContain(cls);
     }
-    expect(snapshotBrand).not.toContain("h-full");
+    for (const cls of ["absolute", "left-1/2", "-translate-x-1/2", "h-full"]) {
+      expect(brandWrap).not.toContain(cls);
+      expect(snapshotBrand).not.toContain(cls);
+    }
     for (const cls of ["relative", "min-h-[72px]", "md:min-h-[84px]"]) {
       expect(navRow).toContain(cls);
       expect(snapshotRow).toContain(cls);
     }
+  });
+
+  it("shows the language pill in the phone header, outside the menu", () => {
+    expect(page).toMatch(/<MobileLanguageMenu className="md:hidden" \/>\s*<a href=\{whatsappUrl\}/);
+    const menu = page.slice(page.indexOf('id="mobile-navigation"'));
+    expect(menu.slice(0, menu.indexOf("</div>"))).not.toContain("LanguageSwitcher");
+    expect(snapshotNav).toContain('aria-controls="mobile-language-list"');
   });
 
   it("keeps the booking buttons pinned to the right on mobile without moving the desktop header", () => {

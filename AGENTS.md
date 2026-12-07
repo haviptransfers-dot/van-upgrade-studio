@@ -42,3 +42,5 @@
 - Airport route: Index header + AirportTransferContent (`airportPage` locale) + SiteFooter/booking form, no homepage sections; its sole FAQPage comes from that copy.
 - VIP tours hub: seoRoutes entry on Index's dedicated-body layout; label in tiny vipToursLink.ts so homepage skips hub copy.
 - homepageFares.ts is the sole fare source for homepage cards and calculator, so prices cannot drift.
+
+- Show the phone/tablet language choice as an always-visible header pill (MobileLanguageMenu) outside the hamburger menu, and keep hero text beside the photo on desktop and below it on smaller screens; mirror hero/header changes in first-screen.html and critical-screen.css so the van is never covered.
