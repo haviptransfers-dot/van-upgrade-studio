@@ -416,7 +416,7 @@ export default {
     subtitle: "Escursioni personalizzate da Atene verso le destinazioni più iconiche della Grecia. Viaggia nel lusso con il tuo autista privato.",
     cta: "Prenota un Tour Privato",
     items: {
-      delphi: { name: "Delfi", desc: "Oracolo di Apollo e antico santuario", long: "Attraversa le montagne della Grecia centrale fino a Delfi, un tempo considerata l'ombelico del mondo. Visita il Santuario di Apollo, il teatro antico, lo stadio e il museo, con sosta nel pittoresco villaggio di Arachova. Circa 8 ore andata e ritorno da Atene." },
+      delphi: { name: "Delfi", desc: "Oracolo di Apollo e antico santuario", long: "Attraversa le montagne della Grecia centrale fino a Delfi, un tempo considerata l'ombelico del mondo. Visita il Santuario di Apollo, il teatro antico, lo stadio e il museo, con sosta nel pittoresco villaggio di Arachova. Circa 10 ore andata e ritorno da Atene." },
       meteora: { name: "Meteora", desc: "Monasteri su imponenti pilastri di roccia", long: "Una giornata mozzafiato a Meteora, sito UNESCO dove monasteri secolari si ergono su spettacolari pilastri rocciosi. Visita di 2-3 monasteri attivi, soste panoramiche per foto e pranzo rilassato a Kalambaka. Circa 12 ore con autista privato." },
       nafplio: { name: "Nafplio", desc: "Affascinante città di mare e fortezza Bourtzi", long: "Scopri Nafplio, la prima capitale della Grecia moderna. Passeggia nel centro storico veneziano, ammira la fortezza di Bourtzi e sali al castello di Palamidi. Soste opzionali al Canale di Corinto, a Micene e al teatro di Epidauro. Circa 10 ore." },
       sounio: { name: "Capo Sounion", desc: "Tempio di Poseidone al tramonto", long: "Percorso panoramico lungo la Riviera ateniese fino a Capo Sounion, dove sorge il Tempio di Poseidone in marmo a strapiombo sull'Egeo. Ideale al tramonto, con soste per foto e cena fronte mare opzionale. Circa 5 ore." },
@@ -507,7 +507,7 @@ export default {
     services: {
       nafplio: "Tour di Nafplio (Giornata intera (10 ore))",
       meteora: "Tour di Meteora (Giornata intera (12 ore))",
-      delphi: "Tour di Delfi (Giornata intera)",
+      delphi: "Tour di Delfi (Giornata intera (10 ore))",
 
       airport_to_athens: "Aeroporto ad Atene",
       athens_to_airport: "Atene all'Aeroporto",
@@ -518,7 +518,7 @@ export default {
       sounio: "Capo Sounion (5 ore)",
       athens_sights: "Tour della città di Atene (3 ore)",
     },
-    priceList: {"airportAthens": "Aeroporto ↔ Atene", "centrePiraeus": "Atene ↔ Pireo", "airportPiraeus": "Aeroporto ↔ Pireo", "night": "Tariffa notturna", "athens": "Tour della città di Atene", "sounion": "Capo Sounion", "nafplio": "Nauplia", "delphi": "Delfi", "meteora": "Meteora", "from": "da", "forFiveToSeven": "per 5–7", "allTours": "Scopri tutti i tour VIP", "title": "Prezzi e percorsi", "transfers": "Transfer", "tours": "Tour", "pax": "fino a 7 passeggeri", "book": "Prenota su WhatsApp", "waMsg": "Salve, vorrei prenotare {{item}} ({{price}})", "nightNote": "* Tariffa notturna (00:00–05:00) +€20/tratta", "fullDay": "Giornata intera", "nafplioFullDay": "Giornata intera (10 ore)", "meteoraFullDay": "Giornata intera (12 ore)", "fiveHours": "5 ore", "threeHours": "3 ore"},
+    priceList: {"airportAthens": "Aeroporto ↔ Atene", "centrePiraeus": "Atene ↔ Pireo", "airportPiraeus": "Aeroporto ↔ Pireo", "night": "Tariffa notturna", "athens": "Tour della città di Atene", "sounion": "Capo Sounion", "nafplio": "Nauplia", "delphi": "Delfi", "meteora": "Meteora", "from": "da", "forFiveToSeven": "per 5–7", "allTours": "Scopri tutti i tour VIP", "title": "Prezzi e percorsi", "transfers": "Transfer", "tours": "Tour", "pax": "fino a 7 passeggeri", "book": "Prenota su WhatsApp", "waMsg": "Salve, vorrei prenotare {{item}} ({{price}})", "nightNote": "* Tariffa notturna (00:00–05:00) +€20/tratta", "fullDay": "Giornata intera", "nafplioFullDay": "Giornata intera (10 ore)", "meteoraFullDay": "Giornata intera (12 ore)", "delphiFullDay": "Giornata intera (10 ore)", "fiveHours": "5 ore", "threeHours": "3 ore"},
     childSeatsLink: "Seggiolini gratuiti su richiesta",
     includes: ["Accoglienza", "Tracciamento Volo", "Attesa Gratis", "WiFi Gratis", "Seggiolini"],
   },
@@ -656,7 +656,7 @@ export default {
     whatIncludedTitle: "Cosa è incluso",
     whatIncluded: ["Prelievo e riconsegna nel luogo che desideri", "Mercedes Vito VIP con sedili in pelle", "Wi-Fi gratuito per tutto il viaggio", "Acqua in bottiglia", "Tour privato — solo tu e il tuo gruppo"],
     infoTitle: "Informazioni",
-    duration: "Durata", durationVal: "8 ore",
+    duration: "Durata", durationVal: "Giornata intera (10 ore)",
     durationQuestion: "Quanto dura il tour «{{tour}}»?",
     durationAnswer: "La durata totale del tour è di {{duration}}, inclusi gli spostamenti e le soste.",
     type: "Tipo", typeVal: "Esclusivamente privato",

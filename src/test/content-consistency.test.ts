@@ -16,9 +16,13 @@ const lastHours = (value: string) => Number(value.match(/\d+(?![\s\S]*\d)/)?.[0]
 const numericRanges = (value: string) => value.replace(/,/g, ".").match(/\d+(?:\.\d+)?[–-]\d+(?:\.\d+)?/g);
 
 describe.each(Object.entries(locales))("owner-confirmed facts in %s", (language, locale) => {
-  it("uses 8 hours for the complete Delphi tour", () => {
-    expect(hours(locale.delphiTour.durationVal)).toBe(8);
-    expect(lastHours(locale.tours.items.delphi.long)).toBe(8);
+  it("uses 10 hours for the complete Delphi tour everywhere", () => {
+    expect(hours(locale.delphiTour.durationVal)).toBe(10);
+    expect(lastHours(locale.tours.items.delphi.long)).toBe(10);
+    expect(hours(locale.calc.services.delphi)).toBe(10);
+    const fare = homepageFares.find((item) => item.key === "delphi");
+    expect(fare && "duration" in fare ? hours(locale.calc.priceList[fare.duration]) : undefined).toBe(10);
+    expect(lastHours(vipToursHub[language].tours[2].text)).toBe(10);
   });
   it("uses 10 hours for the complete Nafplio tour everywhere", () => {
     expect(hours(locale.nafplioTour.durationVal)).toBe(10);

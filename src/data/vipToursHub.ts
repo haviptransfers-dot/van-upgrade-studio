@@ -21,7 +21,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     tours: tours([
       ["Athens city tour", "Acropolis area, Plaka, Syntagma and the Panathenaic Stadium. About 3 hours."],
       ["Cape Sounion tour", "Temple of Poseidon and the Athens Riviera, including sunset departures. About 5 hours."],
-      ["Delphi private tour", "The sanctuary of Apollo, with an optional stop in Arachova. About 8 hours."],
+      ["Delphi private tour", "The sanctuary of Apollo, with an optional stop in Arachova. About 10 hours."],
       ["Nafplio private tour", "Greece's first capital, with optional stops at Mycenae, Epidaurus and the Corinth Canal. About 10 hours."],
       ["Meteora private tour", "The UNESCO monasteries, a full-day journey from Athens. About 12 hours."],
     ]),
@@ -45,7 +45,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     tours: tours([
       ["Ξενάγηση στην Αθήνα", "Περιοχή της Ακρόπολης, Πλάκα, Σύνταγμα και Παναθηναϊκό Στάδιο. Περίπου 3 ώρες."],
       ["Εκδρομή στο Σούνιο", "Ναός του Ποσειδώνα και Αθηναϊκή Ριβιέρα, με αναχωρήσεις και για το ηλιοβασίλεμα. Περίπου 5 ώρες."],
-      ["Ιδιωτική εκδρομή στους Δελφούς", "Το ιερό του Απόλλωνα, με προαιρετική στάση στην Αράχωβα. Περίπου 8 ώρες."],
+      ["Ιδιωτική εκδρομή στους Δελφούς", "Το ιερό του Απόλλωνα, με προαιρετική στάση στην Αράχωβα. Περίπου 10 ώρες."],
       ["Ιδιωτική εκδρομή στο Ναύπλιο", "Η πρώτη πρωτεύουσα της Ελλάδας, με προαιρετικές στάσεις στις Μυκήνες, την Επίδαυρο και τη Διώρυγα της Κορίνθου. Περίπου 10 ώρες."],
       ["Ιδιωτική εκδρομή στα Μετέωρα", "Τα μοναστήρια της UNESCO, ένα ολοήμερο ταξίδι από την Αθήνα. Περίπου 12 ώρες."],
     ]),
@@ -69,7 +69,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     tours: tours([
       ["Stadttour Athen", "Rund um die Akropolis, Plaka, Syntagma und das Panathenäische Stadion. Etwa 3 Stunden."],
       ["Tour zum Kap Sounion", "Poseidontempel und Athener Riviera, auch mit Abfahrten zum Sonnenuntergang. Etwa 5 Stunden."],
-      ["Private Tour nach Delphi", "Das Heiligtum des Apollon, mit optionalem Halt in Arachova. Etwa 8 Stunden."],
+      ["Private Tour nach Delphi", "Das Heiligtum des Apollon, mit optionalem Halt in Arachova. Etwa 10 Stunden."],
       ["Private Tour nach Nafplio", "Griechenlands erste Hauptstadt, mit optionalen Stopps in Mykene, Epidauros und am Kanal von Korinth. Etwa 10 Stunden."],
       ["Private Tour nach Meteora", "Die UNESCO-Klöster, eine Tagesreise ab Athen. Etwa 12 Stunden."],
     ]),
@@ -93,7 +93,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     tours: tours([
       ["Tour por Atenas", "Zona de la Acrópolis, Plaka, Syntagma y el Estadio Panatenaico. Unas 3 horas."],
       ["Tour al cabo Sunión", "Templo de Poseidón y la Riviera de Atenas, incluidas salidas al atardecer. Unas 5 horas."],
-      ["Tour privado a Delfos", "El santuario de Apolo, con parada opcional en Arájova. Unas 8 horas."],
+      ["Tour privado a Delfos", "El santuario de Apolo, con parada opcional en Arájova. Unas 10 horas."],
       ["Tour privado a Nauplia", "La primera capital de Grecia, con paradas opcionales en Micenas, Epidauro y el canal de Corinto. Unas 10 horas."],
       ["Tour privado a Meteora", "Los monasterios de la UNESCO, un viaje de día completo desde Atenas. Unas 12 horas."],
     ]),
@@ -117,7 +117,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     tours: tours([
       ["Visite d’Athènes", "Le quartier de l’Acropole, Plaka, Syntagma et le stade panathénaïque. Environ 3 heures."],
       ["Excursion au cap Sounion", "Le temple de Poséidon et la Riviera athénienne, avec départs au coucher du soleil. Environ 5 heures."],
-      ["Excursion privée à Delphes", "Le sanctuaire d’Apollon, avec un arrêt facultatif à Arachova. Environ 8 heures."],
+      ["Excursion privée à Delphes", "Le sanctuaire d’Apollon, avec un arrêt facultatif à Arachova. Environ 10 heures."],
       ["Excursion privée à Nauplie", "La première capitale de la Grèce, avec des arrêts facultatifs à Mycènes, Épidaure et au canal de Corinthe. Environ 10 heures."],
       ["Excursion privée aux Météores", "Les monastères classés par l’UNESCO, une journée complète depuis Athènes. Environ 12 heures."],
     ]),
@@ -141,7 +141,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     tours: tours([
       ["Tour di Atene", "Zona dell’Acropoli, Plaka, Syntagma e lo Stadio Panatenaico. Circa 3 ore."],
       ["Tour a Capo Sounion", "Il Tempio di Poseidone e la Riviera di Atene, con partenze anche al tramonto. Circa 5 ore."],
-      ["Tour privato a Delfi", "Il santuario di Apollo, con sosta facoltativa ad Arachova. Circa 8 ore."],
+      ["Tour privato a Delfi", "Il santuario di Apollo, con sosta facoltativa ad Arachova. Circa 10 ore."],
       ["Tour privato a Nauplia", "La prima capitale della Grecia, con soste facoltative a Micene, Epidauro e al Canale di Corinto. Circa 10 ore."],
       ["Tour privato alle Meteore", "I monasteri patrimonio UNESCO, un viaggio di un’intera giornata da Atene. Circa 12 ore."],
     ]),
@@ -165,7 +165,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     tours: tours([
       ["סיור בעיר אתונה", "אזור האקרופוליס, פלאקה, סינטגמה והאצטדיון הפנאתנאי. כ-3 שעות."],
       ["סיור לכף סוניון", "מקדש פוסידון והריביירה של אתונה, כולל יציאות לשקיעה. כ-5 שעות."],
-      ["סיור פרטי לדלפי", "מקדש אפולו, עם עצירה אופציונלית בארחובה. כ-8 שעות."],
+      ["סיור פרטי לדלפי", "מקדש אפולו, עם עצירה אופציונלית בארחובה. כ-10 שעות."],
       ["סיור פרטי לנפליון", "בירתה הראשונה של יוון, עם עצירות אופציונליות במיקנה, באפידאורוס ובתעלת קורינתוס. כ-10 שעות."],
       ["סיור פרטי למטאורה", "מנזרי אונסק\"ו, מסע של יום שלם מאתונה. כ-12 שעות."],
     ]),
@@ -189,7 +189,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
     tours: tours([
       ["جولة في مدينة أثينا", "منطقة الأكروبوليس وبلاكا وسينتاغما والملعب الباناثينايكي. نحو 3 ساعات."],
       ["جولة إلى رأس سونيون", "معبد بوسيدون وريفييرا أثينا، بما في ذلك الانطلاق وقت الغروب. نحو 5 ساعات."],
-      ["جولة خاصة إلى دلفي", "معبد أبولو، مع توقف اختياري في أراخوفا. نحو 8 ساعات."],
+      ["جولة خاصة إلى دلفي", "معبد أبولو، مع توقف اختياري في أراخوفا. نحو 10 ساعات."],
       ["جولة خاصة إلى نافبليو", "أول عاصمة لليونان، مع توقفات اختيارية في ميكيناي وإبيداوروس وقناة كورنثوس. نحو 10 ساعات."],
       ["جولة خاصة إلى ميتيورا", "أديرة اليونسكو، رحلة ليوم كامل من أثينا. نحو 12 ساعة."],
     ]),

@@ -416,7 +416,7 @@ export default {
     subtitle: "Maßgeschneiderte Tagesausflüge von Athen zu den ikonischsten Zielen Griechenlands. Reisen Sie luxuriös mit Ihrem eigenen Privatchauffeur.",
     cta: "Privattour buchen",
     items: {
-      delphi: { name: "Delphi", desc: "Orakel von Apollon & antikes Heiligtum", long: "Fahren Sie durch die Berge Mittelgriechenlands nach Delphi, einst als Nabel der Welt verehrt. Besichtigen Sie das Apollon-Heiligtum, das antike Theater, das Stadion und das Museum, mit Stopp im malerischen Dorf Arachova. Etwa 8 Stunden hin und zurück ab Athen." },
+      delphi: { name: "Delphi", desc: "Orakel von Apollon & antikes Heiligtum", long: "Fahren Sie durch die Berge Mittelgriechenlands nach Delphi, einst als Nabel der Welt verehrt. Besichtigen Sie das Apollon-Heiligtum, das antike Theater, das Stadion und das Museum, mit Stopp im malerischen Dorf Arachova. Etwa 10 Stunden hin und zurück ab Athen." },
       meteora: { name: "Meteora", desc: "Klöster auf hoch aufragenden Felsen", long: "Eine atemberaubende Tagesreise nach Meteora, UNESCO-Welterbe, wo jahrhundertealte Klöster auf dramatischen Felsensäulen thronen. Besuch von 2-3 aktiven Klöstern, Panorama-Fotostopps und entspanntes Mittagessen in Kalambaka. Etwa 12 Stunden mit Privatfahrer." },
       nafplio: { name: "Nafplio", desc: "Charmante Hafenstadt & Bourtzi-Festung", long: "Entdecken Sie Nafplio, die erste Hauptstadt des modernen Griechenlands. Schlendern Sie durch die venezianische Altstadt, sehen Sie die ikonische Bourtzi-Seefestung und besteigen Sie die Palamidi-Burg. Optionale Stopps am Kanal von Korinth, in Mykene und im Theater von Epidauros. Etwa 10 Stunden." },
       sounio: { name: "Kap Sounion", desc: "Poseidon-Tempel bei Sonnenuntergang", long: "Eine landschaftlich reizvolle Fahrt entlang der Athener Riviera zum Kap Sounion, wo der marmorne Poseidon-Tempel hoch über der Ägäis thront. Ideal bei Sonnenuntergang, mit Fotostopps und optionalem Abendessen am Meer. Etwa 5 Stunden." },
@@ -507,7 +507,7 @@ export default {
     services: {
       nafplio: "Nafplio-Tour (Ganztägig (10 Stunden))",
       meteora: "Meteora-Tour (Ganztägig (12 Stunden))",
-      delphi: "Delphi-Tour (Ganztägig)",
+      delphi: "Delphi-Tour (Ganztägig (10 Stunden))",
 
       airport_to_athens: "Flughafen nach Athen",
       athens_to_airport: "Athen zum Flughafen",
@@ -518,7 +518,7 @@ export default {
       sounio: "Kap Sounion (5 Std.)",
       athens_sights: "Stadttour Athen (3 Std.)",
     },
-    priceList: {"airportAthens": "Flughafen ↔ Athen", "centrePiraeus": "Athen ↔ Piräus", "airportPiraeus": "Flughafen ↔ Piräus", "night": "Nachttarif", "athens": "Stadttour Athen", "sounion": "Kap Sounion", "nafplio": "Nafplio", "delphi": "Delphi", "meteora": "Meteora", "from": "ab", "forFiveToSeven": "für 5–7", "allTours": "Alle VIP-Touren ansehen", "title": "Preise & Strecken", "transfers": "Transfers", "tours": "Touren", "pax": "bis zu 7 Fahrgäste", "book": "Über WhatsApp buchen", "waMsg": "Hallo, ich möchte {{item}} ({{price}}) buchen", "nightNote": "* Nachttarif (00:00–05:00) +€20/Fahrt", "fullDay": "Ganztägig", "nafplioFullDay": "Ganztägig (10 Stunden)", "meteoraFullDay": "Ganztägig (12 Stunden)", "fiveHours": "5 Std.", "threeHours": "3 Std."},
+    priceList: {"airportAthens": "Flughafen ↔ Athen", "centrePiraeus": "Athen ↔ Piräus", "airportPiraeus": "Flughafen ↔ Piräus", "night": "Nachttarif", "athens": "Stadttour Athen", "sounion": "Kap Sounion", "nafplio": "Nafplio", "delphi": "Delphi", "meteora": "Meteora", "from": "ab", "forFiveToSeven": "für 5–7", "allTours": "Alle VIP-Touren ansehen", "title": "Preise & Strecken", "transfers": "Transfers", "tours": "Touren", "pax": "bis zu 7 Fahrgäste", "book": "Über WhatsApp buchen", "waMsg": "Hallo, ich möchte {{item}} ({{price}}) buchen", "nightNote": "* Nachttarif (00:00–05:00) +€20/Fahrt", "fullDay": "Ganztägig", "nafplioFullDay": "Ganztägig (10 Stunden)", "meteoraFullDay": "Ganztägig (12 Stunden)", "delphiFullDay": "Ganztägig (10 Stunden)", "fiveHours": "5 Std.", "threeHours": "3 Std."},
     childSeatsLink: "Kostenlose Kindersitze auf Anfrage",
     includes: ["Empfang", "Flugverfolgung", "Freie Wartezeit", "Gratis WLAN", "Kindersitze"],
   },
@@ -656,7 +656,7 @@ export default {
     whatIncludedTitle: "Im Preis enthalten",
     whatIncluded: ["Abholung & Rückfahrt vom gewünschten Ort", "Mercedes Vito VIP mit Ledersitzen", "Kostenloses WLAN während der gesamten Fahrt", "Wasser in Flaschen", "Private Tour — nur Sie und Ihre Gruppe"],
     infoTitle: "Informationen",
-    duration: "Dauer", durationVal: "8 Stunden",
+    duration: "Dauer", durationVal: "Ganztägig (10 Stunden)",
     durationQuestion: "Wie lange dauert die Tour „{{tour}}“?",
     durationAnswer: "Die Gesamtdauer der Tour beträgt {{duration}}, einschließlich Fahrten und Stopps.",
     type: "Typ", typeVal: "Exklusiv privat",

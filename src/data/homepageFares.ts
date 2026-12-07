@@ -7,7 +7,7 @@ export const homepageFares = [
   { key: "athens", path: "/athens-city-tour", price: 180, perVehicle: true, duration: "threeHours" },
   { key: "sounion", path: "/cape-sounion-tour", price: 350, perVehicle: true, duration: "fiveHours" },
   { key: "nafplio", path: "/nafplio-private-tour", price: 500, perVehicle: true, duration: "nafplioFullDay" },
-  { key: "delphi", path: "/delphi-private-tour", price: 500, perVehicle: true, duration: "fullDay" },
+  { key: "delphi", path: "/delphi-private-tour", price: 500, perVehicle: true, duration: "delphiFullDay" },
   { key: "meteora", path: "/meteora-private-tour", price: 800, perVehicle: true, duration: "meteoraFullDay" },
 ] as const;
 

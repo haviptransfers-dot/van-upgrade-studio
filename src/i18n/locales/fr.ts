@@ -416,7 +416,7 @@ export default {
     subtitle: "Excursions sur mesure depuis Athènes vers les destinations les plus emblématiques de Grèce. Voyagez dans le luxe avec votre chauffeur privé.",
     cta: "Réserver une Visite Privée",
     items: {
-      delphi: { name: "Delphes", desc: "Oracle d'Apollon et sanctuaire antique", long: "Traversez les montagnes de la Grèce centrale jusqu'à Delphes, autrefois considérée comme le nombril du monde. Découvrez le Sanctuaire d'Apollon, le théâtre antique, le stade et le musée, avec un arrêt dans le pittoresque village d'Arachova. Environ 8 heures aller-retour depuis Athènes." },
+      delphi: { name: "Delphes", desc: "Oracle d'Apollon et sanctuaire antique", long: "Traversez les montagnes de la Grèce centrale jusqu'à Delphes, autrefois considérée comme le nombril du monde. Découvrez le Sanctuaire d'Apollon, le théâtre antique, le stade et le musée, avec un arrêt dans le pittoresque village d'Arachova. Environ 10 heures aller-retour depuis Athènes." },
       meteora: { name: "Météores", desc: "Monastères perchés sur des rochers", long: "Une journée à couper le souffle aux Météores, site UNESCO où des monastères centenaires se dressent au sommet de spectaculaires pitons rocheux. Visite de 2 à 3 monastères actifs, arrêts photo panoramiques et déjeuner détendu à Kalambaka. Environ 12 heures avec chauffeur privé." },
       nafplio: { name: "Nauplie", desc: "Ville côtière charmante et forteresse Bourtzi", long: "Découvrez Nauplie, la première capitale de la Grèce moderne. Promenez-vous dans la vieille ville vénitienne, admirez la forteresse de Bourtzi et montez au château de Palamède. Arrêts optionnels au canal de Corinthe, à Mycènes et au théâtre d'Épidaure. Environ 10 heures." },
       sounio: { name: "Cap Sounion", desc: "Temple de Poséidon au coucher du soleil", long: "Route panoramique le long de la Riviera athénienne jusqu'au Cap Sounion, où se dresse le temple de Poséidon en marbre, surplombant la mer Égée. Idéal au coucher du soleil, avec arrêts photo et dîner en bord de mer en option. Environ 5 heures." },
@@ -507,7 +507,7 @@ export default {
     services: {
       nafplio: "Excursion à Nauplie (Journée complète (10 heures))",
       meteora: "Excursion aux Météores (Journée complète (12 heures))",
-      delphi: "Excursion à Delphes (Journée complète)",
+      delphi: "Excursion à Delphes (Journée complète (10 heures))",
 
       airport_to_athens: "Aéroport vers Athènes",
       athens_to_airport: "Athènes vers Aéroport",
@@ -518,7 +518,7 @@ export default {
       sounio: "Cap Sounion (5 h)",
       athens_sights: "Visite d’Athènes (3 h)",
     },
-    priceList: {"airportAthens": "Aéroport ↔ Athènes", "centrePiraeus": "Athènes ↔ Pirée", "airportPiraeus": "Aéroport ↔ Pirée", "night": "Tarif de nuit", "athens": "Visite d’Athènes", "sounion": "Cap Sounion", "nafplio": "Nauplie", "delphi": "Delphes", "meteora": "Météores", "from": "dès", "forFiveToSeven": "pour 5–7", "allTours": "Voir toutes les excursions VIP", "title": "Prix et trajets", "transfers": "Transferts", "tours": "Excursions", "pax": "jusqu’à 7 passagers", "book": "Réserver sur WhatsApp", "waMsg": "Bonjour, je souhaite réserver {{item}} ({{price}})", "nightNote": "* Tarif de nuit (00:00–05:00) +€20/trajet", "fullDay": "Journée complète", "nafplioFullDay": "Journée complète (10 heures)", "meteoraFullDay": "Journée complète (12 heures)", "fiveHours": "5 h", "threeHours": "3 h"},
+    priceList: {"airportAthens": "Aéroport ↔ Athènes", "centrePiraeus": "Athènes ↔ Pirée", "airportPiraeus": "Aéroport ↔ Pirée", "night": "Tarif de nuit", "athens": "Visite d’Athènes", "sounion": "Cap Sounion", "nafplio": "Nauplie", "delphi": "Delphes", "meteora": "Météores", "from": "dès", "forFiveToSeven": "pour 5–7", "allTours": "Voir toutes les excursions VIP", "title": "Prix et trajets", "transfers": "Transferts", "tours": "Excursions", "pax": "jusqu’à 7 passagers", "book": "Réserver sur WhatsApp", "waMsg": "Bonjour, je souhaite réserver {{item}} ({{price}})", "nightNote": "* Tarif de nuit (00:00–05:00) +€20/trajet", "fullDay": "Journée complète", "nafplioFullDay": "Journée complète (10 heures)", "meteoraFullDay": "Journée complète (12 heures)", "delphiFullDay": "Journée complète (10 heures)", "fiveHours": "5 h", "threeHours": "3 h"},
     childSeatsLink: "Sièges enfants gratuits sur demande",
     includes: ["Accueil", "Suivi de Vol", "Attente Gratuite", "WiFi Gratuit", "Sièges Enfants"],
   },
@@ -656,7 +656,7 @@ export default {
     whatIncludedTitle: "Ce qui est inclus",
     whatIncluded: ["Prise en charge & dépose au lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Wi-Fi gratuit tout au long du trajet", "Eau en bouteille", "Tour privé — vous et votre groupe uniquement"],
     infoTitle: "Informations",
-    duration: "Durée", durationVal: "8 heures",
+    duration: "Durée", durationVal: "Journée complète (10 heures)",
     durationQuestion: "Combien de temps dure la visite « {{tour}} » ?",
     durationAnswer: "La durée totale de la visite est de {{duration}}, trajets et arrêts compris.",
     type: "Type", typeVal: "Exclusivement privé",
