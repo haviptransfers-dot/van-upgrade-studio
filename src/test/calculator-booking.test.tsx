@@ -27,6 +27,18 @@ async function calculator(lang: keyof typeof locales = "en", props: React.Compon
   render(<I18nextProvider i18n={instance}><PriceCalculator {...props} /></I18nextProvider>);
 }
 
+describe("calculator direction", () => {
+  it.each(["ar", "he"] as const)("%s: aligns the calculator from left to right", async (lang) => {
+    await calculator(lang);
+    expect(document.querySelector("#calculator")).toHaveAttribute("dir", "ltr");
+  });
+
+  it("keeps the English calculator direction unchanged", async () => {
+    await calculator("en");
+    expect(document.querySelector("#calculator")).not.toHaveAttribute("dir");
+  });
+});
+
 describe("unchanged calculator fares and customer-initiated email drafts", () => {
   it("keeps Athens airport fares at €85 for 1–4 and €100 for 5–7 passengers", async () => {
     await calculator();
