@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { MAX_PASSENGERS } from "@/lib/languagePaths";
 import { bookingReadyMessage } from "@/lib/bookingReadyMessage";
@@ -12,12 +12,11 @@ import { NIGHT_SURCHARGE } from "@/data/homepageFares";
 import irisAvatar from "@/assets/iris-face.webp.asset.json";
 import irisPortrait from "@/assets/iris-concierge.webp.asset.json";
 import { hostedImageUrl } from "@/lib/mediaUrl";
-import { Conversation, ConversationContent, ConversationScrollButton } from "@/components/ai-elements/conversation";
 import { Message, MessageContent, MessageResponse } from "@/components/ai-elements/message";
 import { PromptInput, PromptInputTextarea, PromptInputFooter, PromptInputSubmit } from "@/components/ai-elements/prompt-input";
 import { Shimmer } from "@/components/ai-elements/shimmer";
 
-type Msg = { role: "user" | "assistant"; content: string };
+type Msg = { role: "user" | "assistant"; content: string; error?: boolean };
 
 const CHAT_URL = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/chat`;
 const PUBLISHABLE_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
@@ -33,8 +32,13 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
   const { t, i18n } = useTranslation();
   const [open, setOpen] = useState(initiallyOpen);
   const [messages, setMessages] = useState<Msg[]>([]);
+  const listRef = useRef<HTMLDivElement>(null);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
+  useEffect(() => {
+    const el = listRef.current;
+    if (el) el.scrollTop = el.scrollHeight;
+  }, [messages, loading, open]);
   const [showBooking, setShowBooking] = useState(false);
 
   // Booking form state
@@ -176,9 +180,14 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
           }
         }
       }
+      if (!assistantText.trim()) throw new Error("empty reply");
     } catch (e) {
       console.error(e);
-      setMessages((prev) => [...prev, { role: "assistant", content: t("chat.error") }]);
+      setMessages((prev) => {
+        const copy = [...prev];
+        if (copy.length && copy[copy.length - 1].role === "assistant" && !copy[copy.length - 1].content) copy.pop();
+        return [...copy, { role: "assistant", content: t("chat.error"), error: true }];
+      });
     } finally {
       setLoading(false);
     }
@@ -318,7 +327,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
             transition={{ type: "spring", damping: 22, stiffness: 280 }}
             role="dialog"
             aria-label="Iris · H&A Tours EE"
-            className="fixed bottom-24 left-4 right-4 sm:left-auto sm:bottom-40 sm:right-6 sm:w-[400px] z-50 bg-card border border-primary/30 rounded-lg shadow-2xl flex flex-col overflow-hidden max-h-[calc(100dvh-7rem)] sm:max-h-[min(720px,calc(100dvh-11rem))]"
+            className="fixed bottom-24 left-4 right-4 sm:left-auto sm:top-4 sm:bottom-4 sm:right-6 sm:w-[420px] z-[60] bg-card border border-primary/30 rounded-lg shadow-2xl flex flex-col overflow-hidden max-h-[calc(100dvh-7rem)] sm:max-h-none"
           >
             {/* Header */}
             <div className="bg-card border-b border-primary/20 p-4 flex items-center gap-3 shrink-0">
@@ -326,12 +335,12 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                 <img src={hostedImageUrl(irisAvatar.url)} alt="Iris · H&A Tours EE" width={160} height={160} className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </div>
               <div className="flex-1 min-w-0">
-                <p className="font-display font-bold text-sm text-foreground">Iris · {t("chat.title")}</p>
-                <p className="text-[10px] uppercase tracking-[0.15em] text-muted-foreground">{t("chat.subtitle")}</p>
+                <p className="font-display font-bold text-sm leading-tight text-foreground line-clamp-2">Iris · {t("chat.title")}</p>
+                <p className="text-[10px] uppercase tracking-[0.12em] leading-tight text-muted-foreground truncate">{t("chat.subtitle")}</p>
               </div>
               <Button variant="ghost" size="sm" onClick={clearChat} disabled={loading || messages.length <= 1} aria-label={t("chat.newChat")} title={t("chat.newChat")} className="text-muted-foreground hover:text-primary shrink-0 h-8 px-2 gap-1 text-[10px] uppercase tracking-wider">
                 <RotateCcw className="w-3.5 h-3.5" />
-                <span className="hidden min-[360px]:inline">{t("chat.newChat")}</span>
+                <span className="hidden sm:inline">{t("chat.newChat")}</span>
               </Button>
               <Button variant="ghost" size="icon" onClick={() => setOpen(false)} aria-label="Close AI assistant" className="text-muted-foreground hover:text-foreground shrink-0">
                 <X className="w-4 h-4" />
@@ -480,15 +489,22 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
             ) : (
               <>
                 {/* Messages */}
-                <Conversation className="min-h-0">
-                <ConversationContent className="gap-3">
+                <div ref={listRef} role="log" aria-live="polite" className="flex-1 min-h-0 overflow-y-auto overscroll-contain">
+                <div className="flex flex-col gap-3 p-4">
                   {messages.length === 1 && (
-                    <img src={hostedImageUrl(irisPortrait.url)} alt="Iris · H&A Tours EE travel concierge" width={640} height={640} className="w-full max-w-[190px] sm:max-w-[240px] aspect-square object-contain mx-auto rounded-md" decoding="async" />
+                    <img src={hostedImageUrl(irisPortrait.url)} alt="Iris · H&A Tours EE travel concierge" width={640} height={640} className="block w-auto h-auto max-w-[190px] sm:max-w-[260px] max-h-[32dvh] sm:max-h-[45dvh] object-contain mx-auto rounded-md" decoding="async" />
                   )}
                   {messages.map((m, i) => (
                     <Message key={i} from={m.role}>
                       <MessageContent className="group-[.is-user]:bg-primary group-[.is-user]:text-primary-foreground break-words">
-                        {m.content ? <MessageResponse isAnimating={loading && i === messages.length - 1}>{m.content}</MessageResponse> : (loading && i === messages.length - 1 ? <Shimmer>Iris…</Shimmer> : "")}
+                        {m.error ? (
+                          <span role="alert" className="block space-y-2">
+                            <span className="block">{t("chat.error")}</span>
+                            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-semibold text-primary underline">
+                              <MessageCircle className="w-3.5 h-3.5" /> WhatsApp +30 694 939 3700
+                            </a>
+                          </span>
+                        ) : m.content ? <MessageResponse isAnimating={loading && i === messages.length - 1}>{m.content}</MessageResponse> : (loading && i === messages.length - 1 ? <Shimmer>Iris…</Shimmer> : "")}
                       </MessageContent>
                       {m.role === "user" && (
                         <button type="button" onClick={() => deleteMessage(i)} disabled={loading} aria-label={t("chat.deleteMessage")} title={t("chat.deleteMessage")} className="self-end -mt-1 p-1 rounded text-muted-foreground hover:text-destructive disabled:opacity-40">
@@ -497,9 +513,8 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                       )}
                     </Message>
                   ))}
-                </ConversationContent>
-                <ConversationScrollButton aria-label={t("chat.title")} />
-                </Conversation>
+                </div>
+                </div>
 
                 {/* Booking */}
                 <div className="px-3 pb-2 flex shrink-0">
