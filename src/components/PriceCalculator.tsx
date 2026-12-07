@@ -9,7 +9,7 @@ import type { BookingService } from "@/lib/transferBooking";
 
 const PriceCalculator = ({hideChildSeats = false, home = false}: {hideChildSeats?: boolean; initialService?: BookingService; home?: boolean}) => {
   const {t, i18n} = useTranslation();
-  return (<section id="calculator" dir={["ar", "he"].includes(i18n.language.split("-")[0]) ? "ltr" : undefined} className="py-8 md:py-10 px-4 bg-card">
+  return (<section id="calculator" className="py-8 md:py-10 px-4 bg-card">
     <div className="container px-0 md:px-6 mx-auto max-w-4xl">
       <header className="text-center mb-6">
         <p className="text-primary uppercase tracking-[0.2em] text-xs mb-3">{t("calc.eyebrow")}</p>
