@@ -566,6 +566,8 @@ export default {
     quickSounio: "🏛️ Sounio / Atene",
     quickBooking: "📋 Prenota",
     quickPayment: "💳 Pagamento",
+    newChat: "Nuova chat",
+    deleteMessage: "Elimina messaggio",
     bookingTitle: "Prenotazione rapida",
     bookingName: "Nome completo",
     bookingEmail: "E-mail",

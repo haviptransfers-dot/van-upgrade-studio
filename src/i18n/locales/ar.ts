@@ -566,6 +566,8 @@ export default {
     quickSounio: "🏛️ سونيون / أثينا",
     quickBooking: "📋 احجز",
     quickPayment: "💳 الدفع",
+    newChat: "محادثة جديدة",
+    deleteMessage: "حذف الرسالة",
     bookingTitle: "حجز سريع",
     bookingName: "الاسم الكامل",
     bookingEmail: "البريد الإلكتروني",

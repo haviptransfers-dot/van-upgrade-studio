@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { MAX_PASSENGERS } from "@/lib/languagePaths";
 import { bookingReadyMessage } from "@/lib/bookingReadyMessage";
 import { AnimatePresence, motion } from "framer-motion";
-import { X, Send, Loader2, MessageCircle } from "lucide-react";
+import { X, Send, Loader2, MessageCircle, Trash2, RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { captureLead } from "@/lib/leadCapture";
 import { validateContact, type ContactErrors } from "@/lib/contactValidation";
@@ -103,6 +103,23 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
       ]);
     }
   }, [open, messages.length, t]);
+
+  // Remove a customer message together with Iris's reply that follows it.
+  const deleteMessage = (index: number) => {
+    if (loading) return;
+    setMessages((prev) => {
+      let end = index + 1;
+      while (end < prev.length && prev[end].role === "assistant") end++;
+      return [...prev.slice(0, index), ...prev.slice(end)];
+    });
+  };
+
+  // Clear the whole conversation; the welcome effect restores the greeting.
+  const clearChat = () => {
+    if (loading) return;
+    setMessages([]);
+    setInput("");
+  };
 
   const sendMessage = async (text: string) => {
     if (!text.trim() || loading) return;
@@ -355,10 +372,14 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
               <div className="w-10 h-10 rounded-full ring-1 ring-primary/30 overflow-hidden flex-shrink-0">
                 <img src={hostedImageUrl(irisAvatar.url)} alt="Iris · H&A Tours EE" width={160} height={160} className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </div>
-              <div className="flex-1">
+              <div className="flex-1 min-w-0">
                 <p className="font-display font-bold text-sm text-foreground">Iris · {t("chat.title")}</p>
                 <p className="text-[10px] uppercase tracking-[0.15em] text-muted-foreground">{t("chat.subtitle")}</p>
               </div>
+              <Button variant="ghost" size="sm" onClick={clearChat} disabled={loading || messages.length <= 1} aria-label={t("chat.newChat")} title={t("chat.newChat")} className="text-muted-foreground hover:text-primary shrink-0 h-8 px-2 gap-1 text-[10px] uppercase tracking-wider">
+                <RotateCcw className="w-3.5 h-3.5" />
+                <span className="hidden min-[360px]:inline">{t("chat.newChat")}</span>
+              </Button>
               <Button variant="ghost" size="icon" onClick={() => setOpen(false)} aria-label="Close AI assistant" className="text-muted-foreground hover:text-foreground shrink-0">
                 <X className="w-4 h-4" />
               </Button>
@@ -487,6 +508,11 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                           m.content ? <MessageResponse isAnimating={loading && i === messages.length - 1}>{m.content}</MessageResponse> : (loading && i === messages.length - 1 ? <Shimmer>Iris…</Shimmer> : "")
                         )}
                       </MessageContent>
+                      {m.role === "user" && (
+                        <button type="button" onClick={() => deleteMessage(i)} disabled={loading} aria-label={t("chat.deleteMessage")} title={t("chat.deleteMessage")} className="self-end -mt-1 p-1 rounded text-muted-foreground hover:text-destructive disabled:opacity-40">
+                          <Trash2 className="w-3.5 h-3.5" />
+                        </button>
+                      )}
                     </Message>
                   ))}
                 </ConversationContent>

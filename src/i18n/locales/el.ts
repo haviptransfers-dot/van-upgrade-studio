@@ -566,6 +566,8 @@ export default {
     quickSounio: "🏛️ Σούνιο / Αθήνα",
     quickBooking: "📋 Κράτηση",
     quickPayment: "💳 Πληρωμή",
+    newChat: "Νέα συζήτηση",
+    deleteMessage: "Διαγραφή μηνύματος",
     bookingTitle: "Γρήγορη Κράτηση",
     bookingName: "Ονοματεπώνυμο",
     bookingEmail: "Email",
