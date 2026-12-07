@@ -1,5 +1,4 @@
-import OptimizedImage from "@/components/OptimizedImage";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { MAX_PASSENGERS } from "@/lib/languagePaths";
 import { bookingReadyMessage } from "@/lib/bookingReadyMessage";
@@ -10,7 +9,12 @@ import { captureLead } from "@/lib/leadCapture";
 import { validateContact, type ContactErrors } from "@/lib/contactValidation";
 import { formatCountdown } from "@/lib/formatCountdown";
 import { trackRateLimitWhatsAppClick } from "@/lib/quoteClickTracking";
-import vanIcon from "@/assets/fleet-vito.webp";
+import irisAvatar from "@/assets/iris-face.webp.asset.json";
+import irisPortrait from "@/assets/iris-concierge.webp.asset.json";
+import { Conversation, ConversationContent, ConversationScrollButton } from "@/components/ai-elements/conversation";
+import { Message, MessageContent, MessageResponse } from "@/components/ai-elements/message";
+import { PromptInput, PromptInputTextarea, PromptInputFooter, PromptInputSubmit } from "@/components/ai-elements/prompt-input";
+import { Shimmer } from "@/components/ai-elements/shimmer";
 
 type Msg = { role: "user" | "assistant"; content: string; rateLimitRetry?: number };
 
@@ -54,7 +58,6 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [showBooking, setShowBooking] = useState(false);
-  const scrollRef = useRef<HTMLDivElement>(null);
 
   // Booking form state
   const [booking, setBooking] = useState({
@@ -94,16 +97,11 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
       setMessages([
         {
           role: "assistant",
-          content:
-            "👋 Welcome to **H&A Tours EE**! I'm your concierge for luxury transfers in Athens — airport, port, private tours and more.\n\nHow can I help you today?",
+          content: `Iris · ${t("chat.welcome")}`,
         },
       ]);
     }
-  }, [open, messages.length]);
-
-  useEffect(() => {
-    scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: "smooth" });
-  }, [messages, loading]);
+  }, [open, messages.length, t]);
 
   const sendMessage = async (text: string) => {
     if (!text.trim() || loading) return;
@@ -291,6 +289,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
     <>
       {/* Floating bubble + label — bottom-right on mobile, top-right on desktop */}
       <div className="fixed bottom-6 left-4 sm:left-auto sm:bottom-24 sm:right-6 z-50 flex items-center gap-2">
+        <Button asChild variant="ghost" size="icon">
         <motion.button
           initial={{ scale: 0, rotate: -180 }}
           animate={{ scale: 1, rotate: 0 }}
@@ -305,15 +304,16 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                 <X className="w-6 h-6" />
               </motion.div>
             ) : (
-              <motion.div key="van" initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.8, opacity: 0 }} className="absolute inset-0">
-                <OptimizedImage src={vanIcon} alt="H&A Tours EE Mercedes Vito VIP" className="w-full h-full object-cover" loading="lazy" decoding="async" />
+              <motion.div key="iris" initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.8, opacity: 0 }} className="absolute inset-0">
+                <img src={irisAvatar.url} alt="Iris · H&A Tours EE" width={160} height={160} className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </motion.div>
             )}
           </AnimatePresence>
           {!open && (
-            <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-green-500 ring-2 ring-background animate-pulse" />
+            <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-primary ring-2 ring-background animate-pulse" />
           )}
         </motion.button>
+        </Button>
 
         <AnimatePresence>
           {!open && (
@@ -330,7 +330,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
               </span>
               <span className="text-xs font-display font-semibold text-foreground whitespace-nowrap">
-                <span className="hidden sm:inline">Ask our </span>AI Assistant 💬
+                Iris · {t("seoUi.uiTranslations.Chat with us")}
               </span>
             </motion.div>
           )}
@@ -345,21 +345,22 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.95 }}
             transition={{ type: "spring", damping: 22, stiffness: 280 }}
-            className="fixed bottom-24 left-4 right-4 sm:left-auto sm:bottom-40 sm:right-6 sm:w-[380px] z-50 bg-card border border-primary/30 rounded-lg shadow-2xl flex flex-col overflow-hidden"
-            style={{ maxHeight: "min(640px, calc(100vh - 8rem))" }}
+            role="dialog"
+            aria-label="Iris · H&A Tours EE"
+            className="fixed bottom-24 left-4 right-4 sm:left-auto sm:bottom-40 sm:right-6 sm:w-[400px] z-50 bg-card border border-primary/30 rounded-lg shadow-2xl flex flex-col overflow-hidden max-h-[calc(100dvh-7rem)] sm:max-h-[min(720px,calc(100dvh-11rem))]"
           >
             {/* Header */}
-            <div className="bg-gradient-to-br from-primary/20 to-card border-b border-primary/20 p-4 flex items-center gap-3">
+            <div className="bg-card border-b border-primary/20 p-4 flex items-center gap-3 shrink-0">
               <div className="w-10 h-10 rounded-full ring-1 ring-primary/30 overflow-hidden flex-shrink-0">
-                <OptimizedImage src={vanIcon} alt="H&A Tours EE Mercedes Vito VIP" className="w-full h-full object-cover" loading="lazy" decoding="async" />
+                <img src={irisAvatar.url} alt="Iris · H&A Tours EE" width={160} height={160} className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </div>
               <div className="flex-1">
-                <p className="font-display font-bold text-sm text-foreground">{t("chat.title")}</p>
+                <p className="font-display font-bold text-sm text-foreground">Iris · {t("chat.title")}</p>
                 <p className="text-[10px] uppercase tracking-[0.15em] text-muted-foreground">{t("chat.subtitle")}</p>
               </div>
-              <button onClick={() => setOpen(false)} aria-label="Close AI assistant" className="text-muted-foreground hover:text-foreground p-1">
+              <Button variant="ghost" size="icon" onClick={() => setOpen(false)} aria-label="Close AI assistant" className="text-muted-foreground hover:text-foreground shrink-0">
                 <X className="w-4 h-4" />
-              </button>
+              </Button>
             </div>
 
             {showBooking ? (
@@ -457,7 +458,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                     <Button
                       type="button"
                       onClick={sendBookingWhatsapp}
-                      className="bg-[#25D366] text-white hover:bg-[#25D366]/90 gap-1.5"
+                      className="bg-whatsapp text-whatsapp-foreground hover:bg-whatsapp-hover gap-1.5"
                     >
                       <MessageCircle className="w-3.5 h-3.5" />
                       {t("chat.bookingWhatsapp")}
@@ -471,85 +472,82 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
             ) : (
               <>
                 {/* Messages */}
-                <div ref={scrollRef} className="flex-1 overflow-y-auto p-4 space-y-3">
+                <Conversation className="min-h-0">
+                <ConversationContent className="gap-3">
+                  {messages.length === 1 && (
+                    <img src={irisPortrait.url} alt="Iris · H&A Tours EE travel concierge" width={640} height={640} className="w-full max-w-[190px] sm:max-w-[240px] aspect-square object-contain mx-auto rounded-md" decoding="async" />
+                  )}
                   {messages.map((m, i) => (
-                    <div key={i} className={`flex ${m.role === "user" ? "justify-end" : "justify-start"}`}>
-                      <div
-                        className={`max-w-[85%] rounded-2xl px-4 py-2 text-sm whitespace-pre-wrap ${
-                          m.role === "user"
-                            ? "bg-primary text-primary-foreground rounded-br-sm"
-                            : "bg-muted text-foreground rounded-bl-sm"
-                        }`}
-                      >
+                    <Message key={i} from={m.role}>
+                      <MessageContent className="group-[.is-user]:bg-primary group-[.is-user]:text-primary-foreground break-words">
                         {m.rateLimitRetry != null ? (
                           <RateLimitBubble retryAfter={m.rateLimitRetry} />
                         ) : (
-                          m.content || (loading && i === messages.length - 1 ? <Loader2 className="w-4 h-4 animate-spin" /> : "")
+                          m.content ? <MessageResponse isAnimating={loading && i === messages.length - 1}>{m.content}</MessageResponse> : (loading && i === messages.length - 1 ? <Shimmer>Iris…</Shimmer> : "")
                         )}
-                      </div>
-                    </div>
+                      </MessageContent>
+                    </Message>
                   ))}
-                </div>
+                </ConversationContent>
+                <ConversationScrollButton aria-label={t("chat.title")} />
+                </Conversation>
 
                 {/* Quick actions */}
-                <div className="px-3 pb-2 flex flex-wrap gap-1.5">
-                  <button
+                <div className="px-3 pb-2 flex flex-wrap gap-1.5 shrink-0">
+                  <Button variant="outline" size="sm"
                     onClick={() => quickAction("airport")}
                     className="text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded-full border border-border text-muted-foreground hover:border-primary hover:text-primary transition-colors"
                   >
                     {t("chat.quickAirport")}
-                  </button>
-                  <button
+                  </Button>
+                  <Button variant="outline" size="sm"
                     onClick={() => quickAction("port")}
                     className="text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded-full border border-border text-muted-foreground hover:border-primary hover:text-primary transition-colors"
                   >
                     {t("chat.quickPort")}
-                  </button>
-                  <button
+                  </Button>
+                  <Button variant="outline" size="sm"
                     onClick={() => quickAction("sounio")}
                     className="text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded-full border border-border text-muted-foreground hover:border-primary hover:text-primary transition-colors"
                   >
                     {t("chat.quickSounio")}
-                  </button>
-                  <button
+                  </Button>
+                  <Button variant="outline" size="sm"
                     onClick={() => setShowBooking(true)}
                     className="text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded-full bg-primary/15 border border-primary/40 text-primary hover:bg-primary/25 transition-colors"
                   >
                     {t("chat.quickBooking")}
-                  </button>
-                  <button
+                  </Button>
+                  <Button variant="outline" size="sm"
                     onClick={() => quickAction("payment")}
                     className="text-[10px] uppercase tracking-wider px-2.5 py-1.5 rounded-full border border-border text-muted-foreground hover:border-primary hover:text-primary transition-colors"
                   >
                     {t("chat.quickPayment")}
-                  </button>
+                  </Button>
                 </div>
 
                 {/* Input */}
-                <form
-                  onSubmit={(e) => {
-                    e.preventDefault();
-                    sendMessage(input);
-                  }}
-                  className="p-3 border-t border-border flex gap-2"
-                >
-                  <input
-                    type="text"
+                <PromptInput onSubmit={() => sendMessage(input)} maxFiles={0} className="p-3 border-t border-border shrink-0 [&>div]:flex-col [&>div]:bg-background">
+                  <PromptInputTextarea
+                    rows={2}
+                    aria-label={t("chat.placeholder")}
                     value={input}
                     onChange={(e) => setInput(e.target.value)}
                     placeholder={t("chat.placeholder")}
                     disabled={loading}
-                    className="flex-1 bg-background border border-border rounded-full px-4 py-2 text-sm focus:border-primary outline-none disabled:opacity-50"
+                    className="w-full min-h-[48px] max-h-[96px] min-w-0 text-sm disabled:opacity-50"
                   />
-                  <button
-                    type="submit"
-                    aria-label="Send message"
+                  <PromptInputFooter className="justify-end">
+                  <PromptInputSubmit
+                    aria-label={t("chat.send")}
+                    status={loading ? "submitted" : "ready"}
                     disabled={loading || !input.trim()}
-                    className="w-10 h-10 rounded-full bg-primary text-primary-foreground flex items-center justify-center hover:bg-primary/80 disabled:opacity-40 transition-colors"
+                    className="h-8 w-8 shrink-0 bg-primary text-primary-foreground hover:bg-primary/80 disabled:opacity-40"
                   >
                     {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
-                  </button>
-                </form>
+                  </PromptInputSubmit>
+                  </PromptInputFooter>
+                </PromptInput>
               </>
             )}
           </motion.div>

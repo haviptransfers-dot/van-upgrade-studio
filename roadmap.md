@@ -1,5 +1,7 @@
 # Roadmap
 
+- [open] Iris concierge: optimize the supplied photo for phone/tablet/desktop, use it in the existing chat, synchronize transfer/tour/FAQ knowledge and refer unrelated questions to WhatsApp/email only. Live chat activation awaits explicit owner approval; no site publishing.
+
 - [done] Dec 7 mobile hero follow-up: the photo now has a separate bounded area above all homepage/Piraeus hero text and controls, including slideshow slides and the first-paint snapshot. Phone title is 32px (30px on short screens); desktop title/layout remains unchanged. Browser geometry and screenshots passed in all eight languages at 320–412px, short landscape, tablet, desktop and first paint; no overflow/runtime errors. All 818 tests passed and preview build is OK. Header, menu, music, chat and publishing unchanged.
 
 - [done] Dec 7: Delphi duration updated to "Full Day (10 hours)" across eight locales, cards/detail/hub/WhatsApp drafts; 817 tests passed and all eight languages verified at desktop/mobile with no overflow. Prices, other tours and blog copy unchanged; no publishing.
