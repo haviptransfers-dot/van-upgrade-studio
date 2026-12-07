@@ -11,6 +11,7 @@ import { formatCountdown } from "@/lib/formatCountdown";
 import { trackRateLimitWhatsAppClick } from "@/lib/quoteClickTracking";
 import irisAvatar from "@/assets/iris-face.webp.asset.json";
 import irisPortrait from "@/assets/iris-concierge.webp.asset.json";
+import { hostedImageUrl } from "@/lib/mediaUrl";
 import { Conversation, ConversationContent, ConversationScrollButton } from "@/components/ai-elements/conversation";
 import { Message, MessageContent, MessageResponse } from "@/components/ai-elements/message";
 import { PromptInput, PromptInputTextarea, PromptInputFooter, PromptInputSubmit } from "@/components/ai-elements/prompt-input";
@@ -305,7 +306,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
               </motion.div>
             ) : (
               <motion.div key="iris" initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.8, opacity: 0 }} className="absolute inset-0">
-                <img src={irisAvatar.url} alt="Iris · H&A Tours EE" width={160} height={160} className="w-full h-full object-cover" loading="lazy" decoding="async" />
+                <img src={hostedImageUrl(irisAvatar.url)} alt="Iris · H&A Tours EE" width={160} height={160} className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </motion.div>
             )}
           </AnimatePresence>
@@ -352,7 +353,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
             {/* Header */}
             <div className="bg-card border-b border-primary/20 p-4 flex items-center gap-3 shrink-0">
               <div className="w-10 h-10 rounded-full ring-1 ring-primary/30 overflow-hidden flex-shrink-0">
-                <img src={irisAvatar.url} alt="Iris · H&A Tours EE" width={160} height={160} className="w-full h-full object-cover" loading="lazy" decoding="async" />
+                <img src={hostedImageUrl(irisAvatar.url)} alt="Iris · H&A Tours EE" width={160} height={160} className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </div>
               <div className="flex-1">
                 <p className="font-display font-bold text-sm text-foreground">Iris · {t("chat.title")}</p>
@@ -475,7 +476,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                 <Conversation className="min-h-0">
                 <ConversationContent className="gap-3">
                   {messages.length === 1 && (
-                    <img src={irisPortrait.url} alt="Iris · H&A Tours EE travel concierge" width={640} height={640} className="w-full max-w-[190px] sm:max-w-[240px] aspect-square object-contain mx-auto rounded-md" decoding="async" />
+                    <img src={hostedImageUrl(irisPortrait.url)} alt="Iris · H&A Tours EE travel concierge" width={640} height={640} className="w-full max-w-[190px] sm:max-w-[240px] aspect-square object-contain mx-auto rounded-md" decoding="async" />
                   )}
                   {messages.map((m, i) => (
                     <Message key={i} from={m.role}>

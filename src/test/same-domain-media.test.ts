@@ -7,8 +7,18 @@ import flags from "@/assets/flagManifest.json";
 import { REVIEW_COUNT, RATING } from "@/data/reviewFacts";
 import { organization } from "@/data/structuredData";
 import { blogPosts } from "@/data/blogPosts";
+import irisAvatar from "@/assets/iris-face.webp.asset.json";
+import irisPortrait from "@/assets/iris-concierge.webp.asset.json";
 
 describe("same-domain delivery preserves existing media and rating facts", () => {
+  it.each([irisAvatar, irisPortrait])("serves $original_filename from an intact same-domain copy", (asset) => {
+    const path = hostedImageUrl(asset.url);
+    expect(path).toBe(`/static-media/${asset.original_filename}`);
+    const bytes = readFileSync(`public${path}`);
+    expect(bytes.length).toBe(asset.size);
+    expect(bytes.subarray(0, 4).toString()).toBe("RIFF");
+    expect(bytes.subarray(8, 12).toString()).toBe("WEBP");
+  });
   it("keeps the hero's 480/800 widths, exact bytes and same-origin responsive paths", () => {
     expect(heroDelivery.src).toBe("/static-media/hero-acropolis-night-800.webp");
     expect(heroDelivery.srcSet).toBe("/static-media/hero-acropolis-night-480.webp 480w, /static-media/hero-acropolis-night-800.webp 800w");
