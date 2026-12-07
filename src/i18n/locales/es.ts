@@ -585,7 +585,7 @@ export default {
     bookingSubmit: "Enviar reserva por correo",
     bookingWhatsapp: "Enviar por WhatsApp",
     bookingCancel: "Cancelar",
-    paymentInfo: "💳 Formas de pago: efectivo al conductor (EUR), tarjeta al conductor vía POS portátil (Visa/Mastercard) o transferencia bancaria por adelantado bajo petición. No se requiere depósito para traslados estándar.",
+    paymentInfo: "💳 Pago: efectivo en euros, tarjeta en POS (Visa/Mastercard) o transferencia bancaria. Anticipo mediante enlace de pago: 20% del total para traslados y 10% del total para tours privados/excursiones de un día.",
     error: "Lo siento, algo salió mal. Por favor, inténtalo de nuevo o contáctanos por WhatsApp.",
     rateLimited: "Has alcanzado el límite — puedes volver a preguntar en {{time}}, o continuar ahora por WhatsApp para un presupuesto al instante.",
     rateLimitedDone: "Ya puedes volver a preguntar — o continúa por WhatsApp para un presupuesto al instante.",

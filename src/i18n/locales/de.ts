@@ -585,7 +585,7 @@ export default {
     bookingSubmit: "Buchung per E-Mail senden",
     bookingWhatsapp: "Per WhatsApp senden",
     bookingCancel: "Abbrechen",
-    paymentInfo: "💳 Zahlungsoptionen: bar an den Fahrer (EUR), Karte an den Fahrer per mobilem POS (Visa/Mastercard) oder Banküberweisung im Voraus auf Anfrage. Keine Anzahlung für Standardtransfers.",
+    paymentInfo: "💳 Zahlung: Bargeld in Euro, Karte am POS (Visa/Mastercard) oder Banküberweisung. Anzahlung per Zahlungslink: 20% des Gesamtbetrags für Transfers und 10% für private Touren/Tagesausflüge.",
     error: "Entschuldigung, etwas ist schiefgegangen. Bitte versuchen Sie es erneut oder kontaktieren Sie uns über WhatsApp.",
     rateLimited: "Sie haben das Limit erreicht — Sie können in {{time}} wieder fragen, oder jetzt per WhatsApp ein sofortiges Angebot erhalten.",
     rateLimitedDone: "Sie können jetzt wieder fragen — oder per WhatsApp ein sofortiges Angebot erhalten.",

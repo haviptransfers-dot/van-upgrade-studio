@@ -585,7 +585,7 @@ export default {
     bookingSubmit: "Envoyer la réservation par e-mail",
     bookingWhatsapp: "Envoyer via WhatsApp",
     bookingCancel: "Annuler",
-    paymentInfo: "💳 Modes de paiement : espèces au chauffeur (EUR), carte au chauffeur via POS mobile (Visa/Mastercard), ou virement bancaire à l'avance sur demande. Aucun acompte requis pour les transferts standards.",
+    paymentInfo: "💳 Paiement : espèces en euros, carte sur terminal POS (Visa/Mastercard) ou virement bancaire. Acompte par lien de paiement : 20% du total pour les transferts et 10% du total pour les visites privées/excursions à la journée.",
     error: "Désolé, quelque chose s'est mal passé. Veuillez réessayer ou nous contacter via WhatsApp.",
     rateLimited: "Vous avez atteint la limite — vous pourrez reposer une question dans {{time}}, ou continuer maintenant sur WhatsApp pour un devis immédiat.",
     rateLimitedDone: "Vous pouvez à nouveau poser une question — ou continuer sur WhatsApp pour un devis immédiat.",
