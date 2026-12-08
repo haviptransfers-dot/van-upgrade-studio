@@ -1,8 +1,17 @@
 import {describe, expect, it, vi} from 'vitest';
 import {bookingDefaults, bookingFare, bookingReference, bookingServices, netlifyBookingBody, nightBookingTime, seatWeights, transferBookingSchema, type TransferBooking} from '@/lib/transferBooking';
+import en from '@/i18n/locales/en';
 
 const booking: TransferBooking = {service: 'airport_to_athens', passengers: 2, night: false, date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', pickup: 'Athens Airport', dropoff: 'Example Hotel', flight: '', seats: [], luggage: 2, requests: ''};
 describe('calculator booking rules', () => {
+  it.each(bookingServices)('sends an English subject with its own reference for %s in all eight languages', service => {
+    for (const language of ['en', 'el', 'de', 'fr', 'it', 'es', 'ar', 'he']) {
+      const body = netlifyBookingBody({...booking, service}, 'HA-261208-WZSY', 'Localized route', language);
+      expect(body.get('subject')).toBe(`New booking HA-261208-WZSY – ${en.calc.services[service]}`);
+      expect(body.get('service')).toBe('Localized route');
+      expect(netlifyBookingBody({...booking, service}, 'HA-261208-ABCD', 'Localized route', language).get('subject')).not.toBe(body.get('subject'));
+    }
+  });
   it('accepts December 7, not past July 12 or impossible dates, on December 5 2026', () => {
     vi.useFakeTimers({toFake: ['Date']});
     vi.setSystemTime(new Date(2026, 11, 5, 13));
@@ -41,6 +50,6 @@ describe('calculator booking rules', () => {
   it('generates the requested reference with local submission date', () => {const random = {getRandomValues: (values: Uint8Array) => {values.set([10, 11, 12, 13]); return values;}} as Crypto; expect(bookingReference(new Date(2026, 11, 5), random)).toBe('HA-261205-ABCD');});
   it('includes every selection and contact field in the Netlify submission', () => {
     const body = netlifyBookingBody({...booking, time: '01:00', night: true, seats: ['infant', 'child', 'booster'], luggage: 7, flight: 'EX123', requests: 'Extra stop'}, 'HA-261205-ABCD', 'Airport to Athens', 'en');
-    expect(Object.fromEntries(body)).toEqual({'form-name': 'booking', 'bot-field': '', service: 'Airport to Athens', date: '2099-12-12', time: '01:00', passengers: '2', 'night-rate': 'Yes', 'total-price': '€105', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', 'pickup-address': 'Athens Airport', 'dropoff-address': 'Example Hotel', 'flight-ship': 'EX123', 'child-seats': '3', 'child-seat-types': 'infant (0–13 kg), child (9–18 kg), booster (15–36 kg)', luggage: '7', 'special-requests': 'Extra stop', 'booking-reference': 'HA-261205-ABCD', language: 'en'});
+    expect(Object.fromEntries(body)).toEqual({'form-name': 'booking', 'bot-field': '', subject: 'New booking HA-261205-ABCD – Airport to Athens', service: 'Airport to Athens', date: '2099-12-12', time: '01:00', passengers: '2', 'night-rate': 'Yes', 'total-price': '€105', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', 'pickup-address': 'Athens Airport', 'dropoff-address': 'Example Hotel', 'flight-ship': 'EX123', 'child-seats': '3', 'child-seat-types': 'infant (0–13 kg), child (9–18 kg), booster (15–36 kg)', luggage: '7', 'special-requests': 'Extra stop', 'booking-reference': 'HA-261205-ABCD', language: 'en'});
   });
 });

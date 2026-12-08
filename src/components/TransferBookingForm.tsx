@@ -4,7 +4,7 @@ import { CheckCircle2, ChevronDown, Loader2, MessageCircle, Minus, Moon, Plus, M
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { bookingFormCopy } from '@/data/bookingFormCopy';
-import { bookingDefaults, bookingFare, bookingServices, bookingReference, netlifyBookingBody, NetlifyPreviewError, nightBookingTime, seatTypes, seatWeights, submitNetlifyBooking, transferBookingSchema, localDate, type BookingService, type SeatType } from '@/lib/transferBooking';
+import { bookingDefaults, bookingFare, bookingServices, bookingReference, bookingEmailSubject, netlifyBookingBody, NetlifyPreviewError, nightBookingTime, seatTypes, seatWeights, submitNetlifyBooking, transferBookingSchema, localDate, type BookingService, type SeatType } from '@/lib/transferBooking';
 import { calculatorEmailUrl } from '@/lib/calculatorBooking';
 import { linkPath } from '@/lib/languagePaths';
 import CancellationPolicy from '@/components/CancellationPolicy';
@@ -96,6 +96,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
       <Button variant="outline" className="mt-6 w-full" onClick={() => {setStatus('idle'); setReference(''); setFields({date: '', time: '', name: '', email: '', phone: '', pickup: '', dropoff: '', flight: '', requests: ''}); setSeats([]); setLuggage(2); setNight(false); setPassengers(2);}}>{copy.again}</Button>
     </div> : <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" onSubmit={submit} noValidate className="space-y-3 md:space-y-5" aria-label={t('chat.bookingTitle')}>
       <input type="hidden" name="form-name" value="booking" />
+      <input type="hidden" name="subject" value={bookingEmailSubject(reference, service)} />
       <p hidden aria-hidden="true"><label>Leave this empty <input name="bot-field" value={honeypot} onChange={event => setHoneypot(event.target.value)} tabIndex={-1} autoComplete="off" /></label></p>
       <input type="hidden" name="passengers" value={passengers} /><input type="hidden" name="night-rate" value={night ? 'Yes' : 'No'} /><input type="hidden" name="total-price" value={`€${total}`} />
       <input type="hidden" name="child-seats" value={seats.length} /><input type="hidden" name="child-seat-types" value={seats.map(type => `${type} (${seatWeights[type]})`).join(', ')} />

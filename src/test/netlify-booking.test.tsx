@@ -36,6 +36,8 @@ describe('Netlify booking destination', () => {
     expect(send.mock.calls[0]?.[0].get('date')).toBe('2026-12-07');
     expect(send.mock.calls[0]?.[0].get('time')).toBe('13:05');
     expect(send.mock.calls[0]?.[0].get('total-price')).toBe('€85');
+    const body = send.mock.calls[0]?.[0];
+    expect(body?.get('subject')).toBe(`New booking ${body?.get('booking-reference')} – Airport to Athens`);
     expect(document.getElementById('booking-date-error')).toBeNull();
   });
   it('registers every posted field in the static Netlify form inventory', () => {

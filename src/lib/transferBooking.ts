@@ -4,6 +4,22 @@ import { isValidName, isValidPhone } from './contactValidation';
 
 export const bookingServices = ['airport_to_athens', 'athens_to_airport', 'port_to_athens', 'athens_to_port', 'airport_to_port', 'port_to_airport', 'lavrio_to_athens', 'athens_to_lavrio', 'lavrio_to_port', 'port_to_lavrio', 'airport_to_lavrio', 'lavrio_to_airport', 'rafina_to_athens', 'athens_to_rafina', 'airport_to_rafina', 'rafina_to_airport', 'sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi'] as const;
 export type BookingService = typeof bookingServices[number];
+const bookingEnglishRoutes: Record<BookingService, string> = {
+  airport_to_athens: 'Airport to Athens', athens_to_airport: 'Athens to Airport',
+  port_to_athens: 'Piraeus to Athens', athens_to_port: 'Athens to Piraeus',
+  airport_to_port: 'Airport to Piraeus', port_to_airport: 'Piraeus to Airport',
+  lavrio_to_athens: 'Lavrio to Athens', athens_to_lavrio: 'Athens to Lavrio',
+  lavrio_to_port: 'Lavrio to Piraeus', port_to_lavrio: 'Piraeus to Lavrio',
+  airport_to_lavrio: 'Airport to Lavrio', lavrio_to_airport: 'Lavrio to Airport',
+  rafina_to_athens: 'Rafina to Athens', athens_to_rafina: 'Athens to Rafina',
+  airport_to_rafina: 'Airport to Rafina', rafina_to_airport: 'Rafina to Airport',
+  sounio: 'Cape Sounion (5H)', athens_sights: 'Athens City Tour (3H)',
+  nafplio: 'Nafplio Tour (Full Day (10 hours))', meteora: 'Meteora Tour (Full Day (12 hours))',
+  delphi: 'Delphi Tour (Full Day (10 hours))',
+};
+export function bookingEmailSubject(reference: string, service: BookingService) {
+  return `New booking ${reference} – ${bookingEnglishRoutes[service]}`;
+}
 export const seatTypes = ['infant', 'child', 'booster'] as const;
 export type SeatType = typeof seatTypes[number];
 export const seatWeights = {infant: '0–13 kg', child: '9–18 kg', booster: '15–36 kg'} as const;
@@ -37,11 +53,11 @@ export function bookingReference(now = new Date(), random = globalThis.crypto) {
   const suffix = Array.from(random.getRandomValues(new Uint8Array(4)), value => '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'[value % 36]).join('');
   return `HA-${localDate(now).slice(2).replace(/-/g, '')}-${suffix}`;
 }
-export const netlifyBookingFields = ['service', 'date', 'time', 'passengers', 'night-rate', 'total-price', 'name', 'email', 'phone', 'pickup-address', 'dropoff-address', 'flight-ship', 'child-seats', 'child-seat-types', 'luggage', 'special-requests', 'booking-reference', 'language'] as const;
+export const netlifyBookingFields = ['subject', 'service', 'date', 'time', 'passengers', 'night-rate', 'total-price', 'name', 'email', 'phone', 'pickup-address', 'dropoff-address', 'flight-ship', 'child-seats', 'child-seat-types', 'luggage', 'special-requests', 'booking-reference', 'language'] as const;
 export function netlifyBookingBody(booking: TransferBooking, reference: string, serviceLabel: string, language: string, honeypot = '') {
   const valid = transferBookingSchema.parse(booking);
   return new URLSearchParams({
-    'form-name': 'booking', 'bot-field': honeypot, service: serviceLabel, date: valid.date, time: valid.time,
+    'form-name': 'booking', 'bot-field': honeypot, subject: bookingEmailSubject(reference, valid.service), service: serviceLabel, date: valid.date, time: valid.time,
     passengers: String(valid.passengers), 'night-rate': valid.night ? 'Yes' : 'No', 'total-price': `€${bookingFare(valid.service, valid.passengers, valid.night)}`,
     name: valid.name, email: valid.email, phone: valid.phone, 'pickup-address': valid.pickup, 'dropoff-address': valid.dropoff, 'flight-ship': valid.flight,
     'child-seats': String(valid.seats.length), 'child-seat-types': valid.seats.map(type => `${type} (${seatWeights[type]})`).join(', '),
