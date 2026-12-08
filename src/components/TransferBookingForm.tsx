@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 import { CheckCircle2, ChevronDown, Loader2, MessageCircle, Minus, Moon, Plus, Mail } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -27,6 +27,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   const fullPhone = internationalBookingPhone(fields.phone, selectedCountry.dialCode, selectedCountry.country);
   const [honeypot, setHoneypot] = useState('');
   const [reference, setReference] = useState('');
+  useEffect(() => {if (!reference) setReference(bookingReference());}, [reference]);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<'idle' | 'sending' | 'saved' | 'failed' | 'preview'>('idle');
   const total = bookingFare(service, passengers, night);
@@ -100,7 +101,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
       <p hidden aria-hidden="true"><label>Leave this empty <input name="bot-field" value={honeypot} onChange={event => setHoneypot(event.target.value)} tabIndex={-1} autoComplete="off" /></label></p>
       <input type="hidden" name="passengers" value={passengers} /><input type="hidden" name="night-rate" value={night ? 'Yes' : 'No'} /><input type="hidden" name="total-price" value={`€${total}`} />
       <input type="hidden" name="child-seats" value={seats.length} /><input type="hidden" name="child-seat-types" value={seats.map(type => `${type} (${seatWeights[type]})`).join(', ')} />
-      <input type="hidden" name="luggage" value={luggage} /><input type="hidden" name="booking-reference" value={reference} /><input type="hidden" name="language" value={i18n.language} />
+      <input type="hidden" name="luggage" value={luggage} /><input type="hidden" name="booking-reference" value={reference} /><input type="hidden" name="date" value={fields.date} /><input type="hidden" name="language" value={i18n.language} />
       <fieldset disabled={status === 'sending'} className="space-y-3 md:space-y-5 min-w-0">
         <div><label htmlFor="booking-service" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{t('calc.selectService')}</label>
           <div className="relative"><select id="booking-service" name="service" className="appearance-none w-full h-10 md:h-11 min-w-0 rounded-md bg-background border border-input ps-3 pe-10 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" value={service} onChange={event => setService(event.target.value as BookingService)}>{bookingServices.map(key => <option value={key} key={key}>{t(`calc.services.${key}`)}</option>)}</select><ChevronDown className="pointer-events-none absolute end-3 top-3 md:top-3.5 w-4 h-4 text-primary" /></div>
