@@ -19,7 +19,7 @@ const PriceCalculator = ({hideChildSeats = false, initialService, home = false}:
         {home && <div data-homepage-fares className="mt-8">
           <h2 className="font-display text-2xl md:text-3xl font-bold text-center mb-2">{t("calc.priceList.title")}</h2>
           <p className="mb-5 text-center text-xs text-muted-foreground">Mercedes Vito VIP • {t("calc.priceList.pax")} • <a href={linkPath("/child-seats", i18n.language)} className="text-primary underline underline-offset-2">{t("calc.childSeatsLink")}</a></p>
-          {([["transfers", homepageFares.filter((f) => "path" in f && !("perVehicle" in f))], ["tours", homepageFares.filter((f) => "perVehicle" in f)]] as const).map(([group, fares]) => (
+          {([["transfers", homepageFares.filter((f) => !("night" in f) && !("perVehicle" in f))], ["tours", homepageFares.filter((f) => "perVehicle" in f)]] as const).map(([group, fares]) => (
             <div key={group} className="mb-5">
               <h3 className="text-primary uppercase tracking-[0.2em] text-xs mb-2">{t(`calc.priceList.${group}`)}{` (${t("calc.perVehicle")})`}</h3>
               <p className="mb-3 text-xs text-muted-foreground leading-relaxed">{group === "transfers" ? t("bookingInfo.meetingPoint", { waitingHours: bookingPolicy.freeWaitingHours }) : t("bookingInfo.tourIncludes")}</p>

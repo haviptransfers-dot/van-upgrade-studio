@@ -186,7 +186,7 @@ export default {
   "lavrioH1": "Traslados privados en el puerto de Lavrio",
   "lavrioIntro": "Traslados VIP privados desde y hacia el puerto de Lavrio en un Mercedes Vito VIP: llegadas de ferry y crucero a Atenas, Pireo y el aeropuerto de Atenas, para hasta 7 pasajeros. Precio fijo, acordado de antemano.",
   "lavrioLinkLabel": "Traslado puerto de Lavrio",
-  "lavrioSections": [{"heading": "Precios de traslados en el puerto de Lavrio", "paragraphs": ["Lavrio ↔ Atenas: desde €120 (€130 para 5–7 pasajeros).", "Lavrio ↔ Pireo: desde €130 (€140 para 5–7 pasajeros).", "Aeropuerto de Atenas ↔ Lavrio: desde €95 (€105 para 5–7 pasajeros).", "Los precios son por vehículo, solo ida, en ambos sentidos. Entre las 00:00–05:00 se aplica una tarifa nocturna de +€20."], "quoteLink": "Para un presupuesto exacto, utiliza la calculadora de precios.", "listHeading": "Qué está incluido", "items": ["Recepción con un cartel con tu nombre", "Seguimiento de vuelos y barcos por si hay retrasos", "1 hora de espera gratuita en el aeropuerto y en el puerto", "Ayuda con el equipaje", "Sillas infantiles gratuitas bajo petición"]}, {"heading": "Recogidas en el puerto de Lavrio", "paragraphs": ["Lavrio es un puerto de la costa sureste del Ática, cerca del [Cabo Sunión](/cape-sounion-tour), que usan los ferris a las islas cercanas y los cruceros. Indícanos el nombre del ferry o del barco, la hora de llegada, el número de pasajeros, el equipaje y el destino, y organizamos la recogida según tu horario. Lavrio y [Pireo](/piraeus-port-transfer) son puertos distintos, así que revisa tu billete e indícanos el puerto correcto al reservar.", "¿Tienes un vuelo? Conectamos el puerto de Lavrio directamente con el [Aeropuerto de Atenas](/airport-transfer-athens), sin cambiar de transporte en el centro. La duración del trayecto depende del tráfico y de la hora, así que envíanos los datos del vuelo y del barco y planificaremos el horario contigo.", "El Mercedes Vito VIP lleva hasta 7 pasajeros, con espacio para el equipaje del grupo. Indícanos cuántas maletas llevas, incluidos los objetos voluminosos, al reservar."]}],
+  "lavrioSections": [{"heading": "Precios de traslados en el puerto de Lavrio", "paragraphs": ["Lavrio ↔ Atenas: desde €120 (€130 para 5–7 pasajeros).", "Lavrio ↔ Pireo: desde €130 (€140 para 5–7 pasajeros).", "Aeropuerto de Atenas ↔ Lavrio: desde €95 (€105 para 5–7 pasajeros).", "Los precios son por vehículo, solo ida, en ambos sentidos. Entre las 00:00–05:00 se aplica una tarifa nocturna de +€20."], "quoteLink": "Para un presupuesto exacto, utiliza la calculadora de precios.", "listHeading": "Qué está incluido", "items": ["Recepción con un cartel con tu nombre", "Seguimiento de vuelos y barcos por si hay retrasos", "1 hora de espera gratuita en el aeropuerto y en el puerto", "Ayuda con el equipaje", "Sillas infantiles gratuitas bajo petición"]}, {"heading": "Recogidas en el puerto de Lavrio", "paragraphs": ["Lavrio es un puerto de la costa sureste del Ática, cerca del [Cabo Sunión](/cape-sounion-tour), que usan los ferris a las islas cercanas y los cruceros. Indícanos el nombre del ferry o del barco, la hora de llegada, el número de pasajeros, el equipaje y el destino, y organizamos la recogida según tu horario. Lavrio, [Pireo](/piraeus-port-transfer) y Rafina son puertos distintos, así que revisa tu billete e indícanos el puerto correcto al reservar. Traslados al puerto de Rafina: Aeropuerto de Atenas ↔ Rafina y Atenas ↔ Rafina, desde €85 (€100 para 5–7 pasajeros).", "¿Tienes un vuelo? Conectamos el puerto de Lavrio directamente con el [Aeropuerto de Atenas](/airport-transfer-athens), sin cambiar de transporte en el centro. La duración del trayecto depende del tráfico y de la hora, así que envíanos los datos del vuelo y del barco y planificaremos el horario contigo.", "El Mercedes Vito VIP lleva hasta 7 pasajeros, con espacio para el equipaje del grupo. Indícanos cuántas maletas llevas, incluidos los objetos voluminosos, al reservar."]}],
   "lavrioFaq": [{"question": "¿Cuánto cuesta un traslado desde o hacia el puerto de Lavrio?", "answer": "Lavrio ↔ Atenas desde €120 (€130 para 5–7 pasajeros). Lavrio ↔ Pireo desde €130 (€140 para 5–7 pasajeros). Aeropuerto de Atenas ↔ Lavrio desde €95 (€105 para 5–7 pasajeros). Los precios son por vehículo, solo ida, fijos y acordados de antemano. Entre las 00:00–05:00 se aplica una tarifa nocturna de +€20."}, {"question": "¿Podéis recogernos en el puerto de Lavrio después de un ferry o crucero?", "answer": "Sí. Indícanos el nombre del ferry o del barco, la hora de llegada y el destino. Seguimos los barcos por si hay retrasos e incluimos 1 hora de espera gratuita. El punto de encuentro se confirma al reservar."}, {"question": "¿Lleváis pasajeros del Aeropuerto de Atenas al puerto de Lavrio?", "answer": "Sí, desde €95 (€105 para 5–7 pasajeros) en un Mercedes Vito VIP, con recibimiento en la sala de llegadas y seguimiento del vuelo."}, {"question": "¿Es Lavrio el mismo puerto que Pireo?", "answer": "No. Lavrio y Pireo son puertos distintos. Revisa tu billete e indícanos el puerto correcto al reservar."}],
   "privacyTitle": "Política de Privacidad | H&A Tours EE",
   "privacyDescription": "Cómo H&A Tours EE recopila, utiliza y protege tus datos personales: cookies, analítica y tus derechos según el RGPD.",
@@ -210,7 +210,7 @@ export default {
     {
       "heading": "Traslados a Puertos",
       "paragraphs": [
-        "Conecta tu viaje por mar con un traslado privado en Pireo o [Lavrio](/lavrio-port-transfer). Indícanos los datos del ferry o crucero, puerto, fecha y siguiente destino para organizar la recogida según tu itinerario. Nuestros traslados conectan los puertos con el aeropuerto de Atenas, hoteles y el centro de la ciudad.",
+        "Conecta tu viaje por mar con un traslado privado en Pireo, Rafina o [Lavrio](/lavrio-port-transfer). Indícanos los datos del ferry o crucero, puerto, fecha y siguiente destino para organizar la recogida según tu itinerario. Nuestros traslados conectan los puertos con el aeropuerto de Atenas, hoteles y el centro de la ciudad.",
         "Un conductor profesional de habla inglesa y una cabina privada facilitan viajar juntos. Comunica con antelación el número de pasajeros y el equipaje, especialmente si combinas una recogida en el puerto con la salida de un vuelo."
       ]
     },
@@ -263,7 +263,7 @@ export default {
       "heading": "Terminales de Cruceros, Puertos de Ferris y Recepción",
       "paragraphs": [
         "El Pireo atiende tanto cruceros como ferris, por lo que el nombre del barco y la terminal o puerta correcta son importantes al organizar la recogida. Facilita los datos que tengas y avísanos si cambian. La recepción y el punto de encuentro se coordinan para tu viaje; confirma las instrucciones de recogida y las condiciones de espera acordadas antes de reservar para saber qué esperar a tu llegada.",
-        "Nuestros traslados también atienden [Lavrio](/lavrio-port-transfer). Lavrio y El Pireo son puertos distintos, no otros nombres para el mismo puerto, así que revisa el billete e indica el puerto correcto en tu solicitud. Para un traslado entre puertos o hacia ATH, comunica ambos extremos del recorrido. Lavrio ↔ Pireo: desde €130 (€140 para 5–7 pasajeros).",
+        "Nuestros traslados también atienden Rafina y [Lavrio](/lavrio-port-transfer). Lavrio, El Pireo y Rafina son puertos distintos, no otros nombres para el mismo puerto, así que revisa el billete e indica el puerto correcto en tu solicitud. Para un traslado entre puertos o hacia ATH, comunica ambos extremos del recorrido. Lavrio ↔ Pireo: desde €130 (€140 para 5–7 pasajeros). Traslados al puerto de Rafina: Aeropuerto de Atenas ↔ Rafina y Atenas ↔ Rafina, desde €85 (€100 para 5–7 pasajeros).",
         "El Pireo es un puerto grande: los cruceros y los ferris utilizan distintas zonas del puerto. Las llegadas de cruceros suelen atenderse en las puertas E11 y E12. Los ferris a las Cícladas y Egina suelen utilizar las puertas E6 a E8, y otras rutas utilizan otras puertas. Indícanos el nombre de tu barco o compañía de ferry y la puerta que figure en tu billete, si la conoces.",
         "Realizamos el seguimiento de vuelos y barcos por si hay retrasos e incluimos 1 hora de espera gratuita en el aeropuerto y en el puerto. El punto de encuentro se confirma al reservar."
       ]
@@ -412,7 +412,7 @@ export default {
     title: "Nuestros Servicios",
     items: {
       airport: { title: "Traslados al Aeropuerto", desc: "Recogida y entrega en el Aeropuerto de Atenas con seguimiento de vuelos" },
-      port: { title: "Traslados al Puerto", desc: "Conexiones a los puertos de Pireo & Lavrio para cruceros y ferries" },
+      port: { title: "Traslados al Puerto", desc: "Conexiones a los puertos de Pireo, Rafina & Lavrio para cruceros y ferries" },
       tours: { title: "Tours Privados", desc: "Excursiones a medida a Delfos, Meteora, Nafplio, Sunión y más" },
       hotel: { title: "Traslados de Hotel", desc: "Servicio puerta a puerta entre cualquier hotel, villa o Airbnb en Atenas" },
     },
@@ -530,10 +530,14 @@ export default {
       port_to_lavrio: "Pireo a Lavrio",
       airport_to_lavrio: "Aeropuerto a Lavrio",
       lavrio_to_airport: "Lavrio al Aeropuerto",
+      rafina_to_athens: "Rafina a Atenas",
+      athens_to_rafina: "Atenas a Rafina",
+      airport_to_rafina: "Aeropuerto a Rafina",
+      rafina_to_airport: "Rafina al Aeropuerto",
       sounio: "Cabo Sunión (5 h)",
       athens_sights: "Tour por Atenas (3 h)",
     },
-    priceList: {"lavrioAthens": "Lavrio ↔ Atenas", "lavrioPiraeus": "Lavrio ↔ Pireo", "airportLavrio": "Aeropuerto ↔ Lavrio", "airportAthens": "Aeropuerto ↔ Atenas", "centrePiraeus": "Atenas ↔ Pireo", "airportPiraeus": "Aeropuerto ↔ Pireo", "night": "Tarifa nocturna", "athens": "Tour por Atenas", "sounion": "Cabo Sunión", "nafplio": "Nafplio", "delphi": "Delfos", "meteora": "Meteora", "from": "desde", "forFiveToSeven": "para 5–7", "allTours": "Ver todos los tours VIP", "title": "Precios y rutas", "transfers": "Traslados", "tours": "Tours", "pax": "hasta 7 pasajeros", "book": "Reservar por WhatsApp", "waMsg": "Hola, me gustaría reservar {{item}} ({{price}})", "nightNote": "* Tarifa nocturna (00:00–05:00) +€20/trayecto", "fullDay": "Día completo", "nafplioFullDay": "Día completo (10 horas)", "meteoraFullDay": "Día completo (12 horas)", "delphiFullDay": "Día completo (10 horas)", "fiveHours": "5 h", "threeHours": "3 h"},
+    priceList: {"lavrioAthens": "Lavrio ↔ Atenas", "lavrioPiraeus": "Lavrio ↔ Pireo", "airportLavrio": "Aeropuerto ↔ Lavrio", "airportRafina": "Aeropuerto ↔ Rafina", "rafinaAthens": "Rafina ↔ Atenas", "airportAthens": "Aeropuerto ↔ Atenas", "centrePiraeus": "Atenas ↔ Pireo", "airportPiraeus": "Aeropuerto ↔ Pireo", "night": "Tarifa nocturna", "athens": "Tour por Atenas", "sounion": "Cabo Sunión", "nafplio": "Nafplio", "delphi": "Delfos", "meteora": "Meteora", "from": "desde", "forFiveToSeven": "para 5–7", "allTours": "Ver todos los tours VIP", "title": "Precios y rutas", "transfers": "Traslados", "tours": "Tours", "pax": "hasta 7 pasajeros", "book": "Reservar por WhatsApp", "waMsg": "Hola, me gustaría reservar {{item}} ({{price}})", "nightNote": "* Tarifa nocturna (00:00–05:00) +€20/trayecto", "fullDay": "Día completo", "nafplioFullDay": "Día completo (10 horas)", "meteoraFullDay": "Día completo (12 horas)", "delphiFullDay": "Día completo (10 horas)", "fiveHours": "5 h", "threeHours": "3 h"},
     childSeatsLink: "Sillas infantiles gratis bajo petición",
     includes: ["Recepción", "Seguimiento de Vuelo", "Espera Gratis", "WiFi Gratis", "Sillas Infantiles"],
   },
@@ -626,6 +630,8 @@ export default {
       a3: "Atenas–El Pireo €55, precio fijo, en un Mercedes Vito VIP. Del aeropuerto a El Pireo €100, o €110 para 5–7 pasajeros.",
       qLavrio: "¿Cuánto cuesta un traslado al puerto de Lavrio?",
       aLavrio: "Lavrio ↔ Atenas desde €120 (€130 para 5–7 pasajeros). Lavrio ↔ Pireo desde €130 (€140 para 5–7 pasajeros). Aeropuerto de Atenas ↔ Lavrio desde €95 (€105 para 5–7 pasajeros). Por vehículo, solo ida, precio fijo, en un Mercedes Vito VIP. Entre las 00:00–05:00 se aplica una tarifa nocturna de +€20.",
+      qRafina: "¿Cuánto cuesta un traslado al puerto de Rafina?",
+      aRafina: "Aeropuerto de Atenas ↔ Rafina desde €85 (€100 para 5–7 pasajeros). Atenas ↔ Rafina desde €85 (€100 para 5–7 pasajeros). Por vehículo, solo ida, precio fijo, en un Mercedes Vito VIP. Entre las 00:00–05:00 se aplica una tarifa nocturna de +€20. Peajes incluidos. Sillas infantiles gratuitas bajo petición.",
       q4: "¿Qué incluye el precio?",
       a4: "El precio fijo incluye peajes, agua embotellada, Wi-Fi gratuito, seguimiento del vuelo o barco y meet & greet en el aeropuerto o el puerto. Los peajes también están incluidos en los precios de nuestros tours. Sillas infantiles gratis bajo petición.",
       q5: "¿Ofrecen sillas infantiles?",
@@ -908,7 +914,7 @@ export default {
         ],
         "items": [
           "**Centro de Atenas y hoteles.** Servicio puerta a puerta a cualquier hotel, villa o Airbnb de Atenas. Consulte también nuestra guía sobre el [traslado privado del Aeropuerto de Atenas a su hotel](/blog/private-transfer-athens-airport-to-hotel).",
-          "**Puertos del Pireo y [Lavrio](/lavrio-port-transfer).** Conectamos el aeropuerto con los puertos para viajeros de ferry y crucero. Más información en nuestra página de [traslado al puerto del Pireo](/piraeus-port-transfer), o compare todas las opciones en [Del Aeropuerto de Atenas al Puerto del Pireo: Todas las Formas de Llegar](/blog/athens-airport-to-piraeus-port-transport-options). Aeropuerto de Atenas ↔ Lavrio: desde €95 (€105 para 5–7 pasajeros).",
+          "**Puertos del Pireo, Rafina y [Lavrio](/lavrio-port-transfer).** Conectamos el aeropuerto con los puertos para viajeros de ferry y crucero. Más información en nuestra página de [traslado al puerto del Pireo](/piraeus-port-transfer), o compare todas las opciones en [Del Aeropuerto de Atenas al Puerto del Pireo: Todas las Formas de Llegar](/blog/athens-airport-to-piraeus-port-transport-options). Aeropuerto de Atenas ↔ Lavrio: desde €95 (€105 para 5–7 pasajeros).",
           "**La Riviera de Atenas.** Glyfada, Vouliagmeni y la costa al sur de la ciudad, a poca distancia en coche del aeropuerto.",
           "**Excursiones privadas de un día por el continente.** Empiece su ruta directamente desde el aeropuerto o desde su hotel: [Delfos](/delphi-private-tour), [Meteora](/meteora-private-tour), [Nafplio](/nafplio-private-tour) y el [cabo Sunión](/cape-sounion-tour), o un [tour por Atenas](/athens-city-tour) a su propio ritmo."
         ],
@@ -959,7 +965,7 @@ export default {
       },
       {
         "q": "¿Pueden llevarme del aeropuerto al puerto o a una excursión de un día?",
-        "a": "Sí. Trasladamos a nuestros clientes desde el Aeropuerto de Atenas a los puertos del Pireo y Lavrio, a cualquier hotel de Atenas y, a continuación, en excursiones privadas de un día a destinos de la Grecia continental como Delfos, Meteora y Nafplio."
+        "a": "Sí. Trasladamos a nuestros clientes desde el Aeropuerto de Atenas a los puertos del Pireo, Rafina y Lavrio, a cualquier hotel de Atenas y, a continuación, en excursiones privadas de un día a destinos de la Grecia continental como Delfos, Meteora y Nafplio."
       }
     ],
     "ctaTitle": "¿Listo para reservar?",

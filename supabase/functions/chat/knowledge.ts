@@ -42,6 +42,18 @@ export const conciergeKnowledge = {
       "from": true
     },
     {
+      "key": "airportRafina",
+      "price": 85,
+      "upperPrice": 100,
+      "from": true
+    },
+    {
+      "key": "rafinaAthens",
+      "price": 85,
+      "upperPrice": 100,
+      "from": true
+    },
+    {
       "key": "night",
       "price": 20,
       "night": true
@@ -97,6 +109,8 @@ export const conciergeKnowledge = {
     "a3": "Athens–Piraeus €55, fixed price, in a Mercedes Vito VIP. Airport to Piraeus is €100, or €110 for 5–7 passengers.",
     "qLavrio": "How much is a transfer to Lavrio Port?",
     "aLavrio": "Lavrio Port ↔ Athens from €120 (€130 for 5–7 passengers). Lavrio Port ↔ Piraeus from €130 (€140 for 5–7 passengers). Athens Airport ↔ Lavrio Port from €95 (€105 for 5–7 passengers). Per vehicle, one way, fixed price, in a Mercedes Vito VIP. A night rate of +€20 applies between 00:00 and 05:00.",
+    "qRafina": "How much is a transfer to Rafina Port?",
+    "aRafina": "Athens Airport ↔ Rafina Port from €85 (€100 for 5–7 passengers). Athens ↔ Rafina Port from €85 (€100 for 5–7 passengers). Per vehicle, one way, fixed price, in a Mercedes Vito VIP. A night rate of +€20 applies between 00:00 and 05:00. Tolls included. Free child seats on request.",
     "q4": "What is included in the price?",
     "a4": "The fixed price includes tolls, bottled water, complimentary Wi-Fi, flight or ship tracking, and meet & greet at the airport or port. Tolls are also included in our tour prices. Free child seats on request.",
     "q5": "Do you provide child seats?",
@@ -389,7 +403,7 @@ export const conciergeKnowledge = {
         ],
         "items": [
           "**Athens city centre and hotels.** Door-to-door service to any hotel, villa or Airbnb in Athens. See also our guide to a [private transfer from Athens Airport to your hotel](/blog/private-transfer-athens-airport-to-hotel).",
-          "**Ports of Piraeus and [Lavrio](/lavrio-port-transfer).** We connect the airport with the ports for ferry and cruise travellers. Read more on our [Piraeus port transfer](/piraeus-port-transfer) page, or compare all the options in [Athens Airport to Piraeus Port: Every Way to Get There](/blog/athens-airport-to-piraeus-port-transport-options). Athens Airport ↔ Lavrio Port: from €95 (€105 for 5–7 passengers).",
+          "**Ports of Piraeus, Rafina and [Lavrio](/lavrio-port-transfer).** We connect the airport with the ports for ferry and cruise travellers. Read more on our [Piraeus port transfer](/piraeus-port-transfer) page, or compare all the options in [Athens Airport to Piraeus Port: Every Way to Get There](/blog/athens-airport-to-piraeus-port-transport-options). Athens Airport ↔ Lavrio Port: from €95 (€105 for 5–7 passengers).",
           "**The Athens Riviera.** Glyfada, Vouliagmeni and the coast south of the city, a short drive from the airport.",
           "**Private day trips on the mainland.** Start your tour straight from the airport or from your hotel: [Delphi](/delphi-private-tour), [Meteora](/meteora-private-tour), [Nafplio](/nafplio-private-tour) and [Cape Sounion](/cape-sounion-tour), or an [Athens city tour](/athens-city-tour) at your own pace."
         ],
@@ -440,7 +454,7 @@ export const conciergeKnowledge = {
       },
       {
         "q": "Can you take me from the airport to the port or on a day trip?",
-        "a": "Yes. We transfer guests from Athens Airport to the ports of Piraeus and Lavrio, to any hotel in Athens, and onward on private day trips to destinations on the Greek mainland such as Delphi, Meteora and Nafplio."
+        "a": "Yes. We transfer guests from Athens Airport to the ports of Piraeus, Rafina and Lavrio, to any hotel in Athens, and onward on private day trips to destinations on the Greek mainland such as Delphi, Meteora and Nafplio."
       }
     ],
     "ctaTitle": "Ready to book?",
@@ -487,7 +501,7 @@ export const conciergeKnowledge = {
         "heading": "Cruise Terminals, Ferry Ports and Meet & Greet",
         "paragraphs": [
           "Piraeus serves both cruise ships and ferries, so the ship name and the correct terminal or gate matter when arranging a pickup. Provide the details you have and update us if your travel information changes. Meet & greet and the meeting point are coordinated for your journey; confirm the pickup instructions and the agreed waiting arrangements before booking so you know what to expect on arrival.",
-          "Our port transfers also serve [Lavrio](/lavrio-port-transfer). Lavrio and Piraeus are different ports, not alternative names for one another, so please check your ticket and specify the correct port in your request. For a transfer between ports or onward to ATH, share both ends of the route. Lavrio Port ↔ Piraeus: from €130 (€140 for 5–7 passengers).",
+          "Our port transfers also serve Rafina and [Lavrio](/lavrio-port-transfer). Lavrio, Piraeus and Rafina are different ports, not alternative names for one another, so please check your ticket and specify the correct port in your request. For a transfer between ports or onward to ATH, share both ends of the route. Lavrio Port ↔ Piraeus: from €130 (€140 for 5–7 passengers). Rafina Port transfers: Athens Airport ↔ Rafina Port and Athens ↔ Rafina Port, from €85 (€100 for 5–7 passengers).",
           "Piraeus is a large port: cruise ships and ferries use different parts of the harbour. Cruise arrivals are usually handled around gates E11 and E12. Ferries to the Cyclades and Aegina often use gates E6 to E8, and other routes use other gates. Tell us your ship or ferry company name, and the gate on your ticket if you have it.",
           "We track both flights and ships for delays, and we include 1 hour of free waiting at the airport and at the port. The meeting point is confirmed when you book."
         ]

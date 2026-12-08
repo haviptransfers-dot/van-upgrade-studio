@@ -136,6 +136,8 @@ describe("Piraeus structured offers", () => {
     expect(service?.offers.map((offer: any) => ({ price: offer.price, currency: offer.priceCurrency, name: offer.name }))).toEqual([
       { price: 55, currency: "EUR", name: "Athens ↔ Piraeus Port" },
       { price: 100, currency: "EUR", name: "Athens Airport ↔ Piraeus Port" },
+      { price: 85, currency: "EUR", name: "Athens Airport ↔ Rafina Port: from €85 (€100 for 5–7 passengers)" },
+      { price: 85, currency: "EUR", name: "Athens ↔ Rafina Port: from €85 (€100 for 5–7 passengers)" },
     ]);
     expect(trip?.description).toContain("arranged by H&A Tours EE");
   });

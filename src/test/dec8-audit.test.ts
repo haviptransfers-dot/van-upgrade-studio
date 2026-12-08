@@ -20,7 +20,7 @@ describe("December 8 audit content", () => {
   it("keeps every published fare unchanged", () => {
     expect(homepageFares.map((fare) => [fare.key, fare.price, "upperPrice" in fare ? fare.upperPrice : null])).toEqual([
       ["airportAthens", 85, 100], ["centrePiraeus", 55, null], ["airportPiraeus", 100, 110],
-      ["lavrioAthens", 120, 130], ["lavrioPiraeus", 130, 140], ["airportLavrio", 95, 105],
+      ["lavrioAthens", 120, 130], ["lavrioPiraeus", 130, 140], ["airportLavrio", 95, 105], ["airportRafina", 85, 100], ["rafinaAthens", 85, 100],
       ["night", 20, null], ["athens", 180, null], ["sounion", 350, null], ["nafplio", 500, null],
       ["delphi", 500, null], ["meteora", 800, null],
     ]);
@@ -51,17 +51,17 @@ describe("December 8 audit content", () => {
     expect(locale.bookingInfo.tourIncludes).toContain(tollItems[language].split(" ")[0].replace("Διόδια", "διόδια").replace("Péages", "péages").replace("Pedaggi", "pedaggi").replace("Peajes", "peajes").replace("Tolls", "tolls"));
   });
 
-  it.each(Object.entries(locales))("%s: has twelve homepage FAQs and no removed port or Syntagma card", (_, locale) => {
-    expect(Object.keys(locale.homeFaq.items)).toHaveLength(22);
+  it.each(Object.entries(locales))("%s: has thirteen homepage FAQs and no Syntagma card", (_, locale) => {
+    expect(Object.keys(locale.homeFaq.items)).toHaveLength(24);
     expect(locale.tours.items.syntagma).toBeUndefined();
     expect(locale.tours.items.acropolis.long).toMatch(/Syntagma|Συντάγματος|Syntagma-Platz|Syntagma|Syntagma|سينتاغما|סינטגמה/);
-    expect(JSON.stringify(locale)).not.toMatch(/rafina|rafine|Ραφήνα|Ραφήνας|رافينا|רפינה/i);
+    expect(JSON.stringify(locale)).not.toMatch(/מקדם(?!ה)/);
   });
 
-  it("removes the unpublished port from articles and Iris knowledge", () => {
-    const text = JSON.stringify([childSeatArticle, conciergeKnowledge, CONCIERGE_POLICY]);
-    expect(text).not.toMatch(/rafina|rafine|Ραφήνα|Ραφήνας|رافينا|רפינה/i);
-    expect(CONCIERGE_POLICY).toContain("Ports served with published prices: Piraeus, Lavrio and Athens Airport.");
+  it("gives Iris the published Rafina fares", () => {
+    expect(CONCIERGE_POLICY).toContain("- Athens Airport ↔ Rafina Port: from €85 (€100 for 5–7 passengers).");
+    expect(CONCIERGE_POLICY).toContain("- Athens ↔ Rafina Port: from €85 (€100 for 5–7 passengers).");
+    expect(CONCIERGE_POLICY).toContain("Ports served with published prices: Piraeus, Rafina, Lavrio and Athens Airport.");
     expect(CONCIERGE_POLICY).toContain("Syntagma is a stop inside the Athens City Tour, not a separate tour");
   });
 });

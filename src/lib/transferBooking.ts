@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { calculatorFixedPrices, calculatorTieredPrices, NIGHT_SURCHARGE } from '@/data/homepageFares';
 import { isValidName, isValidPhone } from './contactValidation';
 
-export const bookingServices = ['airport_to_athens', 'athens_to_airport', 'port_to_athens', 'athens_to_port', 'airport_to_port', 'port_to_airport', 'lavrio_to_athens', 'athens_to_lavrio', 'lavrio_to_port', 'port_to_lavrio', 'airport_to_lavrio', 'lavrio_to_airport', 'sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi'] as const;
+export const bookingServices = ['airport_to_athens', 'athens_to_airport', 'port_to_athens', 'athens_to_port', 'airport_to_port', 'port_to_airport', 'lavrio_to_athens', 'athens_to_lavrio', 'lavrio_to_port', 'port_to_lavrio', 'airport_to_lavrio', 'lavrio_to_airport', 'rafina_to_athens', 'athens_to_rafina', 'airport_to_rafina', 'rafina_to_airport', 'sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi'] as const;
 export type BookingService = typeof bookingServices[number];
 export const seatTypes = ['infant', 'child', 'booster'] as const;
 export type SeatType = typeof seatTypes[number];
