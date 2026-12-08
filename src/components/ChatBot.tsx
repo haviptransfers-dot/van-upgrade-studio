@@ -124,7 +124,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
     });
 
     // Tag user language so Claude replies in the right one
-    const langHint = `[Reply in language code: ${i18n.language}]\n${userMsg.content}`;
+    const langHint = `[Page language: ${i18n.language.split("-")[0]}]\n${userMsg.content}`;
     const apiMessages = next.map((m, i) =>
       i === next.length - 1 && m.role === "user" ? { ...m, content: langHint } : m
     );
