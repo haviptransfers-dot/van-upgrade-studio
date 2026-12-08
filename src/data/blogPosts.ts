@@ -934,7 +934,7 @@ export const blogPosts: BlogPost[] = [
         heading: "When is a private Athens Airport to Hotel transfer the best choice?",
         paragraphs: [
           "It is the best choice when comfort and time are a priority. Especially for evening arrivals, families with children, guests arriving after a long-haul flight, or business trips with scheduled meetings.",
-          "It is also a smart solution for guests who continue their journey from Athens to the [port of Piraeus](https://haviptransfers.gr/piraeus-port-transfer/), Rafina or other destinations in Attica.",
+          "It is also a smart solution for guests who continue their journey from Athens to the [port of Piraeus](https://haviptransfers.gr/piraeus-port-transfer/) or other destinations in Attica.",
         ],
       },
       {

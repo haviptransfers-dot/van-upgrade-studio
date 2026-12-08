@@ -79,7 +79,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
       setMessages([
         {
           role: "assistant",
-          content: `Iris · ${t("chat.welcome")}`,
+          content: t("chat.welcome"),
         },
       ]);
     }
@@ -268,23 +268,23 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
   return (
     <>
       {/* Floating bubble + label — bottom-right on mobile, top-right on desktop */}
-      <div className="fixed bottom-6 left-4 sm:left-auto sm:bottom-24 sm:right-6 z-50 flex items-center gap-2">
-        <Button asChild variant="ghost" size="icon">
+      <div className={`fixed bottom-[calc(1.5rem+var(--cookie-offset,0px))] left-4 sm:left-auto sm:bottom-[calc(6rem+var(--cookie-offset,0px))] sm:right-6 z-50 items-center gap-2 ${open ? "hidden" : "flex"}`}>
         <motion.button
-          initial={{ scale: 0, rotate: -180 }}
-          animate={{ scale: 1, rotate: 0 }}
-          transition={{ delay: 1, type: "spring", stiffness: 200 }}
+          type="button"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.2 }}
           onClick={() => setOpen((o) => !o)}
           aria-label="Open AI assistant"
           className="relative w-14 h-14 rounded-full bg-primary text-primary-foreground shadow-2xl flex items-center justify-center hover:scale-110 transition-transform overflow-hidden ring-2 ring-primary/40"
         >
           <AnimatePresence mode="wait">
             {open ? (
-              <motion.div key="x" initial={{ rotate: -90, opacity: 0 }} animate={{ rotate: 0, opacity: 1 }} exit={{ rotate: 90, opacity: 0 }} className="absolute inset-0 flex items-center justify-center bg-primary">
+              <motion.div key="x" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="absolute inset-0 flex items-center justify-center bg-primary">
                 <X className="w-6 h-6" />
               </motion.div>
             ) : (
-              <motion.div key="iris" initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.8, opacity: 0 }} className="absolute inset-0">
+              <motion.div key="iris" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="absolute inset-0">
                 <img src={hostedImageUrl(irisAvatar.url)} alt="Iris · H&A Tours EE" width={160} height={160} className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </motion.div>
             )}
@@ -293,15 +293,14 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
             <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-primary ring-2 ring-background animate-pulse" />
           )}
         </motion.button>
-        </Button>
 
         <AnimatePresence>
           {!open && (
             <motion.div
-              initial={{ opacity: 0, x: -10, scale: 0.9 }}
-              animate={{ opacity: 1, x: 0, scale: 1 }}
-              exit={{ opacity: 0, x: -10, scale: 0.9 }}
-              transition={{ delay: 1.4, type: "spring", stiffness: 260 }}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.2 }}
               onClick={() => setOpen(true)}
               className="flex cursor-pointer bg-card border border-primary/40 rounded-full pl-3 pr-4 py-2 shadow-xl items-center gap-2 hover:border-primary hover:scale-105 transition-all"
             >
@@ -321,13 +320,13 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
       <AnimatePresence>
         {open && (
           <motion.div
-            initial={{ opacity: 0, y: 20, scale: 0.95 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 20, scale: 0.95 }}
-            transition={{ type: "spring", damping: 22, stiffness: 280 }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2 }}
             role="dialog"
             aria-label="Iris · H&A Tours EE"
-            className="fixed bottom-24 left-4 right-4 sm:left-auto sm:top-4 sm:bottom-4 sm:right-6 sm:w-[420px] z-[60] bg-card border border-primary/30 rounded-lg shadow-2xl flex flex-col overflow-hidden max-h-[calc(100dvh-7rem)] sm:max-h-none"
+            className="fixed bottom-[calc(6rem+var(--cookie-offset,0px))] left-4 right-4 sm:left-auto sm:top-4 sm:bottom-[calc(6rem+var(--cookie-offset,0px))] sm:right-6 sm:w-[420px] z-[60] bg-card border border-primary/30 rounded-lg shadow-2xl flex flex-col overflow-hidden max-h-[calc(100dvh-7rem-var(--cookie-offset,0px))] sm:max-h-none"
           >
             {/* Header */}
             <div className="bg-card border-b border-primary/20 p-4 flex items-center gap-3 shrink-0">
@@ -492,7 +491,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
                 <div ref={listRef} role="log" aria-live="polite" className="flex-1 min-h-0 overflow-y-auto overscroll-contain">
                 <div className="flex flex-col gap-3 p-4">
                   {messages.length === 1 && (
-                    <img src={hostedImageUrl(irisPortrait.url)} alt="Iris · H&A Tours EE travel concierge" width={640} height={640} className="block w-auto h-auto max-w-[190px] sm:max-w-[260px] max-h-[32dvh] sm:max-h-[45dvh] object-contain mx-auto rounded-md" decoding="async" />
+                    <img src={hostedImageUrl(irisPortrait.url)} alt="Iris · H&A Tours EE travel concierge" width={640} height={640} className="block w-auto h-auto max-w-[190px] sm:max-w-[260px] max-h-[22dvh] sm:max-h-[45dvh] [@media(max-height:559px)]:hidden object-contain mx-auto rounded-md" decoding="async" />
                   )}
                   {messages.map((m, i) => (
                     <Message key={i} from={m.role}>

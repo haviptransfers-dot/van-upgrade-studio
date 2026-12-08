@@ -1,5 +1,13 @@
 # Roadmap
 
+## Dec 8 audit change set
+- [done] Updated all eight locales: FAQ/payments, larger groups, tour tolls, Rafina removal, Syntagma merge, chat/privacy wording.
+- [done] Removed duplicate cancellation blocks and the Syntagma card; added payment/group captions and notes.
+- [done] Reworked consent offsets, chat launcher/teaser/welcome and small-screen widget layout without new dependencies.
+- [done] Updated and deployed Iris knowledge; live tour/payment/group/other-port answers verified without fare changes.
+- [done] Verified 870 tests, production HTML/JSON-LD in eight languages, unchanged 248 sitemap URLs, floating controls at 360×640/390×844/390×480/desktop, and measured CLS 0.
+- [open] Fresh Mobile PageSpeed score: the public API daily quota was exhausted; no new measurement is available. No dependencies, scripts, widgets, fonts, maps or images were added.
+
 - [done] Dec 7 Iris payment correction: live chat updated to cash EUR, Visa/Mastercard POS, bank transfer; payment-link deposits 20% transfer total / 10% private-tour/day-trip total. Live answer verified €24 on €120 transfer and €50 on €500 tour; all eight Payment quick answers verified through preview UI. Ten focused tests pass, preview build OK. No payment processing integration, website publishing or other page edits; Payment button copy requires website deployment.
 
 - [done] Dec 7 Iris concierge: owner approved and deployed the updated live chat function. Optimized full photo (101KB) and face avatar; phone/tablet/desktop and all eight languages checked without overflow or runtime errors. Live endpoint verified €120 at 05:00 / €100 at 05:01 for six airport–Athens passengers, tour prices/durations, FAQ facts and unrelated-question WhatsApp/email referral. Browser requests hit the existing hourly limit, so full live-response readback in the UI remains unverified. All 824 tests pass; changed-file lint has no errors, global lint retains pre-existing errors. Preview build OK, npm ci passed. No website publishing; new appearance needs owner publishing/Netlify deployment.

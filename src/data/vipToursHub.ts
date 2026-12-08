@@ -26,7 +26,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
       ["Meteora private tour", "The UNESCO monasteries, a full-day journey from Athens. About 12 hours."],
     ]),
     priceNote: "The current per-vehicle price is listed on each tour page and in the [price calculator](/#calculator).",
-    included: "Pickup and drop-off from your chosen location, a Mercedes Vito VIP, Wi-Fi and bottled water, and a tour only for your group.",
+    included: "Pickup and drop-off from your chosen location, a Mercedes Vito VIP, tolls, Wi-Fi and bottled water, and a tour only for your group.",
     links: links("Get Your Instant Price", "Athens Airport transfers"),
     faqTitle: "Frequently asked questions",
     faq: [
@@ -50,7 +50,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
       ["Ιδιωτική εκδρομή στα Μετέωρα", "Τα μοναστήρια της UNESCO, ένα ολοήμερο ταξίδι από την Αθήνα. Περίπου 12 ώρες."],
     ]),
     priceNote: "Η τρέχουσα τιμή ανά όχημα αναγράφεται σε κάθε σελίδα εκδρομής και στον [υπολογιστή τιμής](/#calculator).",
-    included: "Παραλαβή και επιστροφή από το σημείο της επιλογής σας, Mercedes Vito VIP, Wi-Fi και εμφιαλωμένο νερό, και εκδρομή μόνο για τη δική σας ομάδα.",
+    included: "Παραλαβή και επιστροφή από το σημείο της επιλογής σας, Mercedes Vito VIP, διόδια, Wi-Fi και εμφιαλωμένο νερό, και εκδρομή μόνο για τη δική σας ομάδα.",
     links: links("Δείτε αμέσως την τιμή σας", "Μεταφορές από το Αεροδρόμιο της Αθήνας"),
     faqTitle: "Συχνές ερωτήσεις",
     faq: [
@@ -74,7 +74,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
       ["Private Tour nach Meteora", "Die UNESCO-Klöster, eine Tagesreise ab Athen. Etwa 12 Stunden."],
     ]),
     priceNote: "Der aktuelle Preis pro Fahrzeug steht auf jeder Tourseite und im [Preisrechner](/#calculator).",
-    included: "Abholung und Rückfahrt an einem Ort Ihrer Wahl, ein Mercedes Vito VIP, WLAN und Wasserflaschen sowie eine Tour nur für Ihre Gruppe.",
+    included: "Abholung und Rückfahrt an einem Ort Ihrer Wahl, ein Mercedes Vito VIP, Mautgebühren, WLAN und Wasserflaschen sowie eine Tour nur für Ihre Gruppe.",
     links: links("Sofortpreis berechnen", "Transfers vom Flughafen Athen"),
     faqTitle: "Häufige Fragen",
     faq: [
@@ -98,7 +98,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
       ["Tour privado a Meteora", "Los monasterios de la UNESCO, un viaje de día completo desde Atenas. Unas 12 horas."],
     ]),
     priceNote: "El precio actual por vehículo figura en cada página de tour y en la [calculadora de precios](/#calculator).",
-    included: "Recogida y regreso en el lugar que elija, un Mercedes Vito VIP, Wi-Fi y agua embotellada, y un tour solo para su grupo.",
+    included: "Recogida y regreso en el lugar que elija, un Mercedes Vito VIP, peajes, Wi-Fi y agua embotellada, y un tour solo para su grupo.",
     links: links("Obtenga su precio al instante", "Traslados del aeropuerto de Atenas"),
     faqTitle: "Preguntas frecuentes",
     faq: [
@@ -122,7 +122,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
       ["Excursion privée aux Météores", "Les monastères classés par l’UNESCO, une journée complète depuis Athènes. Environ 12 heures."],
     ]),
     priceNote: "Le prix actuel par véhicule est indiqué sur chaque page d’excursion et dans le [calculateur de prix](/#calculator).",
-    included: "Prise en charge et retour au lieu de votre choix, un Mercedes Vito VIP, Wi-Fi et eau en bouteille, et une excursion réservée à votre seul groupe.",
+    included: "Prise en charge et retour au lieu de votre choix, un Mercedes Vito VIP, les péages, Wi-Fi et eau en bouteille, et une excursion réservée à votre seul groupe.",
     links: links("Obtenez votre prix immédiat", "Transferts depuis l’aéroport d’Athènes"),
     faqTitle: "Questions fréquentes",
     faq: [
@@ -146,7 +146,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
       ["Tour privato alle Meteore", "I monasteri patrimonio UNESCO, un viaggio di un’intera giornata da Atene. Circa 12 ore."],
     ]),
     priceNote: "Il prezzo attuale per veicolo è indicato in ogni pagina del tour e nel [calcolatore di prezzo](/#calculator).",
-    included: "Prelievo e rientro nel luogo che scegliete, un Mercedes Vito VIP, Wi-Fi e acqua in bottiglia, e un tour solo per il vostro gruppo.",
+    included: "Prelievo e rientro nel luogo che scegliete, un Mercedes Vito VIP, pedaggi, Wi-Fi e acqua in bottiglia, e un tour solo per il vostro gruppo.",
     links: links("Ottieni subito il tuo prezzo", "Transfer dall’aeroporto di Atene"),
     faqTitle: "Domande frequenti",
     faq: [
@@ -170,7 +170,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
       ["סיור פרטי למטאורה", "מנזרי אונסק\"ו, מסע של יום שלם מאתונה. כ-12 שעות."],
     ]),
     priceNote: "המחיר העדכני לרכב מופיע בכל עמוד סיור וב[מחשבון המחירים](/#calculator).",
-    included: "איסוף והחזרה מהמקום שתבחרו, Mercedes Vito VIP, Wi-Fi ומים בבקבוקים, וסיור לקבוצה שלכם בלבד.",
+    included: "איסוף והחזרה מהמקום שתבחרו, Mercedes Vito VIP, אגרות כביש, Wi-Fi ומים בבקבוקים, וסיור לקבוצה שלכם בלבד.",
     links: links("קבלו מחיר מיידי", "הסעות מנמל התעופה של אתונה"),
     faqTitle: "שאלות נפוצות",
     faq: [
@@ -194,7 +194,7 @@ export const vipToursHub: Record<string, VipToursHub> = {
       ["جولة خاصة إلى ميتيورا", "أديرة اليونسكو، رحلة ليوم كامل من أثينا. نحو 12 ساعة."],
     ]),
     priceNote: "السعر الحالي لكل مركبة مذكور في صفحة كل جولة وفي [حاسبة الأسعار](/#calculator).",
-    included: "الاستقبال والتوصيل من الموقع الذي تختارونه، وMercedes Vito VIP، وWi-Fi ومياه معبأة، وجولة مخصصة لمجموعتكم فقط.",
+    included: "الاستقبال والتوصيل من الموقع الذي تختارونه، وMercedes Vito VIP، ورسوم الطرق، وWi-Fi ومياه معبأة، وجولة مخصصة لمجموعتكم فقط.",
     links: links("احصلوا على سعركم فورًا", "خدمات النقل من مطار أثينا"),
     faqTitle: "الأسئلة الشائعة",
     faq: [

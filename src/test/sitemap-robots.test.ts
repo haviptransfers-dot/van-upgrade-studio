@@ -60,16 +60,17 @@ describe("sitemap.xml automated checks", () => {
 
   it("uses recorded content-change dates for the child-seat article and every localized page", () => {
     const pageDates = JSON.parse(readFileSync("src/data/pageLastmod.json", "utf8")) as Record<string, string>;
+    const articleDates = JSON.parse(readFileSync("src/data/articleLastmod.json", "utf8")) as Record<string, string>;
     const changed = [...sitemap.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)];
     expect(changed).toHaveLength(8 + Object.keys(pageDates).length);
     for (const [, loc, date] of changed) {
       const path = loc.replace(DOMAIN, "");
-      if (path.includes("/blog/child-car-seats-private-transfers-greece/")) expect(date).toBe("2026-12-05");
+      if (path.includes("/blog/child-car-seats-private-transfers-greece/")) expect(date).toBe(articleDates["child-car-seats-private-transfers-greece"]);
       else expect(pageDates[path]).toBe(date);
     }
     expect(pageDates["/airport-transfer-athens/"]).toBe("2026-12-08");
     expect(pageDates["/lavrio-port-transfer/"]).toBe("2026-12-08");
-    expect(pageDates["/privacy-policy/"]).toBe("2026-12-05");
+    expect(pageDates["/privacy-policy/"]).toBe("2026-12-08");
   });
 });
 

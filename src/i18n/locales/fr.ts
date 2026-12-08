@@ -20,7 +20,7 @@ export default {
     "athensTour": [
       {
         "q": "Que comprend l’excursion privée : Athènes ?",
-        "a": "L’excursion comprend un Mercedes Vito VIP privé avec un chauffeur professionnel anglophone, une prise en charge porte-à-porte à votre hôtel ou Airbnb, des visites du quartier de l’Acropole, de Plaka, de Monastiraki, du stade panathénaïque et d’autres sites emblématiques d’Athènes, ainsi que des boissons fraîches offertes à bord."
+        "a": "L’excursion comprend un Mercedes Vito VIP privé avec un chauffeur professionnel anglophone, les péages, une prise en charge porte-à-porte à votre hôtel ou Airbnb, des visites du quartier de l’Acropole, de Plaka, de Monastiraki, du stade panathénaïque et d’autres sites emblématiques d’Athènes, ainsi que des boissons fraîches offertes à bord."
       },
       {
         "q": "",
@@ -46,7 +46,7 @@ export default {
     "sounionTour": [
       {
         "q": "Que comprend l’excursion privée : cap Sounion ?",
-        "a": "L’excursion comprend un Mercedes Vito VIP privé avec un chauffeur professionnel anglophone, une prise en charge porte-à-porte à votre hôtel ou Airbnb à Athènes, un trajet côtier pittoresque le long de la Riviera athénienne, un arrêt au temple de Poséidon et des boissons fraîches offertes à bord. Les droits d’entrée ne sont pas inclus."
+        "a": "L’excursion comprend un Mercedes Vito VIP privé avec un chauffeur professionnel anglophone, les péages, une prise en charge porte-à-porte à votre hôtel ou Airbnb à Athènes, un trajet côtier pittoresque le long de la Riviera athénienne, un arrêt au temple de Poséidon et des boissons fraîches offertes à bord. Les droits d’entrée ne sont pas inclus."
       },
       {
         "q": "",
@@ -72,7 +72,7 @@ export default {
     "delphiTour": [
       {
         "q": "Que comprend l’excursion privée : Delphes ?",
-        "a": "L’excursion comprend un Mercedes Vito VIP privé avec un chauffeur professionnel anglophone, une prise en charge porte-à-porte à votre hôtel ou Airbnb à Athènes, un trajet pittoresque à travers la campagne grecque, une visite du site archéologique de Delphes et du musée de Delphes, ainsi que des boissons fraîches offertes à bord. Les droits d’entrée ne sont pas inclus."
+        "a": "L’excursion comprend un Mercedes Vito VIP privé avec un chauffeur professionnel anglophone, les péages, une prise en charge porte-à-porte à votre hôtel ou Airbnb à Athènes, un trajet pittoresque à travers la campagne grecque, une visite du site archéologique de Delphes et du musée de Delphes, ainsi que des boissons fraîches offertes à bord. Les droits d’entrée ne sont pas inclus."
       },
       {
         "q": "",
@@ -98,7 +98,7 @@ export default {
     "meteoraTour": [
       {
         "q": "Que comprend l’excursion privée : Météores ?",
-        "a": "L’excursion comprend un Mercedes Vito VIP privé avec un chauffeur professionnel anglophone, une prise en charge porte-à-porte à votre hôtel ou Airbnb à Athènes, un trajet pittoresque à travers la Thessalie, des visites des spectaculaires monastères des Météores et des boissons fraîches offertes à bord. Les droits d’entrée ne sont pas inclus."
+        "a": "L’excursion comprend un Mercedes Vito VIP privé avec un chauffeur professionnel anglophone, les péages, une prise en charge porte-à-porte à votre hôtel ou Airbnb à Athènes, un trajet pittoresque à travers la Thessalie, des visites des spectaculaires monastères des Météores et des boissons fraîches offertes à bord. Les droits d’entrée ne sont pas inclus."
       },
       {
         "q": "",
@@ -124,7 +124,7 @@ export default {
     "nafplioTour": [
       {
         "q": "Que comprend l’excursion privée : Nafplio ?",
-        "a": "L’excursion comprend un Mercedes Vito VIP privé avec un chauffeur professionnel anglophone, une prise en charge porte-à-porte à votre hôtel ou Airbnb à Athènes, un trajet pittoresque à travers le Péloponnèse, des visites de la vieille ville de Nafplio, de la forteresse de Palamidi et des vues sur le château de Bourtzi, ainsi que des boissons fraîches offertes à bord. Les droits d’entrée ne sont pas inclus."
+        "a": "L’excursion comprend un Mercedes Vito VIP privé avec un chauffeur professionnel anglophone, les péages, une prise en charge porte-à-porte à votre hôtel ou Airbnb à Athènes, un trajet pittoresque à travers le Péloponnèse, des visites de la vieille ville de Nafplio, de la forteresse de Palamidi et des vues sur le château de Bourtzi, ainsi que des boissons fraîches offertes à bord. Les droits d’entrée ne sont pas inclus."
       },
       {
         "q": "",
@@ -186,8 +186,8 @@ export default {
   "lavrioH1": "Transferts privés au port de Lavrio",
   "lavrioIntro": "Transferts VIP privés vers et depuis le port de Lavrio en Mercedes Vito VIP : arrivées de ferry et de croisière vers Athènes, Le Pirée et l'aéroport d'Athènes, jusqu'à 7 passagers. Prix fixe, convenu à l'avance.",
   "lavrioLinkLabel": "Transfert port de Lavrio",
-  "lavrioSections": [{"heading": "Prix des transferts au port de Lavrio", "paragraphs": ["Lavrio ↔ Athènes : dès €120 (€130 pour 5–7 passagers).", "Lavrio ↔ Pirée : dès €130 (€140 pour 5–7 passagers).", "Aéroport d'Athènes ↔ Lavrio : dès €95 (€105 pour 5–7 passagers).", "Les prix sont par véhicule, pour un aller simple, dans les deux sens. Un tarif de nuit de +€20 s'applique entre 00:00–05:00."], "quoteLink": "Pour un devis exact, utilisez le calculateur de prix.", "listHeading": "Ce qui est inclus", "items": ["Accueil avec une pancarte à votre nom", "Suivi des vols et des navires en cas de retard", "1 heure d’attente gratuite à l’aéroport et au port", "Aide avec les bagages", "Sièges enfants gratuits sur demande"]}, {"heading": "Prises en charge au port de Lavrio", "paragraphs": ["Lavrio est un port de la côte sud-est de l'Attique, près du [Cap Sounion](/cape-sounion-tour), utilisé par les ferries vers les îles proches et par les navires de croisière. Indiquez-nous le nom du ferry ou du navire, l'heure d'arrivée, le nombre de passagers, les bagages et la destination, et nous organisons la prise en charge selon votre programme. Lavrio, [Le Pirée](/piraeus-port-transfer) et Rafina sont des ports différents : vérifiez votre billet et indiquez-nous le bon port lors de la réservation.", "Vous prenez l'avion ? Nous relions directement le port de Lavrio à l'[aéroport d'Athènes](/airport-transfer-athens), sans changer de transport dans le centre-ville. La durée du trajet dépend de la circulation et de l'heure : envoyez-nous vos informations de vol et de navire et nous planifierons l'horaire avec vous.", "Le Mercedes Vito VIP accueille jusqu'à 7 passagers, avec de la place pour les bagages de votre groupe. Indiquez-nous le nombre de valises, y compris les objets encombrants, lors de la réservation."]}],
-  "lavrioFaq": [{"question": "Combien coûte un transfert vers ou depuis le port de Lavrio ?", "answer": "Lavrio ↔ Athènes dès €120 (€130 pour 5–7 passagers). Lavrio ↔ Pirée dès €130 (€140 pour 5–7 passagers). Aéroport d'Athènes ↔ Lavrio dès €95 (€105 pour 5–7 passagers). Les prix sont par véhicule, pour un aller simple, fixes et convenus à l'avance. Un tarif de nuit de +€20 s'applique entre 00:00–05:00."}, {"question": "Pouvez-vous nous prendre au port de Lavrio après un ferry ou une croisière ?", "answer": "Oui. Indiquez-nous le nom du ferry ou du navire, l'heure d'arrivée et votre destination. Nous suivons les navires en cas de retard et 1 heure d'attente gratuite est incluse. Le point de rendez-vous est confirmé lors de la réservation."}, {"question": "Transportez-vous des passagers de l'aéroport d'Athènes au port de Lavrio ?", "answer": "Oui, dès €95 (€105 pour 5–7 passagers) en Mercedes Vito VIP, avec accueil dans le hall des arrivées et suivi du vol."}, {"question": "Lavrio est-il le même port que Le Pirée ou Rafina ?", "answer": "Non. Lavrio, Le Pirée et Rafina sont des ports différents. Vérifiez votre billet et indiquez-nous le bon port lors de la réservation."}],
+  "lavrioSections": [{"heading": "Prix des transferts au port de Lavrio", "paragraphs": ["Lavrio ↔ Athènes : dès €120 (€130 pour 5–7 passagers).", "Lavrio ↔ Pirée : dès €130 (€140 pour 5–7 passagers).", "Aéroport d'Athènes ↔ Lavrio : dès €95 (€105 pour 5–7 passagers).", "Les prix sont par véhicule, pour un aller simple, dans les deux sens. Un tarif de nuit de +€20 s'applique entre 00:00–05:00."], "quoteLink": "Pour un devis exact, utilisez le calculateur de prix.", "listHeading": "Ce qui est inclus", "items": ["Accueil avec une pancarte à votre nom", "Suivi des vols et des navires en cas de retard", "1 heure d’attente gratuite à l’aéroport et au port", "Aide avec les bagages", "Sièges enfants gratuits sur demande"]}, {"heading": "Prises en charge au port de Lavrio", "paragraphs": ["Lavrio est un port de la côte sud-est de l’Attique, près du [Cap Sounion](/cape-sounion-tour), utilisé par les ferries vers les îles proches et par les navires de croisière. Indiquez-nous le nom du ferry ou du navire, l’heure d’arrivée, le nombre de passagers, les bagages et la destination, et nous organisons la prise en charge selon votre programme. Lavrio et [Le Pirée](/piraeus-port-transfer) sont des ports différents : vérifiez votre billet et indiquez-nous le bon port lors de la réservation.", "Vous prenez l'avion ? Nous relions directement le port de Lavrio à l'[aéroport d'Athènes](/airport-transfer-athens), sans changer de transport dans le centre-ville. La durée du trajet dépend de la circulation et de l'heure : envoyez-nous vos informations de vol et de navire et nous planifierons l'horaire avec vous.", "Le Mercedes Vito VIP accueille jusqu'à 7 passagers, avec de la place pour les bagages de votre groupe. Indiquez-nous le nombre de valises, y compris les objets encombrants, lors de la réservation."]}],
+  "lavrioFaq": [{"question": "Combien coûte un transfert vers ou depuis le port de Lavrio ?", "answer": "Lavrio ↔ Athènes dès €120 (€130 pour 5–7 passagers). Lavrio ↔ Pirée dès €130 (€140 pour 5–7 passagers). Aéroport d'Athènes ↔ Lavrio dès €95 (€105 pour 5–7 passagers). Les prix sont par véhicule, pour un aller simple, fixes et convenus à l'avance. Un tarif de nuit de +€20 s'applique entre 00:00–05:00."}, {"question": "Pouvez-vous nous prendre au port de Lavrio après un ferry ou une croisière ?", "answer": "Oui. Indiquez-nous le nom du ferry ou du navire, l'heure d'arrivée et votre destination. Nous suivons les navires en cas de retard et 1 heure d'attente gratuite est incluse. Le point de rendez-vous est confirmé lors de la réservation."}, {"question": "Transportez-vous des passagers de l'aéroport d'Athènes au port de Lavrio ?", "answer": "Oui, dès €95 (€105 pour 5–7 passagers) en Mercedes Vito VIP, avec accueil dans le hall des arrivées et suivi du vol."}, {"question": "Lavrio est-il le même port que Le Pirée ?", "answer": "Non. Lavrio et Le Pirée sont des ports différents. Vérifiez votre billet et indiquez-nous le bon port lors de la réservation."}],
   "privacyTitle": "Politique de Confidentialité | H&A Tours EE",
   "privacyDescription": "Comment H&A Tours EE collecte, utilise et protège vos données personnelles — cookies, statistiques et droits au titre du RGPD.",
   "passengerLabel": "Jusqu’à 7 passagers",
@@ -210,7 +210,7 @@ export default {
     {
       "heading": "Transferts Ports",
       "paragraphs": [
-        "Reliez votre voyage en mer à un transfert privé desservant le Pirée, Rafina ou [Lavrio](/lavrio-port-transfer). Indiquez les détails du ferry ou de la croisière, le port, la date et votre prochaine destination afin d’organiser la prise en charge selon votre itinéraire. Nos transferts relient les ports à l’aéroport d’Athènes, aux hôtels et au centre-ville.",
+        "Reliez votre voyage en mer à un transfert privé desservant le Pirée ou [Lavrio](/lavrio-port-transfer). Indiquez les détails du ferry ou de la croisière, le port, la date et votre prochaine destination afin d’organiser la prise en charge selon votre itinéraire. Nos transferts relient les ports à l’aéroport d’Athènes, aux hôtels et au centre-ville.",
         "Un chauffeur professionnel anglophone et un habitacle privé facilitent les déplacements en groupe. Précisez à l’avance le nombre de passagers et les bagages, notamment si vous combinez une arrivée au port avec un départ en avion."
       ]
     },
@@ -263,7 +263,7 @@ export default {
       "heading": "Terminaux de Croisière, Ports de Ferries et Accueil",
       "paragraphs": [
         "Le Pirée accueille des navires de croisière et des ferries : le nom du navire et le bon terminal ou la bonne porte comptent donc pour organiser la prise en charge. Fournissez les informations disponibles et informez-nous de tout changement. L’accueil et le point de rencontre sont coordonnés pour votre trajet ; confirmez les consignes de prise en charge et les modalités d’attente convenues avant de réserver pour savoir à quoi vous attendre à l’arrivée.",
-        "Nos transferts desservent également Rafina et [Lavrio](/lavrio-port-transfer). Ce sont des ports distincts, pas d’autres noms du Pirée : vérifiez votre billet et indiquez le bon port dans votre demande. Pour un trajet entre ports ou vers ATH, précisez les deux extrémités du parcours. Lavrio ↔ Pirée : dès €130 (€140 pour 5–7 passagers).",
+        "Nos transferts desservent également [Lavrio](/lavrio-port-transfer). Lavrio et Le Pirée sont des ports distincts, pas d’autres noms pour un même port : vérifiez votre billet et indiquez le bon port dans votre demande. Pour un trajet entre ports ou vers ATH, précisez les deux extrémités du parcours. Lavrio ↔ Pirée : dès €130 (€140 pour 5–7 passagers).",
         "Le Pirée est un grand port : les navires de croisière et les ferries utilisent différentes zones du port. Les arrivées de croisière sont généralement traitées autour des portes E11 et E12. Les ferries vers les Cyclades et Égine utilisent souvent les portes E6 à E8, et les autres lignes utilisent d’autres portes. Indiquez-nous le nom de votre navire ou de votre compagnie de ferry, ainsi que la porte figurant sur votre billet si vous la connaissez.",
         "Nous suivons les vols et les navires en cas de retard et incluons 1 heure d’attente gratuite à l’aéroport et au port. Le point de rencontre est confirmé lors de la réservation."
       ]
@@ -374,7 +374,7 @@ export default {
     {
       "heading": "Cookies",
       "paragraphs": [
-        "Les fonctions nécessaires assurent le fonctionnement du site. Elles comprennent l’enregistrement de votre choix concernant les cookies ainsi que le fonctionnement du chat et du formulaire de devis (le bouton du chat s’affiche après l’enregistrement d’un choix de cookies, y compris « Refuser les Non Essentiels »). Elles sont disponibles dès que vous avez fait un choix.",
+        "Les fonctions nécessaires assurent le fonctionnement du site. Elles comprennent l’enregistrement de votre choix de cookies ainsi que le fonctionnement du chat et du formulaire de devis. Le bouton du chat s’affiche immédiatement, que vous ayez ou non fait un choix de cookies. L’ouverture du chat ne crée aucun cookie d’analyse ou de marketing, et rien n’est envoyé au service de chat avant l’envoi d’un message. Ces fonctions sont toujours disponibles.",
         "Les cookies d’analyse et de marketing sont bloqués jusqu’à ce que vous choisissiez « Tout Accepter » ou les activiez dans « Gérer ». Si vous autorisez les cookies d’analyse et/ou de marketing, nous chargeons Google Analytics 4 et Metricool. Vous pouvez modifier votre choix à tout moment en effaçant les données stockées par votre navigateur."
       ]
     },
@@ -387,7 +387,7 @@ export default {
     }
   ]
 },
-  bookingInfo: {"cancellationTitle": "Politique d’annulation", "cancellationText": "Annulation gratuite jusqu’à {{transferHours}} heures avant la prise en charge pour les transferts et jusqu’à {{dayTripHours}} heures avant pour les excursions à la journée.", "meetingPoint": "Point de rendez-vous : votre chauffeur attend dans le hall des arrivées avec une pancarte à votre nom. {{waitingHours}} heure d’attente gratuite.", "luggage": "Bagages : jusqu’à {{suitcases}} valises", "tourIncludes": "Le prix comprend le véhicule privé, le chauffeur et le carburant. Les billets d’entrée ne sont pas inclus. Votre chauffeur n’est pas un guide agréé."},
+  bookingInfo: {"cancellationTitle": "Politique d’annulation", "cancellationText": "Annulation gratuite jusqu’à {{transferHours}} heures avant la prise en charge pour les transferts et jusqu’à {{dayTripHours}} heures avant pour les excursions à la journée.", "meetingPoint": "Point de rendez-vous : votre chauffeur attend dans le hall des arrivées avec une pancarte à votre nom. {{waitingHours}} heure d’attente gratuite.", "luggage": "Bagages : jusqu’à {{suitcases}} valises", "tourIncludes": "Le prix comprend le véhicule privé, le chauffeur, le carburant et les péages. Les billets d’entrée ne sont pas inclus. Votre chauffeur n’est pas un guide agréé."},
   nav: {
     services: "Services",
     tagline: "H&A Tours EE",
@@ -412,7 +412,7 @@ export default {
     title: "Nos Services",
     items: {
       airport: { title: "Transferts Aéroport", desc: "Prise en charge à l'aéroport d'Athènes avec suivi des vols" },
-      port: { title: "Transferts Port", desc: "Liaisons vers les ports du Pirée, Rafina et Lavrio pour croisiéristes et ferries" },
+      port: { title: "Transferts Port", desc: "Liaisons vers les ports du Pirée & Lavrio pour croisiéristes et ferries" },
       tours: { title: "Visites Privées", desc: "Excursions sur mesure à Delphes, Météores, Nauplie, Sounion et plus" },
       hotel: { title: "Transferts Hôtel", desc: "Service porte-à-porte entre tout hôtel, villa ou Airbnb à Athènes" },
     },
@@ -427,15 +427,16 @@ export default {
       meteora: { name: "Météores", desc: "Monastères perchés sur des rochers", long: "Une journée à couper le souffle aux Météores, site UNESCO où des monastères centenaires se dressent au sommet de spectaculaires pitons rocheux. Visite de 2 à 3 monastères actifs, arrêts photo panoramiques et déjeuner détendu à Kalambaka. Environ 12 heures avec chauffeur privé." },
       nafplio: { name: "Nauplie", desc: "Ville côtière charmante et forteresse Bourtzi", long: "Découvrez Nauplie, la première capitale de la Grèce moderne. Promenez-vous dans la vieille ville vénitienne, admirez la forteresse de Bourtzi et montez au château de Palamède. Arrêts optionnels au canal de Corinthe, à Mycènes et au théâtre d'Épidaure. Environ 10 heures." },
       sounio: { name: "Cap Sounion", desc: "Temple de Poséidon au coucher du soleil", long: "Route panoramique le long de la Riviera athénienne jusqu'au Cap Sounion, où se dresse le temple de Poséidon en marbre, surplombant la mer Égée. Idéal au coucher du soleil, avec arrêts photo et dîner en bord de mer en option. Environ 5 heures." },
-      acropolis: { name: "Acropole", desc: "Le Parthénon iconique et les incontournables d'Athènes", long: "Visite privée couvrant l'Acropole et le Parthénon, le musée de l'Acropole, Plaka, Monastiraki et le stade Panathénaïque. Nous vous déposons à chaque site, attendons et continuons à votre rythme. Guide agréé sur demande. Environ 3 heures." },
-      syntagma: { name: "Syntagma", desc: "Tombe du Soldat Inconnu et gardes Evzones", long: "Visitez la place Syntagma et le Parlement hellénique pour assister à la cérémonie de la relève de la garde par les Evzones devant la Tombe du Soldat Inconnu. Facilement combinable avec une courte visite du centre d'Athènes. Environ 1 à 2 heures." },
+      acropolis: { name: "Acropole", desc: "Le Parthénon iconique et les incontournables d'Athènes", long: "Une visite privée de la ville couvrant l’Acropole et le Parthénon, le musée de l’Acropole, Plaka, Monastiraki, la place Syntagma avec la relève de la garde par les Evzones, et le stade panathénaïque. Nous vous déposons à chaque site, attendons et continuons à votre rythme. Guide agréé sur demande. Environ 3 heures." },
     },
   },
   fleet: {
     eyebrow: "Notre Flotte",
     title: "Mercedes Vito VIP",
     desc: "Voyagez dans un confort ultime avec notre Mercedes Vito VIP — le choix premium des voyageurs exigeants. Intérieur cuir spacieux, climatisation, Wi-Fi et eau offerts à chaque trajet.",
-    largerGroup: "Vous voyagez en groupe plus nombreux ? Contactez-nous pour des véhicules supplémentaires.",
+    largerGroup: "Groupe plus nombreux ? Nous avons 2 vans supplémentaires disponibles, pour que les groupes de 8 personnes ou plus voyagent ensemble. Écrivez-nous sur WhatsApp pour un devis.",
+    largerGroupLink: "Écrivez-nous sur WhatsApp",
+    groupWhatsappMsg: "Bonjour, nous sommes un groupe de ___ personnes. Puis-je obtenir un devis ?",
     features: [
       "Jusqu'à 7 passagers",
       "Sièges en cuir et éclairage d'ambiance",
@@ -499,6 +500,7 @@ export default {
     selectService: "Choisir le Service",
     passengers: "Passagers",
     maxPax: "Mercedes Vito VIP · Jusqu’à 7 passagers",
+    groupNote: "Groupes de 8 personnes ou plus : demandez un devis sur WhatsApp.",
     nightRate: "Tarif nuit (00:00 – 05:00) +€20/trajet",
     perVehicle: "par véhicule",
     fixedPrice: "Prix Fixe · Sans Frais Cachés",
@@ -560,7 +562,10 @@ export default {
     title1: "Moyens de",
     title2: "Paiement",
     subtitle: "Réglez votre paiement comme il vous convient le mieux.",
-    bannerTap: "Appuyez ici pour voir comment vous pouvez payer",
+    visibleSubtitle: "Payez en ligne par lien de paiement ou virement bancaire, ou dans le véhicule en espèces ou par carte (POS).",
+    groupOnline: "En ligne",
+    groupVehicle: "Dans le véhicule",
+    bannerTap: "Payez en ligne ou dans le véhicule – appuyez pour voir comment",
     online: { title: "Paiement en Ligne par Carte", desc: "Vous recevrez un lien de paiement sécurisé par e-mail après la réservation." },
     bank: { title: "Virement / Dépôt Bancaire", desc: "Nous vous enverrons nos coordonnées bancaires avec l'e-mail de confirmation de votre réservation." },
     pos: { title: "TPE à Bord", desc: "Payez par carte (Visa/Mastercard) directement dans le véhicule avec notre TPE portable." },
@@ -572,7 +577,9 @@ export default {
     title: "H&A Tours EE Concierge",
     subtitle: "Demandez tout · 24/7",
     placeholder: "Tapez votre message…",
-    welcome: "Bonjour ! 👋 Je suis votre assistant de voyage H&A Tours EE. Comment puis-je aider ?",
+    welcome: "Bonjour ! 👋 Je suis Iris, votre concierge de voyage personnelle chez H&A Tours EE. Posez-moi vos questions sur les transferts, les tarifs, les excursions ou la réservation – je suis là 24h/24 et 7j/7.",
+    teaser: "Découvrez Iris – votre concierge de voyage personnelle.",
+    teaserClose: "Fermer la présentation d’Iris",
     send: "Envoyer",
     quickAirport: "✈️ Aéroport",
     quickPort: "⚓ Port",
@@ -601,7 +608,7 @@ export default {
     bookingSubmit: "Envoyer la réservation par e-mail",
     bookingWhatsapp: "Envoyer via WhatsApp",
     bookingCancel: "Annuler",
-    paymentInfo: "💳 Paiement : espèces en euros, carte sur terminal POS (Visa/Mastercard) ou virement bancaire. Acompte par lien de paiement : 20% du total pour les transferts et 10% du total pour les visites privées/excursions à la journée.",
+    paymentInfo: "💳 Paiement : en ligne par lien de paiement ou virement bancaire, ou dans le véhicule en espèces (euros) ou par carte sur POS (Visa/Mastercard). Acompte par lien de paiement : 20% du total pour les transferts et 10% du total pour les visites privées/excursions à la journée.",
     error: "Désolé, quelque chose s'est mal passé. Veuillez réessayer ou nous contacter via WhatsApp.",
     rateLimited: "Vous avez atteint la limite — vous pourrez reposer une question dans {{time}}, ou continuer maintenant sur WhatsApp pour un devis immédiat.",
     rateLimitedDone: "Vous pouvez à nouveau poser une question — ou continuer sur WhatsApp pour un devis immédiat.",
@@ -620,11 +627,19 @@ export default {
       qLavrio: "Combien coûte un transfert vers le port de Lavrio ?",
       aLavrio: "Lavrio ↔ Athènes dès €120 (€130 pour 5–7 passagers). Lavrio ↔ Pirée dès €130 (€140 pour 5–7 passagers). Aéroport d'Athènes ↔ Lavrio dès €95 (€105 pour 5–7 passagers). Par véhicule, aller simple, prix fixe, en Mercedes Vito VIP. Un tarif de nuit de +€20 s'applique entre 00:00–05:00.",
       q4: "Qu'est-ce qui est inclus dans le prix ?",
-      a4: "Le prix fixe comprend les péages, l'eau en bouteille, le Wi-Fi gratuit, le suivi du vol ou du navire et l'accueil à l'aéroport ou au port. Sièges enfants gratuits sur demande.",
+      a4: "Le prix fixe comprend les péages, l’eau en bouteille, le Wi-Fi gratuit, le suivi du vol ou du navire et l’accueil à l’aéroport ou au port. Les péages sont également inclus dans nos prix d’excursions. Sièges enfants gratuits sur demande.",
       q5: "Proposez-vous des sièges enfants ?",
       a5: "Oui, sièges enfants gratuits sur demande : siège bébé (0–13 kg), siège enfant (9–18 kg) et rehausseur (15–36 kg). Indiquez l’âge de l’enfant et le nombre de sièges nécessaires lors de la réservation.",
       q6: "Fonctionnez-vous 24/7 ?",
       a6: "Oui. H&A Tours EE assure des transferts privés à toute heure, en Mercedes Vito VIP. Les prises en charge entre 00:00 et 05:00 ont un tarif de nuit de +€20.",
+      qPayment: "Quels moyens de paiement acceptez-vous ?",
+      aPayment: "Vous payez comme vous préférez : en ligne avec un lien de paiement sécurisé, par virement bancaire, ou dans le véhicule en espèces (euros) ou par carte sur notre terminal POS portable (Visa et Mastercard).",
+      qDeposit: "Un acompte est-il requis ?",
+      aDeposit: "Pour confirmer une réservation, nous pouvons demander un acompte de 20% du total pour les transferts, ou de 10% du total pour les excursions privées et les journées. L’acompte est réglé par lien de paiement ou virement bancaire.",
+      qDelay: "Que se passe-t-il si mon vol est retardé ?",
+      aDelay: "Nous suivons votre vol ou votre navire en temps réel et adaptons la prise en charge à votre arrivée réelle. Aucun supplément n’est facturé pour les retards raisonnables, et 1 heure d’attente gratuite est incluse.",
+      qGroups: "Avez-vous des vans pour les groupes plus nombreux ?",
+      aGroups: "Oui. Nous avons 3 vans, afin que les groupes de 8 personnes ou plus puissent voyager ensemble dans plusieurs véhicules. Écrivez-nous sur WhatsApp avec la taille de votre groupe, l’itinéraire et la date et nous vous enverrons un devis.",
     },
   },
   faq: {
@@ -651,7 +666,7 @@ export default {
   },
   seo: {
     airport: { title: "Transfert Aéroport Athènes (ATH) | H&A Tours EE", description: "Transfert aéroport Athènes dès €85, ou €100 pour 5–7 passagers. Mercedes Vito VIP, accueil, suivi du vol, prix fixe. Réservez sur WhatsApp." },
-    piraeus: { title: "Transfert Port du Pirée depuis Athènes et l'Aéroport", description: "Transferts privés de luxe vers et depuis les ports du Pirée, Rafina et Lavrio. Idéal pour les voyageurs en croisière et ferry." },
+    piraeus: { title: "Transfert Port du Pirée depuis Athènes et l'Aéroport", description: "Transferts privés de luxe vers et depuis les ports du Pirée & Lavrio. Idéal pour les voyageurs en croisière et ferry." },
     athens: { title: "Visite Privée d'Athènes | H&A Tours EE", description: "Visite privée d'Athènes avec chauffeur professionnel. Acropole, Plaka, Syntagma et Stade Panathénaïque en Mercedes Vito VIP. Itinéraire personnalisable." },
     delphi: { title: "Excursion Privée à Delphes depuis Athènes | H&A Tours EE", description: "Excursion privée d'une journée depuis Athènes à Delphes, l'ancien Oracle d'Apollon. Mercedes Vito VIP de luxe avec chauffeur anglophone. Arrêt à Arachova." },
     meteora: { title: "Excursion Privée aux Météores depuis Athènes | H&A Tours EE", description: "Excursion privée aux monastères UNESCO des Météores depuis Athènes en Mercedes Vito VIP. Journée complète confortable avec chauffeur professionnel." },
@@ -672,7 +687,7 @@ export default {
       distomo: { title: "Distomo / Livadia", desc: "Une pause relaxante en cours de route (arrêt optionnel)" },
     },
     whatIncludedTitle: "Ce qui est inclus",
-    whatIncluded: ["Prise en charge & dépose au lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Wi-Fi gratuit tout au long du trajet", "Eau en bouteille", "Tour privé — vous et votre groupe uniquement"],
+    whatIncluded: ["Prise en charge & dépose au lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Péages inclus", "Wi-Fi gratuit tout au long du trajet", "Eau en bouteille", "Tour privé — vous et votre groupe uniquement"],
     infoTitle: "Informations",
     duration: "Durée", durationVal: "Journée complète (10 heures)",
     durationQuestion: "Combien de temps dure la visite « {{tour}} » ?",
@@ -705,7 +720,7 @@ export default {
       monastiraki: { title: "Monastiraki", desc: "L'âme de la vieille ville avec son atmosphère et ses couleurs" },
     },
     whatIncludedTitle: "Ce qui est inclus",
-    whatIncluded: ["Prise en charge et retour depuis le lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Wi-Fi gratuit tout au long du voyage", "Eau en bouteille", "Visite privée — uniquement vous et votre groupe"],
+    whatIncluded: ["Prise en charge et retour depuis le lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Péages inclus", "Wi-Fi gratuit tout au long du voyage", "Eau en bouteille", "Visite privée — uniquement vous et votre groupe"],
     infoTitle: "Informations",
     duration: "Durée", durationVal: "3 heures",
     durationQuestion: "Combien de temps dure la visite « {{tour}} » ?",
@@ -737,7 +752,7 @@ export default {
       voula: { title: "Voula / Glyfada", desc: "Pour un café ou une pause avec vue sur la mer (arrêt optionnel)" },
     },
     whatIncludedTitle: "Ce qui est inclus",
-    whatIncluded: ["Prise en charge & dépose au lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Wi-Fi gratuit tout au long du trajet", "Eau en bouteille", "Tour privé — vous et votre groupe uniquement"],
+    whatIncluded: ["Prise en charge & dépose au lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Péages inclus", "Wi-Fi gratuit tout au long du trajet", "Eau en bouteille", "Tour privé — vous et votre groupe uniquement"],
     infoTitle: "Informations",
     duration: "Durée", durationVal: "5 heures",
     durationQuestion: "Combien de temps dure la visite « {{tour}} » ?",
@@ -770,7 +785,7 @@ export default {
       lamia: { title: "Lamia", desc: "Pour une pause relaxante et un café (arrêt optionnel)" },
     },
     whatIncludedTitle: "Ce qui est inclus",
-    whatIncluded: ["Prise en charge & dépose au lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Wi-Fi gratuit tout au long du trajet", "Eau en bouteille", "Tour privé — vous et votre groupe uniquement"],
+    whatIncluded: ["Prise en charge & dépose au lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Péages inclus", "Wi-Fi gratuit tout au long du trajet", "Eau en bouteille", "Tour privé — vous et votre groupe uniquement"],
     infoTitle: "Informations",
     duration: "Durée", durationVal: "Journée complète (12 heures)",
     durationQuestion: "Combien de temps dure la visite « {{tour}} » ?",
@@ -804,7 +819,7 @@ export default {
       canal: { title: "Canal de Corinthe", desc: "L'une des constructions les plus impressionnantes du 19e siècle (arrêt optionnel)" },
     },
     whatIncludedTitle: "Ce qui est inclus",
-    whatIncluded: ["Prise en charge & dépose au lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Wi-Fi gratuit tout au long du trajet", "Eau en bouteille", "Tour privé — vous et votre groupe uniquement"],
+    whatIncluded: ["Prise en charge & dépose au lieu de votre choix", "Mercedes Vito VIP avec sièges en cuir", "Péages inclus", "Wi-Fi gratuit tout au long du trajet", "Eau en bouteille", "Tour privé — vous et votre groupe uniquement"],
     infoTitle: "Informations",
     duration: "Durée", durationVal: "Journée complète (10 heures)",
     durationQuestion: "Combien de temps dure la visite « {{tour}} » ?",
@@ -893,7 +908,7 @@ export default {
         ],
         "items": [
           "**Centre d'Athènes et hôtels.** Service porte-à-porte vers tout hôtel, villa ou Airbnb à Athènes. Consultez aussi notre guide sur le [transfert privé de l'aéroport d'Athènes à votre hôtel](/blog/private-transfer-athens-airport-to-hotel).",
-          "**Ports du Pirée, de Rafina et de [Lavrio](/lavrio-port-transfer).** Nous relions l'aéroport aux ports pour les voyageurs en ferry et en croisière. Plus d'informations sur notre page [transfert au port du Pirée](/piraeus-port-transfer), ou comparez toutes les options dans [De l'Aéroport d'Athènes au Port du Pirée : Tous les Moyens d'Accès](/blog/athens-airport-to-piraeus-port-transport-options). Aéroport d'Athènes ↔ Lavrio : dès €95 (€105 pour 5–7 passagers).",
+          "**Ports du Pirée et de [Lavrio](/lavrio-port-transfer).** Nous relions l'aéroport aux ports pour les voyageurs en ferry et en croisière. Plus d'informations sur notre page [transfert au port du Pirée](/piraeus-port-transfer), ou comparez toutes les options dans [De l'Aéroport d'Athènes au Port du Pirée : Tous les Moyens d'Accès](/blog/athens-airport-to-piraeus-port-transport-options). Aéroport d'Athènes ↔ Lavrio : dès €95 (€105 pour 5–7 passagers).",
           "**La Riviera athénienne.** Glyfada, Vouliagmeni et la côte au sud de la ville, à courte distance en voiture de l'aéroport.",
           "**Excursions privées d'une journée sur le continent.** Commencez votre visite directement depuis l'aéroport ou votre hôtel : [Delphes](/delphi-private-tour), [les Météores](/meteora-private-tour), [Nauplie](/nafplio-private-tour) et le [cap Sounion](/cape-sounion-tour), ou une [visite d'Athènes](/athens-city-tour) à votre rythme."
         ],
@@ -940,11 +955,11 @@ export default {
       },
       {
         "q": "Quels moyens de paiement acceptez-vous ?",
-        "a": "Espèces en euros, paiement par carte sur un terminal de paiement portable (Visa et Mastercard) et virement bancaire. Un acompte de 20 % par virement bancaire peut être demandé, mais il n'est pas obligatoire pour les transferts standard."
+        "a": "Vous payez comme vous préférez : en ligne avec un lien de paiement sécurisé, par virement bancaire, ou dans le véhicule en espèces (euros) ou par carte sur notre terminal POS portable (Visa et Mastercard). Un acompte de 20% peut être demandé pour les transferts (10% pour les excursions privées) ; il n’est pas obligatoire pour les transferts standard."
       },
       {
         "q": "Pouvez-vous m'emmener de l'aéroport au port ou en excursion d'une journée ?",
-        "a": "Oui. Nous conduisons nos clients de l'aéroport d'Athènes aux ports du Pirée, de Rafina et de Lavrio, à tout hôtel d'Athènes, et plus loin lors d'excursions privées d'une journée vers des destinations de la Grèce continentale comme Delphes, les Météores et Nauplie."
+        "a": "Oui. Nous conduisons nos clients de l'aéroport d'Athènes aux ports du Pirée et de Lavrio, à tout hôtel d'Athènes, et plus loin lors d'excursions privées d'une journée vers des destinations de la Grèce continentale comme Delphes, les Météores et Nauplie."
       }
     ],
     "ctaTitle": "Prêt à réserver ?",

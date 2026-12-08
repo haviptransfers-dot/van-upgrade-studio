@@ -17,7 +17,7 @@ const locales = { en, el, de, es, fr, it: itLocale, he, ar } as Record<string, a
 const policy = (locale: any) => ({ question: locale.bookingInfo.cancellationTitle, answer: locale.bookingInfo.cancellationText.replace("{{transferHours}}", "24").replace("{{dayTripHours}}", "48") });
 
 const items = (locale: any) =>
-  [1, 2, 3, "Lavrio", 4, 5, 6].map((i) => ({
+  [1, 2, 3, "Lavrio", 4, 5, 6, "Payment", "Deposit", "Delay", "Groups"].map((i) => ({
     question: locale.homeFaq.items[`q${i}`],
     answer: locale.homeFaq.items[`a${i}`],
   }));
@@ -57,10 +57,10 @@ describe("homepage FAQ and metadata in eight languages", () => {
       expect(ranges(locale.homeFaq.items.a5)).toContainEqual([min, max]);
       expect(ranges(locale.seoContent.homeSections[3].paragraphs[0])).toContainEqual([min, max]);
     });
-    it(`${language}: six approved Q&As, title ≤60 and description ≤155`, () => {
+    it(`${language}: eleven approved Q&As, title ≤60 and description ≤155`, () => {
       const list = items(locale);
       expect(list.every((entry) => entry.question && entry.answer)).toBe(true);
-      expect(Object.keys(locale.homeFaq.items)).toHaveLength(14);
+      expect(Object.keys(locale.homeFaq.items)).toHaveLength(22);
       expect(locale.seoContent.homeTitle.length).toBeLessThanOrEqual(60);
       expect(locale.seoContent.homeDescription.length).toBeLessThanOrEqual(155);
 
@@ -86,7 +86,7 @@ describe("homepage FAQ and metadata in eight languages", () => {
       expect(always.answer).toContain("+€20");
     });
 
-    it(`${language}: the homepage renders exactly those six Q&As in one FAQ graph`, async () => {
+    it(`${language}: the homepage renders exactly those eleven Q&As plus cancellation in one FAQ graph`, async () => {
       const list = [...items(locale), policy(locale)];
       const rendered = await renderHomeFaq(language, locale, true);
       expect(rendered.faqGraphs).toHaveLength(1);
@@ -99,7 +99,7 @@ describe("homepage FAQ and metadata in eight languages", () => {
       );
       expect(rendered.questions).toEqual(list.map((entry) => entry.question));
       expect(rendered.answers).toEqual(list.map((entry) => entry.answer));
-      expect(rendered.container.querySelectorAll('[role="region"][data-state="closed"]')).toHaveLength(8);
+      expect(rendered.container.querySelectorAll('[role="region"][data-state="closed"]')).toHaveLength(12);
       expect(rendered.container.querySelector("[data-prerendered-answer]")).toBeNull();
     });
 

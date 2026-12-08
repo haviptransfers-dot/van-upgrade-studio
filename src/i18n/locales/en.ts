@@ -20,7 +20,7 @@ export default {
     "athensTour": [
       {
         "q": "What is included in the Athens City Tour?",
-        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, door-to-door pickup from your hotel or Airbnb, visits to the Acropolis area, Plaka, Monastiraki, Panathenaic Stadium, and other iconic Athens landmarks, plus complimentary cold drinks on board."
+        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, tolls, door-to-door pickup from your hotel or Airbnb, visits to the Acropolis area, Plaka, Monastiraki, Panathenaic Stadium, and other iconic Athens landmarks, plus complimentary cold drinks on board."
       },
       {
         "q": "",
@@ -46,7 +46,7 @@ export default {
     "sounionTour": [
       {
         "q": "What is included in the Cape Sounion private tour?",
-        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, door-to-door pickup from your Athens hotel or Airbnb, a scenic coastal drive along the Athens Riviera, a stop at the Temple of Poseidon, and complimentary cold drinks on board. Entrance fees are not included."
+        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, tolls, door-to-door pickup from your Athens hotel or Airbnb, a scenic coastal drive along the Athens Riviera, a stop at the Temple of Poseidon, and complimentary cold drinks on board. Entrance fees are not included."
       },
       {
         "q": "",
@@ -72,7 +72,7 @@ export default {
     "delphiTour": [
       {
         "q": "What is included in the Delphi Private Tour?",
-        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through the Greek countryside, visit to the Archaeological Site of Delphi and the Delphi Museum, and complimentary cold drinks on board. Entrance fees are not included."
+        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, tolls, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through the Greek countryside, visit to the Archaeological Site of Delphi and the Delphi Museum, and complimentary cold drinks on board. Entrance fees are not included."
       },
       {
         "q": "",
@@ -98,7 +98,7 @@ export default {
     "meteoraTour": [
       {
         "q": "What is included in the Meteora Private Tour?",
-        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through Thessaly, visits to the spectacular monasteries of Meteora, and complimentary cold drinks on board. Entrance fees are not included."
+        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, tolls, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through Thessaly, visits to the spectacular monasteries of Meteora, and complimentary cold drinks on board. Entrance fees are not included."
       },
       {
         "q": "",
@@ -124,7 +124,7 @@ export default {
     "nafplioTour": [
       {
         "q": "What is included in the Nafplio Private Tour?",
-        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through the Peloponnese, visits to Nafplio old town, Palamidi Fortress, and Bourtzi castle views, and complimentary cold drinks on board. Entrance fees are not included."
+        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, tolls, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through the Peloponnese, visits to Nafplio old town, Palamidi Fortress, and Bourtzi castle views, and complimentary cold drinks on board. Entrance fees are not included."
       },
       {
         "q": "",
@@ -186,8 +186,8 @@ export default {
   "lavrioH1": "Private Lavrio Port Transfers",
   "lavrioIntro": "Private VIP transfers to and from Lavrio Port in a Mercedes Vito VIP: ferry and cruise arrivals to Athens, Piraeus and Athens Airport, for up to 7 passengers. Fixed price, agreed in advance.",
   "lavrioLinkLabel": "Lavrio Port transfer",
-  "lavrioSections": [{"heading": "Lavrio Port transfer prices", "paragraphs": ["Lavrio Port ↔ Athens: from €120 (€130 for 5–7 passengers).", "Lavrio Port ↔ Piraeus: from €130 (€140 for 5–7 passengers).", "Athens Airport ↔ Lavrio Port: from €95 (€105 for 5–7 passengers).", "Prices are per vehicle, one way, in both directions. A night rate of +€20 applies between 00:00 and 05:00."], "quoteLink": "For an exact quote, use the price calculator.", "listHeading": "What's included", "items": ["Meet & greet with a name sign", "Flight and ship tracking for delays", "1 hour of free waiting at the airport and at the port", "Help with luggage", "Free child seats on request"]}, {"heading": "Lavrio Port pickups", "paragraphs": ["Lavrio is a port on the south-east coast of Attica, near [Cape Sounion](/cape-sounion-tour), used by ferries to nearby islands and by cruise ships. Tell us your ferry or ship name, arrival time, passenger count, luggage and destination, and we plan the pickup around your schedule. Lavrio, [Piraeus](/piraeus-port-transfer) and Rafina are different ports, so please check your ticket and tell us the correct port when you book.", "Flying in or out? We connect Lavrio Port directly with [Athens Airport](/airport-transfer-athens), so you do not need to change transport in the city centre. Travel time depends on traffic and the time of day, so share your flight and ship details and we will plan the timing with you.", "The Mercedes Vito VIP carries up to 7 passengers, with space for your group's luggage. Tell us how many suitcases you have, including bulky items, when you book."]}],
-  "lavrioFaq": [{"question": "How much is a transfer to or from Lavrio Port?", "answer": "Lavrio Port ↔ Athens from €120 (€130 for 5–7 passengers). Lavrio Port ↔ Piraeus from €130 (€140 for 5–7 passengers). Athens Airport ↔ Lavrio Port from €95 (€105 for 5–7 passengers). Prices are per vehicle, one way, fixed and agreed in advance. A night rate of +€20 applies between 00:00 and 05:00."}, {"question": "Can you pick us up from Lavrio Port after a ferry or cruise?", "answer": "Yes. Tell us your ferry or ship name, arrival time and destination. We track ships for delays and include 1 hour of free waiting. The meeting point is confirmed when you book."}, {"question": "Do you take passengers from Athens Airport to Lavrio Port?", "answer": "Yes, from €95 (€105 for 5–7 passengers) in a Mercedes Vito VIP, with meet & greet in the arrivals hall and flight tracking."}, {"question": "Is Lavrio the same port as Piraeus or Rafina?", "answer": "No. Lavrio, Piraeus and Rafina are different ports. Please check your ticket and tell us the correct port when you book."}],
+  "lavrioSections": [{"heading": "Lavrio Port transfer prices", "paragraphs": ["Lavrio Port ↔ Athens: from €120 (€130 for 5–7 passengers).", "Lavrio Port ↔ Piraeus: from €130 (€140 for 5–7 passengers).", "Athens Airport ↔ Lavrio Port: from €95 (€105 for 5–7 passengers).", "Prices are per vehicle, one way, in both directions. A night rate of +€20 applies between 00:00 and 05:00."], "quoteLink": "For an exact quote, use the price calculator.", "listHeading": "What's included", "items": ["Meet & greet with a name sign", "Flight and ship tracking for delays", "1 hour of free waiting at the airport and at the port", "Help with luggage", "Free child seats on request"]}, {"heading": "Lavrio Port pickups", "paragraphs": ["Lavrio is a port on the south-east coast of Attica, near [Cape Sounion](/cape-sounion-tour), used by ferries to nearby islands and by cruise ships. Tell us your ferry or ship name, arrival time, passenger count, luggage and destination, and we plan the pickup around your schedule. Lavrio and [Piraeus](/piraeus-port-transfer) are different ports, so please check your ticket and tell us the correct port when you book.", "Flying in or out? We connect Lavrio Port directly with [Athens Airport](/airport-transfer-athens), so you do not need to change transport in the city centre. Travel time depends on traffic and the time of day, so share your flight and ship details and we will plan the timing with you.", "The Mercedes Vito VIP carries up to 7 passengers, with space for your group's luggage. Tell us how many suitcases you have, including bulky items, when you book."]}],
+  "lavrioFaq": [{"question": "How much is a transfer to or from Lavrio Port?", "answer": "Lavrio Port ↔ Athens from €120 (€130 for 5–7 passengers). Lavrio Port ↔ Piraeus from €130 (€140 for 5–7 passengers). Athens Airport ↔ Lavrio Port from €95 (€105 for 5–7 passengers). Prices are per vehicle, one way, fixed and agreed in advance. A night rate of +€20 applies between 00:00 and 05:00."}, {"question": "Can you pick us up from Lavrio Port after a ferry or cruise?", "answer": "Yes. Tell us your ferry or ship name, arrival time and destination. We track ships for delays and include 1 hour of free waiting. The meeting point is confirmed when you book."}, {"question": "Do you take passengers from Athens Airport to Lavrio Port?", "answer": "Yes, from €95 (€105 for 5–7 passengers) in a Mercedes Vito VIP, with meet & greet in the arrivals hall and flight tracking."}, {"question": "Is Lavrio the same port as Piraeus?", "answer": "No. Lavrio and Piraeus are different ports. Please check your ticket and tell us the correct port when you book."}],
   "privacyTitle": "Privacy Policy | H&A Tours EE",
   "privacyDescription": "How H&A Tours EE collects, uses and protects your personal data — cookies, analytics and your GDPR rights.",
   "passengerLabel": "Up to 7 passengers",
@@ -210,7 +210,7 @@ export default {
     {
       "heading": "Port Transfers",
       "paragraphs": [
-        "Connect your sea journey with a private transfer serving Piraeus, Rafina or [Lavrio](/lavrio-port-transfer). Tell us your ferry or cruise details, port, date and onward destination so the pickup can be arranged around your itinerary. Our transfers connect the ports with Athens Airport, hotels and the city centre.",
+        "Connect your sea journey with a private transfer serving Piraeus or [Lavrio](/lavrio-port-transfer). Tell us your ferry or cruise details, port, date and onward destination so the pickup can be arranged around your itinerary. Our transfers connect the ports with Athens Airport, hotels and the city centre.",
         "A professional English-speaking driver and a private cabin make travelling together straightforward. Please share your passenger count and luggage details in advance, particularly when combining a port pickup with an airport departure."
       ]
     },
@@ -263,7 +263,7 @@ export default {
       "heading": "Cruise Terminals, Ferry Ports and Meet & Greet",
       "paragraphs": [
         "Piraeus serves both cruise ships and ferries, so the ship name and the correct terminal or gate matter when arranging a pickup. Provide the details you have and update us if your travel information changes. Meet & greet and the meeting point are coordinated for your journey; confirm the pickup instructions and the agreed waiting arrangements before booking so you know what to expect on arrival.",
-        "Our port transfers also serve Rafina and [Lavrio](/lavrio-port-transfer). These are different ports, not alternative names for Piraeus, so please check your ticket and specify the correct port in your request. For a transfer between ports or onward to ATH, share both ends of the route. Lavrio Port ↔ Piraeus: from €130 (€140 for 5–7 passengers).",
+        "Our port transfers also serve [Lavrio](/lavrio-port-transfer). Lavrio and Piraeus are different ports, not alternative names for one another, so please check your ticket and specify the correct port in your request. For a transfer between ports or onward to ATH, share both ends of the route. Lavrio Port ↔ Piraeus: from €130 (€140 for 5–7 passengers).",
         "Piraeus is a large port: cruise ships and ferries use different parts of the harbour. Cruise arrivals are usually handled around gates E11 and E12. Ferries to the Cyclades and Aegina often use gates E6 to E8, and other routes use other gates. Tell us your ship or ferry company name, and the gate on your ticket if you have it.",
         "We track both flights and ships for delays, and we include 1 hour of free waiting at the airport and at the port. The meeting point is confirmed when you book."
       ]
@@ -374,7 +374,7 @@ export default {
     {
       "heading": "Cookies",
       "paragraphs": [
-        "Necessary functions keep the site working. They include recording your cookie choice and the operation of the chat and quote form (the chat button is shown after you save a cookie choice, including “Reject Non-Essential”). These are available once you have made a choice.",
+        "Necessary functions keep the site working. They include recording your cookie choice and the operation of the chat and quote form. The chat button is shown straight away, whether or not you have made a cookie choice. Opening the chat sets no analytics or marketing cookies, and nothing is sent to the chat service until you send a message. These functions are always available.",
         "Analytics and marketing cookies are blocked until you press “Accept All” or enable them under “Manage”. If you allow analytics and/or marketing, we load Google Analytics 4 and Metricool. You can change your choice at any time by clearing your browser storage."
       ]
     },
@@ -387,7 +387,7 @@ export default {
     }
   ]
 },
-  bookingInfo: {"cancellationTitle": "Cancellation policy", "cancellationText": "Free cancellation up to {{transferHours}} hours before pickup for transfers, and up to {{dayTripHours}} hours before for day trips.", "meetingPoint": "Meeting point: your driver waits in the arrivals hall holding a sign with your name. {{waitingHours}} hour of free waiting.", "luggage": "Luggage: up to {{suitcases}} suitcases", "tourIncludes": "Price includes the private vehicle, driver and fuel. Entrance tickets are not included. Your driver is not a licensed guide."},
+  bookingInfo: {"cancellationTitle": "Cancellation policy", "cancellationText": "Free cancellation up to {{transferHours}} hours before pickup for transfers, and up to {{dayTripHours}} hours before for day trips.", "meetingPoint": "Meeting point: your driver waits in the arrivals hall holding a sign with your name. {{waitingHours}} hour of free waiting.", "luggage": "Luggage: up to {{suitcases}} suitcases", "tourIncludes": "Price includes the private vehicle, driver, fuel and tolls. Entrance tickets are not included. Your driver is not a licensed guide."},
   nav: {
     services: "Services",
     tagline: "H&A Tours EE",
@@ -412,7 +412,7 @@ export default {
     title: "Our Services",
     items: {
       airport: { title: "Airport Transfers", desc: "Athens International Airport pickup & drop-off with flight monitoring" },
-      port: { title: "Port Transfers", desc: "Piraeus, Rafina & Lavrio port connections for cruise & ferry travelers" },
+      port: { title: "Port Transfers", desc: "Piraeus & Lavrio port connections for cruise & ferry travelers" },
       tours: { title: "Private Tours", desc: "Customized day trips to Delphi, Meteora, Nafplio, Sounion & more" },
       hotel: { title: "Hotel Transfers", desc: "Door-to-door service between any hotel, villa or Airbnb in Athens" },
     },
@@ -427,15 +427,16 @@ export default {
       meteora: { name: "Meteora", desc: "Monasteries on towering rock pillars", long: "A breathtaking full-day journey to Meteora, a UNESCO World Heritage site where centuries-old monasteries sit atop dramatic rock pillars. Visit 2–3 active monasteries, enjoy panoramic photo stops and a relaxed lunch in Kalambaka. Approx. 12 hours with private driver." },
       nafplio: { name: "Nafplio", desc: "Charming seaside town & Bourtzi fortress", long: "Discover Nafplio, the first capital of modern Greece. Stroll the Venetian old town, see the iconic Bourtzi sea fortress and climb (or drive up) to Palamidi castle. Optional stops at the Corinth Canal, ancient Mycenae and Epidaurus theater on the way. Approx. 10 hours." },
       sounio: { name: "Cape Sounion", desc: "Temple of Poseidon at sunset", long: "A scenic drive along the Athens Riviera to Cape Sounion, home to the marble Temple of Poseidon perched on a cliff above the Aegean. Best timed for sunset, with stops for photos and an optional seaside dinner. Approx. 5 hours." },
-      acropolis: { name: "Acropolis", desc: "The iconic Parthenon & Athens highlights", long: "A private city tour covering the Acropolis and Parthenon, the Acropolis Museum, Plaka, Monastiraki and the Panathenaic Stadium. We drop you at each landmark, wait, and continue at your pace. Licensed guide can be arranged on request. Approx. 3 hours." },
-      syntagma: { name: "Syntagma", desc: "Unknown Soldier monument & Evzones guards", long: "Visit Syntagma Square and the Hellenic Parliament to witness the ceremonial Changing of the Guard by the Evzones at the Tomb of the Unknown Soldier. Easily combined with a short tour of central Athens. Approx. 1–2 hours." },
+      acropolis: { name: "Acropolis", desc: "The iconic Parthenon & Athens highlights", long: "A private city tour covering the Acropolis and Parthenon, the Acropolis Museum, Plaka, Monastiraki, Syntagma Square with the Changing of the Guard by the Evzones, and the Panathenaic Stadium. We drop you at each landmark, wait, and continue at your pace. Licensed guide can be arranged on request. Approx. 3 hours." },
     },
   },
   fleet: {
     eyebrow: "Our Fleet",
     title: "Mercedes Vito VIP",
     desc: "Travel in ultimate comfort with our Mercedes Vito VIP — the premium choice for discerning travelers. Spacious leather interior, climate control, complimentary Wi-Fi and bottled water for every journey.",
-    largerGroup: "Travelling with a larger group? Contact us for additional vehicles.",
+    largerGroup: "Larger group? We have 2 more vans available, so groups of 8 or more can travel together. Message us on WhatsApp for a quote.",
+    largerGroupLink: "Message us on WhatsApp",
+    groupWhatsappMsg: "Hello, we are a group of ___ people. Can I get a quote?",
     features: [
       "Up to 7 passengers",
       "Leather seats & ambient lighting",
@@ -499,6 +500,7 @@ export default {
     selectService: "Select Service",
     passengers: "Passengers",
     maxPax: "Mercedes Vito VIP · Up to 7 passengers",
+    groupNote: "Groups of 8 or more: ask us on WhatsApp for a quote.",
     nightRate: "Night rate (00:00 – 05:00) +€20/trip",
     perVehicle: "per vehicle",
     fixedPrice: "Fixed Price · No Hidden Fees",
@@ -560,7 +562,10 @@ export default {
     title1: "Payment",
     title2: "Methods",
     subtitle: "Complete your payment with whichever option suits you best.",
-    bannerTap: "Tap here to see what you can pay with and how",
+    visibleSubtitle: "Pay online with a payment link or bank transfer, or in the vehicle with cash or card (POS).",
+    groupOnline: "Online",
+    groupVehicle: "In the vehicle",
+    bannerTap: "Pay online or in the vehicle – tap to see how",
     online: { title: "Online Card Payment", desc: "You'll receive a secure payment link in your email after booking." },
     bank: { title: "Bank Transfer / Deposit", desc: "We'll send you our bank account details together with your booking confirmation email." },
     pos: { title: "POS in the Vehicle", desc: "Pay by card (Visa/Mastercard) directly in the vehicle with our portable POS." },
@@ -572,7 +577,9 @@ export default {
     title: "H&A Tours EE Concierge",
     subtitle: "Ask anything · 24/7",
     placeholder: "Type your message…",
-    welcome: "Hi! 👋 I'm your H&A Tours EE travel assistant. How can I help today?",
+    welcome: "Hi! 👋 I'm Iris, your personal travel concierge at H&A Tours EE. Ask me about transfers, prices, tours or booking – I'm here 24/7.",
+    teaser: "Meet Iris – Your Personal Travel Concierge.",
+    teaserClose: "Close Iris introduction",
     send: "Send",
     quickAirport: "✈️ Airport",
     quickPort: "⚓ Port",
@@ -601,7 +608,7 @@ export default {
     bookingSubmit: "Send Booking by Email",
     bookingWhatsapp: "Send via WhatsApp",
     bookingCancel: "Cancel",
-    paymentInfo: "💳 Payment: cash in euro, card on POS (Visa/Mastercard) or bank transfer. Deposit by payment link: 20% of the total for transfers and 10% of the total for private tours/day trips.",
+    paymentInfo: "💳 Payment: online with a payment link or bank transfer, or in the vehicle with cash (euro) or card on POS (Visa/Mastercard). Deposit by payment link: 20% of the total for transfers and 10% of the total for private tours/day trips.",
     error: "Sorry, something went wrong. Please try again or contact us via WhatsApp.",
     rateLimited: "You've reached the limit — you can ask again in {{time}}, or continue now on WhatsApp for an instant quote.",
     rateLimitedDone: "You can ask again now — or continue on WhatsApp for an instant quote.",
@@ -620,11 +627,19 @@ export default {
       qLavrio: "How much is a transfer to Lavrio Port?",
       aLavrio: "Lavrio Port ↔ Athens from €120 (€130 for 5–7 passengers). Lavrio Port ↔ Piraeus from €130 (€140 for 5–7 passengers). Athens Airport ↔ Lavrio Port from €95 (€105 for 5–7 passengers). Per vehicle, one way, fixed price, in a Mercedes Vito VIP. A night rate of +€20 applies between 00:00 and 05:00.",
       q4: "What is included in the price?",
-      a4: "The fixed price includes tolls, bottled water, complimentary Wi-Fi, flight or ship tracking, and meet & greet at the airport or port. Free child seats on request.",
+      a4: "The fixed price includes tolls, bottled water, complimentary Wi-Fi, flight or ship tracking, and meet & greet at the airport or port. Tolls are also included in our tour prices. Free child seats on request.",
       q5: "Do you provide child seats?",
       a5: "Yes, free child seats on request: infant seat (0–13 kg), child seat (9–18 kg) and booster (15–36 kg). Tell us the child's age and how many seats you need when you book.",
       q6: "Do you operate 24/7?",
       a6: "Yes. H&A Tours EE provides private transfers at any hour, in a Mercedes Vito VIP. Pickups between 00:00 and 05:00 have a night rate of +€20.",
+      qPayment: "Which payment methods do you accept?",
+      aPayment: "You pay however suits you: online with a secure payment link, by bank transfer, or in the vehicle with cash (euro) or by card on our portable POS terminal (Visa and Mastercard).",
+      qDeposit: "Is a deposit required?",
+      aDeposit: "To confirm a booking we may ask for a deposit of 20% of the total for transfers, or 10% of the total for private tours and day trips. The deposit is paid by payment link or bank transfer.",
+      qDelay: "What if my flight is delayed?",
+      aDelay: "We track your flight or ship in real time and adjust the pickup to your actual arrival. There is no extra charge for reasonable delays, and 1 hour of free waiting is included.",
+      qGroups: "Do you have vans for larger groups?",
+      aGroups: "Yes. We have 3 vans, so groups of 8 or more can travel together in several vehicles. Message us on WhatsApp with your group size, route and date and we will send you a quote.",
     },
   },
   faq: {
@@ -651,7 +666,7 @@ export default {
   },
   seo: {
     airport: { title: "Athens Airport Transfer (ATH) | H&A Tours EE", description: "Athens Airport transfers from €85, or €100 for 5–7 passengers. Mercedes Vito VIP, meet & greet, flight tracking, fixed prices. Book on WhatsApp." },
-    piraeus: { title: "Piraeus Port Transfer from Athens & Airport", description: "Luxury private transfers to and from Piraeus, Rafina & Lavrio ports. Perfect for cruise and ferry travelers." },
+    piraeus: { title: "Piraeus Port Transfer from Athens & Airport", description: "Luxury private transfers to and from Piraeus & Lavrio ports. Perfect for cruise and ferry travelers." },
     athens: { title: "Athens Private City Tour | H&A Tours EE", description: "Private Athens city tour with a professional driver. Visit the Acropolis, Plaka, Syntagma & Panathenaic Stadium in a Mercedes Vito VIP." },
     delphi: { title: "Delphi Private Day Tour from Athens | H&A Tours EE", description: "Private full-day tour from Athens to Delphi, the ancient Oracle of Apollo. Luxury Mercedes Vito VIP with English-speaking driver." },
     meteora: { title: "Meteora Private Tour from Athens | H&A Tours EE", description: "Private tour to Meteora's UNESCO monasteries from Athens in a Mercedes Vito VIP." },
@@ -672,7 +687,7 @@ export default {
       distomo: { title: "Distomo / Livadia", desc: "A relaxing break along the route (optional stop)" },
     },
     whatIncludedTitle: "What's included",
-    whatIncluded: ["Pickup & drop-off from your chosen location", "Mercedes Vito VIP with leather seats", "Free Wi-Fi throughout the journey", "Bottled water", "Private tour — only you and your group"],
+    whatIncluded: ["Pickup & drop-off from your chosen location", "Mercedes Vito VIP with leather seats", "Tolls included", "Free Wi-Fi throughout the journey", "Bottled water", "Private tour — only you and your group"],
     infoTitle: "Information",
     duration: "Duration", durationVal: "Full Day (10 hours)",
     durationQuestion: "How long is the {{tour}}?",
@@ -705,7 +720,7 @@ export default {
       monastiraki: { title: "Monastiraki", desc: "The soul of the old town with its atmosphere and colors" },
     },
     whatIncludedTitle: "What's included",
-    whatIncluded: ["Pickup & drop-off from your chosen location", "Mercedes Vito VIP with leather seats", "Free Wi-Fi throughout the journey", "Bottled water", "Private tour — only you and your group"],
+    whatIncluded: ["Pickup & drop-off from your chosen location", "Mercedes Vito VIP with leather seats", "Tolls included", "Free Wi-Fi throughout the journey", "Bottled water", "Private tour — only you and your group"],
     infoTitle: "Information",
     duration: "Duration", durationVal: "3 hours",
     durationQuestion: "How long is the {{tour}}?",
@@ -737,7 +752,7 @@ export default {
       voula: { title: "Voula / Glyfada", desc: "For coffee or a break with a sea view (optional stop)" },
     },
     whatIncludedTitle: "What's included",
-    whatIncluded: ["Pickup & drop-off from your chosen location", "Mercedes Vito VIP with leather seats", "Free Wi-Fi throughout the journey", "Bottled water", "Private tour — only you and your group"],
+    whatIncluded: ["Pickup & drop-off from your chosen location", "Mercedes Vito VIP with leather seats", "Tolls included", "Free Wi-Fi throughout the journey", "Bottled water", "Private tour — only you and your group"],
     infoTitle: "Information",
     duration: "Duration", durationVal: "5 hours",
     durationQuestion: "How long is the {{tour}}?",
@@ -770,7 +785,7 @@ export default {
       lamia: { title: "Lamia", desc: "For a relaxing break and coffee (optional stop)" },
     },
     whatIncludedTitle: "What's included",
-    whatIncluded: ["Pickup & drop-off from your chosen location", "Mercedes Vito VIP with leather seats", "Free Wi-Fi throughout the journey", "Bottled water", "Private tour — only you and your group"],
+    whatIncluded: ["Pickup & drop-off from your chosen location", "Mercedes Vito VIP with leather seats", "Tolls included", "Free Wi-Fi throughout the journey", "Bottled water", "Private tour — only you and your group"],
     infoTitle: "Information",
     duration: "Duration", durationVal: "Full Day (12 hours)",
     durationQuestion: "How long is the {{tour}}?",
@@ -804,7 +819,7 @@ export default {
       canal: { title: "Corinth Canal", desc: "One of the most impressive constructions of the 19th century (optional stop)" },
     },
     whatIncludedTitle: "What's included",
-    whatIncluded: ["Pickup & drop-off from your chosen location", "Mercedes Vito VIP with leather seats", "Free Wi-Fi throughout the journey", "Bottled water", "Private tour — only you and your group"],
+    whatIncluded: ["Pickup & drop-off from your chosen location", "Mercedes Vito VIP with leather seats", "Tolls included", "Free Wi-Fi throughout the journey", "Bottled water", "Private tour — only you and your group"],
     infoTitle: "Information",
     duration: "Duration", durationVal: "Full Day (10 hours)",
     durationQuestion: "How long is the {{tour}}?",
@@ -893,7 +908,7 @@ export default {
         ],
         "items": [
           "**Athens city centre and hotels.** Door-to-door service to any hotel, villa or Airbnb in Athens. See also our guide to a [private transfer from Athens Airport to your hotel](/blog/private-transfer-athens-airport-to-hotel).",
-          "**Ports of Piraeus, Rafina and [Lavrio](/lavrio-port-transfer).** We connect the airport with the ports for ferry and cruise travellers. Read more on our [Piraeus port transfer](/piraeus-port-transfer) page, or compare all the options in [Athens Airport to Piraeus Port: Every Way to Get There](/blog/athens-airport-to-piraeus-port-transport-options). Athens Airport ↔ Lavrio Port: from €95 (€105 for 5–7 passengers).",
+          "**Ports of Piraeus and [Lavrio](/lavrio-port-transfer).** We connect the airport with the ports for ferry and cruise travellers. Read more on our [Piraeus port transfer](/piraeus-port-transfer) page, or compare all the options in [Athens Airport to Piraeus Port: Every Way to Get There](/blog/athens-airport-to-piraeus-port-transport-options). Athens Airport ↔ Lavrio Port: from €95 (€105 for 5–7 passengers).",
           "**The Athens Riviera.** Glyfada, Vouliagmeni and the coast south of the city, a short drive from the airport.",
           "**Private day trips on the mainland.** Start your tour straight from the airport or from your hotel: [Delphi](/delphi-private-tour), [Meteora](/meteora-private-tour), [Nafplio](/nafplio-private-tour) and [Cape Sounion](/cape-sounion-tour), or an [Athens city tour](/athens-city-tour) at your own pace."
         ],
@@ -940,11 +955,11 @@ export default {
       },
       {
         "q": "Which payment methods do you accept?",
-        "a": "Cash in euro, card payment on a portable POS terminal (Visa and Mastercard) and bank transfer. A 20% deposit by bank transfer may be requested, but it is not mandatory for standard transfers."
+        "a": "You pay however suits you: online with a secure payment link, by bank transfer, or in the vehicle with cash (euro) or by card on our portable POS terminal (Visa and Mastercard). A 20% deposit may be requested for transfers (10% for private tours); it is not mandatory for standard transfers."
       },
       {
         "q": "Can you take me from the airport to the port or on a day trip?",
-        "a": "Yes. We transfer guests from Athens Airport to the ports of Piraeus, Rafina and Lavrio, to any hotel in Athens, and onward on private day trips to destinations on the Greek mainland such as Delphi, Meteora and Nafplio."
+        "a": "Yes. We transfer guests from Athens Airport to the ports of Piraeus and Lavrio, to any hotel in Athens, and onward on private day trips to destinations on the Greek mainland such as Delphi, Meteora and Nafplio."
       }
     ],
     "ctaTitle": "Ready to book?",

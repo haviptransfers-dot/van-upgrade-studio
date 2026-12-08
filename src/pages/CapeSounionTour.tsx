@@ -276,7 +276,6 @@ const CapeSounionTour = () => {
                 {t("sounionTour.cta")}
               </Button>
             </a>
-            <CancellationPolicy />
           </div>
         </section>
         <RelatedTravelLinks current={url.replace(SITE_URL, "")} />

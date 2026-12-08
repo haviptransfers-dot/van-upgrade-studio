@@ -20,7 +20,7 @@ export default {
     "athensTour": [
       {
         "q": "¿Qué incluye el tour privado a Atenas?",
-        "a": "El tour incluye un Mercedes Vito VIP privado con un conductor profesional de habla inglesa, recogida puerta a puerta en su hotel o Airbnb, visitas a la zona de la Acrópolis, Plaka, Monastiraki, el Estadio Panatenaico y otros lugares emblemáticos de Atenas, además de bebidas frías de cortesía a bordo."
+        "a": "El tour incluye un Mercedes Vito VIP privado con un conductor profesional de habla inglesa, los peajes, recogida puerta a puerta en su hotel o Airbnb, visitas a la zona de la Acrópolis, Plaka, Monastiraki, el Estadio Panatenaico y otros lugares emblemáticos de Atenas, además de bebidas frías de cortesía a bordo."
       },
       {
         "q": "",
@@ -46,7 +46,7 @@ export default {
     "sounionTour": [
       {
         "q": "¿Qué incluye el tour privado a cabo Sunión?",
-        "a": "El tour incluye un Mercedes Vito VIP privado con un conductor profesional de habla inglesa, recogida puerta a puerta en su hotel o Airbnb de Atenas, un pintoresco recorrido costero por la Riviera de Atenas, una parada en el Templo de Poseidón y bebidas frías de cortesía a bordo. Las entradas no están incluidas."
+        "a": "El tour incluye un Mercedes Vito VIP privado con un conductor profesional de habla inglesa, los peajes, recogida puerta a puerta en su hotel o Airbnb de Atenas, un pintoresco recorrido costero por la Riviera de Atenas, una parada en el Templo de Poseidón y bebidas frías de cortesía a bordo. Las entradas no están incluidas."
       },
       {
         "q": "",
@@ -72,7 +72,7 @@ export default {
     "delphiTour": [
       {
         "q": "¿Qué incluye el tour privado a Delfos?",
-        "a": "El tour incluye un Mercedes Vito VIP privado con un conductor profesional de habla inglesa, recogida puerta a puerta en su hotel o Airbnb de Atenas, un pintoresco recorrido por el campo griego, una visita al yacimiento arqueológico de Delfos y al Museo de Delfos, y bebidas frías de cortesía a bordo. Las entradas no están incluidas."
+        "a": "El tour incluye un Mercedes Vito VIP privado con un conductor profesional de habla inglesa, los peajes, recogida puerta a puerta en su hotel o Airbnb de Atenas, un pintoresco recorrido por el campo griego, una visita al yacimiento arqueológico de Delfos y al Museo de Delfos, y bebidas frías de cortesía a bordo. Las entradas no están incluidas."
       },
       {
         "q": "",
@@ -98,7 +98,7 @@ export default {
     "meteoraTour": [
       {
         "q": "¿Qué incluye el tour privado a Meteora?",
-        "a": "El tour incluye un Mercedes Vito VIP privado con un conductor profesional de habla inglesa, recogida puerta a puerta en su hotel o Airbnb de Atenas, un pintoresco recorrido por Tesalia, visitas a los espectaculares monasterios de Meteora y bebidas frías de cortesía a bordo. Las entradas no están incluidas."
+        "a": "El tour incluye un Mercedes Vito VIP privado con un conductor profesional de habla inglesa, los peajes, recogida puerta a puerta en su hotel o Airbnb de Atenas, un pintoresco recorrido por Tesalia, visitas a los espectaculares monasterios de Meteora y bebidas frías de cortesía a bordo. Las entradas no están incluidas."
       },
       {
         "q": "",
@@ -124,7 +124,7 @@ export default {
     "nafplioTour": [
       {
         "q": "¿Qué incluye el tour privado a Nafplio?",
-        "a": "El tour incluye un Mercedes Vito VIP privado con un conductor profesional de habla inglesa, recogida puerta a puerta en su hotel o Airbnb de Atenas, un pintoresco recorrido por el Peloponeso, visitas al casco antiguo de Nafplio, la fortaleza de Palamidi y vistas del castillo de Bourtzi, además de bebidas frías de cortesía a bordo. Las entradas no están incluidas."
+        "a": "El tour incluye un Mercedes Vito VIP privado con un conductor profesional de habla inglesa, los peajes, recogida puerta a puerta en su hotel o Airbnb de Atenas, un pintoresco recorrido por el Peloponeso, visitas al casco antiguo de Nafplio, la fortaleza de Palamidi y vistas del castillo de Bourtzi, además de bebidas frías de cortesía a bordo. Las entradas no están incluidas."
       },
       {
         "q": "",
@@ -186,8 +186,8 @@ export default {
   "lavrioH1": "Traslados privados en el puerto de Lavrio",
   "lavrioIntro": "Traslados VIP privados desde y hacia el puerto de Lavrio en un Mercedes Vito VIP: llegadas de ferry y crucero a Atenas, Pireo y el aeropuerto de Atenas, para hasta 7 pasajeros. Precio fijo, acordado de antemano.",
   "lavrioLinkLabel": "Traslado puerto de Lavrio",
-  "lavrioSections": [{"heading": "Precios de traslados en el puerto de Lavrio", "paragraphs": ["Lavrio ↔ Atenas: desde €120 (€130 para 5–7 pasajeros).", "Lavrio ↔ Pireo: desde €130 (€140 para 5–7 pasajeros).", "Aeropuerto de Atenas ↔ Lavrio: desde €95 (€105 para 5–7 pasajeros).", "Los precios son por vehículo, solo ida, en ambos sentidos. Entre las 00:00–05:00 se aplica una tarifa nocturna de +€20."], "quoteLink": "Para un presupuesto exacto, utiliza la calculadora de precios.", "listHeading": "Qué está incluido", "items": ["Recepción con un cartel con tu nombre", "Seguimiento de vuelos y barcos por si hay retrasos", "1 hora de espera gratuita en el aeropuerto y en el puerto", "Ayuda con el equipaje", "Sillas infantiles gratuitas bajo petición"]}, {"heading": "Recogidas en el puerto de Lavrio", "paragraphs": ["Lavrio es un puerto de la costa sureste del Ática, cerca del [Cabo Sunión](/cape-sounion-tour), que usan los ferris a las islas cercanas y los cruceros. Indícanos el nombre del ferry o del barco, la hora de llegada, el número de pasajeros, el equipaje y el destino, y organizamos la recogida según tu horario. Lavrio, [Pireo](/piraeus-port-transfer) y Rafina son puertos distintos, así que revisa tu billete e indícanos el puerto correcto al reservar.", "¿Tienes un vuelo? Conectamos el puerto de Lavrio directamente con el [Aeropuerto de Atenas](/airport-transfer-athens), sin cambiar de transporte en el centro. La duración del trayecto depende del tráfico y de la hora, así que envíanos los datos del vuelo y del barco y planificaremos el horario contigo.", "El Mercedes Vito VIP lleva hasta 7 pasajeros, con espacio para el equipaje del grupo. Indícanos cuántas maletas llevas, incluidos los objetos voluminosos, al reservar."]}],
-  "lavrioFaq": [{"question": "¿Cuánto cuesta un traslado desde o hacia el puerto de Lavrio?", "answer": "Lavrio ↔ Atenas desde €120 (€130 para 5–7 pasajeros). Lavrio ↔ Pireo desde €130 (€140 para 5–7 pasajeros). Aeropuerto de Atenas ↔ Lavrio desde €95 (€105 para 5–7 pasajeros). Los precios son por vehículo, solo ida, fijos y acordados de antemano. Entre las 00:00–05:00 se aplica una tarifa nocturna de +€20."}, {"question": "¿Podéis recogernos en el puerto de Lavrio después de un ferry o crucero?", "answer": "Sí. Indícanos el nombre del ferry o del barco, la hora de llegada y el destino. Seguimos los barcos por si hay retrasos e incluimos 1 hora de espera gratuita. El punto de encuentro se confirma al reservar."}, {"question": "¿Lleváis pasajeros del Aeropuerto de Atenas al puerto de Lavrio?", "answer": "Sí, desde €95 (€105 para 5–7 pasajeros) en un Mercedes Vito VIP, con recibimiento en la sala de llegadas y seguimiento del vuelo."}, {"question": "¿Es Lavrio el mismo puerto que Pireo o Rafina?", "answer": "No. Lavrio, Pireo y Rafina son puertos distintos. Revisa tu billete e indícanos el puerto correcto al reservar."}],
+  "lavrioSections": [{"heading": "Precios de traslados en el puerto de Lavrio", "paragraphs": ["Lavrio ↔ Atenas: desde €120 (€130 para 5–7 pasajeros).", "Lavrio ↔ Pireo: desde €130 (€140 para 5–7 pasajeros).", "Aeropuerto de Atenas ↔ Lavrio: desde €95 (€105 para 5–7 pasajeros).", "Los precios son por vehículo, solo ida, en ambos sentidos. Entre las 00:00–05:00 se aplica una tarifa nocturna de +€20."], "quoteLink": "Para un presupuesto exacto, utiliza la calculadora de precios.", "listHeading": "Qué está incluido", "items": ["Recepción con un cartel con tu nombre", "Seguimiento de vuelos y barcos por si hay retrasos", "1 hora de espera gratuita en el aeropuerto y en el puerto", "Ayuda con el equipaje", "Sillas infantiles gratuitas bajo petición"]}, {"heading": "Recogidas en el puerto de Lavrio", "paragraphs": ["Lavrio es un puerto de la costa sureste del Ática, cerca del [Cabo Sunión](/cape-sounion-tour), que usan los ferris a las islas cercanas y los cruceros. Indícanos el nombre del ferry o del barco, la hora de llegada, el número de pasajeros, el equipaje y el destino, y organizamos la recogida según tu horario. Lavrio y [Pireo](/piraeus-port-transfer) son puertos distintos, así que revisa tu billete e indícanos el puerto correcto al reservar.", "¿Tienes un vuelo? Conectamos el puerto de Lavrio directamente con el [Aeropuerto de Atenas](/airport-transfer-athens), sin cambiar de transporte en el centro. La duración del trayecto depende del tráfico y de la hora, así que envíanos los datos del vuelo y del barco y planificaremos el horario contigo.", "El Mercedes Vito VIP lleva hasta 7 pasajeros, con espacio para el equipaje del grupo. Indícanos cuántas maletas llevas, incluidos los objetos voluminosos, al reservar."]}],
+  "lavrioFaq": [{"question": "¿Cuánto cuesta un traslado desde o hacia el puerto de Lavrio?", "answer": "Lavrio ↔ Atenas desde €120 (€130 para 5–7 pasajeros). Lavrio ↔ Pireo desde €130 (€140 para 5–7 pasajeros). Aeropuerto de Atenas ↔ Lavrio desde €95 (€105 para 5–7 pasajeros). Los precios son por vehículo, solo ida, fijos y acordados de antemano. Entre las 00:00–05:00 se aplica una tarifa nocturna de +€20."}, {"question": "¿Podéis recogernos en el puerto de Lavrio después de un ferry o crucero?", "answer": "Sí. Indícanos el nombre del ferry o del barco, la hora de llegada y el destino. Seguimos los barcos por si hay retrasos e incluimos 1 hora de espera gratuita. El punto de encuentro se confirma al reservar."}, {"question": "¿Lleváis pasajeros del Aeropuerto de Atenas al puerto de Lavrio?", "answer": "Sí, desde €95 (€105 para 5–7 pasajeros) en un Mercedes Vito VIP, con recibimiento en la sala de llegadas y seguimiento del vuelo."}, {"question": "¿Es Lavrio el mismo puerto que Pireo?", "answer": "No. Lavrio y Pireo son puertos distintos. Revisa tu billete e indícanos el puerto correcto al reservar."}],
   "privacyTitle": "Política de Privacidad | H&A Tours EE",
   "privacyDescription": "Cómo H&A Tours EE recopila, utiliza y protege tus datos personales: cookies, analítica y tus derechos según el RGPD.",
   "passengerLabel": "Hasta 7 pasajeros",
@@ -210,7 +210,7 @@ export default {
     {
       "heading": "Traslados a Puertos",
       "paragraphs": [
-        "Conecta tu viaje por mar con un traslado privado en Pireo, Rafina o [Lavrio](/lavrio-port-transfer). Indícanos los datos del ferry o crucero, puerto, fecha y siguiente destino para organizar la recogida según tu itinerario. Nuestros traslados conectan los puertos con el aeropuerto de Atenas, hoteles y el centro de la ciudad.",
+        "Conecta tu viaje por mar con un traslado privado en Pireo o [Lavrio](/lavrio-port-transfer). Indícanos los datos del ferry o crucero, puerto, fecha y siguiente destino para organizar la recogida según tu itinerario. Nuestros traslados conectan los puertos con el aeropuerto de Atenas, hoteles y el centro de la ciudad.",
         "Un conductor profesional de habla inglesa y una cabina privada facilitan viajar juntos. Comunica con antelación el número de pasajeros y el equipaje, especialmente si combinas una recogida en el puerto con la salida de un vuelo."
       ]
     },
@@ -263,7 +263,7 @@ export default {
       "heading": "Terminales de Cruceros, Puertos de Ferris y Recepción",
       "paragraphs": [
         "El Pireo atiende tanto cruceros como ferris, por lo que el nombre del barco y la terminal o puerta correcta son importantes al organizar la recogida. Facilita los datos que tengas y avísanos si cambian. La recepción y el punto de encuentro se coordinan para tu viaje; confirma las instrucciones de recogida y las condiciones de espera acordadas antes de reservar para saber qué esperar a tu llegada.",
-        "Nuestros traslados también atienden Rafina y [Lavrio](/lavrio-port-transfer). Son puertos distintos, no otros nombres del Pireo, así que revisa el billete e indica el puerto correcto en tu solicitud. Para un traslado entre puertos o hacia ATH, comunica ambos extremos del recorrido. Lavrio ↔ Pireo: desde €130 (€140 para 5–7 pasajeros).",
+        "Nuestros traslados también atienden [Lavrio](/lavrio-port-transfer). Lavrio y El Pireo son puertos distintos, no otros nombres para el mismo puerto, así que revisa el billete e indica el puerto correcto en tu solicitud. Para un traslado entre puertos o hacia ATH, comunica ambos extremos del recorrido. Lavrio ↔ Pireo: desde €130 (€140 para 5–7 pasajeros).",
         "El Pireo es un puerto grande: los cruceros y los ferris utilizan distintas zonas del puerto. Las llegadas de cruceros suelen atenderse en las puertas E11 y E12. Los ferris a las Cícladas y Egina suelen utilizar las puertas E6 a E8, y otras rutas utilizan otras puertas. Indícanos el nombre de tu barco o compañía de ferry y la puerta que figure en tu billete, si la conoces.",
         "Realizamos el seguimiento de vuelos y barcos por si hay retrasos e incluimos 1 hora de espera gratuita en el aeropuerto y en el puerto. El punto de encuentro se confirma al reservar."
       ]
@@ -374,7 +374,7 @@ export default {
     {
       "heading": "Cookies",
       "paragraphs": [
-        "Las funciones necesarias mantienen el sitio en funcionamiento. Incluyen el registro de tu elección sobre cookies y el funcionamiento del chat y del formulario de presupuesto (el botón del chat se muestra después de que guardes una elección de cookies, incluida «Rechazar No Esenciales»). Están disponibles en cuanto hayas hecho una elección.",
+        "Las funciones necesarias mantienen el sitio en funcionamiento. Incluyen el registro de tu elección de cookies y el funcionamiento del chat y del formulario de presupuesto. El botón del chat se muestra de inmediato, hayas o no hecho una elección de cookies. Abrir el chat no instala cookies de análisis ni de marketing, y no se envía nada al servicio de chat hasta que envíes un mensaje. Estas funciones están siempre disponibles.",
         "Las cookies analíticas y de marketing permanecen bloqueadas hasta que pulses «Aceptar Todas» o las actives en «Gestionar». Si permites las cookies analíticas y/o de marketing, cargamos Google Analytics 4 y Metricool. Puedes cambiar tu elección en cualquier momento borrando el almacenamiento del navegador."
       ]
     },
@@ -387,7 +387,7 @@ export default {
     }
   ]
 },
-  bookingInfo: {"cancellationTitle": "Política de cancelación", "cancellationText": "Cancelación gratuita hasta {{transferHours}} horas antes de la recogida para traslados y hasta {{dayTripHours}} horas antes para excursiones de un día.", "meetingPoint": "Punto de encuentro: tu conductor espera en la sala de llegadas con un cartel con tu nombre. {{waitingHours}} hora de espera gratuita.", "luggage": "Equipaje: hasta {{suitcases}} maletas", "tourIncludes": "El precio incluye el vehículo privado, el conductor y el combustible. Las entradas no están incluidas. Tu conductor no es un guía autorizado."},
+  bookingInfo: {"cancellationTitle": "Política de cancelación", "cancellationText": "Cancelación gratuita hasta {{transferHours}} horas antes de la recogida para traslados y hasta {{dayTripHours}} horas antes para excursiones de un día.", "meetingPoint": "Punto de encuentro: tu conductor espera en la sala de llegadas con un cartel con tu nombre. {{waitingHours}} hora de espera gratuita.", "luggage": "Equipaje: hasta {{suitcases}} maletas", "tourIncludes": "El precio incluye el vehículo privado, el conductor, el combustible y los peajes. Las entradas no están incluidas. Tu conductor no es un guía autorizado."},
   nav: {
     services: "Servicios",
     tagline: "H&A Tours EE",
@@ -412,7 +412,7 @@ export default {
     title: "Nuestros Servicios",
     items: {
       airport: { title: "Traslados al Aeropuerto", desc: "Recogida y entrega en el Aeropuerto de Atenas con seguimiento de vuelos" },
-      port: { title: "Traslados al Puerto", desc: "Conexiones a los puertos de Pireo, Rafina y Lavrio para cruceros y ferries" },
+      port: { title: "Traslados al Puerto", desc: "Conexiones a los puertos de Pireo & Lavrio para cruceros y ferries" },
       tours: { title: "Tours Privados", desc: "Excursiones a medida a Delfos, Meteora, Nafplio, Sunión y más" },
       hotel: { title: "Traslados de Hotel", desc: "Servicio puerta a puerta entre cualquier hotel, villa o Airbnb en Atenas" },
     },
@@ -427,15 +427,16 @@ export default {
       meteora: { name: "Meteora", desc: "Monasterios sobre imponentes rocas", long: "Una jornada impresionante a Meteora, Patrimonio de la Humanidad de la UNESCO donde monasterios centenarios se alzan sobre espectaculares pilares de roca. Visita 2-3 monasterios activos, paradas panorámicas para fotos y almuerzo relajado en Kalambaka. Aproximadamente 12 horas con chófer privado." },
       nafplio: { name: "Nafplio", desc: "Encantadora ciudad costera y fortaleza Bourtzi", long: "Descubre Nafplio, la primera capital de la Grecia moderna. Pasea por el casco veneciano, admira la fortaleza de Bourtzi y sube al castillo de Palamidi. Paradas opcionales en el Canal de Corinto, Micenas y el teatro de Epidauro. Aproximadamente 10 horas." },
       sounio: { name: "Cabo Sunión", desc: "Templo de Poseidón al atardecer", long: "Ruta panorámica por la Riviera ateniense hasta el Cabo Sunión, donde se alza el Templo de Poseidón de mármol sobre el mar Egeo. Ideal al atardecer, con paradas para fotos y cena junto al mar opcional. Aproximadamente 5 horas." },
-      acropolis: { name: "Acrópolis", desc: "El icónico Partenón y lo mejor de Atenas", long: "Tour privado por la ciudad que incluye la Acrópolis y el Partenón, el Museo de la Acrópolis, Plaka, Monastiraki y el Estadio Panatenaico. Te dejamos en cada lugar, esperamos y continuamos a tu ritmo. Guía oficial bajo petición. Aproximadamente 3 horas." },
-      syntagma: { name: "Syntagma", desc: "Tumba del Soldado Desconocido y guardias Evzones", long: "Visita la Plaza Syntagma y el Parlamento Helénico para presenciar el ceremonial Cambio de Guardia de los Evzones en la Tumba del Soldado Desconocido. Se combina fácilmente con un breve recorrido por el centro de Atenas. Aproximadamente 1-2 horas." },
+      acropolis: { name: "Acrópolis", desc: "El icónico Partenón y lo mejor de Atenas", long: "Un tour privado por la ciudad que incluye la Acrópolis y el Partenón, el Museo de la Acrópolis, Plaka, Monastiraki, la plaza Syntagma con el Cambio de Guardia de los Evzones y el Estadio Panatenaico. Te dejamos en cada lugar, esperamos y continuamos a tu ritmo. Guía oficial bajo petición. Aproximadamente 3 horas." },
     },
   },
   fleet: {
     eyebrow: "Nuestra Flota",
     title: "Mercedes Vito VIP",
     desc: "Viaja con la máxima comodidad en nuestro Mercedes Vito VIP, la opción premium para los viajeros más exigentes. Amplio interior de cuero, climatización, Wi-Fi y agua embotellada gratuitos en cada viaje.",
-    largerGroup: "¿Viaja con un grupo más grande? Contáctenos para vehículos adicionales.",
+    largerGroup: "¿Grupo más grande? Tenemos 2 furgonetas más disponibles, para que los grupos de 8 o más personas viajen juntos. Escríbenos por WhatsApp para pedir un presupuesto.",
+    largerGroupLink: "Escríbenos por WhatsApp",
+    groupWhatsappMsg: "Hola, somos un grupo de ___ personas. ¿Puedo recibir un presupuesto?",
     features: [
       "Hasta 7 pasajeros",
       "Asientos de cuero e iluminación ambiental",
@@ -499,6 +500,7 @@ export default {
     selectService: "Selecciona Servicio",
     passengers: "Pasajeros",
     maxPax: "Mercedes Vito VIP · Hasta 7 pasajeros",
+    groupNote: "Grupos de 8 o más: pide un presupuesto por WhatsApp.",
     nightRate: "Tarifa nocturna (00:00 – 05:00) +€20/trayecto",
     perVehicle: "por vehículo",
     fixedPrice: "Precio Fijo · Sin Cargos Ocultos",
@@ -560,7 +562,10 @@ export default {
     title1: "Métodos de",
     title2: "Pago",
     subtitle: "Complete su pago de la forma que le convenga.",
-    bannerTap: "Toque aquí para ver cómo puede pagar",
+    visibleSubtitle: "Paga online con un enlace de pago o transferencia bancaria, o en el vehículo en efectivo o con tarjeta (POS).",
+    groupOnline: "Online",
+    groupVehicle: "En el vehículo",
+    bannerTap: "Paga online o en el vehículo – toca para ver cómo",
     online: { title: "Pago Online con Tarjeta", desc: "Recibirá un enlace de pago seguro en su correo tras la reserva." },
     bank: { title: "Transferencia / Ingreso Bancario", desc: "Te enviaremos los datos de nuestra cuenta bancaria junto con el correo de confirmación de la reserva." },
     pos: { title: "TPV en el Vehículo", desc: "Pague con tarjeta (Visa/Mastercard) directamente en el vehículo con nuestro TPV portátil." },
@@ -572,7 +577,9 @@ export default {
     title: "H&A Tours EE Concierge",
     subtitle: "Pregunta lo que quieras · 24/7",
     placeholder: "Escribe tu mensaje…",
-    welcome: "¡Hola! 👋 Soy tu asistente de viaje H&A Tours EE. ¿En qué puedo ayudarte?",
+    welcome: "¡Hola! 👋 Soy Iris, tu conserje de viaje personal en H&A Tours EE. Pregúntame por traslados, precios, tours o reservas: estoy aquí 24/7.",
+    teaser: "Conoce a Iris – tu conserje de viaje personal.",
+    teaserClose: "Cerrar la presentación de Iris",
     send: "Enviar",
     quickAirport: "✈️ Aeropuerto",
     quickPort: "⚓ Puerto",
@@ -601,7 +608,7 @@ export default {
     bookingSubmit: "Enviar reserva por correo",
     bookingWhatsapp: "Enviar por WhatsApp",
     bookingCancel: "Cancelar",
-    paymentInfo: "💳 Pago: efectivo en euros, tarjeta en POS (Visa/Mastercard) o transferencia bancaria. Anticipo mediante enlace de pago: 20% del total para traslados y 10% del total para tours privados/excursiones de un día.",
+    paymentInfo: "💳 Pago: online con enlace de pago o transferencia bancaria, o en el vehículo en efectivo (euros) o con tarjeta en POS (Visa/Mastercard). Anticipo mediante enlace de pago: 20% del total para traslados y 10% del total para tours privados/excursiones de un día.",
     error: "Lo siento, algo salió mal. Por favor, inténtalo de nuevo o contáctanos por WhatsApp.",
     rateLimited: "Has alcanzado el límite — puedes volver a preguntar en {{time}}, o continuar ahora por WhatsApp para un presupuesto al instante.",
     rateLimitedDone: "Ya puedes volver a preguntar — o continúa por WhatsApp para un presupuesto al instante.",
@@ -620,11 +627,19 @@ export default {
       qLavrio: "¿Cuánto cuesta un traslado al puerto de Lavrio?",
       aLavrio: "Lavrio ↔ Atenas desde €120 (€130 para 5–7 pasajeros). Lavrio ↔ Pireo desde €130 (€140 para 5–7 pasajeros). Aeropuerto de Atenas ↔ Lavrio desde €95 (€105 para 5–7 pasajeros). Por vehículo, solo ida, precio fijo, en un Mercedes Vito VIP. Entre las 00:00–05:00 se aplica una tarifa nocturna de +€20.",
       q4: "¿Qué incluye el precio?",
-      a4: "El precio fijo incluye peajes, agua embotellada, Wi-Fi gratuito, seguimiento de vuelo o barco y meet & greet en el aeropuerto o el puerto. Sillas infantiles gratis bajo petición.",
+      a4: "El precio fijo incluye peajes, agua embotellada, Wi-Fi gratuito, seguimiento del vuelo o barco y meet & greet en el aeropuerto o el puerto. Los peajes también están incluidos en los precios de nuestros tours. Sillas infantiles gratis bajo petición.",
       q5: "¿Ofrecen sillas infantiles?",
       a5: "Sí, sillas infantiles gratis bajo petición: silla para bebés (0–13 kg), silla infantil (9–18 kg) y elevador (15–36 kg). Indícanos la edad del niño y cuántas sillas necesitas al reservar.",
       q6: "¿Operan 24/7?",
       a6: "Sí. H&A Tours EE realiza transfers privados a cualquier hora, en un Mercedes Vito VIP. Las recogidas entre 00:00 y 05:00 tienen una tarifa nocturna de +€20.",
+      qPayment: "¿Qué métodos de pago aceptan?",
+      aPayment: "Pagas como prefieras: online con un enlace de pago seguro, por transferencia bancaria, o en el vehículo en efectivo (euros) o con tarjeta en nuestro terminal POS portátil (Visa y Mastercard).",
+      qDeposit: "¿Se requiere un depósito?",
+      aDeposit: "Para confirmar una reserva podemos solicitar un depósito del 20% del total para traslados, o del 10% del total para tours privados y excursiones de un día. El depósito se paga mediante enlace de pago o transferencia bancaria.",
+      qDelay: "¿Qué pasa si mi vuelo se retrasa?",
+      aDelay: "Seguimos tu vuelo o barco en tiempo real y ajustamos la recogida a tu llegada real. No hay cargo adicional por retrasos razonables y se incluye 1 hora de espera gratuita.",
+      qGroups: "¿Tienen furgonetas para grupos más grandes?",
+      aGroups: "Sí. Tenemos 3 furgonetas, por lo que los grupos de 8 o más personas pueden viajar juntos en varios vehículos. Escríbenos por WhatsApp con el tamaño del grupo, la ruta y la fecha y te enviaremos un presupuesto.",
     },
   },
   faq: {
@@ -651,7 +666,7 @@ export default {
   },
   seo: {
     airport: { title: "Traslado Aeropuerto de Atenas | H&A Tours EE", description: "Traslado aeropuerto Atenas desde €85, o €100 para 5–7 pasajeros. Mercedes Vito VIP, bienvenida, seguimiento de vuelo, precio fijo. WhatsApp." },
-    piraeus: { title: "Traslado Puerto del Pireo desde Atenas y Aeropuerto", description: "Traslados privados de lujo a y desde los puertos del Pireo, Rafina y Lavrio. Ideal para cruceros y ferris. Mercedes Vito VIP, 7 pasajeros, precios fijos." },
+    piraeus: { title: "Traslado Puerto del Pireo desde Atenas y Aeropuerto", description: "Traslados privados de lujo a y desde los puertos del Pireo & Lavrio. Ideal para cruceros y ferris." },
     athens: { title: "Tour Privado por Atenas | H&A Tours EE", description: "Tour privado por la ciudad de Atenas con conductor profesional. Visita la Acrópolis, Plaka, Syntagma y el Estadio Panatenaico en un Mercedes Vito VIP." },
     delphi: { title: "Tour Privado a Delfos desde Atenas | H&A Tours EE", description: "Excursión privada de día completo desde Atenas a Delfos, el antiguo Oráculo de Apolo. Mercedes Vito VIP de lujo con conductor angloparlante." },
     meteora: { title: "Tour Privado a Meteora desde Atenas | H&A Tours EE", description: "Tour privado a los monasterios de Meteora (UNESCO) desde Atenas en Mercedes Vito VIP. Viaje cómodo de día completo con conductor profesional." },
@@ -672,7 +687,7 @@ export default {
       distomo: { title: "Distomo / Livadia", desc: "Una pausa relajante en la ruta (parada opcional)" },
     },
     whatIncludedTitle: "Qué está incluido",
-    whatIncluded: ["Recogida y entrega en el lugar que desees", "Mercedes Vito VIP con asientos de cuero", "Wi-Fi gratis durante todo el trayecto", "Agua embotellada", "Tour privado — solo tú y tu grupo"],
+    whatIncluded: ["Recogida y entrega en el lugar que desees", "Mercedes Vito VIP con asientos de cuero", "Peajes incluidos", "Wi-Fi gratis durante todo el trayecto", "Agua embotellada", "Tour privado — solo tú y tu grupo"],
     infoTitle: "Información",
     duration: "Duración", durationVal: "Día completo (10 horas)",
     durationQuestion: "¿Cuánto dura el tour «{{tour}}»?",
@@ -705,7 +720,7 @@ export default {
       monastiraki: { title: "Monastiraki", desc: "El alma del casco antiguo con su ambiente y sus colores" },
     },
     whatIncludedTitle: "Qué está incluido",
-    whatIncluded: ["Recogida y regreso desde el lugar que elijas", "Mercedes Vito VIP con asientos de cuero", "Wi-Fi gratis durante todo el viaje", "Agua embotellada", "Tour privado — solo tú y tu grupo"],
+    whatIncluded: ["Recogida y regreso desde el lugar que elijas", "Mercedes Vito VIP con asientos de cuero", "Peajes incluidos", "Wi-Fi gratis durante todo el viaje", "Agua embotellada", "Tour privado — solo tú y tu grupo"],
     infoTitle: "Información",
     duration: "Duración", durationVal: "3 horas",
     durationQuestion: "¿Cuánto dura el tour «{{tour}}»?",
@@ -737,7 +752,7 @@ export default {
       voula: { title: "Voula / Glyfada", desc: "Para café o un descanso con vistas al mar (parada opcional)" },
     },
     whatIncludedTitle: "Qué está incluido",
-    whatIncluded: ["Recogida y entrega en el lugar que desees", "Mercedes Vito VIP con asientos de cuero", "Wi-Fi gratis durante todo el trayecto", "Agua embotellada", "Tour privado — solo tú y tu grupo"],
+    whatIncluded: ["Recogida y entrega en el lugar que desees", "Mercedes Vito VIP con asientos de cuero", "Peajes incluidos", "Wi-Fi gratis durante todo el trayecto", "Agua embotellada", "Tour privado — solo tú y tu grupo"],
     infoTitle: "Información",
     duration: "Duración", durationVal: "5 horas",
     durationQuestion: "¿Cuánto dura el tour «{{tour}}»?",
@@ -770,7 +785,7 @@ export default {
       lamia: { title: "Lamia", desc: "Para un descanso relajante y café (parada opcional)" },
     },
     whatIncludedTitle: "Qué está incluido",
-    whatIncluded: ["Recogida y entrega en el lugar que desees", "Mercedes Vito VIP con asientos de cuero", "Wi-Fi gratis durante todo el trayecto", "Agua embotellada", "Tour privado — solo tú y tu grupo"],
+    whatIncluded: ["Recogida y entrega en el lugar que desees", "Mercedes Vito VIP con asientos de cuero", "Peajes incluidos", "Wi-Fi gratis durante todo el trayecto", "Agua embotellada", "Tour privado — solo tú y tu grupo"],
     infoTitle: "Información",
     duration: "Duración", durationVal: "Día completo (12 horas)",
     durationQuestion: "¿Cuánto dura el tour «{{tour}}»?",
@@ -804,7 +819,7 @@ export default {
       canal: { title: "Canal de Corinto", desc: "Una de las construcciones más impresionantes del siglo XIX (parada opcional)" },
     },
     whatIncludedTitle: "Qué está incluido",
-    whatIncluded: ["Recogida y entrega en el lugar que desees", "Mercedes Vito VIP con asientos de cuero", "Wi-Fi gratis durante todo el trayecto", "Agua embotellada", "Tour privado — solo tú y tu grupo"],
+    whatIncluded: ["Recogida y entrega en el lugar que desees", "Mercedes Vito VIP con asientos de cuero", "Peajes incluidos", "Wi-Fi gratis durante todo el trayecto", "Agua embotellada", "Tour privado — solo tú y tu grupo"],
     infoTitle: "Información",
     duration: "Duración", durationVal: "Día completo (10 horas)",
     durationQuestion: "¿Cuánto dura el tour «{{tour}}»?",
@@ -893,7 +908,7 @@ export default {
         ],
         "items": [
           "**Centro de Atenas y hoteles.** Servicio puerta a puerta a cualquier hotel, villa o Airbnb de Atenas. Consulte también nuestra guía sobre el [traslado privado del Aeropuerto de Atenas a su hotel](/blog/private-transfer-athens-airport-to-hotel).",
-          "**Puertos del Pireo, Rafina y [Lavrio](/lavrio-port-transfer).** Conectamos el aeropuerto con los puertos para viajeros de ferry y crucero. Más información en nuestra página de [traslado al puerto del Pireo](/piraeus-port-transfer), o compare todas las opciones en [Del Aeropuerto de Atenas al Puerto del Pireo: Todas las Formas de Llegar](/blog/athens-airport-to-piraeus-port-transport-options). Aeropuerto de Atenas ↔ Lavrio: desde €95 (€105 para 5–7 pasajeros).",
+          "**Puertos del Pireo y [Lavrio](/lavrio-port-transfer).** Conectamos el aeropuerto con los puertos para viajeros de ferry y crucero. Más información en nuestra página de [traslado al puerto del Pireo](/piraeus-port-transfer), o compare todas las opciones en [Del Aeropuerto de Atenas al Puerto del Pireo: Todas las Formas de Llegar](/blog/athens-airport-to-piraeus-port-transport-options). Aeropuerto de Atenas ↔ Lavrio: desde €95 (€105 para 5–7 pasajeros).",
           "**La Riviera de Atenas.** Glyfada, Vouliagmeni y la costa al sur de la ciudad, a poca distancia en coche del aeropuerto.",
           "**Excursiones privadas de un día por el continente.** Empiece su ruta directamente desde el aeropuerto o desde su hotel: [Delfos](/delphi-private-tour), [Meteora](/meteora-private-tour), [Nafplio](/nafplio-private-tour) y el [cabo Sunión](/cape-sounion-tour), o un [tour por Atenas](/athens-city-tour) a su propio ritmo."
         ],
@@ -940,11 +955,11 @@ export default {
       },
       {
         "q": "¿Qué métodos de pago aceptan?",
-        "a": "Efectivo en euros, pago con tarjeta en un terminal POS portátil (Visa y Mastercard) y transferencia bancaria. Es posible que se solicite un depósito del 20 % por transferencia bancaria, pero no es obligatorio para los traslados estándar."
+        "a": "Pagas como prefieras: online con un enlace de pago seguro, por transferencia bancaria, o en el vehículo en efectivo (euros) o con tarjeta en nuestro terminal POS portátil (Visa y Mastercard). Puede solicitarse un depósito del 20% para los traslados (10% para tours privados); no es obligatorio para los traslados estándar."
       },
       {
         "q": "¿Pueden llevarme del aeropuerto al puerto o a una excursión de un día?",
-        "a": "Sí. Trasladamos a nuestros clientes desde el Aeropuerto de Atenas a los puertos del Pireo, Rafina y Lavrio, a cualquier hotel de Atenas y, a continuación, en excursiones privadas de un día a destinos de la Grecia continental como Delfos, Meteora y Nafplio."
+        "a": "Sí. Trasladamos a nuestros clientes desde el Aeropuerto de Atenas a los puertos del Pireo y Lavrio, a cualquier hotel de Atenas y, a continuación, en excursiones privadas de un día a destinos de la Grecia continental como Delfos, Meteora y Nafplio."
       }
     ],
     "ctaTitle": "¿Listo para reservar?",

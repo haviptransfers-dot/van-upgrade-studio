@@ -98,11 +98,19 @@ export const conciergeKnowledge = {
     "qLavrio": "How much is a transfer to Lavrio Port?",
     "aLavrio": "Lavrio Port ↔ Athens from €120 (€130 for 5–7 passengers). Lavrio Port ↔ Piraeus from €130 (€140 for 5–7 passengers). Athens Airport ↔ Lavrio Port from €95 (€105 for 5–7 passengers). Per vehicle, one way, fixed price, in a Mercedes Vito VIP. A night rate of +€20 applies between 00:00 and 05:00.",
     "q4": "What is included in the price?",
-    "a4": "The fixed price includes tolls, bottled water, complimentary Wi-Fi, flight or ship tracking, and meet & greet at the airport or port. Free child seats on request.",
+    "a4": "The fixed price includes tolls, bottled water, complimentary Wi-Fi, flight or ship tracking, and meet & greet at the airport or port. Tolls are also included in our tour prices. Free child seats on request.",
     "q5": "Do you provide child seats?",
     "a5": "Yes, free child seats on request: infant seat (0–13 kg), child seat (9–18 kg) and booster (15–36 kg). Tell us the child's age and how many seats you need when you book.",
     "q6": "Do you operate 24/7?",
-    "a6": "Yes. H&A Tours EE provides private transfers at any hour, in a Mercedes Vito VIP. Pickups between 00:00 and 05:00 have a night rate of +€20."
+    "a6": "Yes. H&A Tours EE provides private transfers at any hour, in a Mercedes Vito VIP. Pickups between 00:00 and 05:00 have a night rate of +€20.",
+    "qPayment": "Which payment methods do you accept?",
+    "aPayment": "You pay however suits you: online with a secure payment link, by bank transfer, or in the vehicle with cash (euro) or by card on our portable POS terminal (Visa and Mastercard).",
+    "qDeposit": "Is a deposit required?",
+    "aDeposit": "To confirm a booking we may ask for a deposit of 20% of the total for transfers, or 10% of the total for private tours and day trips. The deposit is paid by payment link or bank transfer.",
+    "qDelay": "What if my flight is delayed?",
+    "aDelay": "We track your flight or ship in real time and adjust the pickup to your actual arrival. There is no extra charge for reasonable delays, and 1 hour of free waiting is included.",
+    "qGroups": "Do you have vans for larger groups?",
+    "aGroups": "Yes. We have 3 vans, so groups of 8 or more can travel together in several vehicles. Message us on WhatsApp with your group size, route and date and we will send you a quote."
   },
   "sharedFaq": {
     "q1": "How much does a transfer cost?",
@@ -126,7 +134,7 @@ export const conciergeKnowledge = {
     "athensTour": [
       {
         "q": "What is included in the Athens City Tour?",
-        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, door-to-door pickup from your hotel or Airbnb, visits to the Acropolis area, Plaka, Monastiraki, Panathenaic Stadium, and other iconic Athens landmarks, plus complimentary cold drinks on board."
+        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, tolls, door-to-door pickup from your hotel or Airbnb, visits to the Acropolis area, Plaka, Monastiraki, Panathenaic Stadium, and other iconic Athens landmarks, plus complimentary cold drinks on board."
       },
       {
         "q": "",
@@ -152,7 +160,7 @@ export const conciergeKnowledge = {
     "sounionTour": [
       {
         "q": "What is included in the Cape Sounion private tour?",
-        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, door-to-door pickup from your Athens hotel or Airbnb, a scenic coastal drive along the Athens Riviera, a stop at the Temple of Poseidon, and complimentary cold drinks on board. Entrance fees are not included."
+        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, tolls, door-to-door pickup from your Athens hotel or Airbnb, a scenic coastal drive along the Athens Riviera, a stop at the Temple of Poseidon, and complimentary cold drinks on board. Entrance fees are not included."
       },
       {
         "q": "",
@@ -178,7 +186,7 @@ export const conciergeKnowledge = {
     "delphiTour": [
       {
         "q": "What is included in the Delphi Private Tour?",
-        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through the Greek countryside, visit to the Archaeological Site of Delphi and the Delphi Museum, and complimentary cold drinks on board. Entrance fees are not included."
+        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, tolls, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through the Greek countryside, visit to the Archaeological Site of Delphi and the Delphi Museum, and complimentary cold drinks on board. Entrance fees are not included."
       },
       {
         "q": "",
@@ -204,7 +212,7 @@ export const conciergeKnowledge = {
     "meteoraTour": [
       {
         "q": "What is included in the Meteora Private Tour?",
-        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through Thessaly, visits to the spectacular monasteries of Meteora, and complimentary cold drinks on board. Entrance fees are not included."
+        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, tolls, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through Thessaly, visits to the spectacular monasteries of Meteora, and complimentary cold drinks on board. Entrance fees are not included."
       },
       {
         "q": "",
@@ -230,7 +238,7 @@ export const conciergeKnowledge = {
     "nafplioTour": [
       {
         "q": "What is included in the Nafplio Private Tour?",
-        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through the Peloponnese, visits to Nafplio old town, Palamidi Fortress, and Bourtzi castle views, and complimentary cold drinks on board. Entrance fees are not included."
+        "a": "The tour includes a private Mercedes Vito VIP with a professional English-speaking driver, tolls, door-to-door pickup from your Athens hotel or Airbnb, a scenic drive through the Peloponnese, visits to Nafplio old town, Palamidi Fortress, and Bourtzi castle views, and complimentary cold drinks on board. Entrance fees are not included."
       },
       {
         "q": "",
@@ -381,7 +389,7 @@ export const conciergeKnowledge = {
         ],
         "items": [
           "**Athens city centre and hotels.** Door-to-door service to any hotel, villa or Airbnb in Athens. See also our guide to a [private transfer from Athens Airport to your hotel](/blog/private-transfer-athens-airport-to-hotel).",
-          "**Ports of Piraeus, Rafina and [Lavrio](/lavrio-port-transfer).** We connect the airport with the ports for ferry and cruise travellers. Read more on our [Piraeus port transfer](/piraeus-port-transfer) page, or compare all the options in [Athens Airport to Piraeus Port: Every Way to Get There](/blog/athens-airport-to-piraeus-port-transport-options). Athens Airport ↔ Lavrio Port: from €95 (€105 for 5–7 passengers).",
+          "**Ports of Piraeus and [Lavrio](/lavrio-port-transfer).** We connect the airport with the ports for ferry and cruise travellers. Read more on our [Piraeus port transfer](/piraeus-port-transfer) page, or compare all the options in [Athens Airport to Piraeus Port: Every Way to Get There](/blog/athens-airport-to-piraeus-port-transport-options). Athens Airport ↔ Lavrio Port: from €95 (€105 for 5–7 passengers).",
           "**The Athens Riviera.** Glyfada, Vouliagmeni and the coast south of the city, a short drive from the airport.",
           "**Private day trips on the mainland.** Start your tour straight from the airport or from your hotel: [Delphi](/delphi-private-tour), [Meteora](/meteora-private-tour), [Nafplio](/nafplio-private-tour) and [Cape Sounion](/cape-sounion-tour), or an [Athens city tour](/athens-city-tour) at your own pace."
         ],
@@ -428,11 +436,11 @@ export const conciergeKnowledge = {
       },
       {
         "q": "Which payment methods do you accept?",
-        "a": "Cash in euro, card payment on a portable POS terminal (Visa and Mastercard) and bank transfer. A 20% deposit by bank transfer may be requested, but it is not mandatory for standard transfers."
+        "a": "You pay however suits you: online with a secure payment link, by bank transfer, or in the vehicle with cash (euro) or by card on our portable POS terminal (Visa and Mastercard). A 20% deposit may be requested for transfers (10% for private tours); it is not mandatory for standard transfers."
       },
       {
         "q": "Can you take me from the airport to the port or on a day trip?",
-        "a": "Yes. We transfer guests from Athens Airport to the ports of Piraeus, Rafina and Lavrio, to any hotel in Athens, and onward on private day trips to destinations on the Greek mainland such as Delphi, Meteora and Nafplio."
+        "a": "Yes. We transfer guests from Athens Airport to the ports of Piraeus and Lavrio, to any hotel in Athens, and onward on private day trips to destinations on the Greek mainland such as Delphi, Meteora and Nafplio."
       }
     ],
     "ctaTitle": "Ready to book?",
@@ -479,7 +487,7 @@ export const conciergeKnowledge = {
         "heading": "Cruise Terminals, Ferry Ports and Meet & Greet",
         "paragraphs": [
           "Piraeus serves both cruise ships and ferries, so the ship name and the correct terminal or gate matter when arranging a pickup. Provide the details you have and update us if your travel information changes. Meet & greet and the meeting point are coordinated for your journey; confirm the pickup instructions and the agreed waiting arrangements before booking so you know what to expect on arrival.",
-          "Our port transfers also serve Rafina and [Lavrio](/lavrio-port-transfer). These are different ports, not alternative names for Piraeus, so please check your ticket and specify the correct port in your request. For a transfer between ports or onward to ATH, share both ends of the route. Lavrio Port ↔ Piraeus: from €130 (€140 for 5–7 passengers).",
+          "Our port transfers also serve [Lavrio](/lavrio-port-transfer). Lavrio and Piraeus are different ports, not alternative names for one another, so please check your ticket and specify the correct port in your request. For a transfer between ports or onward to ATH, share both ends of the route. Lavrio Port ↔ Piraeus: from €130 (€140 for 5–7 passengers).",
           "Piraeus is a large port: cruise ships and ferries use different parts of the harbour. Cruise arrivals are usually handled around gates E11 and E12. Ferries to the Cyclades and Aegina often use gates E6 to E8, and other routes use other gates. Tell us your ship or ferry company name, and the gate on your ticket if you have it.",
           "We track both flights and ships for delays, and we include 1 hour of free waiting at the airport and at the port. The meeting point is confirmed when you book."
         ]
@@ -591,6 +599,7 @@ export const conciergeKnowledge = {
       "whatIncluded": [
         "Pickup & drop-off from your chosen location",
         "Mercedes Vito VIP with leather seats",
+        "Tolls included",
         "Free Wi-Fi throughout the journey",
         "Bottled water",
         "Private tour — only you and your group"
@@ -657,6 +666,7 @@ export const conciergeKnowledge = {
       "whatIncluded": [
         "Pickup & drop-off from your chosen location",
         "Mercedes Vito VIP with leather seats",
+        "Tolls included",
         "Free Wi-Fi throughout the journey",
         "Bottled water",
         "Private tour — only you and your group"
@@ -727,6 +737,7 @@ export const conciergeKnowledge = {
       "whatIncluded": [
         "Pickup & drop-off from your chosen location",
         "Mercedes Vito VIP with leather seats",
+        "Tolls included",
         "Free Wi-Fi throughout the journey",
         "Bottled water",
         "Private tour — only you and your group"
@@ -797,6 +808,7 @@ export const conciergeKnowledge = {
       "whatIncluded": [
         "Pickup & drop-off from your chosen location",
         "Mercedes Vito VIP with leather seats",
+        "Tolls included",
         "Free Wi-Fi throughout the journey",
         "Bottled water",
         "Private tour — only you and your group"
@@ -863,6 +875,7 @@ export const conciergeKnowledge = {
       "whatIncluded": [
         "Pickup & drop-off from your chosen location",
         "Mercedes Vito VIP with leather seats",
+        "Tolls included",
         "Free Wi-Fi throughout the journey",
         "Bottled water",
         "Private tour — only you and your group"

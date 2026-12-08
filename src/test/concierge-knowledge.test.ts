@@ -50,8 +50,10 @@ describe("owner-approved live chat rules", () => {
     expect(SYSTEM_PROMPT).toContain(`${tour}: €${price}, ${hours} hours`);
     expect(SYSTEM_PROMPT).toMatch(/Private tours, price per vehicle/);
   });
-  it("asks a payment-link deposit of 20% for transfers and 10% for private tours", () => {
-    expect(SYSTEM_PROMPT).toMatch(/Deposit by payment link: 20% of the total for transfers, 10% of the total for private tours\/day trips/);
+  it("offers online and in-vehicle payments and may request the confirmed deposit rates", () => {
+    expect(SYSTEM_PROMPT).toMatch(/online with a secure payment link, by bank transfer, or in the vehicle with cash \(euro\) or card on the portable POS/);
+    expect(SYSTEM_PROMPT).toMatch(/deposit of 20% of the total for transfers or 10% for private tours\/day trips may be requested/);
+    expect(SYSTEM_PROMPT).toContain("If asked whether a deposit is mandatory, say the team confirms it when the booking is made.");
   });
   it("adds the flat €20 night rate per trip: 2 passengers at 01:00 = €105", () => {
     expect(SYSTEM_PROMPT).toContain("2 passengers, airport to centre at 01:00 = €85 + €20 = €105");
@@ -59,8 +61,8 @@ describe("owner-approved live chat rules", () => {
   it("keeps the 24-hour transfer and 48-hour day-trip cancellation windows", () => {
     expect(SYSTEM_PROMPT).toMatch(/24 hours before pickup for transfers, 48 hours before for day trips/);
   });
-  it("retains 60 minutes of free airport waiting", () => {
-    expect(SYSTEM_PROMPT).toMatch(/60 minutes free waiting, no extra charge for reasonable delays/);
+  it("retains one hour of free waiting and no reasonable-delay charge", () => {
+    expect(SYSTEM_PROMPT).toMatch(/1 hour of free waiting is included, and there is no extra charge for reasonable delays/);
   });
   it("excludes obsolete tier, night-rate, vehicle and contact facts from the actual prompt", () => {
     expect(SYSTEM_PROMPT).not.toMatch(/1[–-]4 (passengers|people)|€10 per person|22:00[–-]06:00|V[ -]?Class|@gmail\.com|LTD/i);

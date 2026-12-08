@@ -10,7 +10,12 @@ import musicAsset from "@/assets/holiday-music.mp3.asset.json";
 const MusicButton = () => {
   const { t } = useTranslation();
   const [playing, setPlaying] = useState(false);
+  const [painted, setPainted] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => setPainted(true));
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
 
   // Reuse one element; a route change remounts App-level content but this
   // button lives in App itself, so playback continues across pages.
@@ -44,13 +49,14 @@ const MusicButton = () => {
     }
   };
 
+  if (!painted) return null;
   return (
     <button
       type="button"
       onClick={toggle}
       aria-pressed={playing}
       aria-label={playing ? t("music.pause") : t("music.play")}
-      className="fixed bottom-20 left-4 sm:bottom-6 sm:left-6 z-50 w-11 h-11 rounded-full bg-background/90 backdrop-blur-md border border-border text-foreground flex items-center justify-center shadow-lg hover:border-primary/60 hover:text-primary transition-colors"
+      className="fixed bottom-[calc(5rem+var(--cookie-offset,0px))] left-4 sm:bottom-[calc(1.5rem+var(--cookie-offset,0px))] sm:left-6 z-50 w-11 h-11 rounded-full bg-background/90 backdrop-blur-md border border-border text-foreground flex items-center justify-center shadow-lg hover:border-primary/60 hover:text-primary transition-colors"
     >
       {playing ? (
         <Pause className="h-4 w-4" aria-hidden="true" />

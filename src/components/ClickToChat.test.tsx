@@ -1,6 +1,6 @@
 import "../i18n";
 import { act, fireEvent, render, screen } from "@testing-library/react";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 const { loadChat } = vi.hoisted(() => ({ loadChat: vi.fn() }));
 vi.mock("./ChatBot", () => {
@@ -10,31 +10,53 @@ vi.mock("./ChatBot", () => {
 import ClickToChat from "./ClickToChat";
 import { CONSENT_EVENT, saveConsent, acceptAll } from "@/lib/cookieConsent";
 
-describe("click-only chat", () => {
-  beforeEach(() => window.localStorage.clear());
+describe("delayed click-only chat and Iris teaser", () => {
+  beforeEach(() => {
+    window.localStorage.clear();
+    window.sessionStorage.clear();
+    loadChat.mockClear();
+  });
+  afterEach(() => vi.useRealTimers());
 
-  it("stays completely hidden until the visitor makes a cookie consent choice", () => {
+  it("stays hidden during the initial three-second delay without requiring consent", () => {
+    vi.useFakeTimers();
     render(<ClickToChat />);
+    expect(screen.queryByRole("button", { name: "Chat with us" })).toBeNull();
+    act(() => vi.advanceTimersByTime(2999));
     expect(screen.queryByRole("button", { name: "Chat with us" })).toBeNull();
     expect(loadChat).not.toHaveBeenCalled();
   });
 
-  it("appears after consent is given, then imports chat only on click and opens the panel", async () => {
+  it("appears without a cookie choice, then imports chat only on click and opens the panel", async () => {
     vi.useFakeTimers();
     render(<ClickToChat />);
+    act(() => vi.advanceTimersByTime(3000));
+    expect(screen.getByRole("button", { name: "Chat with us" })).toBeVisible();
+    expect(loadChat).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole("button", { name: "Chat with us" }));
+    vi.useRealTimers();
+    expect(await screen.findByRole("dialog", { name: "Chat" })).toHaveTextContent("Open");
+    expect(loadChat).toHaveBeenCalledTimes(1);
+  });
+
+  it("waits four seconds, hides behind the cookie banner, and shows once per session", () => {
+    vi.useFakeTimers();
+    render(<ClickToChat />);
+    act(() => vi.advanceTimersByTime(3000));
+    act(() => vi.advanceTimersByTime(4000));
+    const close = screen.getByRole("button", { name: "Close Iris introduction", hidden: true });
+    expect(close).toHaveAttribute("tabindex", "-1");
+    expect(window.sessionStorage.getItem("irisTeaser")).toBeNull();
     act(() => {
       saveConsent(acceptAll());
       window.dispatchEvent(new Event(CONSENT_EVENT));
+      vi.advanceTimersByTime(1);
     });
-    act(() => {
-      vi.advanceTimersByTime(10000);
-      window.dispatchEvent(new Event("pointerdown"));
-      window.dispatchEvent(new Event("scroll"));
-    });
-    expect(loadChat).not.toHaveBeenCalled();
-    vi.useRealTimers();
-    fireEvent.click(screen.getByRole("button", { name: "Chat with us" }));
-    expect(await screen.findByRole("dialog", { name: "Chat" })).toHaveTextContent("Open");
-    expect(loadChat).toHaveBeenCalledTimes(1);
+    expect(close).toHaveAttribute("tabindex", "0");
+    expect(window.sessionStorage.getItem("irisTeaser")).toBe("1");
+    fireEvent.click(close);
+    expect(close).toHaveAttribute("tabindex", "-1");
+    act(() => vi.advanceTimersByTime(12000));
+    expect(window.sessionStorage.getItem("irisTeaser")).toBe("1");
   });
 });

@@ -19,7 +19,7 @@ const fadeUp = {
 };
 
 /** Existing page FAQs plus the shared owner-confirmed cancellation policy. */
-const HOME_KEYS = ["q1", "a1", "q2", "a2", "q3", "a3", "qLavrio", "aLavrio", "q4", "a4", "q5", "a5", "q6", "a6"];
+const HOME_KEYS = ["q1", "a1", "q2", "a2", "q3", "a3", "qLavrio", "aLavrio", "q4", "a4", "q5", "a5", "q6", "a6", "qPayment", "aPayment", "qDeposit", "aDeposit", "qDelay", "aDelay", "qGroups", "aGroups"];
 const SHARED_KEYS = ["q1", "a1", "q2", "a2", "q3", "a3", "q4", "a4", "q5", "a5", "q6", "a6", "q7", "a7", "q8", "a8"];
 
 export default function FAQ({ home = false }: { home?: boolean }) {

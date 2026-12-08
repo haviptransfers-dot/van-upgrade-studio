@@ -1,4 +1,3 @@
-import CancellationPolicy from "@/components/CancellationPolicy";
 import { bookingPolicy } from "@/data/bookingPolicy";
 import { useHomeExtra } from "@/lib/homeExtra";
 import { lazy, useEffect, type ReactNode } from "react";
@@ -69,6 +68,10 @@ export default function HomeSections({ port = false, lavrio = false, home = fals
   ];
 
   const fleetFeatures = [...(t("fleet.features", { returnObjects: true }) as string[]), t("bookingInfo.luggage", { suitcases: bookingPolicy.maxSuitcases })];
+  const largerGroup = t("fleet.largerGroup");
+  const largerGroupLink = t("fleet.largerGroupLink");
+  const largerGroupLinkAt = largerGroup.indexOf(largerGroupLink);
+  const largerGroupUrl = `${whatsappUrl}?text=${encodeURIComponent(t("fleet.groupWhatsappMsg"))}`;
 
   return <>
       {/* Services */}
@@ -122,7 +125,7 @@ export default function HomeSections({ port = false, lavrio = false, home = fals
                   </li>
                 ))}
               </motion.ul>
-              <p className="text-sm text-muted-foreground mt-4"><a href="#contact" className="hover:text-primary underline underline-offset-4">{t("fleet.largerGroup")}</a></p>
+              <p className="text-sm text-muted-foreground mt-4">{largerGroupLinkAt < 0 ? largerGroup : <>{largerGroup.slice(0, largerGroupLinkAt)}<a href={largerGroupUrl} target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 underline underline-offset-4">{largerGroupLink}</a>{largerGroup.slice(largerGroupLinkAt + largerGroupLink.length)}</>}</p>
               <DeferredSection placeholderClass="min-h-[80px]"><FleetArticleLinks /></DeferredSection>
             </motion.div>
           </div>
@@ -179,7 +182,6 @@ export default function HomeSections({ port = false, lavrio = false, home = fals
               </Button>
             </a>
           </div>
-          <CancellationPolicy />
           <div className="mt-5 flex justify-center">
             <TrustBadge />
           </div>

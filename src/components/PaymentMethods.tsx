@@ -53,6 +53,7 @@ const PaymentMethods = () => {
             <p className="font-display text-lg md:text-2xl font-bold leading-tight">
               {t("payments.title1")} <span className="text-primary">{t("payments.title2")}</span>
             </p>
+            <p className="text-foreground/80 text-xs md:text-sm mt-2 leading-relaxed">{t("payments.visibleSubtitle")}</p>
             <p className="text-muted-foreground text-xs md:text-sm mt-1">{t("payments.bannerTap")}</p>
           </div>
           <motion.span
@@ -87,6 +88,7 @@ const PaymentMethods = () => {
                   animate="visible"
                   className="grid md:grid-cols-2 gap-5 md:gap-6"
                 >
+                  <p className="md:col-span-2 text-primary uppercase tracking-[0.2em] text-xs">{t("payments.groupOnline")}</p>
                   {/* Online card payment */}
                   <motion.div variants={fadeUp} custom={0} className={cardClass}>
                     <div className="flex items-start gap-4">
@@ -114,6 +116,7 @@ const PaymentMethods = () => {
                     </div>
                   </motion.div>
 
+                  <p className="md:col-span-2 text-primary uppercase tracking-[0.2em] text-xs mt-2">{t("payments.groupVehicle")}</p>
                   {/* POS in vehicle */}
                   <motion.div variants={fadeUp} custom={2} className={cardClass}>
                     <div className="flex items-start gap-4">

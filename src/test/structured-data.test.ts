@@ -12,7 +12,7 @@ describe("public sitemap and structured data", () => {
     for (const page of servicePages) expect(xml).toContain(`<loc>https://haviptransfers.gr${page.path}/</loc>`);
     const pageDates = JSON.parse(readFileSync("src/data/pageLastmod.json", "utf8")) as Record<string, string>;
     expect(xml.match(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g)).toHaveLength(8 + Object.keys(pageDates).length);
-    expect(pageDates["/privacy-policy/"]).toBe("2026-12-05");
+    expect(pageDates["/privacy-policy/"]).toBe("2026-12-08");
     expect(xml).not.toContain(":slug");
     expect(readFileSync("public/robots.txt", "utf8")).toContain("Sitemap: https://haviptransfers.gr/sitemap.xml");
   });

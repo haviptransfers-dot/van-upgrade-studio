@@ -1,4 +1,3 @@
-import CancellationPolicy from "@/components/CancellationPolicy";
 import { cancellationFaq } from "@/data/bookingPolicy";
 import { Fragment, lazy, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
@@ -79,7 +78,6 @@ export default function AirportTransferContent() {
             {t("cta.whatsapp")}
           </Button>
         </a>
-        <CancellationPolicy />
       </div>
     </section>
   </main>;

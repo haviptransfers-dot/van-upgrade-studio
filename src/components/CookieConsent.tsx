@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import Link from "@/components/LocalizedLink";
 import { useTranslation } from "react-i18next";
 import { Cookie, X } from "lucide-react";
@@ -10,13 +10,20 @@ import {
   type CookieConsent as Consent,
 } from "@/lib/cookieConsent";
 
-// Small floating GDPR consent card — bottom-right, teal/sky accents.
-// Lazy-mounted by App.tsx after first paint so it never affects PageSpeed.
+// Small floating GDPR consent card. Its measured height offsets only fixed controls.
 const CookieConsentBanner = () => {
   const { t } = useTranslation();
   const [consent, setConsent] = useState<Consent | null>(() => getConsent());
   const [managing, setManaging] = useState(false);
   const [draft, setDraft] = useState<Consent>({ necessary: true, analytics: false, marketing: false });
+  const bannerRef = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    const root = document.documentElement;
+    if (consent) root.style.removeProperty("--cookie-offset");
+    else if (bannerRef.current) root.style.setProperty("--cookie-offset", `${bannerRef.current.offsetHeight}px`);
+    return () => { root.style.removeProperty("--cookie-offset"); };
+  }, [consent, managing]);
 
   if (consent) return null;
 
@@ -30,15 +37,16 @@ const CookieConsentBanner = () => {
 
   return (
     <div
+      ref={bannerRef}
       role="dialog"
       aria-label={t("cookie.title")}
-      className="fixed bottom-4 right-4 z-[60] w-[calc(100vw-2rem)] max-w-sm rounded-2xl border border-[#0f766e]/40 bg-card/95 backdrop-blur-md shadow-2xl p-4 text-sm"
+      className="fixed bottom-4 right-4 z-[60] w-[calc(100vw-2rem)] max-w-sm rounded-xl sm:rounded-2xl border border-[#0f766e]/40 bg-card/95 backdrop-blur-md shadow-2xl p-3 sm:p-4 text-xs sm:text-sm"
     >
       <div className="flex items-start gap-2.5">
         <Cookie className="w-5 h-5 mt-0.5 shrink-0 text-[#0ea5e9]" aria-hidden="true" />
         <div className="flex-1">
           <p className="font-display font-bold text-foreground">{t("cookie.title")}</p>
-          <p className="text-xs text-muted-foreground mt-1 leading-relaxed">
+          <p className="text-[11px] sm:text-xs text-muted-foreground mt-1 leading-snug sm:leading-relaxed">
             {t("cookie.text")}{" "}
             <Link to="/privacy-policy" className="underline underline-offset-2 text-[#0ea5e9] hover:text-[#0f766e]">
               {t("cookie.privacyLink")}
@@ -57,8 +65,7 @@ const CookieConsentBanner = () => {
       </div>
 
       {managing ? (
-        <div className="mt-3 space-y-2">
-          {/* Necessary — always on */}
+        <div className="mt-2 sm:mt-3 space-y-2">
           <div className="flex items-center justify-between rounded-lg border border-border px-3 py-2">
             <div>
               <p className="text-xs font-semibold text-foreground">{t("cookie.necessary")}</p>
@@ -97,7 +104,7 @@ const CookieConsentBanner = () => {
           </button>
         </div>
       ) : (
-        <div className="mt-3 flex flex-col gap-1.5">
+        <div className="mt-2 sm:mt-3 flex flex-col gap-1.5">
           <button
             onClick={() => choose(acceptAll())}
             className="w-full rounded-lg bg-[#0f766e] py-2 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#0f766e]/85 transition-colors"

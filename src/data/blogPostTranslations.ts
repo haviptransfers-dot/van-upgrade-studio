@@ -83,7 +83,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           heading: "Πότε η ιδιωτική μεταφορά Αεροδρόμιο Αθήνας – Ξενοδοχείο είναι η καλύτερη επιλογή;",
           paragraphs: [
             "Είναι η καλύτερη επιλογή όταν η άνεση και ο χρόνος αποτελούν προτεραιότητα. Ειδικά για βραδινές αφίξεις, οικογένειες με παιδιά, επισκέπτες που φτάνουν μετά από πτήση μεγάλης διάρκειας ή επαγγελματικά ταξίδια με προγραμματισμένες συναντήσεις.",
-            "Είναι επίσης έξυπνη λύση για όσους συνεχίζουν το ταξίδι τους από την Αθήνα προς το [λιμάνι του Πειραιά](https://haviptransfers.gr/piraeus-port-transfer/), τη Ραφήνα ή άλλους προορισμούς της Αττικής.",
+            "Είναι επίσης έξυπνη λύση για όσους συνεχίζουν το ταξίδι τους από την Αθήνα προς το [λιμάνι του Πειραιά](https://haviptransfers.gr/piraeus-port-transfer/) ή άλλους προορισμούς της Αττικής.",
           ],
         },
         {
@@ -174,7 +174,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           heading: "Quando il trasferimento privato Aeroporto di Atene – Hotel è la scelta migliore?",
           paragraphs: [
             "È la scelta migliore quando comfort e tempo sono una priorità. Soprattutto per arrivi serali, famiglie con bambini, ospiti che arrivano dopo un volo a lungo raggio o viaggi d'affari con incontri programmati.",
-            "È anche una soluzione intelligente per chi prosegue il viaggio da Atene verso il [porto del Pireo](https://haviptransfers.gr/piraeus-port-transfer/), Rafina o altre destinazioni dell'Attica.",
+            "È anche una soluzione intelligente per chi prosegue il viaggio da Atene verso il [porto del Pireo](https://haviptransfers.gr/piraeus-port-transfer/) o altre destinazioni dell'Attica.",
           ],
         },
         {
@@ -265,7 +265,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           heading: "¿Cuándo es el traslado privado Aeropuerto de Atenas – Hotel la mejor opción?",
           paragraphs: [
             "Es la mejor opción cuando la comodidad y el tiempo son prioritarios. Especialmente para llegadas nocturnas, familias con niños, huéspedes que llegan tras un vuelo de larga distancia o viajes de negocios con reuniones programadas.",
-            "También es una solución inteligente para quienes continúan su viaje desde Atenas hacia el [puerto de El Pireo](https://haviptransfers.gr/piraeus-port-transfer/), Rafina u otros destinos del Ática.",
+            "También es una solución inteligente para quienes continúan su viaje desde Atenas hacia el [puerto de El Pireo](https://haviptransfers.gr/piraeus-port-transfer/) u otros destinos del Ática.",
           ],
         },
         {
@@ -356,7 +356,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           heading: "Quand le transfert privé Aéroport d'Athènes – Hôtel est-il le meilleur choix ?",
           paragraphs: [
             "C'est le meilleur choix lorsque le confort et le temps sont une priorité. Surtout pour les arrivées en soirée, les familles avec enfants, les voyageurs arrivant après un vol long-courrier ou les déplacements professionnels avec des rendez-vous programmés.",
-            "C'est aussi une solution judicieuse pour ceux qui poursuivent leur voyage depuis Athènes vers le [port du Pirée](https://haviptransfers.gr/piraeus-port-transfer/), Rafina ou d'autres destinations de l'Attique.",
+            "C'est aussi une solution judicieuse pour ceux qui poursuivent leur voyage depuis Athènes vers le [port du Pirée](https://haviptransfers.gr/piraeus-port-transfer/) ou d'autres destinations de l'Attique.",
           ],
         },
         {
@@ -447,7 +447,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           heading: "Wann ist ein privater Transfer Flughafen Athen – Hotel die beste Wahl?",
           paragraphs: [
             "Er ist die beste Wahl, wenn Komfort und Zeit Priorität haben. Besonders bei Ankünften am Abend, für Familien mit Kindern, Gäste nach einem Langstreckenflug oder Geschäftsreisen mit festen Terminen.",
-            "Er ist auch eine kluge Lösung für Reisende, die von Athen aus zum [Hafen von Piräus](https://haviptransfers.gr/piraeus-port-transfer/), nach Rafina oder zu anderen Zielen in Attika weiterreisen.",
+            "Er ist auch eine kluge Lösung für Reisende, die von Athen aus zum [Hafen von Piräus](https://haviptransfers.gr/piraeus-port-transfer/) oder zu anderen Zielen in Attika weiterreisen.",
           ],
         },
         {
@@ -538,7 +538,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           heading: "متى يكون النقل الخاص من مطار أثينا إلى الفندق هو الخيار الأفضل؟",
           paragraphs: [
             "إنه الخيار الأفضل عندما تكون الراحة والوقت أولوية. خاصة للوصول في المساء، والعائلات مع الأطفال، والضيوف القادمين بعد رحلة طويلة، أو رحلات العمل ذات الاجتماعات المجدولة.",
-            "وهو أيضًا حل ذكي للضيوف الذين يواصلون رحلتهم من أثينا إلى [ميناء بيريوس](https://haviptransfers.gr/piraeus-port-transfer/) أو رافينا أو وجهات أخرى في أتيكا.",
+            "وهو أيضًا حل ذكي للضيوف الذين يواصلون رحلتهم من أثينا إلى [ميناء بيريوس](https://haviptransfers.gr/piraeus-port-transfer/) أو وجهات أخرى في أتيكا.",
           ],
         },
         {
@@ -629,7 +629,7 @@ export const blogPostTranslations: Record<string, Record<string, BlogPostTransla
           heading: "מתי הסעה פרטית מנמל התעופה אתונה – מלון היא הבחירה הטובה ביותר?",
           paragraphs: [
             "זו הבחירה הטובה ביותר כשנוחות וזמן הם בראש סדר העדיפויות. במיוחד להגעות ערב, משפחות עם ילדים, אורחים שמגיעים אחרי טיסה ארוכה, או נסיעות עסקים עם פגישות מתוכננות.",
-            "זה גם פתרון חכם לאורחים שממשיכים את מסעם מאתונה ל[נמל פיראוס](https://haviptransfers.gr/piraeus-port-transfer/), רפינה או יעדים אחרים באטיקה.",
+            "זה גם פתרון חכם לאורחים שממשיכים את מסעם מאתונה ל[נמל פיראוס](https://haviptransfers.gr/piraeus-port-transfer/) או יעדים אחרים באטיקה.",
           ],
         },
         {

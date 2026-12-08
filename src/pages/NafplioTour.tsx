@@ -267,7 +267,6 @@ const NafplioTour = () => {
                 {t("nafplioTour.cta")}
               </Button>
             </a>
-            <CancellationPolicy />
           </div>
         </section>
         <RelatedTravelLinks current={url.replace(SITE_URL, "")} />

@@ -53,9 +53,9 @@ describe("privacy policy pages", () => {
     expect(text).toContain("Έχετε επίσης δικαίωμα να υποβάλετε καταγγελία στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα, Λεωφ. Κηφισίας 1-3, 115 23 Αθήνα, www.dpa.gr, τηλ. +30 210 6475 600.");
   });
 
-  it("dates the eight brand-updated privacy URLs to December 5", () => {
+  it("dates the eight chat-policy-updated privacy URLs to December 8", () => {
     const urls = ["/privacy-policy/", ...["el", "de", "es", "fr", "it", "he", "ar"].map((l) => `/${l}/privacy-policy/`)];
-    for (const u of urls) expect((pageLastmod as Record<string, string>)[u]).toBe("2026-12-05");
+    for (const u of urls) expect((pageLastmod as Record<string, string>)[u]).toBe("2026-12-08");
   });
 });
 

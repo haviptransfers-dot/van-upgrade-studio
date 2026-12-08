@@ -17,7 +17,6 @@ import tourMeteora from "@/assets/tour-meteora.webp";
 import tourNafplio from "@/assets/tour-nafplio.webp";
 import tourSounio from "@/assets/tour-sounio.webp";
 import tourAcropolis from "@/assets/tour-acropolis.webp";
-import tourSyntagma from "@/assets/tour-syntagma.webp";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -39,7 +38,6 @@ const PrivateTours = () => {
     { src: tourDelphi, key: "delphi" },
     { src: tourSounio, key: "sounio" },
     { src: tourAcropolis, key: "acropolis" },
-    { src: tourSyntagma, key: "syntagma" },
   ];
 
   const activeName = activeTour ? t(`tours.items.${activeTour.key}.name`) : "";
@@ -87,7 +85,7 @@ const PrivateTours = () => {
                 key={tour.key}
                 variants={fadeUp}
                 custom={i}
-                className="relative overflow-hidden rounded-lg group cursor-pointer text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                className={`relative overflow-hidden rounded-lg group cursor-pointer text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-primary ${i === tours.length - 1 ? "col-span-2 md:col-span-1" : ""}`}
                 aria-label={`View details for ${name}`}
               >
                 <OptimizedImage
@@ -120,7 +118,6 @@ const PrivateTours = () => {
                 {t("tours.cta")}
               </Button>
           </a>
-          <CancellationPolicy />
         </motion.div>
       </div>
 
