@@ -44,4 +44,3 @@
 - homepageFares.ts is the sole fare source for homepage cards and calculator, so prices cannot drift.
 
 - Phone language pill stays in the header, not the menu; hero text never covers the van photo.
-- Port landing pages (Piraeus, Lavrio) reuse Index/HomeSections by routeKey with seoContent.<key>Sections/<key>Faq rendered through the shared RichText; only Lavrio forwards a non-default calculator service, so other pages keep Airport to Athens.

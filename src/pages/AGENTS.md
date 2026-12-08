@@ -1,2 +1,3 @@
 - Privacy sections store list items as paragraphs prefixed "- "; PrivacyPolicy groups them into lists, so legal text stays in locale data without markup.
 - Render the airport-to-hotel article FAQ through the shared accordion using its section records; this keeps discoverable answers and FAQPage synchronized without changing other article layouts.
+- Port landing pages (Piraeus, Lavrio) reuse Index/HomeSections by routeKey with seoContent.<key>Sections/<key>Faq rendered through the shared RichText; only Lavrio forwards a non-default calculator service, so other pages keep Airport to Athens.
