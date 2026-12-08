@@ -16,8 +16,8 @@ const SeoPage = ({ routeKey, path }: SeoPageProps) => {
   const { t, i18n } = useTranslation();
   const url = `${SITE_URL}${path}`;
   const vipTours = routeKey === "vipTours" ? vipToursCopy(i18n.language) : null;
-  const title = vipTours?.title ?? t(routeKey === "piraeus" ? "seoContent.piraeusTitle" : `seo.${routeKey}.title`);
-  const description = vipTours?.description ?? t(routeKey === "piraeus" ? "seoContent.piraeusDescription" : `seo.${routeKey}.description`);
+  const title = vipTours?.title ?? t(routeKey === "piraeus" || routeKey === "lavrio" ? `seoContent.${routeKey}Title` : `seo.${routeKey}.title`);
+  const description = vipTours?.description ?? t(routeKey === "piraeus" || routeKey === "lavrio" ? `seoContent.${routeKey}Description` : `seo.${routeKey}.description`);
   return (
     <>
       <ServiceStructuredData path={path} />

@@ -77,7 +77,7 @@ describe("unchanged calculator fares and customer-initiated email drafts", () =>
 
   for (const [lang, locale] of Object.entries(locales)) {
     it(`${lang}: every calculator defaults to Airport to Athens`, async () => {
-      await calculator(lang as keyof typeof locales, { initialService: "athens_to_port" });
+      await calculator(lang as keyof typeof locales);
       expect(screen.getByText("€85")).toBeInTheDocument();
       const email = new URL(screen.getByRole("link", { name: locale.calc.bookEmail }).getAttribute("href") ?? "");
       expect(email.searchParams.get("subject")).toBe(`${locale.calc.email.subject}: ${locale.calc.services.airport_to_athens}`);

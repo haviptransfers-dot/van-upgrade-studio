@@ -39,6 +39,7 @@ type ServicePage = {
 export const servicePages: ServicePage[] = [
   { path: "/airport-transfer-athens", name: "Athens Airport Private Transfer", type: "Private airport transfer", areas: ["Athens", "Athens International Airport"], prices: [85, 100], tiered: true, offerNames: ["From €85", "€100 for 5–7 passengers"] },
   { path: "/piraeus-port-transfer", name: "Piraeus Port Private Transfer", type: "Private port transfer", areas: ["Athens", "Piraeus"], prices: [55, 100], tiered: false, offerNames: ["Athens ↔ Piraeus Port", "Athens Airport ↔ Piraeus Port"], arrangedBy: "H&A Tours EE" },
+  { path: "/lavrio-port-transfer", name: "Lavrio Port Private Transfer", type: "Private port transfer", areas: ["Athens", "Lavrio", "Piraeus", "Athens International Airport"], prices: [120, 130, 95], tiered: false, offerNames: ["Lavrio Port ↔ Athens: from €120 (€130 for 5–7 passengers)", "Lavrio Port ↔ Piraeus: from €130 (€140 for 5–7 passengers)", "Athens Airport ↔ Lavrio Port: from €95 (€105 for 5–7 passengers)"] },
   { path: "/athens-city-tour", name: "Athens City Private Tour", type: "Private sightseeing tour", areas: ["Athens"], prices: [180], tiered: false },
   { path: "/cape-sounion-tour", name: "Cape Sounion Private Tour", type: "Private sightseeing tour", areas: ["Athens", "Cape Sounion", "Athens Riviera"], prices: [350], tiered: false },
   { path: "/delphi-private-tour", name: "Delphi Private Tour from Athens", type: "Private sightseeing tour", areas: ["Athens", "Delphi", "Arachova"], prices: [500], tiered: false },
@@ -53,7 +54,7 @@ export function structuredDataForPath(path: string, includeOrganization = true, 
   const places = page.areas.map((name) => ({ "@type": "Place", name }));
   const offers = page.prices.map((price, index) => ({
     "@type": "Offer", price, priceCurrency: "EUR", url,
-    name: localizedOfferNames?.[index] ?? page.offerNames?.[index] ?? (page.tiered ? `${index === 0 ? "1–4" : "5–7"} passengers — base daytime fare` : "Private vehicle — base daytime price"),
+    name: localizedOfferNames?.[index] ?? page.offerNames?.[index] ?? (page.tiered ? "Base daytime fare" : "Private vehicle — base daytime price"),
     seller: { "@id": organization["@id"] },
   }));
   return {

@@ -46,7 +46,7 @@ const fadeUp = {
   }),
 };
 
-export default function HomeSections({ port = false, home = false }: { port?: boolean; home?: boolean }) {
+export default function HomeSections({ port = false, lavrio = false, home = false }: { port?: boolean; lavrio?: boolean; home?: boolean }) {
   const { t } = useTranslation();
   const homeExtra = useHomeExtra(home);
   const whatsappUrl = "https://wa.me/306949393700";
@@ -72,7 +72,7 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
 
   return <>
       {/* Services */}
-      <DeferredSection anchor="calculator"><PriceCalculator key={port ? "port" : "home"} initialService={port ? "athens_to_port" : "airport_to_athens"} home={home} /></DeferredSection>
+      <DeferredSection anchor="calculator"><PriceCalculator key={lavrio ? "lavrio" : port ? "port" : "home"} initialService={lavrio ? "lavrio_to_athens" : "airport_to_athens"} home={home} /></DeferredSection>
       <section id="services" className="home-services relative py-16 md:py-24 px-4 overflow-hidden bg-card/70 backdrop-blur-sm">
         <DeferredBackground src={bgServices} className="absolute inset-0 bg-cover bg-center md:bg-fixed opacity-10" />
         <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-transparent to-background/40" aria-hidden="true" />
@@ -96,8 +96,8 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
         </div>
       </section>
 
-      <ServiceContent port={port} home={home} />
-      <RelatedTravelLinks piraeus={port} hub={home} />
+      <ServiceContent port={port} lavrio={lavrio} home={home} />
+      <RelatedTravelLinks piraeus={port} lavrio={lavrio} hub={home} />
       {homeExtra?.sections && <HomeExtraSections sections={homeExtra.sections} />}
 
       <DeferredSection placeholderClass="h-[60vh] min-h-[440px] md:h-screen"><PhotoWall /></DeferredSection>
@@ -132,7 +132,7 @@ export default function HomeSections({ port = false, home = false }: { port?: bo
       <DeferredSection anchor="gallery" placeholderClass="min-h-[1100px]"><Gallery home={home} /></DeferredSection>
       <DeferredSection placeholderClass="min-h-[100px]"><PaymentMethods /></DeferredSection>
       <DeferredSection><ReviewsComponent /></DeferredSection>
-      {!port && <DeferredSection><FAQ home={home} /></DeferredSection>}
+      {!port && !lavrio && <DeferredSection><FAQ home={home} /></DeferredSection>}
 
       {/* Why Choose Us */}
       <section id="about" className="relative py-16 md:py-24 px-4 overflow-hidden">

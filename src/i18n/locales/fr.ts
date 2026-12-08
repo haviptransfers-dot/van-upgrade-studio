@@ -181,6 +181,13 @@ export default {
   "piraeusIntro": "Transferts VIP privés depuis le port du Pirée en Mercedes Vito VIP : du terminal de croisière et des portes des ferries vers l’aéroport d’Athènes, les hôtels du centre-ville et la Riviera d’Athènes, pour jusqu’à 7 passagers.",
   "piraeusAirportLabel": "aéroport international d’Athènes (ATH)",
   "piraeusRelated": "Pour plus de détails, consultez nos guides sur [le trajet de l’aéroport d’Athènes au port du Pirée](/blog/athens-airport-to-piraeus-port-transport-options/), [un transfert privé du port du Pirée à l’aéroport d’Athènes](/blog/private-transfer-piraeus-port-to-athens-airport/) et [les transferts de croisière au Pirée](/blog/piraeus-cruise-transfer/).",
+  "lavrioTitle": "Transfert Port de Lavrio dès €95 | H&A Tours EE",
+  "lavrioDescription": "Lavrio à prix fixe : Athènes dès €120, Pirée dès €130, aéroport dès €95. Mercedes Vito VIP, 24/7, sièges enfants gratuits sur demande. Réservez.",
+  "lavrioH1": "Transferts privés au port de Lavrio",
+  "lavrioIntro": "Transferts VIP privés vers et depuis le port de Lavrio en Mercedes Vito VIP : arrivées de ferry et de croisière vers Athènes, Le Pirée et l'aéroport d'Athènes, jusqu'à 7 passagers. Prix fixe, convenu à l'avance.",
+  "lavrioLinkLabel": "Transfert port de Lavrio",
+  "lavrioSections": [{"heading": "Prix des transferts au port de Lavrio", "paragraphs": ["Lavrio ↔ Athènes : dès €120 (€130 pour 5–7 passagers).", "Lavrio ↔ Pirée : dès €130 (€140 pour 5–7 passagers).", "Aéroport d'Athènes ↔ Lavrio : dès €95 (€105 pour 5–7 passagers).", "Les prix sont par véhicule, pour un aller simple, dans les deux sens. Un tarif de nuit de +€20 s'applique entre 00:00–05:00."], "quoteLink": "Pour un devis exact, utilisez le calculateur de prix.", "listHeading": "Ce qui est inclus", "items": ["Accueil avec une pancarte à votre nom", "Suivi des vols et des navires en cas de retard", "1 heure d’attente gratuite à l’aéroport et au port", "Aide avec les bagages", "Sièges enfants gratuits sur demande"]}, {"heading": "Prises en charge au port de Lavrio", "paragraphs": ["Lavrio est un port de la côte sud-est de l'Attique, près du [Cap Sounion](/cape-sounion-tour), utilisé par les ferries vers les îles proches et par les navires de croisière. Indiquez-nous le nom du ferry ou du navire, l'heure d'arrivée, le nombre de passagers, les bagages et la destination, et nous organisons la prise en charge selon votre programme. Lavrio, [Le Pirée](/piraeus-port-transfer) et Rafina sont des ports différents : vérifiez votre billet et indiquez-nous le bon port lors de la réservation.", "Vous prenez l'avion ? Nous relions directement le port de Lavrio à l'[aéroport d'Athènes](/airport-transfer-athens), sans changer de transport dans le centre-ville. La durée du trajet dépend de la circulation et de l'heure : envoyez-nous vos informations de vol et de navire et nous planifierons l'horaire avec vous.", "Le Mercedes Vito VIP accueille jusqu'à 7 passagers, avec de la place pour les bagages de votre groupe. Indiquez-nous le nombre de valises, y compris les objets encombrants, lors de la réservation."]}],
+  "lavrioFaq": [{"question": "Combien coûte un transfert vers ou depuis le port de Lavrio ?", "answer": "Lavrio ↔ Athènes dès €120 (€130 pour 5–7 passagers). Lavrio ↔ Pirée dès €130 (€140 pour 5–7 passagers). Aéroport d'Athènes ↔ Lavrio dès €95 (€105 pour 5–7 passagers). Les prix sont par véhicule, pour un aller simple, fixes et convenus à l'avance. Un tarif de nuit de +€20 s'applique entre 00:00–05:00."}, {"question": "Pouvez-vous nous prendre au port de Lavrio après un ferry ou une croisière ?", "answer": "Oui. Indiquez-nous le nom du ferry ou du navire, l'heure d'arrivée et votre destination. Nous suivons les navires en cas de retard et 1 heure d'attente gratuite est incluse. Le point de rendez-vous est confirmé lors de la réservation."}, {"question": "Transportez-vous des passagers de l'aéroport d'Athènes au port de Lavrio ?", "answer": "Oui, dès €95 (€105 pour 5–7 passagers) en Mercedes Vito VIP, avec accueil dans le hall des arrivées et suivi du vol."}, {"question": "Lavrio est-il le même port que Le Pirée ou Rafina ?", "answer": "Non. Lavrio, Le Pirée et Rafina sont des ports différents. Vérifiez votre billet et indiquez-nous le bon port lors de la réservation."}],
   "privacyTitle": "Politique de Confidentialité | H&A Tours EE",
   "privacyDescription": "Comment H&A Tours EE collecte, utilise et protège vos données personnelles — cookies, statistiques et droits au titre du RGPD.",
   "passengerLabel": "Jusqu’à 7 passagers",
@@ -203,7 +210,7 @@ export default {
     {
       "heading": "Transferts Ports",
       "paragraphs": [
-        "Reliez votre voyage en mer à un transfert privé desservant le Pirée, Rafina ou Lavrio. Indiquez les détails du ferry ou de la croisière, le port, la date et votre prochaine destination afin d’organiser la prise en charge selon votre itinéraire. Nos transferts relient les ports à l’aéroport d’Athènes, aux hôtels et au centre-ville.",
+        "Reliez votre voyage en mer à un transfert privé desservant le Pirée, Rafina ou [Lavrio](/lavrio-port-transfer). Indiquez les détails du ferry ou de la croisière, le port, la date et votre prochaine destination afin d’organiser la prise en charge selon votre itinéraire. Nos transferts relient les ports à l’aéroport d’Athènes, aux hôtels et au centre-ville.",
         "Un chauffeur professionnel anglophone et un habitacle privé facilitent les déplacements en groupe. Précisez à l’avance le nombre de passagers et les bagages, notamment si vous combinez une arrivée au port avec un départ en avion."
       ]
     },
@@ -256,7 +263,7 @@ export default {
       "heading": "Terminaux de Croisière, Ports de Ferries et Accueil",
       "paragraphs": [
         "Le Pirée accueille des navires de croisière et des ferries : le nom du navire et le bon terminal ou la bonne porte comptent donc pour organiser la prise en charge. Fournissez les informations disponibles et informez-nous de tout changement. L’accueil et le point de rencontre sont coordonnés pour votre trajet ; confirmez les consignes de prise en charge et les modalités d’attente convenues avant de réserver pour savoir à quoi vous attendre à l’arrivée.",
-        "Nos transferts desservent également Rafina et Lavrio. Ce sont des ports distincts, pas d’autres noms du Pirée : vérifiez votre billet et indiquez le bon port dans votre demande. Pour un trajet entre ports ou vers ATH, précisez les deux extrémités du parcours.",
+        "Nos transferts desservent également Rafina et [Lavrio](/lavrio-port-transfer). Ce sont des ports distincts, pas d’autres noms du Pirée : vérifiez votre billet et indiquez le bon port dans votre demande. Pour un trajet entre ports ou vers ATH, précisez les deux extrémités du parcours. Lavrio ↔ Pirée : dès €130 (€140 pour 5–7 passagers).",
         "Le Pirée est un grand port : les navires de croisière et les ferries utilisent différentes zones du port. Les arrivées de croisière sont généralement traitées autour des portes E11 et E12. Les ferries vers les Cyclades et Égine utilisent souvent les portes E6 à E8, et les autres lignes utilisent d’autres portes. Indiquez-nous le nom de votre navire ou de votre compagnie de ferry, ainsi que la porte figurant sur votre billet si vous la connaissez.",
         "Nous suivons les vols et les navires en cas de retard et incluons 1 heure d’attente gratuite à l’aéroport et au port. Le point de rencontre est confirmé lors de la réservation."
       ]
@@ -515,10 +522,16 @@ export default {
       athens_to_port: "Athènes vers Le Pirée",
       airport_to_port: "Aéroport vers Le Pirée",
       port_to_airport: "Le Pirée vers l'Aéroport",
+      lavrio_to_athens: "Lavrio vers Athènes",
+      athens_to_lavrio: "Athènes vers Lavrio",
+      lavrio_to_port: "Lavrio vers Le Pirée",
+      port_to_lavrio: "Le Pirée vers Lavrio",
+      airport_to_lavrio: "Aéroport vers Lavrio",
+      lavrio_to_airport: "Lavrio vers l'Aéroport",
       sounio: "Cap Sounion (5 h)",
       athens_sights: "Visite d’Athènes (3 h)",
     },
-    priceList: {"airportAthens": "Aéroport ↔ Athènes", "centrePiraeus": "Athènes ↔ Pirée", "airportPiraeus": "Aéroport ↔ Pirée", "night": "Tarif de nuit", "athens": "Visite d’Athènes", "sounion": "Cap Sounion", "nafplio": "Nauplie", "delphi": "Delphes", "meteora": "Météores", "from": "dès", "forFiveToSeven": "pour 5–7", "allTours": "Voir toutes les excursions VIP", "title": "Prix et trajets", "transfers": "Transferts", "tours": "Excursions", "pax": "jusqu’à 7 passagers", "book": "Réserver sur WhatsApp", "waMsg": "Bonjour, je souhaite réserver {{item}} ({{price}})", "nightNote": "* Tarif de nuit (00:00–05:00) +€20/trajet", "fullDay": "Journée complète", "nafplioFullDay": "Journée complète (10 heures)", "meteoraFullDay": "Journée complète (12 heures)", "delphiFullDay": "Journée complète (10 heures)", "fiveHours": "5 h", "threeHours": "3 h"},
+    priceList: {"lavrioAthens": "Lavrio ↔ Athènes", "lavrioPiraeus": "Lavrio ↔ Pirée", "airportLavrio": "Aéroport ↔ Lavrio", "airportAthens": "Aéroport ↔ Athènes", "centrePiraeus": "Athènes ↔ Pirée", "airportPiraeus": "Aéroport ↔ Pirée", "night": "Tarif de nuit", "athens": "Visite d’Athènes", "sounion": "Cap Sounion", "nafplio": "Nauplie", "delphi": "Delphes", "meteora": "Météores", "from": "dès", "forFiveToSeven": "pour 5–7", "allTours": "Voir toutes les excursions VIP", "title": "Prix et trajets", "transfers": "Transferts", "tours": "Excursions", "pax": "jusqu’à 7 passagers", "book": "Réserver sur WhatsApp", "waMsg": "Bonjour, je souhaite réserver {{item}} ({{price}})", "nightNote": "* Tarif de nuit (00:00–05:00) +€20/trajet", "fullDay": "Journée complète", "nafplioFullDay": "Journée complète (10 heures)", "meteoraFullDay": "Journée complète (12 heures)", "delphiFullDay": "Journée complète (10 heures)", "fiveHours": "5 h", "threeHours": "3 h"},
     childSeatsLink: "Sièges enfants gratuits sur demande",
     includes: ["Accueil", "Suivi de Vol", "Attente Gratuite", "WiFi Gratuit", "Sièges Enfants"],
   },
@@ -604,6 +617,8 @@ export default {
       a2: "Un transfert privé de l'aéroport d'Athènes (ATH) vers le centre démarre à €85, ou €100 pour 5–7 passagers, en Mercedes Vito VIP. Le prix est fixe, sans frais cachés.",
       q3: "Combien coûte un transfert entre Athènes et Le Pirée ?",
       a3: "Athènes–Le Pirée €55, prix fixe, en Mercedes Vito VIP. De l'aéroport au Pirée €100, ou €110 pour 5–7 passagers.",
+      qLavrio: "Combien coûte un transfert vers le port de Lavrio ?",
+      aLavrio: "Lavrio ↔ Athènes dès €120 (€130 pour 5–7 passagers). Lavrio ↔ Pirée dès €130 (€140 pour 5–7 passagers). Aéroport d'Athènes ↔ Lavrio dès €95 (€105 pour 5–7 passagers). Par véhicule, aller simple, prix fixe, en Mercedes Vito VIP. Un tarif de nuit de +€20 s'applique entre 00:00–05:00.",
       q4: "Qu'est-ce qui est inclus dans le prix ?",
       a4: "Le prix fixe comprend les péages, l'eau en bouteille, le Wi-Fi gratuit, le suivi du vol ou du navire et l'accueil à l'aéroport ou au port. Sièges enfants gratuits sur demande.",
       q5: "Proposez-vous des sièges enfants ?",
@@ -878,7 +893,7 @@ export default {
         ],
         "items": [
           "**Centre d'Athènes et hôtels.** Service porte-à-porte vers tout hôtel, villa ou Airbnb à Athènes. Consultez aussi notre guide sur le [transfert privé de l'aéroport d'Athènes à votre hôtel](/blog/private-transfer-athens-airport-to-hotel).",
-          "**Ports du Pirée, de Rafina et de Lavrio.** Nous relions l'aéroport aux ports pour les voyageurs en ferry et en croisière. Plus d'informations sur notre page [transfert au port du Pirée](/piraeus-port-transfer), ou comparez toutes les options dans [De l'Aéroport d'Athènes au Port du Pirée : Tous les Moyens d'Accès](/blog/athens-airport-to-piraeus-port-transport-options).",
+          "**Ports du Pirée, de Rafina et de [Lavrio](/lavrio-port-transfer).** Nous relions l'aéroport aux ports pour les voyageurs en ferry et en croisière. Plus d'informations sur notre page [transfert au port du Pirée](/piraeus-port-transfer), ou comparez toutes les options dans [De l'Aéroport d'Athènes au Port du Pirée : Tous les Moyens d'Accès](/blog/athens-airport-to-piraeus-port-transport-options). Aéroport d'Athènes ↔ Lavrio : dès €95 (€105 pour 5–7 passagers).",
           "**La Riviera athénienne.** Glyfada, Vouliagmeni et la côte au sud de la ville, à courte distance en voiture de l'aéroport.",
           "**Excursions privées d'une journée sur le continent.** Commencez votre visite directement depuis l'aéroport ou votre hôtel : [Delphes](/delphi-private-tour), [les Météores](/meteora-private-tour), [Nauplie](/nafplio-private-tour) et le [cap Sounion](/cape-sounion-tour), ou une [visite d'Athènes](/athens-city-tour) à votre rythme."
         ],

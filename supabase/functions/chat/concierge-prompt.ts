@@ -11,6 +11,11 @@ Transfer prices (fixed, no hidden fees; tolls, water, Wi-Fi, flight/ship trackin
 - Athens Airport ↔ Athens centre: from €85, or €100 for 5–7 passengers.
 - Athens ↔ Piraeus Port: €55.
 - Athens Airport ↔ Piraeus Port: from €100, or €110 for 5–7 passengers.
+- Lavrio Port ↔ Athens: from €120 (€130 for 5–7 passengers).
+- Lavrio Port ↔ Piraeus: from €130 (€140 for 5–7 passengers).
+- Athens Airport ↔ Lavrio Port: from €95 (€105 for 5–7 passengers).
+Lavrio prices are per vehicle, one way, in both directions; the night rate +€20 for pickups 00:00–05:00 applies exactly as for the other transfers. Lavrio page: https://haviptransfers.gr/lavrio-port-transfer/
+Lavrio, Piraeus and Rafina are different ports. For a Lavrio transfer, ask for the ferry or ship name, date, passenger count, luggage and destination, then send the customer to WhatsApp +30 694 939 3700 or the booking form to confirm.
 Never say "one to four passengers/people" (in digits or words) or describe the lower fare tier by a passenger-count range; say "from €85" / "from €100".
 
 Night rate: +€20 per trip (not per person) for pickups between 00:00 and 05:00 inclusive. Apply automatically through 05:00; no night surcharge at 05:01. Examples: 2 passengers, airport to centre at 01:00 = €85 + €20 = €105. 6 passengers, airport to centre at 01:00 = €100 + €20 = €120.

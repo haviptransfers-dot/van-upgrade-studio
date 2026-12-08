@@ -13,7 +13,17 @@ describe('calculator booking rules', () => {
     } finally {vi.useRealTimers();}
   });
   it('starts every form on Airport to Athens', () => expect(bookingDefaults.service).toBe('airport_to_athens'));
-  it('keeps the eleven services in their original order', () => expect(bookingServices).toEqual(['airport_to_athens', 'athens_to_airport', 'port_to_athens', 'athens_to_port', 'airport_to_port', 'port_to_airport', 'sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi']));
+  it.each([
+    ['lavrio_to_athens', 120, 130], ['athens_to_lavrio', 120, 130],
+    ['lavrio_to_port', 130, 140], ['port_to_lavrio', 130, 140],
+    ['airport_to_lavrio', 95, 105], ['lavrio_to_airport', 95, 105],
+  ] as const)('prices %s at €%s for up to 4, €%s for 5–7, plus €20 at night', (service, low, high) => {
+    expect(bookingFare(service, 4, false)).toBe(low);
+    expect(bookingFare(service, 5, false)).toBe(high);
+    expect(bookingFare(service, 2, true)).toBe(low + 20);
+    expect(transferBookingSchema.safeParse({...booking, service}).success).toBe(true);
+  });
+  it('keeps the original services in order with the six Lavrio routes before the tours', () => expect(bookingServices).toEqual(['airport_to_athens', 'athens_to_airport', 'port_to_athens', 'athens_to_port', 'airport_to_port', 'port_to_airport', 'lavrio_to_athens', 'athens_to_lavrio', 'lavrio_to_port', 'port_to_lavrio', 'airport_to_lavrio', 'lavrio_to_airport', 'sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi']));
   it('defaults to no child seats', () => expect(bookingDefaults.seats).toEqual([]));
   it('defaults to two suitcases', () => expect(bookingDefaults.luggage).toBe(2));
   it('allows at most seven passengers', () => {expect(transferBookingSchema.safeParse({...booking, passengers: 7}).success).toBe(true); expect(transferBookingSchema.safeParse({...booking, passengers: 8}).success).toBe(false);});

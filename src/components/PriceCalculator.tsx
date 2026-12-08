@@ -7,7 +7,7 @@ import { homepageFares } from "@/data/homepageFares";
 import { VIP_TOURS_PATH } from "@/lib/vipToursLink";
 import type { BookingService } from "@/lib/transferBooking";
 
-const PriceCalculator = ({hideChildSeats = false, home = false}: {hideChildSeats?: boolean; initialService?: BookingService; home?: boolean}) => {
+const PriceCalculator = ({hideChildSeats = false, initialService, home = false}: {hideChildSeats?: boolean; initialService?: BookingService; home?: boolean}) => {
   const {t, i18n} = useTranslation();
   return (<section id="calculator" className="py-8 md:py-10 px-4 bg-card">
     <div className="container px-0 md:px-6 mx-auto max-w-4xl">
@@ -15,7 +15,7 @@ const PriceCalculator = ({hideChildSeats = false, home = false}: {hideChildSeats
         <p className="text-primary uppercase tracking-[0.2em] text-xs mb-3">{t("calc.eyebrow")}</p>
         <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold">{t("calc.title1")} <span className="text-primary">{t("calc.title2")}</span></h2>
       </header>
-      <TransferBookingForm hideChildSeats={hideChildSeats} />
+      <TransferBookingForm hideChildSeats={hideChildSeats} initialService={initialService} />
         {home && <div data-homepage-fares className="mt-8">
           <h2 className="font-display text-2xl md:text-3xl font-bold text-center mb-2">{t("calc.priceList.title")}</h2>
           <p className="mb-5 text-center text-xs text-muted-foreground">Mercedes Vito VIP • {t("calc.priceList.pax")} • <a href={linkPath("/child-seats", i18n.language)} className="text-primary underline underline-offset-2">{t("calc.childSeatsLink")}</a></p>

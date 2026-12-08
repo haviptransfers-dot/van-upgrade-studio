@@ -181,6 +181,13 @@ export default {
   "piraeusIntro": "Private VIP-Transfers vom Hafen Piräus im Mercedes Vito VIP: vom Kreuzfahrtterminal und den Fährtoren zum Flughafen Athen, zu Hotels im Stadtzentrum und an die Athener Riviera, für bis zu 7 Fahrgäste.",
   "piraeusAirportLabel": "internationalen Flughafen Athen (ATH)",
   "piraeusRelated": "Weitere Einzelheiten finden Sie in unseren Ratgebern über [die Verbindung vom Flughafen Athen zum Hafen Piräus](/blog/athens-airport-to-piraeus-port-transport-options/), [einen privaten Transfer vom Hafen Piräus zum Flughafen Athen](/blog/private-transfer-piraeus-port-to-athens-airport/) und [Kreuzfahrttransfers in Piräus](/blog/piraeus-cruise-transfer/).",
+  "lavrioTitle": "Transfer Hafen Lavrio ab €95 | H&A Tours EE",
+  "lavrioDescription": "Lavrio zum Festpreis: Athen ab €120, Piräus ab €130, Flughafen ab €95. Mercedes Vito VIP, 24/7, kostenlose Kindersitze auf Anfrage. Jetzt buchen.",
+  "lavrioH1": "Private Transfers am Hafen Lavrio",
+  "lavrioIntro": "Private VIP-Transfers zum und vom Hafen Lavrio im Mercedes Vito VIP: Fähr- und Kreuzfahrtankünfte nach Athen, Piräus und zum Flughafen Athen, für bis zu 7 Passagiere. Festpreis, im Voraus vereinbart.",
+  "lavrioLinkLabel": "Transfer Hafen Lavrio",
+  "lavrioSections": [{"heading": "Preise für Transfers am Hafen Lavrio", "paragraphs": ["Lavrio ↔ Athen: ab €120 (€130 für 5–7 Passagiere).", "Lavrio ↔ Piräus: ab €130 (€140 für 5–7 Passagiere).", "Flughafen Athen ↔ Lavrio: ab €95 (€105 für 5–7 Passagiere).", "Die Preise gelten pro Fahrzeug, pro Strecke und in beide Richtungen. Zwischen 00:00–05:00 gilt ein Nachttarif von +€20."], "quoteLink": "Für ein genaues Angebot nutzen Sie den Preisrechner.", "listHeading": "Was ist inklusive", "items": ["Persönlicher Empfang mit einem Schild mit Ihrem Namen", "Flug- und Schiffsüberwachung bei Verspätungen", "1 Stunde kostenloses Warten am Flughafen und am Hafen", "Hilfe mit dem Gepäck", "Kostenlose Kindersitze auf Anfrage"]}, {"heading": "Abholung am Hafen Lavrio", "paragraphs": ["Lavrio ist ein Hafen an der Südostküste Attikas, nahe [Kap Sounion](/cape-sounion-tour), der von Fähren zu den nahen Inseln und von Kreuzfahrtschiffen genutzt wird. Nennen Sie uns den Namen der Fähre oder des Schiffs, die Ankunftszeit, die Zahl der Passagiere, das Gepäck und Ihr Ziel, und wir planen die Abholung nach Ihrem Zeitplan. Lavrio, [Piräus](/piraeus-port-transfer) und Rafina sind verschiedene Häfen. Prüfen Sie daher Ihr Ticket und nennen Sie uns bei der Buchung den richtigen Hafen.", "Sie fliegen an oder ab? Wir verbinden den Hafen Lavrio direkt mit dem [Flughafen Athen](/airport-transfer-athens), ohne Umsteigen im Stadtzentrum. Die Fahrzeit hängt vom Verkehr und von der Tageszeit ab. Teilen Sie uns Ihre Flug- und Schiffsdaten mit, und wir planen die Zeiten gemeinsam mit Ihnen.", "Der Mercedes Vito VIP bietet Platz für bis zu 7 Passagiere und das Gepäck Ihrer Gruppe. Sagen Sie uns bei der Buchung, wie viele Koffer Sie haben, auch sperrige Gegenstände."]}],
+  "lavrioFaq": [{"question": "Was kostet ein Transfer zum oder vom Hafen Lavrio?", "answer": "Lavrio ↔ Athen ab €120 (€130 für 5–7 Passagiere). Lavrio ↔ Piräus ab €130 (€140 für 5–7 Passagiere). Flughafen Athen ↔ Lavrio ab €95 (€105 für 5–7 Passagiere). Die Preise gelten pro Fahrzeug und Strecke, fest und im Voraus vereinbart. Zwischen 00:00–05:00 gilt ein Nachttarif von +€20."}, {"question": "Können Sie uns nach einer Fähre oder Kreuzfahrt am Hafen Lavrio abholen?", "answer": "Ja. Nennen Sie uns den Namen der Fähre oder des Schiffs, die Ankunftszeit und Ihr Ziel. Wir verfolgen Schiffe auf Verspätungen und 1 Stunde kostenlose Wartezeit ist inbegriffen. Der Treffpunkt wird bei der Buchung bestätigt."}, {"question": "Fahren Sie Passagiere vom Flughafen Athen zum Hafen Lavrio?", "answer": "Ja, ab €95 (€105 für 5–7 Passagiere) im Mercedes Vito VIP, mit Empfang in der Ankunftshalle und Flugüberwachung."}, {"question": "Ist Lavrio derselbe Hafen wie Piräus oder Rafina?", "answer": "Nein. Lavrio, Piräus und Rafina sind verschiedene Häfen. Prüfen Sie Ihr Ticket und nennen Sie uns bei der Buchung den richtigen Hafen."}],
   "privacyTitle": "Datenschutzerklärung | H&A Tours EE",
   "privacyDescription": "Wie H&A Tours EE Ihre personenbezogenen Daten erhebt, nutzt und schützt — Cookies, Analysen und Ihre Rechte nach der DSGVO.",
   "passengerLabel": "Bis zu 7 Fahrgäste",
@@ -203,7 +210,7 @@ export default {
     {
       "heading": "Hafentransfers",
       "paragraphs": [
-        "Verbinden Sie Ihre Seereise mit einem privaten Transfer nach oder von Piräus, Rafina oder Lavrio. Teilen Sie uns Fähren- oder Kreuzfahrtdetails, Hafen, Datum und Weiterreiseziel mit, damit die Abholung auf Ihre Reise abgestimmt werden kann. Unsere Transfers verbinden die Häfen mit dem Flughafen Athen, Hotels und dem Stadtzentrum.",
+        "Verbinden Sie Ihre Seereise mit einem privaten Transfer nach oder von Piräus, Rafina oder [Lavrio](/lavrio-port-transfer). Teilen Sie uns Fähren- oder Kreuzfahrtdetails, Hafen, Datum und Weiterreiseziel mit, damit die Abholung auf Ihre Reise abgestimmt werden kann. Unsere Transfers verbinden die Häfen mit dem Flughafen Athen, Hotels und dem Stadtzentrum.",
         "Ein professioneller englischsprachiger Fahrer und eine private Kabine erleichtern das gemeinsame Reisen. Bitte nennen Sie Fahrgastzahl und Gepäck im Voraus, besonders wenn Sie eine Hafenabholung mit einem Abflug verbinden."
       ]
     },
@@ -256,7 +263,7 @@ export default {
       "heading": "Kreuzfahrtterminals, Fährhäfen und persönlicher Empfang",
       "paragraphs": [
         "Piräus bedient Kreuzfahrtschiffe und Fähren. Deshalb sind der Schiffsname und das richtige Terminal oder Tor für die Abholung wichtig. Teilen Sie uns die verfügbaren Angaben mit und informieren Sie uns bei Änderungen. Persönlicher Empfang und Treffpunkt werden für Ihre Fahrt abgestimmt. Bestätigen Sie die Abholhinweise und die vereinbarten Wartebedingungen vor der Buchung, damit Sie wissen, was Sie bei der Ankunft erwartet.",
-        "Unsere Hafentransfers bedienen auch Rafina und Lavrio. Dies sind eigenständige Häfen und keine anderen Namen für Piräus. Prüfen Sie daher Ihr Ticket und nennen Sie den richtigen Hafen in Ihrer Anfrage. Bei einer Fahrt zwischen Häfen oder weiter zum ATH geben Sie beide Endpunkte an.",
+        "Unsere Hafentransfers bedienen auch Rafina und [Lavrio](/lavrio-port-transfer). Dies sind eigenständige Häfen und keine anderen Namen für Piräus. Prüfen Sie daher Ihr Ticket und nennen Sie den richtigen Hafen in Ihrer Anfrage. Bei einer Fahrt zwischen Häfen oder weiter zum ATH geben Sie beide Endpunkte an. Lavrio ↔ Piräus: ab €130 (€140 für 5–7 Passagiere).",
         "Piräus ist ein großer Hafen: Kreuzfahrtschiffe und Fähren nutzen unterschiedliche Bereiche des Hafens. Kreuzfahrtankünfte werden üblicherweise an den Toren E11 und E12 abgewickelt. Fähren zu den Kykladen und nach Aegina nutzen häufig die Tore E6 bis E8; andere Verbindungen nutzen andere Tore. Nennen Sie uns den Namen Ihres Schiffes oder der Fährgesellschaft sowie das Tor auf Ihrem Ticket, falls Sie es kennen.",
         "Wir überwachen sowohl Flüge als auch Schiffe auf Verspätungen und schließen 1 Stunde kostenloses Warten am Flughafen und am Hafen ein. Der Treffpunkt wird bei der Buchung bestätigt."
       ]
@@ -515,10 +522,16 @@ export default {
       athens_to_port: "Athen nach Piräus",
       airport_to_port: "Flughafen nach Piräus",
       port_to_airport: "Piräus zum Flughafen",
+      lavrio_to_athens: "Lavrio nach Athen",
+      athens_to_lavrio: "Athen nach Lavrio",
+      lavrio_to_port: "Lavrio nach Piräus",
+      port_to_lavrio: "Piräus nach Lavrio",
+      airport_to_lavrio: "Flughafen nach Lavrio",
+      lavrio_to_airport: "Lavrio zum Flughafen",
       sounio: "Kap Sounion (5 Std.)",
       athens_sights: "Stadttour Athen (3 Std.)",
     },
-    priceList: {"airportAthens": "Flughafen ↔ Athen", "centrePiraeus": "Athen ↔ Piräus", "airportPiraeus": "Flughafen ↔ Piräus", "night": "Nachttarif", "athens": "Stadttour Athen", "sounion": "Kap Sounion", "nafplio": "Nafplio", "delphi": "Delphi", "meteora": "Meteora", "from": "ab", "forFiveToSeven": "für 5–7", "allTours": "Alle VIP-Touren ansehen", "title": "Preise & Strecken", "transfers": "Transfers", "tours": "Touren", "pax": "bis zu 7 Fahrgäste", "book": "Über WhatsApp buchen", "waMsg": "Hallo, ich möchte {{item}} ({{price}}) buchen", "nightNote": "* Nachttarif (00:00–05:00) +€20/Fahrt", "fullDay": "Ganztägig", "nafplioFullDay": "Ganztägig (10 Stunden)", "meteoraFullDay": "Ganztägig (12 Stunden)", "delphiFullDay": "Ganztägig (10 Stunden)", "fiveHours": "5 Std.", "threeHours": "3 Std."},
+    priceList: {"lavrioAthens": "Lavrio ↔ Athen", "lavrioPiraeus": "Lavrio ↔ Piräus", "airportLavrio": "Flughafen ↔ Lavrio", "airportAthens": "Flughafen ↔ Athen", "centrePiraeus": "Athen ↔ Piräus", "airportPiraeus": "Flughafen ↔ Piräus", "night": "Nachttarif", "athens": "Stadttour Athen", "sounion": "Kap Sounion", "nafplio": "Nafplio", "delphi": "Delphi", "meteora": "Meteora", "from": "ab", "forFiveToSeven": "für 5–7", "allTours": "Alle VIP-Touren ansehen", "title": "Preise & Strecken", "transfers": "Transfers", "tours": "Touren", "pax": "bis zu 7 Fahrgäste", "book": "Über WhatsApp buchen", "waMsg": "Hallo, ich möchte {{item}} ({{price}}) buchen", "nightNote": "* Nachttarif (00:00–05:00) +€20/Fahrt", "fullDay": "Ganztägig", "nafplioFullDay": "Ganztägig (10 Stunden)", "meteoraFullDay": "Ganztägig (12 Stunden)", "delphiFullDay": "Ganztägig (10 Stunden)", "fiveHours": "5 Std.", "threeHours": "3 Std."},
     childSeatsLink: "Kostenlose Kindersitze auf Anfrage",
     includes: ["Empfang", "Flugverfolgung", "Freie Wartezeit", "Gratis WLAN", "Kindersitze"],
   },
@@ -604,6 +617,8 @@ export default {
       a2: "Ein privater Transfer vom Flughafen Athen (ATH) ins Zentrum startet ab €85, oder €100 für 5–7 Passagiere, im Mercedes Vito VIP. Der Preis ist fest, ohne versteckte Kosten.",
       q3: "Was kostet ein Transfer zwischen Athen und Piräus?",
       a3: "Athen–Piräus €55, Festpreis, im Mercedes Vito VIP. Flughafen nach Piräus €100, oder €110 für 5–7 Passagiere.",
+      qLavrio: "Was kostet ein Transfer zum Hafen Lavrio?",
+      aLavrio: "Lavrio ↔ Athen ab €120 (€130 für 5–7 Passagiere). Lavrio ↔ Piräus ab €130 (€140 für 5–7 Passagiere). Flughafen Athen ↔ Lavrio ab €95 (€105 für 5–7 Passagiere). Pro Fahrzeug, pro Strecke, Festpreis, im Mercedes Vito VIP. Zwischen 00:00–05:00 gilt ein Nachttarif von +€20.",
       q4: "Was ist im Preis enthalten?",
       a4: "Der Festpreis enthält Maut, Wasser, kostenloses Wi-Fi, Flug- oder Schiffsverfolgung sowie Meet & Greet am Flughafen oder Hafen. Kostenlose Kindersitze auf Anfrage.",
       q5: "Stellen Sie Kindersitze bereit?",
@@ -878,7 +893,7 @@ export default {
         ],
         "items": [
           "**Stadtzentrum von Athen und Hotels.** Tür-zu-Tür-Service zu jedem Hotel, jeder Villa oder jedem Airbnb in Athen. Lesen Sie auch unseren Ratgeber zum [privaten Transfer vom Flughafen Athen zu Ihrem Hotel](/blog/private-transfer-athens-airport-to-hotel).",
-          "**Häfen Piräus, Rafina und Lavrio.** Wir verbinden den Flughafen mit den Häfen für Fähr- und Kreuzfahrtreisende. Mehr dazu auf unserer Seite zum [Transfer zum Hafen Piräus](/piraeus-port-transfer), oder vergleichen Sie alle Möglichkeiten in [Vom Flughafen Athen zum Hafen Piräus: Alle Möglichkeiten](/blog/athens-airport-to-piraeus-port-transport-options).",
+          "**Häfen Piräus, Rafina und [Lavrio](/lavrio-port-transfer).** Wir verbinden den Flughafen mit den Häfen für Fähr- und Kreuzfahrtreisende. Mehr dazu auf unserer Seite zum [Transfer zum Hafen Piräus](/piraeus-port-transfer), oder vergleichen Sie alle Möglichkeiten in [Vom Flughafen Athen zum Hafen Piräus: Alle Möglichkeiten](/blog/athens-airport-to-piraeus-port-transport-options). Flughafen Athen ↔ Lavrio: ab €95 (€105 für 5–7 Passagiere).",
           "**Die Athener Riviera.** Glyfada, Vouliagmeni und die Küste südlich der Stadt, nur eine kurze Fahrt vom Flughafen entfernt.",
           "**Private Tagesausflüge auf dem Festland.** Beginnen Sie Ihre Tour direkt am Flughafen oder an Ihrem Hotel: [Delphi](/delphi-private-tour), [Meteora](/meteora-private-tour), [Nafplio](/nafplio-private-tour) und [Kap Sounion](/cape-sounion-tour) oder eine [Stadtführung in Athen](/athens-city-tour) in Ihrem eigenen Tempo."
         ],

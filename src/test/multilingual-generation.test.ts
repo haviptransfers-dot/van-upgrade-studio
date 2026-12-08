@@ -23,7 +23,7 @@ describe("multilingual build renderer", () => {
       esbuild: { jsx: "automatic", jsxDev: false },
     }));
     expect(renderPage.mock.calls.map(([path]) => path)).toEqual(canonicalPaths());
-    expect(emitted.filter((asset) => !asset.fileName.endsWith("404.html"))).toHaveLength(239);
+    expect(emitted.filter((asset) => !asset.fileName.endsWith("404.html"))).toHaveLength(247);
     expect(emitted.filter((asset) => asset.fileName.endsWith("404.html"))).toHaveLength(8);
     expect(close).toHaveBeenCalledTimes(1);
   });

@@ -67,7 +67,8 @@ describe("sitemap.xml automated checks", () => {
       if (path.includes("/blog/child-car-seats-private-transfers-greece/")) expect(date).toBe("2026-12-05");
       else expect(pageDates[path]).toBe(date);
     }
-    expect(pageDates["/airport-transfer-athens/"]).toBe("2026-12-05");
+    expect(pageDates["/airport-transfer-athens/"]).toBe("2026-12-08");
+    expect(pageDates["/lavrio-port-transfer/"]).toBe("2026-12-08");
     expect(pageDates["/privacy-policy/"]).toBe("2026-12-05");
   });
 });

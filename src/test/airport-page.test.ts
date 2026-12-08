@@ -13,7 +13,7 @@ import { structuredDataForPath } from "@/data/structuredData";
 const locales = { en, el, de, es, fr, it: itLocale, he, ar };
 const childSeatWords = /\bchild|baby|booster|famil|kinder|kids|sill(a|as) (infantil|para beb)|siège(s)? (enfant|bébé)|rehausseur|seggiolin|παιδικ|βρεφικ|οικογ|ילד|תינוק|משפח|طفل|أطفال|رضيع|عائل/i;
 const blogSlugs = [...readFileSync("src/data/blogPosts.ts", "utf8").matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]);
-const publicPaths = new Set(["/piraeus-port-transfer", "/athens-city-tour", "/delphi-private-tour", "/meteora-private-tour", "/nafplio-private-tour", "/cape-sounion-tour", ...blogSlugs.map((s) => `/blog/${s}`)]);
+const publicPaths = new Set(["/piraeus-port-transfer", "/lavrio-port-transfer", "/athens-city-tour", "/delphi-private-tour", "/meteora-private-tour", "/nafplio-private-tour", "/cape-sounion-tour", ...blogSlugs.map((s) => `/blog/${s}`)]);
 const text = (page: typeof en.airportPage) => JSON.stringify(page);
 
 describe("dedicated Athens airport transfer page", () => {
@@ -43,7 +43,7 @@ describe("dedicated Athens airport transfer page", () => {
   it.each(Object.entries(locales))("%s: only the owner's airport prices and policies", (_, locale) => {
     const all = text(locale.airportPage);
     const prices = [...all.matchAll(/€\s?(\d+)|(\d+)\s?€/g)].map((m) => m[1] ?? m[2]);
-    expect(new Set(prices)).toEqual(new Set(["85", "100"]));
+    expect(new Set(prices)).toEqual(new Set(["85", "100", "95", "105"]));
     expect(all).toContain("60");
     expect(all).toContain("20");
     expect(all).not.toMatch(/1[–-]4/);
@@ -58,7 +58,7 @@ describe("dedicated Athens airport transfer page", () => {
 
   it.each(Object.entries(locales))("%s: internal links point to existing pages", (_, locale) => {
     const targets = [...text(locale.airportPage).matchAll(/\]\((\/[^)]*)\)/g)].map((m) => m[1]);
-    expect(targets.length).toBe(10);
+    expect(targets.length).toBe(11);
     for (const target of targets) expect(publicPaths.has(target), target).toBe(true);
     expect(targets.some((t) => t.includes("child"))).toBe(false);
   });

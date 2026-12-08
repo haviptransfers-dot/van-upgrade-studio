@@ -3,6 +3,9 @@ export const homepageFares = [
   { key: "airportAthens", path: "/airport-transfer-athens", price: 85, upperPrice: 100, from: true },
   { key: "centrePiraeus", path: "/piraeus-port-transfer", price: 55 },
   { key: "airportPiraeus", path: "/piraeus-port-transfer", price: 100, upperPrice: 110, from: true },
+  { key: "lavrioAthens", path: "/lavrio-port-transfer", price: 120, upperPrice: 130, from: true },
+  { key: "lavrioPiraeus", path: "/lavrio-port-transfer", price: 130, upperPrice: 140, from: true },
+  { key: "airportLavrio", path: "/lavrio-port-transfer", price: 95, upperPrice: 105, from: true },
   { key: "night", price: 20, night: true },
   { key: "athens", path: "/athens-city-tour", price: 180, perVehicle: true, duration: "threeHours" },
   { key: "sounion", path: "/cape-sounion-tour", price: 350, perVehicle: true, duration: "fiveHours" },
@@ -37,5 +40,11 @@ export const calculatorTieredPrices = {
   athens_to_airport: tier("airportAthens"),
   airport_to_port: tier("airportPiraeus"),
   port_to_airport: tier("airportPiraeus"),
+  lavrio_to_athens: tier("lavrioAthens"),
+  athens_to_lavrio: tier("lavrioAthens"),
+  lavrio_to_port: tier("lavrioPiraeus"),
+  port_to_lavrio: tier("lavrioPiraeus"),
+  airport_to_lavrio: tier("airportLavrio"),
+  lavrio_to_airport: tier("airportLavrio"),
 };
 export const NIGHT_SURCHARGE = fare("night").price;

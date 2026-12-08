@@ -11,10 +11,10 @@ import CancellationPolicy from '@/components/CancellationPolicy';
 import BookingDatePicker from '@/components/BookingDatePicker';
 import { phoneCountries, phoneCountryLabels, internationalBookingPhone } from '@/data/phoneCountries';
 
-export default function TransferBookingForm({hideChildSeats = false}: {hideChildSeats?: boolean}) {
+export default function TransferBookingForm({hideChildSeats = false, initialService = bookingDefaults.service}: {hideChildSeats?: boolean; initialService?: BookingService}) {
   const {t, i18n} = useTranslation();
   const copy = bookingFormCopy(i18n.language);
-  const [service, setService] = useState<BookingService>(bookingDefaults.service);
+  const [service, setService] = useState<BookingService>(initialService);
   const [passengers, setPassengers] = useState(bookingDefaults.passengers);
   const [night, setNight] = useState(false);
   const [seats, setSeats] = useState<SeatType[]>([]);
