@@ -44,3 +44,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://haviptransfers.gr/sitemap.xml
+
+User-agent: KeenableBot
+Disallow: /

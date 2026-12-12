@@ -81,6 +81,10 @@ describe("robots.txt automated checks", () => {
 
   it("allows crawling of the whole site", () => {
     expect(robots).toMatch(/User-agent: \*\s*\nAllow: \//);
-    expect(robots).not.toMatch(/Disallow: \/\s*(\n|$)/);
+    expect(robots.replace(/User-agent: KeenableBot\s*\nDisallow: \/\s*$/, "")).not.toMatch(/Disallow: \/\s*(\n|$)/);
+  });
+
+  it("blocks KeenableBot from the whole site", () => {
+    expect(robots).toMatch(/User-agent: KeenableBot\s*\nDisallow: \/\s*$/);
   });
 });
