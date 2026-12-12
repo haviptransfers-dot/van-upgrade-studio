@@ -34,7 +34,24 @@ describe("Netlify response header rules", () => {
     expect(global?.get("Content-Security-Policy")).toBe("frame-ancestors 'none'; base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests");
   });
   it("keeps the full resource policy report-only without a reporting endpoint", () => {
-    expect(global?.get("Content-Security-Policy-Report-Only")).toBe("default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://tracker.metricool.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://tracker.metricool.com; font-src 'self'; media-src 'self'; connect-src 'self' https://ktlblybihpjitxchrawh.supabase.co https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://tracker.metricool.com; frame-src 'none'; worker-src 'self' blob:; manifest-src 'self'");
+    expect(global?.get("Content-Security-Policy-Report-Only")).toBe("default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://tracker.metricool.com https://www.clarity.ms https://scripts.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://tracker.metricool.com https://c.clarity.ms; font-src 'self'; media-src 'self'; connect-src 'self' https://ktlblybihpjitxchrawh.supabase.co https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://tracker.metricool.com https://q.clarity.ms https://c.clarity.ms https://*.clarity.ms; frame-src 'none'; worker-src 'self' blob:; manifest-src 'self'");
+  });
+  it("allows Microsoft Clarity in the reported resource policy", () => {
+    const policy = global?.get("Content-Security-Policy-Report-Only") ?? "";
+    const directive = (name: string) =>
+      policy
+        .split(";")
+        .map((part) => part.trim())
+        .find((part) => part.startsWith(`${name} `)) ?? "";
+    expect(directive("script-src")).toContain("https://www.clarity.ms");
+    expect(directive("script-src")).toContain("https://scripts.clarity.ms");
+    expect(directive("connect-src")).toContain("https://q.clarity.ms");
+    expect(directive("connect-src")).toContain("https://c.clarity.ms");
+    expect(directive("connect-src")).toContain("https://*.clarity.ms");
+    expect(directive("img-src")).toContain("https://c.clarity.ms");
+    expect(directive("style-src")).toContain("'self'");
+    expect(directive("font-src")).toBe("font-src 'self'");
+    expect(directive("frame-src")).toBe("frame-src 'none'");
   });
   it("caches hashed assets immutably for one year", () => {
     expect(rules.get("/assets/*")?.get("Cache-Control")).toBe("public, max-age=31536000, immutable");
