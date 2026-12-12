@@ -79,7 +79,7 @@
 /* Shared visual roles keep the first-paint snapshot and homepage aligned. */
 :root {
   --hero-shade: linear-gradient(90deg, hsl(var(--background) / .88), hsl(var(--background) / .62) 42%, hsl(var(--background) / .08) 78%), linear-gradient(0deg, hsl(var(--background)), hsl(var(--background) / 0) 24%);
-  --hero-shade-mobile: linear-gradient(0deg, hsl(var(--background)) 2%, hsl(var(--background) / .9) 34%, hsl(var(--background) / .2) 72%, hsl(var(--background) / .24));
+  --hero-shade-mobile: linear-gradient(0deg, hsl(var(--background)) 2%, hsl(var(--background) / .9) 30%, hsl(var(--background) / 0) 45%);
 }
 .home-navigation { border-color: hsl(var(--foreground) / .12); }
 .home-navigation p { letter-spacing: 0; text-transform: none; }
@@ -118,7 +118,7 @@
  .home-hero-title { font-size: 42px; line-height: 1.1; margin: 10px 0 16px; }
  .home-hero-description { max-width: 440px; font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
  .home-hero-eyebrow { font-size: 13px; }
- .home-hero-photo { height: 100%; object-fit: contain; object-position: center top; padding-top: 60px; }
+ .home-hero-photo { height: 100%; object-fit: contain; object-position: center top; padding-top: 60px; filter: brightness(1.4) contrast(1.05); }
  .home-hero-content { padding-bottom: 8px; }
  .home-hero-shade { background: var(--hero-shade-mobile); }
  .home-hero-primary { width: 100%; font-size: 14px; min-height: 48px; }

@@ -9,5 +9,5 @@ export const heroDelivery = {
   // Cap selection at 800px while keeping the same uncropped photograph.
   sizes: "(max-width: 480px) 100vw, 800px",
   width: 1600,
-  height: 840,
+  height: 898,
 };
