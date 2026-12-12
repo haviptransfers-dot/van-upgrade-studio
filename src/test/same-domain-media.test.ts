@@ -20,10 +20,10 @@ describe("same-domain delivery preserves existing media and rating facts", () =>
     expect(bytes.subarray(8, 12).toString()).toBe("WEBP");
   });
   it("keeps the hero's 480/800 widths, exact bytes and same-origin responsive paths", () => {
-    expect(heroDelivery.src).toBe("/static-media/hero-acropolis-night-800.webp");
-    expect(heroDelivery.srcSet).toBe("/static-media/hero-acropolis-night-480.webp 480w, /static-media/hero-acropolis-night-800.webp 800w");
-    expect(readFileSync("public/static-media/hero-acropolis-night-480.webp").length).toBe(47744);
-    expect(readFileSync("public/static-media/hero-acropolis-night-800.webp").length).toBe(71860);
+    expect(heroDelivery.src).toBe("/static-media/hero-van-sunset-800.webp");
+    expect(heroDelivery.srcSet).toBe("/static-media/hero-van-sunset-480.webp 480w, /static-media/hero-van-sunset-800.webp 800w");
+    expect(readFileSync("public/static-media/hero-van-sunset-480.webp").length).toBe(32234);
+    expect(readFileSync("public/static-media/hero-van-sunset-800.webp").length).toBe(68856);
   });
   it("has byte-identical local copies of every responsive photo and flag variant", () => {
     for (const entry of [...Object.values(manifest), ...Object.values(flags)]) {
