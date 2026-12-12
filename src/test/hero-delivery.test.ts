@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { heroDelivery } from "../lib/heroDelivery";
-import mobile from "../assets/hero-van-sunset-480.webp.asset.json";
-import desktop from "../assets/hero-van-sunset-800.webp.asset.json";
+import mobile from "../assets/hero-van-wide-480.webp.asset.json";
+import desktop from "../assets/hero-van-wide-800.webp.asset.json";
 
 describe("homepage image delivery budget", () => {
   it("delivers the mobile and desktop WebP images below 80KB and caps selection at 800px", () => {
