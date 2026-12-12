@@ -206,12 +206,12 @@ const Index = ({ routeKey }: IndexProps) => {
           <h1
             className="home-hero-title font-display font-medium"
           >
-            {t(routeKey === "piraeus" ? "seoContent.piraeusH1" : routeKey === "lavrio" ? "seoContent.lavrioH1" : "seoContent.homeH1")}
+            {t(routeKey === "piraeus" ? "seoContent.piraeusH1" : routeKey === "lavrio" ? "seoContent.lavrioH1" : routeKey === "rafina" ? "seoContent.rafinaH1" : "seoContent.homeH1")}
           </h1>
           <p
             className="home-hero-description text-foreground"
           >
-            {routeKey === "piraeus" ? linkFirst(t("seoContent.piraeusIntro"), "Mercedes Vito VIP", "/blog/mercedes-vito-vip-chauffeur-service-athens") : routeKey === "lavrio" ? linkFirst(t("seoContent.lavrioIntro"), "Mercedes Vito VIP", "/blog/mercedes-vito-vip-chauffeur-service-athens") : homeExtra?.intro ?? t("hero.subtitle")}
+            {routeKey === "piraeus" ? linkFirst(t("seoContent.piraeusIntro"), "Mercedes Vito VIP", "/blog/mercedes-vito-vip-chauffeur-service-athens") : routeKey === "lavrio" ? linkFirst(t("seoContent.lavrioIntro"), "Mercedes Vito VIP", "/blog/mercedes-vito-vip-chauffeur-service-athens") : routeKey === "rafina" ? linkFirst(t("seoContent.rafinaIntro"), "Mercedes Vito VIP", "/blog/mercedes-vito-vip-chauffeur-service-athens") : homeExtra?.intro ?? t("hero.subtitle")}
           </p>
           <div
             className="home-hero-actions flex flex-wrap"
@@ -244,7 +244,7 @@ const Index = ({ routeKey }: IndexProps) => {
       </section>
 
       <DeferredSection anchor="services" anchors={["fleet", "gallery", "about", "contact", "calculator", "tours"]} rootMargin="0px" placeholderClass="min-h-[900px]">
-        <HomeSections port={routeKey === "piraeus"} lavrio={routeKey === "lavrio"} home={!routeKey} />
+        <HomeSections port={routeKey === "piraeus"} lavrio={routeKey === "lavrio"} rafina={routeKey === "rafina"} home={!routeKey} />
       </DeferredSection>
       </>}
 

@@ -17,7 +17,7 @@ function Rich({ text }: { text: string }) {
   })}</>;
 }
 
-export default function RelatedTravelLinks({ current, piraeus = false, lavrio = false, hub = false }: { current?: string; piraeus?: boolean; lavrio?: boolean; hub?: boolean }) {
+export default function RelatedTravelLinks({ current, piraeus = false, lavrio = false, rafina = false, hub = false }: { current?: string; piraeus?: boolean; lavrio?: boolean; rafina?: boolean; hub?: boolean }) {
   const { t, i18n } = useTranslation();
   return <section className="px-4 py-12 border-t border-border"><div className="container mx-auto max-w-4xl">
     <h2 className="font-display text-2xl text-primary mb-6">{t("seoContent.relatedHeading")}</h2>
@@ -25,6 +25,7 @@ export default function RelatedTravelLinks({ current, piraeus = false, lavrio = 
       <Link to="/blog" className="text-sm text-primary underline underline-offset-4">{t("blog.title")}</Link>
       <Link to="/child-seats" className="text-sm text-primary underline underline-offset-4">{t("seoContent.childTitle")}</Link>
       {!lavrio && <Link to="/lavrio-port-transfer" className="text-sm text-primary underline underline-offset-4">{t("seoContent.lavrioLinkLabel")}</Link>}
+      {(piraeus || lavrio) && !rafina && <Link to="/rafina-port-transfer" className="text-sm text-primary underline underline-offset-4">{t("seoContent.rafinaLinkLabel")}</Link>}
       {hub && <Link to={VIP_TOURS_PATH} className="text-sm text-primary underline underline-offset-4">{vipToursLabel(i18n.language)}</Link>}
     </div>
     {piraeus && <p className="text-muted-foreground text-sm md:text-base leading-relaxed mt-6"><Rich text={t("seoContent.piraeusRelated")} /></p>}

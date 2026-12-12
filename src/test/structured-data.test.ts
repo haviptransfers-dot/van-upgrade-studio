@@ -7,7 +7,7 @@ describe("public sitemap and structured data", () => {
     const sources = readFileSync("src/data/blogPosts.ts", "utf8") + readFileSync("src/data/nafplio.ts", "utf8");
     const slugs = [...sources.matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1]);
     const xml = readFileSync("public/sitemap.xml", "utf8");
-    expect((xml.match(/<loc>/g) ?? []).length).toBe(248);
+    expect((xml.match(/<loc>/g) ?? []).length).toBe(256);
     for (const slug of slugs) expect(xml).toContain(`<loc>https://haviptransfers.gr/blog/${slug}/</loc>`);
     for (const page of servicePages) expect(xml).toContain(`<loc>https://haviptransfers.gr${page.path}/</loc>`);
     const pageDates = JSON.parse(readFileSync("src/data/pageLastmod.json", "utf8")) as Record<string, string>;
@@ -46,6 +46,7 @@ describe("public sitemap and structured data", () => {
   });
   it.each([
     ["/airport-transfer-athens", [85, 100]], ["/piraeus-port-transfer", [55, 100, 85, 85]],
+    ["/rafina-port-transfer", [85]],
     ["/athens-city-tour", [180]], ["/cape-sounion-tour", [350]],
     ["/delphi-private-tour", [500]], ["/meteora-private-tour", [800]], ["/nafplio-private-tour", [500]],
   ])("publishes correct EUR offers and both types for %s", (path, prices) => {

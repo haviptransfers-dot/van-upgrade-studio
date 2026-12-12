@@ -1,5 +1,9 @@
 # Roadmap
 
+## Rafina landing page (Dec 12)
+- [open] Clone the Lavrio layout with approved Rafina title and concise bidirectional copy in all eight languages.
+- [open] Verify static HTML, trailing-slash URLs, schemas, language navigation and unchanged existing fares.
+
 ## Dec 8 audit change set
 - [done] Updated all eight locales: FAQ/payments, larger groups, tour tolls, Rafina removal, Syntagma merge, chat/privacy wording.
 - [done] Removed duplicate cancellation blocks and the Syntagma card; added payment/group captions and notes.

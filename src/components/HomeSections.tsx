@@ -45,7 +45,7 @@ const fadeUp = {
   }),
 };
 
-export default function HomeSections({ port = false, lavrio = false, home = false }: { port?: boolean; lavrio?: boolean; home?: boolean }) {
+export default function HomeSections({ port = false, lavrio = false, rafina = false, home = false }: { port?: boolean; lavrio?: boolean; rafina?: boolean; home?: boolean }) {
   const { t } = useTranslation();
   const homeExtra = useHomeExtra(home);
   const whatsappUrl = "https://wa.me/306949393700";
@@ -99,8 +99,8 @@ export default function HomeSections({ port = false, lavrio = false, home = fals
         </div>
       </section>
 
-      <ServiceContent port={port} lavrio={lavrio} home={home} />
-      <RelatedTravelLinks piraeus={port} lavrio={lavrio} hub={home} />
+      <ServiceContent port={port} lavrio={lavrio} rafina={rafina} home={home} />
+      <RelatedTravelLinks piraeus={port} lavrio={lavrio} rafina={rafina} hub={home} />
       {homeExtra?.sections && <HomeExtraSections sections={homeExtra.sections} />}
 
       <DeferredSection placeholderClass="h-[60vh] min-h-[440px] md:h-screen"><PhotoWall /></DeferredSection>
@@ -135,7 +135,7 @@ export default function HomeSections({ port = false, lavrio = false, home = fals
       <DeferredSection anchor="gallery" placeholderClass="min-h-[1100px]"><Gallery home={home} /></DeferredSection>
       <DeferredSection placeholderClass="min-h-[100px]"><PaymentMethods /></DeferredSection>
       <DeferredSection><ReviewsComponent /></DeferredSection>
-      {!port && !lavrio && <DeferredSection><FAQ home={home} /></DeferredSection>}
+      {!port && !lavrio && !rafina && <DeferredSection><FAQ home={home} /></DeferredSection>}
 
       {/* Why Choose Us */}
       <section id="about" className="relative py-16 md:py-24 px-4 overflow-hidden">

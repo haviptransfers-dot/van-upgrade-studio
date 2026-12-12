@@ -18,11 +18,11 @@ type ServiceSection = {
   items?: string[];
 };
 
-export default function ServiceContent({ port = false, lavrio = false, home = false }: { port?: boolean; lavrio?: boolean; home?: boolean }) {
+export default function ServiceContent({ port = false, lavrio = false, rafina = false, home = false }: { port?: boolean; lavrio?: boolean; rafina?: boolean; home?: boolean }) {
   const { t } = useTranslation();
   const homeExtra = useHomeExtra(home);
-  const page = lavrio ? "lavrio" : port ? "piraeus" : "home";
-  const portPage = port || lavrio;
+  const page = rafina ? "rafina" : lavrio ? "lavrio" : port ? "piraeus" : "home";
+  const portPage = port || lavrio || rafina;
   const sections = t(`seoContent.${page}Sections`, { returnObjects: true }) as ServiceSection[];
   const piraeusFaq = portPage ? [...(t(`seoContent.${page}Faq`, { returnObjects: true }) as { question: string; answer: string }[])] : [];
   if (!Array.isArray(sections)) return null;
@@ -45,9 +45,9 @@ export default function ServiceContent({ port = false, lavrio = false, home = fa
       {section.paragraphs.map((paragraph, pIndex) => <p key={paragraph} className="text-muted-foreground text-sm md:text-base leading-relaxed mb-4"><RichText text={homeExtra && pIndex === 0 && index === 0 ? linkFirst(paragraph, homeExtra.airportPhrase, "/airport-transfer-athens") : homeExtra && pIndex === 0 && index === 1 ? linkFirst(paragraph, homeExtra.portWord, "/piraeus-port-transfer") : port && pIndex === 0 && index === 0 ? linkFirst(paragraph, t("seoContent.piraeusAirportLabel"), "/airport-transfer-athens") : paragraph} /></p>)}
       {section.quoteLink && <p className="text-sm md:text-base leading-relaxed mb-4"><a href="#calculator" className="text-primary underline underline-offset-4">{section.quoteLink}</a></p>}
       {section.listHeading && <><h3 className="font-display text-lg mb-3">{section.listHeading}</h3><ul className="list-disc ps-5 space-y-2 text-muted-foreground text-sm md:text-base leading-relaxed">{section.items?.map((item) => <li key={item}>{item}</li>)}</ul></>}
-      {!lavrio && index === 0 && <Link to="/airport-transfer-athens" className="text-primary underline underline-offset-4">{t("services.items.airport.title")}</Link>}
+      {!lavrio && !rafina && index === 0 && <Link to="/airport-transfer-athens" className="text-primary underline underline-offset-4">{t("services.items.airport.title")}</Link>}
       {!portPage && index === 1 && <Link to="/piraeus-port-transfer" className="text-primary underline underline-offset-4">{t("services.items.port.title")}</Link>}
-      {!lavrio && index === (port ? 4 : 3) && <Link to="/child-seats" className="text-primary underline underline-offset-4">{t("seoContent.childTitle")}</Link>}
+      {!lavrio && !rafina && index === (port ? 4 : 3) && <Link to="/child-seats" className="text-primary underline underline-offset-4">{t("seoContent.childTitle")}</Link>}
     </div>)}
     {portPage && <div><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} /><h2 className="font-display text-2xl text-primary mb-4">{t("seoContent.faqTitle")}</h2>
       {piraeusFaq.map((item) => <div key={item.question} className="mb-6"><h3 className="font-display text-lg mb-2">{item.question}</h3><p className="text-muted-foreground leading-relaxed">{item.answer}</p></div>)}
