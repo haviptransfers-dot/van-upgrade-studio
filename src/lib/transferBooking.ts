@@ -53,16 +53,29 @@ export function bookingReference(now = new Date(), random = globalThis.crypto) {
   const suffix = Array.from(random.getRandomValues(new Uint8Array(4)), value => '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'[value % 36]).join('');
   return `HA-${localDate(now).slice(2).replace(/-/g, '')}-${suffix}`;
 }
-export const netlifyBookingFields = ['subject', 'service', 'date', 'time', 'passengers', 'night-rate', 'total-price', 'name', 'email', 'phone', 'pickup-address', 'dropoff-address', 'flight-ship', 'child-seats', 'child-seat-types', 'luggage', 'special-requests', 'booking-reference', 'language'] as const;
+export const netlifyBookingFields = ['subject', 'booking-details', 'service', 'date', 'time', 'passengers', 'night-rate', 'total-price', 'name', 'email', 'phone', 'pickup-address', 'dropoff-address', 'flight-ship', 'child-seats', 'child-seat-types', 'luggage', 'special-requests', 'booking-reference', 'language'] as const;
 export function netlifyBookingBody(booking: TransferBooking, reference: string, serviceLabel: string, language: string, honeypot = '') {
   const valid = transferBookingSchema.parse(booking);
+  const total = `€${bookingFare(valid.service, valid.passengers, valid.night)}`;
+  const seatTypesText = valid.seats.map(type => `${type} (${seatWeights[type]})`).join(', ');
   return new URLSearchParams({
-    'form-name': 'booking', 'bot-field': honeypot, subject: bookingEmailSubject(reference, valid.service), service: serviceLabel, date: valid.date, time: valid.time,
+    'form-name': 'booking', 'bot-field': honeypot, subject: bookingEmailSubject(reference, valid.service),
+    'booking-details': compactBookingDetails(valid, reference, serviceLabel, total, seatTypesText, language), service: serviceLabel, date: valid.date, time: valid.time,
     passengers: String(valid.passengers), 'night-rate': valid.night ? 'Yes' : 'No', 'total-price': `€${bookingFare(valid.service, valid.passengers, valid.night)}`,
     name: valid.name, email: valid.email, phone: valid.phone, 'pickup-address': valid.pickup, 'dropoff-address': valid.dropoff, 'flight-ship': valid.flight,
     'child-seats': String(valid.seats.length), 'child-seat-types': valid.seats.map(type => `${type} (${seatWeights[type]})`).join(', '),
     luggage: String(valid.luggage), 'special-requests': valid.requests, 'booking-reference': reference, language,
   });
+}
+// Owner-requested compact layout: one "Label: Value" line per field, one blank line between sections.
+export function compactBookingDetails(b: TransferBooking, reference: string, serviceLabel: string, total: string, seatTypesText: string, language: string) {
+  return [
+    [`Booking reference: ${reference}`, `Name: ${b.name}`, `Telephone (WhatsApp & Viber): ${b.phone}`, `Email: ${b.email}`],
+    [`Service: ${serviceLabel}`, `Pickup: ${b.pickup}`, `Destination: ${b.dropoff}`, `Flight number or Ship name: ${b.flight}`, `Date: ${b.date}`, `Time: ${b.time}`],
+    [`Passengers: ${b.passengers}`, `Child seats: ${b.seats.length}`, `Child seat types: ${seatTypesText}`, `Luggage: ${b.luggage}`],
+    [`Night Rate: ${b.night ? 'Yes' : 'No'}`, `Total Price: ${total}`],
+    [`Additional information: ${b.requests}`, `Language: ${language}`],
+  ].map(section => section.join('\n')).join('\n\n');
 }
 export class NetlifyPreviewError extends Error {}
 export async function submitNetlifyBooking(body: URLSearchParams) {

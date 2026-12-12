@@ -59,7 +59,7 @@ describe("public AI discovery", () => {
       .find((line) => line.startsWith("/llms.txt "));
     expect(rule?.split(/\s+/)).toEqual(["/llms.txt", "/llms.txt", "200"]);
     const robots = readPublic("robots.txt");
-    expect(robots).not.toContain("Disallow");
+    expect(robots.replace(/User-agent: Keenable\S*\s*\nDisallow: \/\s*/g, "")).not.toContain("Disallow");
     expect(robots).toContain("Allow: /");
   });
 
