@@ -369,7 +369,7 @@ export default {
         "- Metricool — analisi del sito (script da tracker.metricool.com), solo dopo il tuo consenso ai cookie.",
         "- Meta Platforms — WhatsApp, quando scegli di contattarci tramite questo canale.",
         "- Rakuten Viber — quando scegli di contattarci tramite Viber.",
-        "Questo sito non carica Meta Pixel, pixel di TikTok, Hotjar, Microsoft Clarity né Google Fonts dai server di Google, e non incorpora alcuna mappa. Gli eventuali pagamenti con carta avvengono di persona con un POS portatile, non su questo sito."
+        "Questo sito non carica Meta Pixel, pixel di TikTok, Hotjar, Google Fonts dai server di Google, e non incorpora alcuna mappa. Gli eventuali pagamenti con carta avvengono di persona con un POS portatile, non su questo sito."
       ]
     },
     {

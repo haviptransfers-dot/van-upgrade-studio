@@ -369,7 +369,7 @@ export default {
         "- Metricool — site analytics (script from tracker.metricool.com), only after you give cookie consent.",
         "- Meta Platforms — WhatsApp, when you choose to contact us there.",
         "- Rakuten Viber — when you choose to contact us via Viber.",
-        "This website does not load a Meta Pixel, a TikTok pixel, Hotjar, Microsoft Clarity or Google Fonts from Google’s servers, and it does not embed a map. Card payments, if any, are taken in person with a portable POS, not on this website."
+        "This website does not load a Meta Pixel, a TikTok pixel, Hotjar, Google Fonts from Google’s servers, and it does not embed a map. Card payments, if any, are taken in person with a portable POS, not on this website."
       ]
     },
     {

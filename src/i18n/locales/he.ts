@@ -369,7 +369,7 @@ export default {
         "- Metricool — ניתוח נתוני האתר (סקריפט מ-tracker.metricool.com), רק לאחר שנתתם הסכמה לעוגיות.",
         "- Meta Platforms — WhatsApp, כאשר אתם בוחרים לפנות אלינו שם.",
         "- Rakuten Viber — כאשר אתם בוחרים לפנות אלינו דרך Viber.",
-        "אתר זה אינו טוען Meta Pixel, פיקסל של TikTok, Hotjar, Microsoft Clarity או Google Fonts משרתי Google, ואינו מטמיע מפה. תשלומים בכרטיס, אם יש, מתבצעים פנים אל פנים במסוף POS נייד, ולא באתר זה."
+        "אתר זה אינו טוען Meta Pixel, פיקסל של TikTok, Hotjar, Google Fonts משרתי Google, ואינו מטמיע מפה. תשלומים בכרטיס, אם יש, מתבצעים פנים אל פנים במסוף POS נייד, ולא באתר זה."
       ]
     },
     {

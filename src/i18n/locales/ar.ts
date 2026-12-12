@@ -369,7 +369,7 @@ export default {
         "- Metricool — تحليلات الموقع (سكربت من tracker.metricool.com)، فقط بعد منحك الموافقة على ملفات تعريف الارتباط.",
         "- Meta Platforms — WhatsApp، عندما تختار التواصل معنا عبره.",
         "- Rakuten Viber — عندما تختار التواصل معنا عبر Viber.",
-        "لا يحمّل هذا الموقع Meta Pixel أو بكسل TikTok أو Hotjar أو Microsoft Clarity أو Google Fonts من خوادم Google، ولا يتضمن خريطة مدمجة. أما المدفوعات بالبطاقة، إن وُجدت، فتتم حضورياً بجهاز POS محمول، وليس عبر هذا الموقع."
+        "لا يحمّل هذا الموقع Meta Pixel أو بكسل TikTok أو Hotjar أو Google Fonts من خوادم Google، ولا يتضمن خريطة مدمجة. أما المدفوعات بالبطاقة، إن وُجدت، فتتم حضورياً بجهاز POS محمول، وليس عبر هذا الموقع."
       ]
     },
     {
