@@ -7,7 +7,7 @@ const source = (path) => readFileSync(new URL(`../${path}`, import.meta.url), "u
 const values = (text, key) => [...text.matchAll(new RegExp(`\\b${key}\\s*:\\s*["']([^"']+)["']`, "g"))].map((match) => match[1]);
 
 export function publicPaths() {
-  const routes = values(source("src/seoRoutes.ts"), "path");
+  const routes = values(source("src/seoRoutes.ts"), "path").filter((path) => path !== "/rafina-port-transfer").flatMap((path) => path === "/lavrio-port-transfer" ? [path, "/rafina-port-transfer"] : [path]);
   const slugs = values(source("src/data/blogPosts.ts") + source("src/data/nafplio.ts"), "slug");
   if (!routes.length || !slugs.length) throw new Error("Public route or blog catalog is empty");
   const base = [...new Set(["/", ...routes, "/about", "/blog", "/privacy-policy", "/child-seats", ...slugs.map((slug) => `/blog/${slug}`)])];
