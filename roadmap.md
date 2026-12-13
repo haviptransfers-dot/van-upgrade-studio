@@ -1,5 +1,10 @@
 # Roadmap
 
+## Rafina SEO & UX improvements (Dec 13)
+- [done] Add both localized homepage links to Rafina in all eight languages.
+- [done] Default only the Rafina booking form to Airport to Rafina at €85.
+- [done] Apply the eight supplied Rafina HTML titles and verify unchanged URLs, fares and form behavior.
+
 ## Rafina landing page (Dec 12)
 - [done] Clone the Lavrio layout with approved Rafina title and concise bidirectional copy in all eight languages.
 - [done] Verify static HTML, trailing-slash URLs, schemas, language navigation and unchanged existing fares.

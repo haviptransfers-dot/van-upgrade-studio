@@ -25,7 +25,7 @@ export default function RelatedTravelLinks({ current, piraeus = false, lavrio = 
       <Link to="/blog" className="text-sm text-primary underline underline-offset-4">{t("blog.title")}</Link>
       <Link to="/child-seats" className="text-sm text-primary underline underline-offset-4">{t("seoContent.childTitle")}</Link>
       {!lavrio && <Link to="/lavrio-port-transfer" className="text-sm text-primary underline underline-offset-4">{t("seoContent.lavrioLinkLabel")}</Link>}
-      {(piraeus || lavrio) && !rafina && <Link to="/rafina-port-transfer" className="text-sm text-primary underline underline-offset-4">{t("seoContent.rafinaLinkLabel")}</Link>}
+      {(piraeus || lavrio || hub) && !rafina && <Link to="/rafina-port-transfer" className="text-sm text-primary underline underline-offset-4">{t("seoContent.rafinaLinkLabel")}</Link>}
       {hub && <Link to={VIP_TOURS_PATH} className="text-sm text-primary underline underline-offset-4">{vipToursLabel(i18n.language)}</Link>}
     </div>
     {piraeus && <p className="text-muted-foreground text-sm md:text-base leading-relaxed mt-6"><Rich text={t("seoContent.piraeusRelated")} /></p>}

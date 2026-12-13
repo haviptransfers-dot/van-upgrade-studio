@@ -181,7 +181,7 @@ export default {
   "piraeusIntro": "Private VIP-Transfers vom Hafen Piräus im Mercedes Vito VIP: vom Kreuzfahrtterminal und den Fährtoren zum Flughafen Athen, zu Hotels im Stadtzentrum und an die Athener Riviera, für bis zu 7 Fahrgäste.",
   "piraeusAirportLabel": "internationalen Flughafen Athen (ATH)",
   "piraeusRelated": "Weitere Einzelheiten finden Sie in unseren Ratgebern über [die Verbindung vom Flughafen Athen zum Hafen Piräus](/blog/athens-airport-to-piraeus-port-transport-options/), [einen privaten Transfer vom Hafen Piräus zum Flughafen Athen](/blog/private-transfer-piraeus-port-to-athens-airport/) und [Kreuzfahrttransfers in Piräus](/blog/piraeus-cruise-transfer/).",
-  "rafinaTitle": "Private Transfers zum Hafen Rafina",
+  "rafinaTitle": "Hafen Rafina Transfer ab €85 | H&A Tours EE",
   "rafinaDescription": "Private Transfers vom und zum Hafen Rafina. Athen und Flughafen ab €85 (€100 für 5–7). Mercedes Vito VIP, bis zu 7 Fahrgäste.",
   "rafinaH1": "Private Transfers zum Hafen Rafina",
   "rafinaIntro": "Private VIP-Transfers vom und zum Hafen Rafina im Mercedes Vito VIP: Fährankünfte mit Fahrten von und nach Athen, Piräus und zum Flughafen Athen, für bis zu 7 Fahrgäste. Festpreis, im Voraus vereinbart.",
@@ -217,7 +217,7 @@ export default {
     {
       "heading": "Hafentransfers",
       "paragraphs": [
-        "Verbinden Sie Ihre Seereise mit einem privaten Transfer nach oder von Piräus, Rafina oder [Lavrio](/lavrio-port-transfer). Teilen Sie uns Fähren- oder Kreuzfahrtdetails, Hafen, Datum und Weiterreiseziel mit, damit die Abholung auf Ihre Reise abgestimmt werden kann. Unsere Transfers verbinden die Häfen mit dem Flughafen Athen, Hotels und dem Stadtzentrum.",
+        "Verbinden Sie Ihre Seereise mit einem privaten Transfer nach oder von Piräus, [Rafina](/rafina-port-transfer/) oder [Lavrio](/lavrio-port-transfer). Teilen Sie uns Fähren- oder Kreuzfahrtdetails, Hafen, Datum und Weiterreiseziel mit, damit die Abholung auf Ihre Reise abgestimmt werden kann. Unsere Transfers verbinden die Häfen mit dem Flughafen Athen, Hotels und dem Stadtzentrum.",
         "Ein professioneller englischsprachiger Fahrer und eine private Kabine erleichtern das gemeinsame Reisen. Bitte nennen Sie Fahrgastzahl und Gepäck im Voraus, besonders wenn Sie eine Hafenabholung mit einem Abflug verbinden."
       ]
     },

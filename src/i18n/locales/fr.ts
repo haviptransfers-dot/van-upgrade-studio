@@ -181,7 +181,7 @@ export default {
   "piraeusIntro": "Transferts VIP privés depuis le port du Pirée en Mercedes Vito VIP : du terminal de croisière et des portes des ferries vers l’aéroport d’Athènes, les hôtels du centre-ville et la Riviera d’Athènes, pour jusqu’à 7 passagers.",
   "piraeusAirportLabel": "aéroport international d’Athènes (ATH)",
   "piraeusRelated": "Pour plus de détails, consultez nos guides sur [le trajet de l’aéroport d’Athènes au port du Pirée](/blog/athens-airport-to-piraeus-port-transport-options/), [un transfert privé du port du Pirée à l’aéroport d’Athènes](/blog/private-transfer-piraeus-port-to-athens-airport/) et [les transferts de croisière au Pirée](/blog/piraeus-cruise-transfer/).",
-  "rafinaTitle": "Transferts privés au port de Rafina",
+  "rafinaTitle": "Transfert Port Rafina dès €85 | H&A Tours EE",
   "rafinaDescription": "Transferts privés vers et depuis Rafina. Athènes et aéroport dès €85 (€100 pour 5–7). Mercedes Vito VIP, jusqu’à 7 passagers.",
   "rafinaH1": "Transferts privés au port de Rafina",
   "rafinaIntro": "Transferts VIP privés vers et depuis le port de Rafina en Mercedes Vito VIP : arrivées de ferries avec trajets vers et depuis Athènes, le Pirée et l’aéroport d’Athènes, jusqu’à 7 passagers. Prix fixe, convenu à l’avance.",
@@ -217,7 +217,7 @@ export default {
     {
       "heading": "Transferts Ports",
       "paragraphs": [
-        "Reliez votre voyage en mer à un transfert privé desservant le Pirée, Rafina ou [Lavrio](/lavrio-port-transfer). Indiquez les détails du ferry ou de la croisière, le port, la date et votre prochaine destination afin d’organiser la prise en charge selon votre itinéraire. Nos transferts relient les ports à l’aéroport d’Athènes, aux hôtels et au centre-ville.",
+        "Reliez votre voyage en mer à un transfert privé desservant le Pirée, [Rafina](/rafina-port-transfer/) ou [Lavrio](/lavrio-port-transfer). Indiquez les détails du ferry ou de la croisière, le port, la date et votre prochaine destination afin d’organiser la prise en charge selon votre itinéraire. Nos transferts relient les ports à l’aéroport d’Athènes, aux hôtels et au centre-ville.",
         "Un chauffeur professionnel anglophone et un habitacle privé facilitent les déplacements en groupe. Précisez à l’avance le nombre de passagers et les bagages, notamment si vous combinez une arrivée au port avec un départ en avion."
       ]
     },

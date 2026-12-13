@@ -181,7 +181,7 @@ export default {
   "piraeusIntro": "Traslados VIP privados desde el puerto del Pireo en un Mercedes Vito VIP: de la terminal de cruceros y las puertas de ferris al Aeropuerto de Atenas, hoteles del centro de la ciudad y la Riviera de Atenas, para hasta 7 pasajeros.",
   "piraeusAirportLabel": "Aeropuerto Internacional de Atenas (ATH)",
   "piraeusRelated": "Para más detalles, consulta nuestras guías sobre [cómo ir del Aeropuerto de Atenas al puerto del Pireo](/blog/athens-airport-to-piraeus-port-transport-options/), [un traslado privado del puerto del Pireo al Aeropuerto de Atenas](/blog/private-transfer-piraeus-port-to-athens-airport/) y [traslados de cruceros del Pireo](/blog/piraeus-cruise-transfer/).",
-  "rafinaTitle": "Traslados privados al Puerto de Rafina",
+  "rafinaTitle": "Traslado Puerto Rafina desde €85 | H&A Tours EE",
   "rafinaDescription": "Traslados privados desde y hacia Rafina. Atenas y Aeropuerto desde €85 (€100 para 5–7). Mercedes Vito VIP, hasta 7 pasajeros.",
   "rafinaH1": "Traslados privados al Puerto de Rafina",
   "rafinaIntro": "Traslados VIP privados desde y hacia el Puerto de Rafina en Mercedes Vito VIP: llegadas de ferris con viajes desde y hacia Atenas, el Pireo y el Aeropuerto de Atenas, hasta 7 pasajeros. Precio fijo, acordado de antemano.",
@@ -217,7 +217,7 @@ export default {
     {
       "heading": "Traslados a Puertos",
       "paragraphs": [
-        "Conecta tu viaje por mar con un traslado privado en Pireo, Rafina o [Lavrio](/lavrio-port-transfer). Indícanos los datos del ferry o crucero, puerto, fecha y siguiente destino para organizar la recogida según tu itinerario. Nuestros traslados conectan los puertos con el aeropuerto de Atenas, hoteles y el centro de la ciudad.",
+        "Conecta tu viaje por mar con un traslado privado en Pireo, [Rafina](/rafina-port-transfer/) o [Lavrio](/lavrio-port-transfer). Indícanos los datos del ferry o crucero, puerto, fecha y siguiente destino para organizar la recogida según tu itinerario. Nuestros traslados conectan los puertos con el aeropuerto de Atenas, hoteles y el centro de la ciudad.",
         "Un conductor profesional de habla inglesa y una cabina privada facilitan viajar juntos. Comunica con antelación el número de pasajeros y el equipaje, especialmente si combinas una recogida en el puerto con la salida de un vuelo."
       ]
     },

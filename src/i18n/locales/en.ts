@@ -181,7 +181,7 @@ export default {
   "piraeusIntro": "Private VIP transfers from Piraeus Port in a Mercedes Vito VIP: cruise terminal and ferry gates to Athens Airport, hotels in the city centre and the Athens Riviera, for up to 7 passengers.",
   "piraeusAirportLabel": "Athens International Airport (ATH)",
   "piraeusRelated": "For more detail, see our guides to [getting from Athens Airport to Piraeus Port](/blog/athens-airport-to-piraeus-port-transport-options/), [a private transfer from Piraeus Port to Athens Airport](/blog/private-transfer-piraeus-port-to-athens-airport/), and [Piraeus cruise transfers](/blog/piraeus-cruise-transfer/).",
-  "rafinaTitle": "Private Rafina Port Transfers",
+  "rafinaTitle": "Rafina Port Transfer from €85 | H&A Tours EE",
   "rafinaDescription": "Private transfers to and from Rafina Port. Athens and Athens Airport from €85 (€100 for 5–7). Mercedes Vito VIP, up to 7 passengers.",
   "rafinaH1": "Private Rafina Port Transfers",
   "rafinaIntro": "Private VIP transfers to and from Rafina Port in a Mercedes Vito VIP: ferry arrivals to and from Athens, Piraeus and Athens Airport, for up to 7 passengers. Fixed price, agreed in advance.",
@@ -217,7 +217,7 @@ export default {
     {
       "heading": "Port Transfers",
       "paragraphs": [
-        "Connect your sea journey with a private transfer serving Piraeus, Rafina or [Lavrio](/lavrio-port-transfer). Tell us your ferry or cruise details, port, date and onward destination so the pickup can be arranged around your itinerary. Our transfers connect the ports with Athens Airport, hotels and the city centre.",
+        "Connect your sea journey with a private transfer serving Piraeus, [Rafina](/rafina-port-transfer/) or [Lavrio](/lavrio-port-transfer). Tell us your ferry or cruise details, port, date and onward destination so the pickup can be arranged around your itinerary. Our transfers connect the ports with Athens Airport, hotels and the city centre.",
         "A professional English-speaking driver and a private cabin make travelling together straightforward. Please share your passenger count and luggage details in advance, particularly when combining a port pickup with an airport departure."
       ]
     },

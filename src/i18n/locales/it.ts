@@ -181,7 +181,7 @@ export default {
   "piraeusIntro": "Transfer VIP privati dal porto del Pireo in Mercedes Vito VIP: dal terminal crociere e dai varchi dei traghetti all’Aeroporto di Atene, agli hotel del centro città e alla Riviera di Atene, per un massimo di 7 passeggeri.",
   "piraeusAirportLabel": "Aeroporto Internazionale di Atene (ATH)",
   "piraeusRelated": "Per maggiori dettagli, consulta le nostre guide su [come andare dall’Aeroporto di Atene al porto del Pireo](/blog/athens-airport-to-piraeus-port-transport-options/), [un transfer privato dal porto del Pireo all’Aeroporto di Atene](/blog/private-transfer-piraeus-port-to-athens-airport/) e [i transfer crociere del Pireo](/blog/piraeus-cruise-transfer/).",
-  "rafinaTitle": "Transfer privati al Porto di Rafina",
+  "rafinaTitle": "Transfer Porto Rafina da €85 | H&A Tours EE",
   "rafinaDescription": "Transfer privati da e per Rafina. Atene e Aeroporto da €85 (€100 per 5–7). Mercedes Vito VIP, fino a 7 passeggeri.",
   "rafinaH1": "Transfer privati al Porto di Rafina",
   "rafinaIntro": "Transfer VIP privati da e per il Porto di Rafina in Mercedes Vito VIP: arrivi dei traghetti con viaggi da e per Atene, il Pireo e l’Aeroporto di Atene, fino a 7 passeggeri. Prezzo fisso, concordato in anticipo.",
@@ -217,7 +217,7 @@ export default {
     {
       "heading": "Trasferimenti Porti",
       "paragraphs": [
-        "Collega il tuo viaggio via mare a un transfer privato da o per Pireo, Rafina o [Lavrio](/lavrio-port-transfer). Indica i dettagli del traghetto o della crociera, il porto, la data e la destinazione successiva, così da organizzare il prelievo secondo il tuo itinerario. I nostri transfer collegano i porti all’aeroporto di Atene, agli hotel e al centro città.",
+        "Collega il tuo viaggio via mare a un transfer privato da o per Pireo, [Rafina](/rafina-port-transfer/) o [Lavrio](/lavrio-port-transfer). Indica i dettagli del traghetto o della crociera, il porto, la data e la destinazione successiva, così da organizzare il prelievo secondo il tuo itinerario. I nostri transfer collegano i porti all’aeroporto di Atene, agli hotel e al centro città.",
         "Un autista professionista che parla inglese e un abitacolo privato semplificano i viaggi insieme. Comunica in anticipo il numero di passeggeri e i bagagli, soprattutto quando abbini il prelievo al porto alla partenza di un volo."
       ]
     },
