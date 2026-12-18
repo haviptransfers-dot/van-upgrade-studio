@@ -16,7 +16,8 @@ describe("delayed click-only chat and Iris teaser", () => {
     window.sessionStorage.clear();
     loadChat.mockClear();
   });
-  afterEach(() => vi.useRealTimers());
+  afterEach(() => { vi.useRealTimers(); vi.unstubAllGlobals(); });
+
 
   it("stays hidden during the initial three-second delay without requiring consent", () => {
     vi.useFakeTimers();
@@ -59,4 +60,19 @@ describe("delayed click-only chat and Iris teaser", () => {
     act(() => vi.advanceTimersByTime(12000));
     expect(window.sessionStorage.getItem("irisTeaser")).toBe("1");
   });
+  it("never automatically shows the introduction on mobile, but opens Iris on tap", async () => {
+    vi.useFakeTimers();
+    vi.stubGlobal("matchMedia", () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
+    vi.stubGlobal("IntersectionObserver", class { observe() {} unobserve() {} disconnect() {} });
+    saveConsent(acceptAll());
+    render(<ClickToChat />);
+    act(() => vi.advanceTimersByTime(7000));
+    expect(screen.getByRole("button", { name: "Close Iris introduction", hidden: true })).toHaveAttribute("tabindex", "-1");
+    expect(window.sessionStorage.getItem("irisTeaser")).toBeNull();
+    expect(loadChat).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole("button", { name: "Chat with us" }));
+    vi.useRealTimers();
+    expect(await screen.findByRole("dialog", { name: "Chat" })).toHaveTextContent("Open");
+  });
+
 });

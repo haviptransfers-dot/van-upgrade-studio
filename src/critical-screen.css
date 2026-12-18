@@ -154,3 +154,5 @@
 .h-\[15px\] { height: 15px; }
 .h-3\.5 { height: 0.875rem; }
 .gap-1\.5 { gap: 0.375rem; }
+#mobile-music-slot { display: none; }
+@media (max-width: 767px) { #mobile-music-slot { display: block; width: 36px; height: 36px; flex-shrink: 0; } html[dir="rtl"] .home-navigation > div { padding-right: 60px; } html[dir="rtl"] #mobile-music-slot { position: absolute; right: 16px; top: 22px; } .home-navigation .ml-auto { gap: 4px; } }

@@ -1,5 +1,11 @@
 # Roadmap
 
+## Mobile booking clearance (Dec 18)
+- [done] Compact Iris on booking, keyboard and cookie states; disable automatic mobile introduction.
+- [done] Keep WhatsApp at 56px, move mobile music into the header, and add 150px booking clearance.
+- [done] Verify all eight mobile languages, 320–390px header fit, cookie dismissal, tap-to-open chat, desktop music and 920 site checks; keyboard resize tested by simulation, not a physical phone.
+- [open] Fresh published Mobile PageSpeed >=90 measurement awaits owner-approved publishing and an external lab check.
+
 ## Rafina SEO & UX improvements (Dec 13)
 - [done] Add both localized homepage links to Rafina in all eight languages.
 - [done] Default only the Rafina booking form to Airport to Rafina at €85.

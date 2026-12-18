@@ -20,9 +20,10 @@ const CookieConsentBanner = () => {
 
   useLayoutEffect(() => {
     const root = document.documentElement;
+    root.toggleAttribute("data-cookie-banner", !consent);
     if (consent) root.style.removeProperty("--cookie-offset");
     else if (bannerRef.current) root.style.setProperty("--cookie-offset", `${bannerRef.current.offsetHeight}px`);
-    return () => { root.style.removeProperty("--cookie-offset"); };
+    return () => { root.style.removeProperty("--cookie-offset"); root.removeAttribute("data-cookie-banner"); };
   }, [consent, managing]);
 
   if (consent) return null;

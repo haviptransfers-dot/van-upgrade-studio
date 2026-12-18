@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { Music, Pause } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { hostedImageUrl } from "@/lib/heroDelivery";
 import musicAsset from "@/assets/holiday-music.mp3.asset.json";
 
-// Floating music toggle — always visible (fixed), never autoplays.
+// Header music toggle on phones; the desktop control stays fixed. Never autoplays.
 // The audio file is only fetched on the first click, so it never
 // delays the first paint or any page load.
 const MusicButton = () => {
@@ -12,6 +13,16 @@ const MusicButton = () => {
   const [playing, setPlaying] = useState(false);
   const [painted, setPainted] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const [headerSlot, setHeaderSlot] = useState<HTMLElement | null>(null);
+  useEffect(() => {
+    const media = window.matchMedia("(max-width: 767px)");
+    const findSlot = () => setHeaderSlot(media.matches ? document.getElementById("mobile-music-slot") : null);
+    findSlot();
+    media.addEventListener("change", findSlot);
+    const observer = new MutationObserver(findSlot);
+    observer.observe(document.body, { childList: true, subtree: true });
+    return () => { observer.disconnect(); media.removeEventListener("change", findSlot); };
+  }, []);
   useEffect(() => {
     const frame = window.requestAnimationFrame(() => setPainted(true));
     return () => window.cancelAnimationFrame(frame);
@@ -50,13 +61,14 @@ const MusicButton = () => {
   };
 
   if (!painted) return null;
-  return (
+  const control = (
     <button
       type="button"
       onClick={toggle}
       aria-pressed={playing}
       aria-label={playing ? t("music.pause") : t("music.play")}
-      className="fixed bottom-[calc(5rem+var(--cookie-offset,0px))] left-4 sm:bottom-[calc(1.5rem+var(--cookie-offset,0px))] sm:left-6 z-50 w-11 h-11 rounded-full bg-background/90 backdrop-blur-md border border-border text-foreground flex items-center justify-center shadow-lg hover:border-primary/60 hover:text-primary transition-colors"
+      data-testid="music-control"
+      className="music-control fixed bottom-[calc(5rem+var(--cookie-offset,0px))] left-4 sm:bottom-[calc(1.5rem+var(--cookie-offset,0px))] sm:left-6 z-50 w-11 h-11 rounded-full bg-background/90 backdrop-blur-md border border-border text-foreground flex items-center justify-center shadow-lg hover:border-primary/60 hover:text-primary transition-colors"
     >
       {playing ? (
         <Pause className="h-4 w-4" aria-hidden="true" />
@@ -71,6 +83,7 @@ const MusicButton = () => {
       )}
     </button>
   );
+  return headerSlot ? createPortal(control, headerSlot) : control;
 };
 
 export default MusicButton;

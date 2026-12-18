@@ -28,7 +28,7 @@ const openPicker = (e: React.SyntheticEvent<HTMLInputElement>) => {
   try { e.currentTarget.showPicker?.(); } catch { /* unsupported or not user-initiated */ }
 };
 
-const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
+const ChatBot = ({ initiallyOpen = false, compactLauncher = false }: { initiallyOpen?: boolean; compactLauncher?: boolean }) => {
   const { t, i18n } = useTranslation();
   const [open, setOpen] = useState(initiallyOpen);
   const [messages, setMessages] = useState<Msg[]>([]);
@@ -268,7 +268,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
   return (
     <>
       {/* Floating bubble + label — bottom-right on mobile, top-right on desktop */}
-      <div className={`fixed bottom-[calc(1.5rem+var(--cookie-offset,0px))] left-4 sm:left-auto sm:bottom-[calc(6rem+var(--cookie-offset,0px))] sm:right-6 z-50 items-center gap-2 ${open ? "hidden" : "flex"}`}>
+      <div data-testid="iris-launcher" data-compact={compactLauncher} className={`iris-launcher fixed bottom-[calc(1.5rem+var(--cookie-offset,0px))] left-4 sm:left-auto sm:bottom-[calc(6rem+var(--cookie-offset,0px))] sm:right-6 z-50 items-center gap-2 ${open ? "hidden" : "flex"}`}>
         <motion.button
           type="button"
           initial={{ opacity: 0 }}
@@ -302,7 +302,7 @@ const ChatBot = ({ initiallyOpen = false }: { initiallyOpen?: boolean }) => {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.2 }}
               onClick={() => setOpen(true)}
-              className="flex cursor-pointer bg-card border border-primary/40 rounded-full pl-3 pr-4 py-2 shadow-xl items-center gap-2 hover:border-primary hover:scale-105 transition-all"
+              className="iris-launcher-label flex cursor-pointer bg-card border border-primary/40 rounded-full pl-3 pr-4 py-2 shadow-xl items-center gap-2 hover:border-primary hover:scale-105 transition-all"
             >
               <span className="relative flex w-2 h-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" />

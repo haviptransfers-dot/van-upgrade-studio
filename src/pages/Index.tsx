@@ -155,6 +155,7 @@ const Index = ({ routeKey }: IndexProps) => {
             >
               {mobileMenuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
             </Button>
+            <div id="mobile-music-slot" className="h-9 w-9 shrink-0 md:hidden" />
           </div>
           {mobileMenuOpen && (
             <div id="mobile-navigation" className="order-last mt-3 w-full border-t border-border pt-3 md:hidden">
@@ -253,7 +254,8 @@ const Index = ({ routeKey }: IndexProps) => {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={t("seoUi.uiTranslations.Chat on WhatsApp")}
-        className="fixed bottom-[calc(1.5rem+var(--cookie-offset,0px))] right-6 z-50 w-14 h-14 bg-whatsapp rounded-full flex items-center justify-center shadow-lg hover:bg-whatsapp-hover transition-colors hover:scale-110"
+        data-testid="floating-whatsapp"
+        className="floating-whatsapp fixed bottom-[calc(1.5rem+var(--cookie-offset,0px))] right-6 z-50 w-14 h-14 bg-whatsapp rounded-full flex items-center justify-center shadow-lg hover:bg-whatsapp-hover transition-colors hover:scale-110"
       >
         <MessageCircle className="w-7 h-7 text-whatsapp-foreground" />
       </a>}

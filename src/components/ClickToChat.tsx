@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { CONSENT_EVENT, getConsent } from "@/lib/cookieConsent";
 import { hostedImageUrl } from "@/lib/mediaUrl";
 import { useAfterFirstPaint } from "@/hooks/use-after-first-paint";
+import { useMobileFloatingState } from "@/hooks/use-mobile-floating-state";
 
 const ChatBot = lazy(() => import("./ChatBot"));
 const teaserWasShown = () => {
@@ -16,6 +17,7 @@ const teaserWasShown = () => {
 export default function ClickToChat() {
   const { t } = useTranslation();
   const ready = useAfterFirstPaint(true);
+  const { mobile, compact } = useMobileFloatingState();
   const [activated, setActivated] = useState(false);
   const [bannerVisible, setBannerVisible] = useState(() => getConsent() === null);
   const [teaserReady, setTeaserReady] = useState(false);
@@ -33,7 +35,7 @@ export default function ClickToChat() {
     return () => window.clearTimeout(timer);
   }, [ready]);
 
-  const showTeaser = ready && !activated && teaserReady && !bannerVisible && !teaserDismissed;
+  const showTeaser = !mobile && ready && !activated && teaserReady && !bannerVisible && !teaserDismissed;
   useEffect(() => {
     if (!showTeaser) return;
     try { window.sessionStorage.setItem("irisTeaser", "1"); } catch { /* storage may be unavailable */ }
@@ -57,6 +59,6 @@ export default function ClickToChat() {
         <X className="h-3.5 w-3.5" aria-hidden="true" />
       </button>
     </div>
-    {activated ? <Suspense fallback={<div role="status" className="fixed bottom-[calc(1.5rem+var(--cookie-offset,0px))] left-4 sm:left-auto sm:bottom-[calc(6rem+var(--cookie-offset,0px))] sm:right-6 z-50 bg-card text-foreground border border-primary rounded-lg p-3">{t("seoUi.uiTranslations.Loading chat…")}</div>}><ChatBot initiallyOpen /></Suspense> : <Button onClick={() => setActivated(true)} className="fixed bottom-[calc(1.5rem+var(--cookie-offset,0px))] left-4 sm:left-auto sm:bottom-[calc(6rem+var(--cookie-offset,0px))] sm:right-6 z-50 gap-2 shadow-lg" aria-label={t("seoUi.uiTranslations.Chat with us")}><img src={hostedImageUrl(irisAvatar.url)} alt="" width={160} height={160} loading="lazy" decoding="async" className="h-8 w-8 rounded-full object-cover" />Iris · {t("seoUi.uiTranslations.Chat with us")}</Button>}
+    {activated ? <Suspense fallback={<div role="status" className="iris-launcher fixed bottom-[calc(1.5rem+var(--cookie-offset,0px))] left-4 sm:left-auto sm:bottom-[calc(6rem+var(--cookie-offset,0px))] sm:right-6 z-50 bg-card text-foreground border border-primary rounded-lg p-3">{t("seoUi.uiTranslations.Loading chat…")}</div>}><ChatBot initiallyOpen compactLauncher={compact} /></Suspense> : <Button data-testid="iris-launcher" data-compact={compact} onClick={() => setActivated(true)} className="iris-launcher fixed bottom-[calc(1.5rem+var(--cookie-offset,0px))] left-4 sm:left-auto sm:bottom-[calc(6rem+var(--cookie-offset,0px))] sm:right-6 z-50 gap-2 shadow-lg" aria-label={t("seoUi.uiTranslations.Chat with us")}><img src={hostedImageUrl(irisAvatar.url)} alt="" width={160} height={160} loading="lazy" decoding="async" className="h-8 w-8 rounded-full object-cover" /><span className="iris-launcher-label">Iris · {t("seoUi.uiTranslations.Chat with us")}</span></Button>}
   </>;
 }
