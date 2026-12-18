@@ -7,18 +7,22 @@ import { CONSENT_EVENT, getConsent } from "@/lib/cookieConsent";
 import { hostedImageUrl } from "@/lib/mediaUrl";
 import { useAfterFirstPaint } from "@/hooks/use-after-first-paint";
 import { useMobileFloatingState } from "@/hooks/use-mobile-floating-state";
+import { basePath } from "@/lib/languagePaths";
 
 const ChatBot = lazy(() => import("./ChatBot"));
 const teaserWasShown = () => {
   try { return window.sessionStorage.getItem("irisTeaser") === "1"; } catch { return false; }
 };
 
-// The launcher is delayed like WhatsApp; the chat module itself loads only on click.
+// The launcher is delayed like WhatsApp; only a click or explicit homepage URL loads chat.
 export default function ClickToChat() {
   const { t } = useTranslation();
   const ready = useAfterFirstPaint(true);
   const { mobile, compact } = useMobileFloatingState();
-  const [activated, setActivated] = useState(false);
+  const [activated, setActivated] = useState(() =>
+    typeof window !== "undefined" && basePath(window.location.pathname) === "/" &&
+    new URLSearchParams(window.location.search).get("chat") === "iris"
+  );
   const [bannerVisible, setBannerVisible] = useState(() => getConsent() === null);
   const [teaserReady, setTeaserReady] = useState(false);
   const [teaserDismissed, setTeaserDismissed] = useState(teaserWasShown);
@@ -43,7 +47,7 @@ export default function ClickToChat() {
     return () => window.clearTimeout(timer);
   }, [showTeaser]);
 
-  if (!ready) return null;
+  if (!ready && !activated) return null;
   const dismissTeaser = () => {
     try { window.sessionStorage.setItem("irisTeaser", "1"); } catch { /* storage may be unavailable */ }
     setTeaserDismissed(true);

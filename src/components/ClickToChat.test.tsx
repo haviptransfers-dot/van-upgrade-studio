@@ -1,11 +1,15 @@
 import "../i18n";
+import { useState } from "react";
 import { act, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 const { loadChat } = vi.hoisted(() => ({ loadChat: vi.fn() }));
 vi.mock("./ChatBot", () => {
   loadChat();
-  return { default: ({ initiallyOpen }: { initiallyOpen: boolean }) => <div role="dialog" aria-label="Chat">{initiallyOpen ? "Open" : "Closed"}</div> };
+  return { default: ({ initiallyOpen }: { initiallyOpen: boolean }) => {
+    const [open, setOpen] = useState(initiallyOpen);
+    return open ? <div role="dialog" aria-label="Chat">Open<button onClick={() => setOpen(false)}>Close chat</button></div> : <button onClick={() => setOpen(true)}>Reopen chat</button>;
+  } };
 });
 import ClickToChat from "./ClickToChat";
 import { CONSENT_EVENT, saveConsent, acceptAll } from "@/lib/cookieConsent";
@@ -15,8 +19,9 @@ describe("delayed click-only chat and Iris teaser", () => {
     window.localStorage.clear();
     window.sessionStorage.clear();
     loadChat.mockClear();
+    window.history.replaceState({}, "", "/");
   });
-  afterEach(() => { vi.useRealTimers(); vi.unstubAllGlobals(); });
+  afterEach(() => { vi.useRealTimers(); vi.unstubAllGlobals(); window.history.replaceState({}, "", "/"); });
 
 
   it("stays hidden during the initial three-second delay without requiring consent", () => {
@@ -73,6 +78,34 @@ describe("delayed click-only chat and Iris teaser", () => {
     fireEvent.click(screen.getByRole("button", { name: "Chat with us" }));
     vi.useRealTimers();
     expect(await screen.findByRole("dialog", { name: "Chat" })).toHaveTextContent("Open");
+  });
+
+  describe.each([false, true])("homepage URL trigger (mobile=%s)", (mobile) => {
+    it.each(["/", "/el/", "/de/", "/es/", "/fr/", "/it/", "/he/", "/ar/"])("opens once on load at %s and stays closed after dismissal", async (path) => {
+      vi.stubGlobal("matchMedia", () => ({ matches: mobile, addEventListener() {}, removeEventListener() {} }));
+      vi.stubGlobal("IntersectionObserver", class { observe() {} unobserve() {} disconnect() {} });
+      window.history.replaceState({}, "", `${path}?chat=iris`);
+      const { rerender } = render(<ClickToChat />);
+      expect(await screen.findByRole("dialog", { name: "Chat" })).toHaveTextContent("Open");
+      fireEvent.click(screen.getByRole("button", { name: /^Close chat$/ }));
+      act(() => {
+        saveConsent(acceptAll());
+        window.dispatchEvent(new Event(CONSENT_EVENT));
+        window.dispatchEvent(new Event("scroll"));
+      });
+      rerender(<ClickToChat />);
+      expect(screen.queryByRole("dialog", { name: "Chat" })).toBeNull();
+      expect(screen.getByRole("button", { name: "Reopen chat" })).toBeVisible();
+    });
+  });
+
+  it.each(["/?chat=other", "/?other=iris", "/rafina-port-transfer/?chat=iris", "/el/lavrio-port-transfer/?chat=iris"])("does not auto-open for %s", (url) => {
+    vi.useFakeTimers();
+    window.history.replaceState({}, "", url);
+    render(<ClickToChat />);
+    act(() => vi.advanceTimersByTime(3000));
+    expect(screen.queryByRole("dialog", { name: "Chat" })).toBeNull();
+    expect(screen.getByRole("button", { name: "Chat with us" })).toBeVisible();
   });
 
 });
