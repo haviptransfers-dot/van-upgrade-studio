@@ -5,6 +5,10 @@
 - [done] Iris now has both vehicles, exact V-Class transfer/tour fares and unchanged Vito/night rates. Chat function deployed; live English airport night answer €120 and Greek Delphi answer €550 verified, 976 tests pass.
 - [done] Homepage Prices & Routes shows separate exact Vito VIP and V-Class VIP fares for all 13 routes/tours, including passenger tiers. Eight-language static, phone and desktop checks pass without overflow; Vito fares and booking behavior unchanged, 984 tests pass.
 
+- [done] V-Class card now reads "from €100 — on request"; Iris asks which vehicle, and the Iris booking form/email carry Vehicle and Total Price; chat and lead-email functions deployed.
+- [done] PostHog: booking_form_submitted (route, passengers, price, language, vehicle; no personal data) only after a confirmed booking; ?internal=1 remembered on the device and registered as is_internal.
+- [open] A real booking_form_submitted event and a real Iris booking email can only be confirmed on the published site, after the owner publishes.
+
 ## Mobile booking clearance (Dec 18)
 - [done] Compact Iris on booking, keyboard and cookie states; disable automatic mobile introduction.
 - [done] Keep WhatsApp at 56px, move mobile music into the header, and add 150px booking clearance.

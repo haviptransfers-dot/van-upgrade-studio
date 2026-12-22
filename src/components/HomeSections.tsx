@@ -116,7 +116,7 @@ export default function HomeSections({ port = false, lavrio = false, rafina = fa
               <div data-vehicle-cards className="mt-4 grid grid-cols-2 gap-2">
                 {bookingVehicles.map(vehicle => <div key={vehicle.key} className="rounded-md border border-primary/20 bg-background px-3 py-2">
                   <h3 className="font-display text-sm font-semibold leading-tight"><bdi dir="ltr">{vehicle.name}</bdi></h3>
-                  <p className="mt-1 text-xs text-muted-foreground">{t("calc.priceList.pax")}</p>
+                  <p className="mt-1 text-xs text-muted-foreground">{t(vehicle.key === "vclass" ? "calc.priceList.onRequest" : "calc.priceList.pax")}</p>
                   <p className="mt-1 font-display font-bold text-primary"><bdi dir="ltr">{t("calc.priceList.from")} €{vehicleFromPrice(vehicle.key)}</bdi></p>
                 </div>)}
               </div>

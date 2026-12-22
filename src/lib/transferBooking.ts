@@ -4,7 +4,7 @@ import { isValidName, isValidPhone } from './contactValidation';
 
 export const bookingServices = ['airport_to_athens', 'athens_to_airport', 'port_to_athens', 'athens_to_port', 'airport_to_port', 'port_to_airport', 'lavrio_to_athens', 'athens_to_lavrio', 'lavrio_to_port', 'port_to_lavrio', 'airport_to_lavrio', 'lavrio_to_airport', 'rafina_to_athens', 'athens_to_rafina', 'airport_to_rafina', 'rafina_to_airport', 'sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi'] as const;
 export type BookingService = typeof bookingServices[number];
-const bookingEnglishRoutes: Record<BookingService, string> = {
+export const bookingEnglishRoutes: Record<BookingService, string> = {
   airport_to_athens: 'Airport to Athens', athens_to_airport: 'Athens to Airport',
   port_to_athens: 'Piraeus to Athens', athens_to_port: 'Athens to Piraeus',
   airport_to_port: 'Airport to Piraeus', port_to_airport: 'Piraeus to Airport',

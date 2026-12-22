@@ -7,8 +7,9 @@ import { X, Send, Loader2, MessageCircle, Trash2, RotateCcw, ArrowLeft, Mail, Mo
 import { Button } from "@/components/ui/button";
 import { captureLead } from "@/lib/leadCapture";
 import { validateContact, type ContactErrors } from "@/lib/contactValidation";
-import { bookingServices, localDate, nightBookingTime } from "@/lib/transferBooking";
-import { NIGHT_SURCHARGE } from "@/data/homepageFares";
+import { bookingFare, bookingServices, localDate, nightBookingTime, vehicleKeys, vehicleLabel, type BookingService } from "@/lib/transferBooking";
+import { NIGHT_SURCHARGE, type BookingVehicle } from "@/data/homepageFares";
+import { bookingFormCopy } from "@/data/bookingFormCopy";
 import irisAvatar from "@/assets/iris-face.webp.asset.json";
 import irisPortrait from "@/assets/iris-concierge.webp.asset.json";
 import { hostedImageUrl } from "@/lib/mediaUrl";
@@ -47,6 +48,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false }: { initially
     email: "",
     phone: "",
     service: "",
+    vehicle: "vito" as BookingVehicle,
     pickup: "",
     dropoff: "",
     date: "",
@@ -195,6 +197,12 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false }: { initially
 
   const serviceLabel = booking.service ? t(`calc.services.${booking.service}`) : "";
   const nightPickup = nightBookingTime(booking.time);
+  const vehicleCopy = bookingFormCopy(i18n.language).vehicle;
+  const paxCount = Number(booking.pax);
+  // Same fare rules as the main booking form: route, passenger tier, vehicle and night rate.
+  const totalPrice = booking.service && Number.isInteger(paxCount) && paxCount >= 1 && paxCount <= MAX_PASSENGERS
+    ? `€${bookingFare(booking.service as BookingService, paxCount, nightPickup, booking.vehicle)}`
+    : "";
 
   const buildBookingText = () => {
     return (
@@ -203,11 +211,13 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false }: { initially
       `Email: ${booking.email}\n` +
       `Phone / WhatsApp: ${booking.phone}\n` +
       `Service: ${serviceLabel}\n` +
+      `Vehicle: ${vehicleLabel(booking.vehicle)}\n` +
       `Pickup: ${booking.pickup}\n` +
       `Drop-off: ${booking.dropoff}\n` +
       `Date: ${booking.date}\n` +
       `Time: ${booking.time}${nightPickup ? ` (night rate +€${NIGHT_SURCHARGE} per trip)` : ""}\n` +
       `Passengers: ${booking.pax}\n` +
+      `Total Price: ${totalPrice}\n` +
       `Flight / Ship #: ${booking.flight}\n` +
       `Notes: ${booking.notes}\n`
     );
@@ -221,6 +231,8 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false }: { initially
       email: booking.email.trim(),
       phone: booking.phone.trim(),
       service: serviceLabel,
+      vehicle: vehicleLabel(booking.vehicle),
+      totalPrice: totalPrice || undefined,
       pickup: booking.pickup,
       dropoff: booking.dropoff,
       travelDate: booking.date,
@@ -393,6 +405,23 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false }: { initially
                     {bookingServices.map((key) => <option key={key} value={key}>{t(`calc.services.${key}`)}</option>)}
                   </select>
                 </label>
+                <label className="block">
+                  <span className="block text-xs text-muted-foreground mb-1">{vehicleCopy}</span>
+                  <select
+                    data-testid="iris-vehicle"
+                    value={booking.vehicle}
+                    onChange={(e) => setBooking({ ...booking, vehicle: e.target.value as BookingVehicle })}
+                    className="w-full min-w-0 bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none"
+                  >
+                    {vehicleKeys.map((key) => <option key={key} value={key}>{vehicleLabel(key)}</option>)}
+                  </select>
+                </label>
+                {totalPrice && (
+                  <p data-testid="iris-total" className="flex justify-between gap-2 text-sm">
+                    <span className="text-muted-foreground">{t("calc.email.price")}</span>
+                    <bdi dir="ltr" className="font-semibold text-primary">{totalPrice}</bdi>
+                  </p>
+                )}
                 {(["pickup", "dropoff"] as const).map((k) => (
                   <input
                     key={k}

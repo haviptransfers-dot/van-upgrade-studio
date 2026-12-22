@@ -7,6 +7,7 @@ import { bookingFormCopy } from '@/data/bookingFormCopy';
 import { bookingDefaults, bookingFare, bookingServices, bookingReference, bookingEmailSubject, netlifyBookingBody, NetlifyPreviewError, nightBookingTime, seatTypes, seatWeights, vehicleKeys, vehicleLabel, submitNetlifyBooking, transferBookingSchema, localDate, type BookingService, type SeatType } from '@/lib/transferBooking';
 import type { BookingVehicle } from '@/data/homepageFares';
 import { calculatorEmailUrl } from '@/lib/calculatorBooking';
+import { trackBookingSubmitted } from '@/lib/bookingAnalytics';
 import { linkPath } from '@/lib/languagePaths';
 import CancellationPolicy from '@/components/CancellationPolicy';
 import BookingDatePicker from '@/components/BookingDatePicker';
@@ -80,6 +81,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
     try {
       await submitNetlifyBooking(netlifyBookingBody(parsed.data, bookingRef, serviceLabel, i18n.language, honeypot));
       setStatus('saved');
+      trackBookingSubmitted({service, passengers, night, vehicle}, i18n.language);
     } catch (error) {setStatus(error instanceof NetlifyPreviewError ? 'preview' : 'failed');}
   }
   const input = (key: keyof typeof fields, name: string, label: string, type = 'text', required = true, placeholder?: string, maxLength = 300) => <div className="min-w-0">

@@ -42,6 +42,9 @@ const LeadSchema = z.discriminatedUnion("type", [
     email: emailField,
     phone: phoneField,
     service: z.string().trim().min(1).max(300),
+    // Optional so requests from an older published page are still accepted.
+    vehicle: z.enum(["Vito VIP", "V-Class VIP"]).optional(),
+    totalPrice: z.string().trim().regex(/^€\d{1,5}$/).optional(),
     pickup: z.string().trim().min(1).max(300),
     dropoff: z.string().trim().min(1).max(300),
     travelDate: z.string().trim().min(1).max(50),
@@ -139,6 +142,8 @@ Deno.serve(async (req) => {
       <h2 style="color:#0D0D0D;border-bottom:2px solid #D4A83A;padding-bottom:8px">${escapeHtml(subject)}</h2>
       <table style="border-collapse:collapse;width:100%">${
         row("Service", lead.service) +
+        row("Vehicle", lead.vehicle) +
+        row("Total Price", lead.totalPrice) +
         row("Pickup", lead.pickup) +
         row("Drop-off", lead.dropoff) +
         row("Date", lead.travelDate) +
@@ -157,6 +162,8 @@ Deno.serve(async (req) => {
       `Phone / WhatsApp: ${lead.phone}`,
       "",
       `Service: ${lead.service}`,
+      ...(lead.vehicle ? [`Vehicle: ${lead.vehicle}`] : []),
+      ...(lead.totalPrice ? [`Total Price: ${lead.totalPrice}`] : []),
       `Pickup: ${lead.pickup}`,
       `Drop-off: ${lead.dropoff}`,
       `Date: ${lead.travelDate}`,

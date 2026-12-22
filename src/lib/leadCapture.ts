@@ -22,6 +22,8 @@ export type BookingRequest = {
   email: string;
   phone: string;
   service: string;
+  vehicle?: string;
+  totalPrice?: string;
   pickup: string;
   dropoff: string;
   travelDate: string;

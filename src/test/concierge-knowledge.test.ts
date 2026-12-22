@@ -30,6 +30,8 @@ describe("owner-approved live chat rules", () => {
     expect(SYSTEM_PROMPT).toContain("Vehicles: Mercedes Vito VIP and Mercedes V-Class VIP");
     expect(SYSTEM_PROMPT).toMatch(/Both take up to 7 passengers and up to 7 suitcases/);
     expect(SYSTEM_PROMPT).toContain("Vito VIP is the default booking choice");
+    expect(SYSTEM_PROMPT).toContain("ask which vehicle they prefer, Vito VIP or V-Class VIP (+€15 on transfers, +€50 on tours)");
+    expect(SYSTEM_PROMPT).toContain("Mercedes V-Class VIP is a 2026 model, available on request");
     expect(SYSTEM_PROMPT).toMatch(/Fleet: 3 vans/);
   });
   it.each([
