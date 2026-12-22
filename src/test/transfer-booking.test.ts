@@ -47,10 +47,25 @@ describe('calculator booking rules', () => {
   it('adds exactly €20 per trip at night, not per passenger', () => {expect(bookingFare('airport_to_athens', 2, true)).toBe(105); expect(bookingFare('airport_to_athens', 7, true)).toBe(120);});
   it('automatically enables night rate from 00:00 through 05:00 inclusive', () => {expect(nightBookingTime('00:00')).toBe(true); expect(nightBookingTime('04:59')).toBe(true); expect(nightBookingTime('05:00')).toBe(true); expect(nightBookingTime('05:01')).toBe(false); expect(nightBookingTime('23:59')).toBe(false); expect(nightBookingTime('')).toBe(false); expect(nightBookingTime('04:60')).toBe(false);});
   it('does not add seat or luggage charges to a quote', () => {const body = netlifyBookingBody({...booking, seats: ['infant', 'booster'], luggage: 7}, 'HA-261205-ABCD', 'Airport to Athens', 'en'); expect(body.get('total-price')).toBe('€85');});
+  it.each(bookingServices)('adds €15 to transfers and €50 to tours for V-Class VIP on %s, leaving Vito VIP unchanged', service => {
+    const tour = ['sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi'].includes(service);
+    for (const passengers of [2, 6]) for (const night of [false, true]) {
+      const vito = bookingFare(service, passengers, night);
+      expect(bookingFare(service, passengers, night, 'vito')).toBe(vito);
+      expect(bookingFare(service, passengers, night, 'vclass')).toBe(vito + (tour ? 50 : 15));
+    }
+  });
+  it('prices V-Class VIP airport to Athens from €100 with the same €20 night fee', () => {expect(bookingFare('airport_to_athens', 2, false, 'vclass')).toBe(100); expect(bookingFare('airport_to_athens', 2, true, 'vclass')).toBe(120); expect(bookingFare('athens_sights', 2, false, 'vclass')).toBe(230);});
+  it('states the chosen vehicle and its final price in the booking email', () => {
+    const body = netlifyBookingBody({...booking, vehicle: 'vclass'}, 'HA-261205-ABCD', 'Airport to Athens', 'en');
+    expect(body.get('vehicle')).toBe('V-Class VIP'); expect(body.get('total-price')).toBe('€100');
+    expect(body.get('booking-details')).toContain('Service: Airport to Athens\nVehicle: V-Class VIP\n'); expect(body.get('booking-details')).toContain('Total Price: €100');
+    expect(netlifyBookingBody(booking, 'HA-261205-ABCD', 'Airport to Athens', 'en').get('vehicle')).toBe('Vito VIP');
+  });
   it('generates the requested reference with local submission date', () => {const random = {getRandomValues: (values: Uint8Array) => {values.set([10, 11, 12, 13]); return values;}} as Crypto; expect(bookingReference(new Date(2026, 11, 5), random)).toBe('HA-261205-ABCD');});
   it('includes every selection and contact field in the Netlify submission', () => {
     const body = netlifyBookingBody({...booking, time: '01:00', night: true, seats: ['infant', 'child', 'booster'], luggage: 7, flight: 'EX123', requests: 'Extra stop'}, 'HA-261205-ABCD', 'Airport to Athens', 'en');
-    const details = 'Booking reference: HA-261205-ABCD\nName: Alex Example\nTelephone (WhatsApp & Viber): +30 690 123 4567\nEmail: alex@example.com\n\nService: Airport to Athens\nPickup: Athens Airport\nDestination: Example Hotel\nFlight number or Ship name: EX123\nDate: 2099-12-12\nTime: 01:00\n\nPassengers: 2\nChild seats: 3\nChild seat types: infant (0–13 kg), child (9–18 kg), booster (15–36 kg)\nLuggage: 7\n\nNight Rate: Yes\nTotal Price: €105\n\nAdditional information: Extra stop\nLanguage: en';
-    expect(Object.fromEntries(body)).toEqual({'form-name': 'booking', 'bot-field': '', subject: 'New booking HA-261205-ABCD – Airport to Athens', 'booking-details': details, service: 'Airport to Athens', date: '2099-12-12', time: '01:00', passengers: '2', 'night-rate': 'Yes', 'total-price': '€105', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', 'pickup-address': 'Athens Airport', 'dropoff-address': 'Example Hotel', 'flight-ship': 'EX123', 'child-seats': '3', 'child-seat-types': 'infant (0–13 kg), child (9–18 kg), booster (15–36 kg)', luggage: '7', 'special-requests': 'Extra stop', 'booking-reference': 'HA-261205-ABCD', language: 'en'});
+    const details = 'Booking reference: HA-261205-ABCD\nName: Alex Example\nTelephone (WhatsApp & Viber): +30 690 123 4567\nEmail: alex@example.com\n\nService: Airport to Athens\nVehicle: Vito VIP\nPickup: Athens Airport\nDestination: Example Hotel\nFlight number or Ship name: EX123\nDate: 2099-12-12\nTime: 01:00\n\nPassengers: 2\nChild seats: 3\nChild seat types: infant (0–13 kg), child (9–18 kg), booster (15–36 kg)\nLuggage: 7\n\nNight Rate: Yes\nTotal Price: €105\n\nAdditional information: Extra stop\nLanguage: en';
+    expect(Object.fromEntries(body)).toEqual({'form-name': 'booking', 'bot-field': '', subject: 'New booking HA-261205-ABCD – Airport to Athens', 'booking-details': details, service: 'Airport to Athens', vehicle: 'Vito VIP', date: '2099-12-12', time: '01:00', passengers: '2', 'night-rate': 'Yes', 'total-price': '€105', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', 'pickup-address': 'Athens Airport', 'dropoff-address': 'Example Hotel', 'flight-ship': 'EX123', 'child-seats': '3', 'child-seat-types': 'infant (0–13 kg), child (9–18 kg), booster (15–36 kg)', luggage: '7', 'special-requests': 'Extra stop', 'booking-reference': 'HA-261205-ABCD', language: 'en'});
   });
 });

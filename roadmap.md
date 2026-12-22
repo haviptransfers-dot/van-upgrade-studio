@@ -1,5 +1,9 @@
 # Roadmap
 
+## Second vehicle V-Class VIP (Dec 22)
+- [done] Two vehicle cards under the fleet photo, Vehicle choice in the booking form (default Vito VIP), V-Class +€15 transfers / +€50 tours, Vehicle line in the booking email, summary and WhatsApp/email drafts; eight languages verified on phone and desktop, 963 tests pass. Not published.
+- [open] Iris still quotes Vito VIP prices only: the brief said not to change Iris; awaits owner decision.
+
 ## Mobile booking clearance (Dec 18)
 - [done] Compact Iris on booking, keyboard and cookie states; disable automatic mobile introduction.
 - [done] Keep WhatsApp at 56px, move mobile music into the header, and add 150px booking clearance.

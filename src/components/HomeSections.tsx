@@ -14,6 +14,7 @@ import HomeExtraSections from "@/components/HomeExtraSections";
 import TrustBadge from "@/components/TrustBadge";
 import SiteFooter from "@/components/SiteFooter";
 import { REVIEW_COUNT, RATING } from "@/data/reviewFacts";
+import { bookingVehicles, vehicleFromPrice } from "@/data/homepageFares";
 import interiorImg from "@/assets/fleet-vito.webp";
 import bgServices from "@/assets/showcase-1.webp";
 import bgWhy from "@/assets/showcase-2.webp";
@@ -112,6 +113,13 @@ export default function HomeSections({ port = false, lavrio = false, rafina = fa
           <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
             <motion.div initial={{ opacity: 0, x: -40 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}>
               <OptimizedImage src={interiorImg} alt={t("seoContent.vehicleAlt")} className="rounded-lg shadow-2xl" loading="lazy" decoding="async" width={800} height={600} />
+              <div data-vehicle-cards className="mt-4 grid grid-cols-2 gap-2">
+                {bookingVehicles.map(vehicle => <div key={vehicle.key} className="rounded-md border border-primary/20 bg-background px-3 py-2">
+                  <h3 className="font-display text-sm font-semibold leading-tight"><bdi dir="ltr">{vehicle.name}</bdi></h3>
+                  <p className="mt-1 text-xs text-muted-foreground">{t("calc.priceList.pax")}</p>
+                  <p className="mt-1 font-display font-bold text-primary"><bdi dir="ltr">{t("calc.priceList.from")} €{vehicleFromPrice(vehicle.key)}</bdi></p>
+                </div>)}
+              </div>
             </motion.div>
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }}>
               <motion.p variants={fadeUp} custom={0} className="text-muted-foreground text-xs md:text-sm mb-3">{t("fleet.eyebrow")}</motion.p>

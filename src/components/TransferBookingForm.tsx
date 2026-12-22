@@ -4,7 +4,8 @@ import { CheckCircle2, ChevronDown, Loader2, MessageCircle, Minus, Moon, Plus, M
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { bookingFormCopy } from '@/data/bookingFormCopy';
-import { bookingDefaults, bookingFare, bookingServices, bookingReference, bookingEmailSubject, netlifyBookingBody, NetlifyPreviewError, nightBookingTime, seatTypes, seatWeights, submitNetlifyBooking, transferBookingSchema, localDate, type BookingService, type SeatType } from '@/lib/transferBooking';
+import { bookingDefaults, bookingFare, bookingServices, bookingReference, bookingEmailSubject, netlifyBookingBody, NetlifyPreviewError, nightBookingTime, seatTypes, seatWeights, vehicleKeys, vehicleLabel, submitNetlifyBooking, transferBookingSchema, localDate, type BookingService, type SeatType } from '@/lib/transferBooking';
+import type { BookingVehicle } from '@/data/homepageFares';
 import { calculatorEmailUrl } from '@/lib/calculatorBooking';
 import { linkPath } from '@/lib/languagePaths';
 import CancellationPolicy from '@/components/CancellationPolicy';
@@ -15,6 +16,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   const {t, i18n} = useTranslation();
   const copy = bookingFormCopy(i18n.language);
   const [service, setService] = useState<BookingService>(initialService);
+  const [vehicle, setVehicle] = useState<BookingVehicle>('vito');
   const [passengers, setPassengers] = useState(bookingDefaults.passengers);
   const [night, setNight] = useState(false);
   const [seats, setSeats] = useState<SeatType[]>([]);
@@ -30,12 +32,12 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   useEffect(() => {if (!reference) setReference(bookingReference());}, [reference]);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<'idle' | 'sending' | 'saved' | 'failed' | 'preview'>('idle');
-  const total = bookingFare(service, passengers, night);
+  const total = bookingFare(service, passengers, night, vehicle);
   const tour = bookingServices.indexOf(service) >= 6;
   const serviceLabel = t(`calc.services.${service}`);
   const seatDescription = seats.map(type => `${copy[type]} (${seatWeights[type]})`).join(', ');
   const summary = [
-    [t('calc.selectService'), serviceLabel], [copy.date, fields.date], [t('calc.pickupTime'), fields.time],
+    [t('calc.selectService'), serviceLabel], [copy.vehicle, vehicleLabel(vehicle)], [copy.date, fields.date], [t('calc.pickupTime'), fields.time],
     [t('calc.passengers'), String(passengers)], [t('calc.nightRate'), t(night ? 'calc.email.yes' : 'calc.email.no')],
     [copy.pickup, fields.pickup], [copy.dropoff, fields.dropoff],
     [t('calc.email.price'), `€${total}`], [copy.seats, `${seats.length}${seatDescription ? ` — ${seatDescription}` : ''}`], [copy.luggage, String(luggage)],
@@ -58,7 +60,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (status === 'sending') return;
-    const parsed = transferBookingSchema.safeParse({...fields, phone: fullPhone, service, passengers, night, seats, luggage});
+    const parsed = transferBookingSchema.safeParse({...fields, phone: fullPhone, service, vehicle, passengers, night, seats, luggage});
     if (!parsed.success) {
       const next: Record<string, string> = {};
       for (const issue of parsed.error.issues) {
@@ -94,20 +96,23 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
       <p className="font-display text-xl leading-relaxed mb-6">{copy.success.replace('{{reference}}', reference)}</p>
       <h3 className="text-xs text-primary uppercase tracking-wider mb-3">{copy.summary}</h3>
       <dl className="space-y-3 text-sm">{summary.map(([key, value]) => <div key={key} className="flex flex-wrap justify-between gap-2 border-b border-border pb-2"><dt className="text-muted-foreground">{key}</dt><dd className="break-words"><bdi>{value}</bdi></dd></div>)}</dl>
-      <Button variant="outline" className="mt-6 w-full" onClick={() => {setStatus('idle'); setReference(''); setFields({date: '', time: '', name: '', email: '', phone: '', pickup: '', dropoff: '', flight: '', requests: ''}); setSeats([]); setLuggage(2); setNight(false); setPassengers(2);}}>{copy.again}</Button>
+      <Button variant="outline" className="mt-6 w-full" onClick={() => {setStatus('idle'); setReference(''); setFields({date: '', time: '', name: '', email: '', phone: '', pickup: '', dropoff: '', flight: '', requests: ''}); setSeats([]); setLuggage(2); setNight(false); setPassengers(2); setVehicle('vito');}}>{copy.again}</Button>
     </div> : <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" onSubmit={submit} noValidate className="space-y-3 md:space-y-5" aria-label={t('chat.bookingTitle')}>
       <input type="hidden" name="form-name" value="booking" />
       <input type="hidden" name="subject" value={bookingEmailSubject(reference, service)} />
       <p hidden aria-hidden="true"><label>Leave this empty <input name="bot-field" value={honeypot} onChange={event => setHoneypot(event.target.value)} tabIndex={-1} autoComplete="off" /></label></p>
-      <input type="hidden" name="passengers" value={passengers} /><input type="hidden" name="night-rate" value={night ? 'Yes' : 'No'} /><input type="hidden" name="total-price" value={`€${total}`} />
+      <input type="hidden" name="vehicle" value={vehicleLabel(vehicle)} /><input type="hidden" name="passengers" value={passengers} /><input type="hidden" name="night-rate" value={night ? 'Yes' : 'No'} /><input type="hidden" name="total-price" value={`€${total}`} />
       <input type="hidden" name="child-seats" value={seats.length} /><input type="hidden" name="child-seat-types" value={seats.map(type => `${type} (${seatWeights[type]})`).join(', ')} />
       <input type="hidden" name="luggage" value={luggage} /><input type="hidden" name="booking-reference" value={reference} /><input type="hidden" name="date" value={fields.date} /><input type="hidden" name="language" value={i18n.language} />
       <fieldset disabled={status === 'sending'} className="space-y-3 md:space-y-5 min-w-0">
         <div><label htmlFor="booking-service" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{t('calc.selectService')}</label>
           <div className="relative"><select id="booking-service" name="service" className="appearance-none w-full h-10 md:h-11 min-w-0 rounded-md bg-background border border-input ps-3 pe-10 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" value={service} onChange={event => setService(event.target.value as BookingService)}>{bookingServices.map(key => <option value={key} key={key}>{t(`calc.services.${key}`)}</option>)}</select><ChevronDown className="pointer-events-none absolute end-3 top-3 md:top-3.5 w-4 h-4 text-primary" /></div>
         </div>
+        <div><p id="booking-vehicle-label" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{copy.vehicle}</p>
+          <div className="grid grid-cols-2 gap-2" role="group" aria-labelledby="booking-vehicle-label" dir="ltr">{vehicleKeys.map(key => <Button key={key} type="button" variant="outline" data-vehicle={key} aria-pressed={key === vehicle} onClick={() => setVehicle(key)} className={`h-10 md:h-11 border-primary/60 ${key === vehicle ? 'bg-primary text-primary-foreground hover:bg-primary/90' : 'bg-background text-primary hover:bg-primary/10'}`}>{vehicleLabel(key)}</Button>)}</div>
+        </div>
         <div className="border-y border-border py-3 md:py-4 space-y-3 md:space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-3"><div><p className="text-xs text-muted-foreground">{t('calc.passengers')}</p><p className="text-[11px] text-muted-foreground mt-1">{t('calc.maxPax')}</p></div>
+          <div className="flex flex-wrap items-center justify-between gap-3"><div><p className="text-xs text-muted-foreground">{t('calc.passengers')}</p><p className="text-[11px] text-muted-foreground mt-1">{vehicle === 'vclass' ? t('calc.maxPax').replace('Vito VIP', 'V-Class VIP') : t('calc.maxPax')}</p></div>
             <div className="flex items-center gap-3"><Button type="button" variant="outline" size="icon" disabled={passengers <= 1} onClick={() => setPassengers(value => value - 1)} aria-label={t('seoUi.uiTranslations.Decrease passengers')} className="text-primary border-primary/50"><Minus /></Button><output className="font-display text-2xl w-8 text-center" aria-live="polite">{passengers}</output><Button type="button" variant="outline" size="icon" disabled={passengers >= 7} onClick={() => setPassengers(value => value + 1)} aria-label={t('seoUi.uiTranslations.Increase passengers')} className="text-primary border-primary/50"><Plus /></Button></div>
           </div>
           <p className="truncate text-[10px] leading-4 text-muted-foreground" title={t('calc.groupNote')}>{t('calc.groupNote')}</p>

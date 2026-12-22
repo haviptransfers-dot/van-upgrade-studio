@@ -53,4 +53,12 @@ export const calculatorTieredPrices = {
   airport_to_rafina: tier("airportRafina"),
   rafina_to_airport: tier("airportRafina"),
 };
+/** Owner rule (Dec 22 2026): V-Class VIP costs the Vito VIP fare plus a fixed supplement. */
+export const bookingVehicles = [
+  { key: "vito", name: "Mercedes Vito VIP", label: "Vito VIP", transfer: 0, tour: 0 },
+  { key: "vclass", name: "Mercedes V-Class VIP", label: "V-Class VIP", transfer: 15, tour: 50 },
+] as const;
+export type BookingVehicle = (typeof bookingVehicles)[number]["key"];
+/** "From" price on the vehicle cards: the airport–Athens base fare plus the vehicle's transfer supplement. */
+export const vehicleFromPrice = (key: BookingVehicle) => fare("airportAthens").price + bookingVehicles.find((v) => v.key === key)!.transfer;
 export const NIGHT_SURCHARGE = fare("night").price;
