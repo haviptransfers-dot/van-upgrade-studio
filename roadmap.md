@@ -2,7 +2,7 @@
 
 ## Second vehicle V-Class VIP (Dec 22)
 - [done] Two vehicle cards under the fleet photo, Vehicle choice in the booking form (default Vito VIP), V-Class +€15 transfers / +€50 tours, Vehicle line in the booking email, summary and WhatsApp/email drafts; eight languages verified on phone and desktop, 963 tests pass. Not published.
-- [open] Iris still quotes Vito VIP prices only: the brief said not to change Iris; awaits owner decision.
+- [done] Iris now has both vehicles, exact V-Class transfer/tour fares and unchanged Vito/night rates. Chat function deployed; live English airport night answer €120 and Greek Delphi answer €550 verified, 976 tests pass.
 
 ## Mobile booking clearance (Dec 18)
 - [done] Compact Iris on booking, keyboard and cookie states; disable automatic mobile introduction.

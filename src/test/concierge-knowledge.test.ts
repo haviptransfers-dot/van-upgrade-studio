@@ -26,9 +26,11 @@ describe("Iris website knowledge", () => {
 });
 
 describe("owner-approved live chat rules", () => {
-  it("uses the confirmed vehicle, passenger capacity, luggage capacity and fleet size", () => {
-    expect(SYSTEM_PROMPT).toMatch(/Mercedes Vito VIP only/);
-    expect(SYSTEM_PROMPT).toMatch(/Up to 7 passengers and up to 7 suitcases\. Fleet: 3 vans/);
+  it("uses both confirmed vehicles, their shared capacities and Vito as the default", () => {
+    expect(SYSTEM_PROMPT).toContain("Vehicles: Mercedes Vito VIP and Mercedes V-Class VIP");
+    expect(SYSTEM_PROMPT).toMatch(/Both take up to 7 passengers and up to 7 suitcases/);
+    expect(SYSTEM_PROMPT).toContain("Vito VIP is the default booking choice");
+    expect(SYSTEM_PROMPT).toMatch(/Fleet: 3 vans/);
   });
   it.each([
     ["Athens Airport ↔ Athens centre", "from €85, or €100 for 5–7 passengers"],
@@ -42,6 +44,19 @@ describe("owner-approved live chat rules", () => {
     expect(SYSTEM_PROMPT).toMatch(/00:00 and 05:00 inclusive/);
     expect(SYSTEM_PROMPT).toMatch(/no night surcharge at 05:01/);
     expect(SYSTEM_PROMPT).toMatch(/6 passengers, airport to centre at 01:00 = €100 \+ €20 = €120/);
+    expect(SYSTEM_PROMPT).toContain("V-Class VIP, 2 passengers, airport to centre at 01:00 = €100 + €20 = €120");
+  });
+  it.each([
+    ["Athens Airport ↔ Athens centre", "from €100, or €115 for 5–7 passengers"],
+    ["Athens ↔ Piraeus Port", "€70"],
+    ["Athens Airport ↔ Piraeus Port", "from €115, or €125 for 5–7 passengers"],
+    ["Lavrio Port ↔ Athens", "from €135 (€145 for 5–7 passengers)"],
+    ["Lavrio Port ↔ Piraeus", "from €145 (€155 for 5–7 passengers)"],
+    ["Athens Airport ↔ Lavrio Port", "from €110 (€120 for 5–7 passengers)"],
+    ["Athens Airport ↔ Rafina Port", "from €100 (€115 for 5–7 passengers)"],
+    ["Athens ↔ Rafina Port", "from €100 (€115 for 5–7 passengers)"],
+  ])("quotes the V-Class VIP transfer fare for %s", (route, fare) => {
+    expect(SYSTEM_PROMPT).toContain(`${route}: ${fare}.`);
   });
   it.each([
     ["Athens City Tour", 180, 3], ["Cape Sounion", 350, 5],
@@ -49,6 +64,12 @@ describe("owner-approved live chat rules", () => {
   ])("keeps %s at €%s for %s hours per vehicle", (tour, price, hours) => {
     expect(SYSTEM_PROMPT).toContain(`${tour}: €${price}, ${hours} hours`);
     expect(SYSTEM_PROMPT).toMatch(/Private tours, price per vehicle/);
+  });
+  it.each([
+    ["Athens City Tour", 230, 3], ["Cape Sounion", 400, 5],
+    ["Nafplio", 550, 10], ["Delphi", 550, 10], ["Meteora", 850, 12],
+  ])("quotes the V-Class VIP fare for %s", (tour, price, hours) => {
+    expect(SYSTEM_PROMPT).toContain(`${tour}: V-Class VIP €${price}, ${hours} hours`);
   });
   it("offers online and in-vehicle payments and may request the confirmed deposit rates", () => {
     expect(SYSTEM_PROMPT).toMatch(/online with a secure payment link, by bank transfer, or in the vehicle with cash \(euro\) or card on the portable POS/);
@@ -64,7 +85,7 @@ describe("owner-approved live chat rules", () => {
   it("retains one hour of free waiting and no reasonable-delay charge", () => {
     expect(SYSTEM_PROMPT).toMatch(/1 hour of free waiting is included, and there is no extra charge for reasonable delays/);
   });
-  it("excludes obsolete tier, night-rate, vehicle and contact facts from the actual prompt", () => {
-    expect(SYSTEM_PROMPT).not.toMatch(/1[–-]4 (passengers|people)|€10 per person|22:00[–-]06:00|V[ -]?Class|@gmail\.com|LTD/i);
+  it("excludes obsolete tier, night-rate and contact facts from the actual prompt", () => {
+    expect(SYSTEM_PROMPT).not.toMatch(/1[–-]4 (passengers|people)|€10 per person|22:00[–-]06:00|@gmail\.com|LTD/i);
   });
 });
