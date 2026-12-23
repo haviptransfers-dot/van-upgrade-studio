@@ -30,9 +30,11 @@ const openPicker = (e: React.SyntheticEvent<HTMLInputElement>) => {
   try { e.currentTarget.showPicker?.(); } catch { /* unsupported or not user-initiated */ }
 };
 
-const ChatBot = ({ initiallyOpen = false, compactLauncher = false }: { initiallyOpen?: boolean; compactLauncher?: boolean }) => {
+const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest = 0, onOpenChange }: { initiallyOpen?: boolean; compactLauncher?: boolean; openRequest?: number; onOpenChange?: (open: boolean) => void }) => {
   const { t, i18n } = useTranslation();
   const [open, setOpen] = useState(initiallyOpen);
+  useEffect(() => { if (openRequest) setOpen(true); }, [openRequest]);
+  useEffect(() => { onOpenChange?.(open); }, [open, onOpenChange]);
   const [messages, setMessages] = useState<Msg[]>([]);
   const listRef = useRef<HTMLDivElement>(null);
   const [input, setInput] = useState("");

@@ -4,6 +4,8 @@ import Index from "./pages/Index.tsx";
 import { seoRoutes } from "./seoRoutes.ts";
 import { basePath, languageFromPath, linkPath, LEGACY_SLUGS } from "./lib/languagePaths";
 import i18n from "./i18n";
+import ClickToChat from "./components/ClickToChat";
+import { useIsMobile } from "./hooks/use-mobile";
 const NotFound = lazy(() => import("./pages/NotFound"));
 const SeoPage = lazy(() => import("./pages/SeoPage"));
 const DelphiTour = lazy(() => import("./pages/DelphiTour"));
@@ -58,11 +60,21 @@ const LazyCookieConsent = () => {
 
 const MusicButton = lazy(() => import("./components/MusicButton"));
 
+// Index/SEO layouts own their launcher; other pages get only the phone follower.
+function MobilePageIris() {
+  const { pathname } = useLocation();
+  const mobile = useIsMobile();
+  const path = basePath(pathname);
+  const indexLayout = path === "/" || seoRoutes.some(route => route.path === path && !["athens", "sounion", "delphi", "meteora", "nafplio"].includes(route.key));
+  return mobile && !indexLayout ? <ClickToChat key={pathname} /> : null;
+}
+
 const App = () => (
       <BrowserRouter>
         <Suspense fallback={<div className="min-h-screen bg-background" aria-busy="true" />}>
         <Suspense fallback={null}><MusicButton /></Suspense>
         <PublicRoutes />
+        <MobilePageIris />
         <LazyCookieConsent />
         </Suspense>
       </BrowserRouter>

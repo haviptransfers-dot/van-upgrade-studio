@@ -1,9 +1,14 @@
 # Roadmap
 
+## Mobile Iris follows the visitor (Dec 23)
+- [done] Preserve the 56px title Iris and use a single observer-driven 48px photo-only follower across mobile pages; no-title pages wait 300px. Cookie/keyboard/booking/prices/chat suppression, RTL bottom-right placement, 200ms fade and tap-only opening verified.
+- [done] Browser checks at 360/390/430px in all eight languages, plus airport, Blog/article, tour, privacy, child-seat and VIP hub pages. Real cookie dismissal, simulated keyboard, chat opening/reopening and 768px/1280px checks pass; 1043 tests and build OK. No new dependencies, scripts, fonts or publishing.
+- [open] Published Mobile PageSpeed >=90 requires owner-approved publishing and an external measurement.
+
 ## Guided booking form + Iris on mobile (Dec 23)
 - [done] Route-aware pick-up/drop-off questions for all 21 services (flight number, Piraeus ship + gate E1–E12 or hotel/address, Rafina/Lavrio ship or address, hotel/address in Greece, optional tour drop-off), WhatsApp checkbox, translated inline errors in 8 languages.
 - [done] Five new Netlify fields in the React form, the static form in index.html and the POST; booking-details and the WhatsApp/email drafts state WhatsApp, flight, ship and gate. Existing field names, subject, reference and prices unchanged.
-- [done] Phones: green floating WhatsApp button removed, Iris is a 56px circle bottom right from page load (no automatic bubble, owner confirmed); desktop and tablet unchanged. On short screens the circle moves up at the top of the homepage so it never covers the first-screen buttons.
+- [done] Phones: no green floating WhatsApp; Iris stays beside the homepage title, then follows as a 48px photo circle under the current visibility rules above. Desktop and tablet unchanged.
 - [open] A real test booking email from Netlify and a fresh Mobile PageSpeed score can only be checked after the owner publishes.
 
 ## Second vehicle V-Class VIP (Dec 22)

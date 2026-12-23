@@ -34,10 +34,17 @@ export function useMobileFloatingState() {
     const mutations = new MutationObserver(discover);
     mutations.observe(document.body, { childList: true, subtree: true });
     const viewport = window.visualViewport;
-    const keyboard = () => setKeyboardOpen(Boolean(viewport && viewport.scale === 1 && window.innerHeight - viewport.height > 120));
+    let fullHeight = window.innerHeight;
+    let width = window.innerWidth;
+    const keyboard = () => {
+      if (width !== window.innerWidth) { width = window.innerWidth; fullHeight = window.innerHeight; }
+      fullHeight = Math.max(fullHeight, window.innerHeight);
+      setKeyboardOpen(Boolean(viewport && viewport.scale === 1 && fullHeight - viewport.height > 120));
+    };
     keyboard();
     viewport?.addEventListener("resize", keyboard);
-    return () => { observer.disconnect(); mutations.disconnect(); viewport?.removeEventListener("resize", keyboard); };
+    window.addEventListener("resize", keyboard);
+    return () => { observer.disconnect(); mutations.disconnect(); viewport?.removeEventListener("resize", keyboard); window.removeEventListener("resize", keyboard); };
   }, [mobile]);
   return { mobile, cookieVisible, compact: mobile && (bookingVisible || keyboardOpen || cookieVisible) };
 }

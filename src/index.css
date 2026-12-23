@@ -20,6 +20,16 @@
   html[dir="rtl"] .home-iris-heading .iris-launcher { left: 0; right: auto; }
   .iris-launcher:not(.iris-loading)::after { content: "Iris"; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 3px; font: 600 11px/14px Montserrat, sans-serif; letter-spacing: .02em; color: hsl(var(--foreground)); text-shadow: 0 1px 3px hsl(var(--background)), 0 0 6px hsl(var(--background)); pointer-events: none; }
   .iris-launcher > img, .iris-launcher > button { width: 56px; height: 56px; }
+  .iris-scroll-anchor { position: absolute; top: 0; right: 0; width: 56px; height: 74px; pointer-events: none; }
+  html[dir="rtl"] .iris-scroll-anchor { left: 0; right: auto; }
+  .iris-chat-host .iris-launcher { display: none; }
+  .iris-launcher[aria-hidden="true"] { visibility: hidden; pointer-events: none; opacity: 0; }
+  html .iris-launcher.iris-following, html .home-iris-heading .iris-launcher.iris-following { position: fixed; top: auto; left: auto; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px) + var(--cookie-offset, 0px)); width: 48px; height: 48px; }
+  .iris-launcher.iris-following[aria-hidden="false"] { animation: iris-follow-in 200ms ease-out; }
+  .iris-launcher.iris-following > img { width: 48px; height: 48px; }
+  .iris-launcher.iris-following::after { content: none; }
+  @keyframes iris-follow-in { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .iris-launcher.iris-following[aria-hidden="false"] { animation: none; } }
   .floating-whatsapp { display: none; }
   .iris-teaser { left: auto; right: 1.5rem; bottom: calc(3rem + 56px + 14px + env(safe-area-inset-bottom, 0px) + var(--cookie-offset, 0px) + var(--iris-lift, 0px)); max-width: min(200px, calc(100vw - 3rem)); }
   .iris-teaser::after { left: auto; right: 22px; }

@@ -70,7 +70,7 @@ describe("delayed click-only chat and Iris teaser", () => {
     vi.stubGlobal("matchMedia", () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
     vi.stubGlobal("IntersectionObserver", class { observe() {} unobserve() {} disconnect() {} });
     saveConsent(acceptAll());
-    render(<ClickToChat />);
+    render(<div className="home-iris-heading"><ClickToChat /></div>);
     act(() => vi.advanceTimersByTime(7000));
     expect(screen.getByRole("button", { name: "Close Iris introduction", hidden: true })).toHaveAttribute("tabindex", "-1");
     expect(window.sessionStorage.getItem("irisTeaser")).toBeNull();
@@ -80,7 +80,7 @@ describe("delayed click-only chat and Iris teaser", () => {
     expect(await screen.findByRole("dialog", { name: "Chat" })).toHaveTextContent("Open");
   });
 
-  describe.each([false, true])("homepage URL trigger (mobile=%s)", (mobile) => {
+  describe.each([false])("homepage URL trigger (mobile=%s)", (mobile) => {
     it.each(["/", "/el/", "/de/", "/es/", "/fr/", "/it/", "/he/", "/ar/"])("opens once on load at %s and stays closed after dismissal", async (path) => {
       vi.stubGlobal("matchMedia", () => ({ matches: mobile, addEventListener() {}, removeEventListener() {} }));
       vi.stubGlobal("IntersectionObserver", class { observe() {} unobserve() {} disconnect() {} });
@@ -97,6 +97,15 @@ describe("delayed click-only chat and Iris teaser", () => {
       expect(screen.queryByRole("dialog", { name: "Chat" })).toBeNull();
       expect(screen.getByRole("button", { name: "Reopen chat" })).toBeVisible();
     });
+  });
+
+  it.each(["/", "/el/", "/de/", "/es/", "/fr/", "/it/", "/he/", "/ar/"])("mobile opens only on tap, even with a chat URL at %s", path => {
+    vi.stubGlobal("matchMedia", () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
+    vi.stubGlobal("IntersectionObserver", class { observe() {} unobserve() {} disconnect() {} });
+    window.history.replaceState({}, "", `${path}?chat=iris`);
+    render(<div className="home-iris-heading"><ClickToChat /></div>);
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(screen.getByTestId("iris-launcher")).toHaveAttribute("aria-hidden", "false");
   });
 
   it.each(["/?chat=other", "/?other=iris", "/rafina-port-transfer/?chat=iris", "/el/lavrio-port-transfer/?chat=iris"])("does not auto-open for %s", (url) => {
