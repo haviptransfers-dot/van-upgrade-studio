@@ -204,11 +204,14 @@ const Index = ({ routeKey }: IndexProps) => {
           >
             {homeExtra?.eyebrow ?? t("hero.eyebrow")}
           </p>
+          <div className={!routeKey ? "home-iris-heading relative" : undefined}>
           <h1
-            className="home-hero-title font-display font-medium"
+            className={`home-hero-title font-display font-medium${!routeKey ? " home-iris-title" : ""}`}
           >
             {t(routeKey === "piraeus" ? "seoContent.piraeusH1" : routeKey === "lavrio" ? "seoContent.lavrioH1" : routeKey === "rafina" ? "seoContent.rafinaH1" : "seoContent.homeH1")}
           </h1>
+          {!routeKey && <ClickToChat />}
+          </div>
           <p
             className="home-hero-description text-foreground"
           >
@@ -260,7 +263,7 @@ const Index = ({ routeKey }: IndexProps) => {
         <MessageCircle className="w-7 h-7 text-whatsapp-foreground" />
       </a>}
 
-      <ClickToChat />
+      {routeKey && <ClickToChat />}
     </div>
   );
 };

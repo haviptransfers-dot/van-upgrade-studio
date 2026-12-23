@@ -31,7 +31,7 @@ export default function ClickToChat() {
   useEffect(() => {
     const root = document.documentElement;
     const clear = () => { if (root.style.getPropertyValue("--iris-lift")) root.style.removeProperty("--iris-lift"); };
-    if (!mobile || !ready) { clear(); return; }
+    if (!mobile || !ready || basePath(window.location.pathname) === "/") { clear(); return; }
     const LABEL = 18; // the small "Iris" caption under the circle
     const measure = () => {
       const current = parseFloat(root.style.getPropertyValue("--iris-lift")) || 0;

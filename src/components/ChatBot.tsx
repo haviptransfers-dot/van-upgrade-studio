@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
 import { MAX_PASSENGERS } from "@/lib/languagePaths";
 import { bookingReadyMessage } from "@/lib/bookingReadyMessage";
@@ -329,7 +330,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false }: { initially
       </div>
 
       {/* Chat panel */}
-      <AnimatePresence>
+      {createPortal(<AnimatePresence>
         {open && (
           <motion.div
             initial={{ opacity: 0 }}
@@ -580,7 +581,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false }: { initially
             )}
           </motion.div>
         )}
-      </AnimatePresence>
+      </AnimatePresence>, document.body)}
     </>
   );
 };

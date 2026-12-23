@@ -224,12 +224,13 @@ describe('mobile Iris replaces the floating WhatsApp button', () => {
     expect(css.replace(mobile, '')).not.toContain('.floating-whatsapp');
     expect(readFileSync('src/pages/Index.tsx', 'utf8')).toContain('data-testid="floating-whatsapp"');
   });
-  it('puts a 56px Iris circle with a small "Iris" caption bottom right, without the chat label, in every language direction', () => {
+  it('keeps a captioned 56px mobile circle and aligns it beside the homepage title', () => {
     expect(mobile).toContain('.iris-launcher { left: auto; right: 1.5rem; bottom: calc(3rem + env(safe-area-inset-bottom, 0px) + var(--cookie-offset, 0px) + var(--iris-lift, 0px)); }');
     expect(mobile).toContain('.iris-launcher:not(.iris-loading)::after { content: "Iris";');
     expect(mobile).toContain('.iris-launcher:not(.iris-loading) { width: 56px; height: 56px;');
     expect(mobile).toContain('.iris-launcher .iris-launcher-label { display: none; }');
-    expect(mobile).not.toMatch(/\[dir="rtl"\] \.iris-launcher/);
+    expect(mobile).toContain('.home-iris-heading .iris-launcher { position: absolute; top: 0; right: 0; bottom: auto; }');
+    expect(mobile).toContain('html[dir="rtl"] .home-iris-heading .iris-launcher { left: 0; right: auto; }');
     expect(mobile).toMatch(/\.iris-teaser \{ left: auto; right: 1\.5rem;/);
   });
 });

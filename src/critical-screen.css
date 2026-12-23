@@ -129,7 +129,10 @@
  .home-hero-scroll { bottom: 10px; }
  .home-hero-scroll svg { width: 20px; height: 20px; }
 }
-@media (max-width: 767px) { .home-hero-title { font-size: 32px; } }
+@media (max-width: 767px) {
+ .home-hero-title { font-size: 32px; }
+ .home-iris-title { padding-inline-end: 76px; min-height: 74px; }
+}
 @media (max-height: 700px) and (min-width: 1024px) { .home-hero { min-height: 550px; padding-top: 88px; padding-bottom: 60px; } }
 @media (max-height: 600px) and (max-width: 1023px) {
  .home-hero { padding: calc(72px + 56.25vw) 24px 24px; }
