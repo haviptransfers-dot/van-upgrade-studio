@@ -67,11 +67,14 @@ describe("mobile Iris observer handover", () => {
     act(() => saveConsent(rejectNonEssential()));
     expect(launcher()).toHaveAttribute("aria-hidden", "false");
   });
-  it("hides for the calculator, including its Prices & Routes list", () => {
-    const section = document.createElement("section"); section.id = "calculator"; document.body.appendChild(section);
-    start(); intersection(anchor(), false); intersection(section, true);
+  it("keeps following over the Prices & Routes list, hiding only for the booking form", () => {
+    const section = document.createElement("section"); section.id = "calculator";
+    const form = document.createElement("form"); form.name = "booking"; section.appendChild(form); document.body.appendChild(section);
+    start(); intersection(anchor(), false);
+    expect(observers.some(observer => observer.targets.has(section))).toBe(false);
+    intersection(form, true);
     expect(launcher()).toHaveAttribute("aria-hidden", "true");
-    intersection(section, false);
+    intersection(form, false); // The form has scrolled away; the price list is still on screen.
     expect(launcher()).toHaveAttribute("aria-hidden", "false");
     section.remove();
   });

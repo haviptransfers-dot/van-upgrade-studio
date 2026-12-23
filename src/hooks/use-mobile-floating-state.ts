@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { CONSENT_EVENT, getConsent } from "@/lib/cookieConsent";
 
-// Observe deferred booking sections without loading their modules or polling scroll.
+// Observe only the booking form (not the Prices & Routes list below it) without loading modules or polling scroll.
 export function useMobileFloatingState() {
   const [mobile, setMobile] = useState(() => typeof window !== "undefined" && window.matchMedia("(max-width: 767px)").matches);
   const [bookingVisible, setBookingVisible] = useState(false);
@@ -25,7 +25,7 @@ export function useMobileFloatingState() {
     });
     const discover = () => {
       observed.forEach(el => { if (!el.isConnected) { observer.unobserve(el); observed.delete(el); visible.delete(el); } });
-      document.querySelectorAll('#calculator, form[name="booking"]:not([hidden])').forEach(el => {
+      document.querySelectorAll('form[name="booking"]:not([hidden])').forEach(el => {
         if (!observed.has(el)) { observed.add(el); observer.observe(el); }
       });
       setBookingVisible(visible.size > 0);

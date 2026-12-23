@@ -12,6 +12,8 @@
   #mobile-music-slot { display: block; }
   html { scroll-padding-bottom: 150px; }
   #calculator { padding-bottom: 150px; }
+  /* Keep a clear column under the floating Iris so no price or WhatsApp icon in the list is covered. */
+  [data-homepage-fares] > div > .grid, [data-homepage-fares] > p { padding-right: 52px; }
   /* Phones: Iris takes the floating WhatsApp button's place as a 56px photo circle, on the right in every language. */
   .iris-launcher { left: auto; right: 1.5rem; bottom: calc(3rem + env(safe-area-inset-bottom, 0px) + var(--cookie-offset, 0px) + var(--iris-lift, 0px)); }
   .iris-launcher:not(.iris-loading) { width: 56px; height: 56px; padding: 0; border-radius: 50%; gap: 0; }
