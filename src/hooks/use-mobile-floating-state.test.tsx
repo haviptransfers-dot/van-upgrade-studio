@@ -3,12 +3,13 @@ import { beforeEach, afterEach, describe, expect, it, vi } from "vitest";
 import { useMobileFloatingState } from "./use-mobile-floating-state";
 import { saveConsent, rejectNonEssential } from "@/lib/cookieConsent";
 
-let intersect: IntersectionObserverCallback;
+let intersect: IntersectionObserverCallback | undefined;
 let viewportHeight = 780;
 const viewport = new EventTarget();
 describe("mobile floating control rules", () => {
   beforeEach(() => {
     window.localStorage.clear();
+    intersect = undefined;
     viewportHeight = 780;
     vi.stubGlobal("matchMedia", () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
     vi.stubGlobal("IntersectionObserver", class {
@@ -27,15 +28,13 @@ describe("mobile floating control rules", () => {
     act(() => saveConsent(rejectNonEssential()));
     expect(result.current.compact).toBe(false);
   });
-  it("collapses while booking is visible and expands out of view", () => {
+  it("stays expanded while a booking form is on the page", () => {
     saveConsent(rejectNonEssential());
+    const form = document.createElement("form"); form.name = "booking"; document.body.appendChild(form);
     const { result } = renderHook(useMobileFloatingState);
-    const target = document.createElement("section");
-    const entry = { target, boundingClientRect: target.getBoundingClientRect(), intersectionRect: target.getBoundingClientRect(), rootBounds: null, intersectionRatio: 1, time: 0 };
-    act(() => intersect([{ ...entry, isIntersecting: true } as IntersectionObserverEntry], {} as IntersectionObserver));
-    expect(result.current.compact).toBe(true);
-    act(() => intersect([{ ...entry, isIntersecting: false } as IntersectionObserverEntry], {} as IntersectionObserver));
+    expect(intersect).toBeUndefined();
     expect(result.current.compact).toBe(false);
+    form.remove();
   });
   it("collapses for a keyboard-sized viewport reduction and expands when closed", () => {
     saveConsent(rejectNonEssential());

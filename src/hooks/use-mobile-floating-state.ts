@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
 import { CONSENT_EVENT, getConsent } from "@/lib/cookieConsent";
 
-// Observe only the booking form (not the Prices & Routes list below it) without loading modules or polling scroll.
+// Floating Iris stays visible over the booking form and price list (owner request); only the keyboard and cookie banner hide it.
 export function useMobileFloatingState() {
   const [mobile, setMobile] = useState(() => typeof window !== "undefined" && window.matchMedia("(max-width: 767px)").matches);
-  const [bookingVisible, setBookingVisible] = useState(false);
   const [keyboardOpen, setKeyboardOpen] = useState(false);
   const [cookieVisible, setCookieVisible] = useState(() => getConsent() === null);
   useEffect(() => {
@@ -16,23 +15,7 @@ export function useMobileFloatingState() {
     return () => { media.removeEventListener("change", update); window.removeEventListener(CONSENT_EVENT, consent); };
   }, []);
   useEffect(() => {
-    if (!mobile) { setBookingVisible(false); setKeyboardOpen(false); return; }
-    const visible = new Set<Element>();
-    const observed = new Set<Element>();
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => entry.isIntersecting && entry.intersectionRatio > 0 ? visible.add(entry.target) : visible.delete(entry.target));
-      setBookingVisible(visible.size > 0);
-    });
-    const discover = () => {
-      observed.forEach(el => { if (!el.isConnected) { observer.unobserve(el); observed.delete(el); visible.delete(el); } });
-      document.querySelectorAll('form[name="booking"]:not([hidden])').forEach(el => {
-        if (!observed.has(el)) { observed.add(el); observer.observe(el); }
-      });
-      setBookingVisible(visible.size > 0);
-    };
-    discover();
-    const mutations = new MutationObserver(discover);
-    mutations.observe(document.body, { childList: true, subtree: true });
+    if (!mobile) { setKeyboardOpen(false); return; }
     const viewport = window.visualViewport;
     let fullHeight = window.innerHeight;
     let width = window.innerWidth;
@@ -44,7 +27,7 @@ export function useMobileFloatingState() {
     keyboard();
     viewport?.addEventListener("resize", keyboard);
     window.addEventListener("resize", keyboard);
-    return () => { observer.disconnect(); mutations.disconnect(); viewport?.removeEventListener("resize", keyboard); window.removeEventListener("resize", keyboard); };
+    return () => { viewport?.removeEventListener("resize", keyboard); window.removeEventListener("resize", keyboard); };
   }, [mobile]);
-  return { mobile, cookieVisible, compact: mobile && (bookingVisible || keyboardOpen || cookieVisible) };
+  return { mobile, cookieVisible, compact: mobile && (keyboardOpen || cookieVisible) };
 }

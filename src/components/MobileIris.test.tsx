@@ -67,23 +67,13 @@ describe("mobile Iris observer handover", () => {
     act(() => saveConsent(rejectNonEssential()));
     expect(launcher()).toHaveAttribute("aria-hidden", "false");
   });
-  it("keeps following over the Prices & Routes list, hiding only for the booking form", () => {
+  it("keeps following while the booking form and price list are on screen", () => {
     const section = document.createElement("section"); section.id = "calculator";
     const form = document.createElement("form"); form.name = "booking"; section.appendChild(form); document.body.appendChild(section);
     start(); intersection(anchor(), false);
-    expect(observers.some(observer => observer.targets.has(section))).toBe(false);
-    intersection(form, true);
-    expect(launcher()).toHaveAttribute("aria-hidden", "true");
-    intersection(form, false); // The form has scrolled away; the price list is still on screen.
+    expect(observers.some(observer => observer.targets.has(section) || observer.targets.has(form))).toBe(false);
     expect(launcher()).toHaveAttribute("aria-hidden", "false");
     section.remove();
-  });
-  it("hides for a separate booking form", () => {
-    const form = document.createElement("form"); form.name = "booking"; document.body.appendChild(form);
-    start(); intersection(anchor(), false); intersection(form, true);
-    expect(launcher()).toHaveAttribute("aria-hidden", "true");
-    intersection(form, false);
-    expect(launcher()).toHaveAttribute("aria-hidden", "false"); form.remove();
   });
   it("hides when the mobile keyboard reduces the visual viewport", () => {
     const viewport = new EventTarget() as EventTarget & { height: number; scale: number };
