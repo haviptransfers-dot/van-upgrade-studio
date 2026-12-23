@@ -32,6 +32,7 @@ export default function ClickToChat() {
     const root = document.documentElement;
     const clear = () => { if (root.style.getPropertyValue("--iris-lift")) root.style.removeProperty("--iris-lift"); };
     if (!mobile || !ready) { clear(); return; }
+    const LABEL = 18; // the small "Iris" caption under the circle
     const measure = () => {
       const current = parseFloat(root.style.getPropertyValue("--iris-lift")) || 0;
       if (window.scrollY > 4) { clear(); return; }
@@ -40,10 +41,10 @@ export default function ClickToChat() {
       const controls = Array.from(document.querySelectorAll(".home-hero-actions a, .home-hero-actions > button"), control => control.getBoundingClientRect());
       let lift = 0;
       for (let pass = 0; pass < 4; pass++) {
-        const top = launcher.top + current - lift - 8, bottom = launcher.bottom + current - lift + 8;
+        const top = launcher.top + current - lift - 8, bottom = launcher.bottom + current - lift + LABEL + 8;
         const covered = controls.filter(control => control.width && control.right > launcher.left - 8 && control.left < launcher.right && control.bottom > top && control.top < bottom);
         if (!covered.length) break;
-        lift = launcher.bottom + current + 8 - Math.min(...covered.map(control => control.top));
+        lift = launcher.bottom + current + LABEL + 8 - Math.min(...covered.map(control => control.top));
       }
       const next = lift > 0 ? `${Math.ceil(lift)}px` : "";
       if (next !== root.style.getPropertyValue("--iris-lift")) { if (next) root.style.setProperty("--iris-lift", next); else clear(); }
@@ -57,7 +58,9 @@ export default function ClickToChat() {
     if (hero && resize) resize.observe(hero);
     window.addEventListener("scroll", measure, { passive: true });
     window.addEventListener("resize", measure);
-    return () => { window.cancelAnimationFrame(frame); styles.disconnect(); resize?.disconnect(); window.removeEventListener("scroll", measure); window.removeEventListener("resize", measure); clear(); };
+    window.addEventListener("load", measure);
+    document.fonts?.ready.then(measure).catch(() => {});
+    return () => { window.cancelAnimationFrame(frame); styles.disconnect(); resize?.disconnect(); window.removeEventListener("scroll", measure); window.removeEventListener("resize", measure); window.removeEventListener("load", measure); clear(); };
   }, [mobile, ready, activated]);
 
   const [bannerVisible, setBannerVisible] = useState(() => getConsent() === null);
