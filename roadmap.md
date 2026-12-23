@@ -1,5 +1,11 @@
 # Roadmap
 
+## Guided booking form + Iris on mobile (Dec 23)
+- [done] Route-aware pick-up/drop-off questions for all 21 services (flight number, Piraeus ship + gate E1–E12 or hotel/address, Rafina/Lavrio ship or address, hotel/address in Greece, optional tour drop-off), WhatsApp checkbox, translated inline errors in 8 languages.
+- [done] Five new Netlify fields in the React form, the static form in index.html and the POST; booking-details and the WhatsApp/email drafts state WhatsApp, flight, ship and gate. Existing field names, subject, reference and prices unchanged.
+- [done] Phones: green floating WhatsApp button removed, Iris is a 56px circle bottom right from page load (no automatic bubble, owner confirmed); desktop and tablet unchanged. On short screens the circle moves up at the top of the homepage so it never covers the first-screen buttons.
+- [open] A real test booking email from Netlify and a fresh Mobile PageSpeed score can only be checked after the owner publishes.
+
 ## Second vehicle V-Class VIP (Dec 22)
 - [done] Two vehicle cards under the fleet photo, Vehicle choice in the booking form (default Vito VIP), V-Class +€15 transfers / +€50 tours, Vehicle line in the booking email, summary and WhatsApp/email drafts; eight languages verified on phone and desktop, 963 tests pass. Not published.
 - [done] Iris now has both vehicles, exact V-Class transfer/tour fares and unchanged Vito/night rates. Chat function deployed; live English airport night answer €120 and Greek Delphi answer €550 verified, 976 tests pass.

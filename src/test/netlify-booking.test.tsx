@@ -24,7 +24,7 @@ describe('Netlify booking destination', () => {
     if (!dateButton) throw new Error('Missing desktop calendar trigger');
     fireEvent.click(dateButton);
     fireEvent.click(screen.getByRole('gridcell', {name: '7'}));
-    for (const [id, value] of Object.entries({time: '13:05', name: 'Date Test', email: 'date@example.com', phone: '6901234567', pickup: 'Athens Airport', dropoff: 'Athens Hotel'})) {
+    for (const [id, value] of Object.entries({time: '13:05', name: 'Date Test', email: 'date@example.com', phone: '6901234567', flight: 'A3 601', dropoff: 'Athens Hotel'})) {
       const input = document.getElementById(`booking-${id}`);
       if (!input) throw new Error(`Missing input: ${id}`);
       fireEvent.change(input, {target: {value}});
@@ -76,7 +76,7 @@ describe('Netlify booking destination', () => {
     const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
     await renderForm();
     fireEvent.change(screen.getByRole('combobox', {name: 'Phone country'}), {target: {value: 'GB'}});
-    for (const [id, value] of Object.entries({date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '07700 900123', pickup: 'Athens Airport', dropoff: 'Example Hotel'})) {
+    for (const [id, value] of Object.entries({date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '07700 900123', flight: 'A3 601', dropoff: 'Example Hotel'})) {
       const input = document.getElementById(id === 'date' ? 'booking-date-mobile' : `booking-${id}`);
       if (!input) throw new Error(`Missing input: ${id}`);
       fireEvent.change(input, {target: {value}});
@@ -87,19 +87,19 @@ describe('Netlify booking destination', () => {
       const url = new URL(href ?? '');
       const draft = url.searchParams.get(name.source.includes('WHATSAPP') ? 'text' : 'body');
       expect(draft).toContain('+44 7700 900123');
-      expect(draft).toContain('Pick-up address / hotel: Athens Airport');
+      expect(draft).toContain('Pick-up address / hotel: Athens International Airport (ATH)');
       expect(draft).toContain('Drop-off address / hotel: Example Hotel');
     }
     fireEvent.click(screen.getByRole('button', {name: 'BOOK NOW'}));
     await waitFor(() => expect(send).toHaveBeenCalled());
     expect(send.mock.calls[0]?.[0].get('phone')).toBe('+44 7700 900123');
-    expect(send.mock.calls[0]?.[0].get('pickup-address')).toBe('Athens Airport');
+    expect(send.mock.calls[0]?.[0].get('pickup-address')).toBe('Athens International Airport (ATH)');
     expect(send.mock.calls[0]?.[0].get('dropoff-address')).toBe('Example Hotel');
   });
   it('keeps requests and the reference in the summary after an accepted submission', async () => {
     const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
     await renderForm();
-    for (const [id, value] of Object.entries({date: '2099-12-12', time: '01:30', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', pickup: 'Athens Airport', dropoff: 'Example Hotel'})) {
+    for (const [id, value] of Object.entries({date: '2099-12-12', time: '01:30', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', flight: 'A3 601', dropoff: 'Example Hotel'})) {
       const input = document.getElementById(id === 'date' ? 'booking-date-mobile' : `booking-${id}`);
       if (!input) throw new Error(`Missing input: ${id}`);
       fireEvent.change(input, {target: {value}});
@@ -112,7 +112,7 @@ describe('Netlify booking destination', () => {
     expect(reference).toMatch(/^HA-\d{6}-[A-Z0-9]{4}$/);
     expect(screen.getByRole('status').textContent).toContain(reference);
     expect(screen.getByRole('status').textContent).toContain('€105');
-    expect(screen.getByRole('status').textContent).toContain('Athens Airport');
+    expect(screen.getByRole('status').textContent).toContain('Athens International Airport (ATH)');
     expect(screen.getByRole('status').textContent).toContain('Example Hotel');
   });
   it('opens the clock picker when the pick-up time field is tapped', async () => {
@@ -131,7 +131,7 @@ describe('Netlify booking destination', () => {
     fireEvent.click(screen.getByRole('button', {name: 'Go to next month'}));
     fireEvent.click(screen.getByRole('gridcell', {name: '15'}));
     const expected = booking.localDate(new Date(new Date().getFullYear(), new Date().getMonth() + 1, 15));
-    for (const [id, value] of Object.entries({time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', pickup: 'Athens Airport', dropoff: 'Example Hotel'})) {
+    for (const [id, value] of Object.entries({time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', flight: 'A3 601', dropoff: 'Example Hotel'})) {
       const input = document.getElementById(`booking-${id}`);
       if (!input) throw new Error(`Missing input: ${id}`);
       fireEvent.change(input, {target: {value}});

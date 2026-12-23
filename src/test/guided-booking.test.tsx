@@ -1,0 +1,234 @@
+import {afterEach, describe, expect, it, vi} from 'vitest';
+import {cleanup, fireEvent, render, screen, waitFor} from '@testing-library/react';
+import {createInstance} from 'i18next';
+import {I18nextProvider} from 'react-i18next';
+import {readFileSync} from 'node:fs';
+import TransferBookingForm from '@/components/TransferBookingForm';
+import * as booking from '@/lib/transferBooking';
+import {bookingEndpoints, bookingServices, netlifyBookingBody, piraeusGates, resolveBookingTrip, transferBookingSchema, type BookingService} from '@/lib/transferBooking';
+import {bookingGuidedCopy, bookingGuidedLanguages} from '@/data/bookingGuidedCopy';
+import en from '@/i18n/locales/en';
+
+const languages = ['en', 'el', 'de', 'es', 'fr', 'it', 'he', 'ar'];
+const base = {passengers: 2, night: false, date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', seats: [], luggage: 2, requests: ''};
+const valid = (service: BookingService, extra: Record<string, unknown> = {}) => transferBookingSchema.safeParse({...base, service, ...extra}).success;
+afterEach(() => {cleanup(); vi.restoreAllMocks();});
+
+async function renderForm(language = 'en') {
+  const i18n = createInstance();
+  const translation = language === 'en' ? en : (await import(`../i18n/locales/${language}.ts`)).default;
+  await i18n.init({lng: language, resources: {[language]: {translation}}, interpolation: {escapeValue: false}});
+  render(<I18nextProvider i18n={i18n}><TransferBookingForm /></I18nextProvider>);
+}
+const pick = (service: BookingService) => fireEvent.change(document.getElementById('booking-service')!, {target: {value: service}});
+const type = (id: string, value: string) => fireEvent.change(document.getElementById(`booking-${id}`)!, {target: {value}});
+const contact = () => Object.entries({'date-mobile': '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '6901234567'}).forEach(([id, value]) => type(id, value));
+const submit = () => fireEvent.submit(document.querySelector('form[name="booking"]')!);
+const alerts = () => screen.queryAllByRole('alert').map(alert => alert.textContent);
+const hidden = (name: string) => (document.querySelector(`[data-transfer-booking] input[type="hidden"][name="${name}"]`) as HTMLInputElement).value;
+
+describe('route-aware endpoints for all 21 services', () => {
+  it('maps every service to the owner-specified pick-up and drop-off types', () => {
+    const expected: Record<string, {pickup: string[]; dropoff: string[]}> = {
+      airport: {pickup: ['airport_to_athens', 'airport_to_port', 'airport_to_lavrio', 'airport_to_rafina'], dropoff: ['athens_to_airport', 'port_to_airport', 'lavrio_to_airport', 'rafina_to_airport']},
+      piraeus: {pickup: ['port_to_athens', 'port_to_airport', 'port_to_lavrio'], dropoff: ['athens_to_port', 'airport_to_port', 'lavrio_to_port']},
+      rafina: {pickup: ['rafina_to_athens', 'rafina_to_airport'], dropoff: ['athens_to_rafina', 'airport_to_rafina']},
+      lavrio: {pickup: ['lavrio_to_athens', 'lavrio_to_port', 'lavrio_to_airport'], dropoff: ['athens_to_lavrio', 'port_to_lavrio', 'airport_to_lavrio']},
+      address: {pickup: ['athens_to_airport', 'athens_to_port', 'athens_to_lavrio', 'athens_to_rafina', 'sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi'], dropoff: ['airport_to_athens', 'port_to_athens', 'lavrio_to_athens', 'rafina_to_athens']},
+      tourDropoff: {pickup: [], dropoff: ['sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi']},
+    };
+    expect(bookingServices).toHaveLength(21);
+    for (const [endpoint, sides] of Object.entries(expected)) for (const side of ['pickup', 'dropoff'] as const) {
+      expect(bookingServices.filter(service => bookingEndpoints(service)[side] === endpoint).sort()).toEqual([...sides[side]].sort());
+    }
+  });
+  it('offers gates E1–E10, E11, E12 and "I don\'t know it yet"', () => expect(piraeusGates).toEqual(['E1', 'E2', 'E3', 'E4', 'E5', 'E6', 'E7', 'E8', 'E9', 'E10', 'E11 – Cruise Terminal A (Miaoulis)', 'E12 – Cruise Terminals B & C (Themistokles / Alkimos)', "I don't know it yet"]));
+  it('requires a flight number on airport routes unless the customer does not know it yet', () => {
+    expect(valid('airport_to_athens', {dropoff: 'Example Hotel'})).toBe(false);
+    expect(valid('airport_to_athens', {dropoff: 'Example Hotel', flight: 'A3 601'})).toBe(true);
+    expect(valid('airport_to_athens', {dropoff: 'Example Hotel', flightUnknown: true})).toBe(true);
+  });
+  it('rejects a vague hotel/address such as "Ath" and accepts four characters', () => {
+    expect(valid('airport_to_athens', {flight: 'A3 601', dropoff: 'Ath'})).toBe(false);
+    expect(valid('airport_to_athens', {flight: 'A3 601', dropoff: ' Ath '})).toBe(false);
+    expect(valid('airport_to_athens', {flight: 'A3 601', dropoff: 'Athe'})).toBe(true);
+    expect(valid('port_to_athens', {piraeusType: 'address', pickup: 'Pir', dropoff: 'Example Hotel'})).toBe(false);
+  });
+  it('requires ship name and gate for a Piraeus ship, or a full address for a Piraeus hotel', () => {
+    expect(valid('port_to_airport', {flight: 'A3 601'})).toBe(false);
+    expect(valid('port_to_airport', {flight: 'A3 601', ship: 'Viking Neptune'})).toBe(false);
+    expect(valid('port_to_airport', {flight: 'A3 601', ship: 'Viking Neptune', gate: 'E5'})).toBe(true);
+    expect(valid('port_to_airport', {flight: 'A3 601', shipUnknown: true, gate: "I don't know it yet"})).toBe(true);
+    expect(valid('port_to_airport', {flight: 'A3 601', ship: 'Viking Neptune', gate: 'E13'})).toBe(false);
+    expect(valid('port_to_airport', {flight: 'A3 601', piraeusType: 'address', pickup: 'Piraeus Dream Hotel'})).toBe(true);
+  });
+  it('keeps tour drop-off optional and defaults it to "Same as pick-up"', () => {
+    expect(valid('athens_sights', {pickup: 'Example Hotel'})).toBe(true);
+    expect(valid('athens_sights', {pickup: 'Ath'})).toBe(false);
+    const trip = resolveBookingTrip({service: 'athens_sights', pickup: 'Example Hotel', flight: 'A3 601', ship: 'Stale', gate: 'E1'});
+    expect(trip).toMatchObject({pickupAddress: 'Example Hotel', dropoffAddress: 'Same as pick-up', flightNumber: '', shipName: '', piraeusGate: '', piraeusLocationType: '', flightShip: ''});
+  });
+  it('sends clear English values for a hub-to-hub route', () => {
+    const body = netlifyBookingBody({...base, service: 'port_to_airport', ship: 'Viking Neptune', gate: 'E11 – Cruise Terminal A (Miaoulis)', flight: 'A3 601'}, 'HA-261223-ABCD', 'Piraeus to Airport', 'en');
+    expect(Object.fromEntries(body)).toMatchObject({
+      subject: 'New booking HA-261223-ABCD – Piraeus to Airport', 'pickup-address': 'Piraeus Port – Viking Neptune – Gate E11 – Cruise Terminal A (Miaoulis)', 'dropoff-address': 'Athens International Airport (ATH)',
+      'flight-ship': 'Flight: A3 601 | Ship: Viking Neptune (Gate E11 – Cruise Terminal A)', 'piraeus-location-type': 'ship', 'piraeus-gate': 'E11 – Cruise Terminal A (Miaoulis)', 'flight-number': 'A3 601', 'ship-name': 'Viking Neptune', 'no-whatsapp': 'No',
+    });
+    const details = body.get('booking-details') ?? '';
+    for (const line of ['WhatsApp available: Yes', 'Flight number: A3 601', 'Ship name: Viking Neptune', 'Piraeus gate: E11 – Cruise Terminal A (Miaoulis)', 'Pickup: Piraeus Port', 'Destination: Athens International Airport (ATH)', 'Flight number or Ship name: Flight: A3 601 | Ship', 'Booking reference: HA-261223-ABCD', 'Service: Piraeus to Airport', 'Vehicle: Vito VIP', 'Date: 2099-12-12', 'Time: 12:00', 'Passengers: 2', 'Child seats: 0', 'Luggage: 2', 'Night Rate: No', 'Total Price: €100', 'Additional information:', 'Language: en']) expect(details).toContain(line);
+    expect(details).not.toMatch(/\n\n\n/);
+  });
+  it('submits "I don\'t know it yet" for unknown flight, ship and Rafina/Lavrio ship', () => {
+    const body = netlifyBookingBody({...base, service: 'airport_to_port', flightUnknown: true, shipUnknown: true, gate: "I don't know it yet", noWhatsapp: true}, 'HA-261223-ABCD', 'Airport to Piraeus', 'en');
+    expect(body.get('flight-number')).toBe("I don't know it yet"); expect(body.get('ship-name')).toBe("I don't know it yet"); expect(body.get('piraeus-gate')).toBe("I don't know it yet");
+    expect(body.get('no-whatsapp')).toBe('Yes'); expect(body.get('booking-details')).toContain('WhatsApp available: No – customer checked "I don\'t have WhatsApp"');
+    expect(netlifyBookingBody({...base, service: 'rafina_to_airport', portUnknown: true, flight: 'A3 601'}, 'HA-261223-ABCD', 'Rafina to Airport', 'en').get('pickup-address')).toBe("Rafina Port – Ship: I don't know it yet");
+    expect(netlifyBookingBody({...base, service: 'lavrio_to_athens', portUnknown: true, dropoff: 'Example Hotel'}, 'HA-261223-ABCD', 'Lavrio to Athens', 'en').get('pickup-address')).toBe("Lavrio Port – Ship: I don't know it yet");
+  });
+});
+
+describe('guided booking form', () => {
+  it('Piraeus to Airport: asks ship, gate and flight, blocks empty fields, and accepts "I don\'t know it yet"', async () => {
+    const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
+    await renderForm();
+    pick('port_to_airport'); contact();
+    expect(screen.getByRole('button', {name: 'Ship / Cruise / Ferry'}).getAttribute('aria-pressed')).toBe('true');
+    expect(screen.getByRole('button', {name: 'Hotel or address in Piraeus'})).toBeTruthy();
+    const options = Array.from(document.querySelectorAll('#booking-gate option')).map(option => option.textContent);
+    expect(options).toEqual(['Select gate (E1–E12)', 'E1', 'E2', 'E3', 'E4', 'E5', 'E6', 'E7', 'E8', 'E9', 'E10', 'E11 – Cruise Terminal A (Miaoulis)', 'E12 – Cruise Terminals B & C (Themistokles / Alkimos)', "I don't know it yet"]);
+    submit();
+    expect(send).not.toHaveBeenCalled();
+    const copy = bookingGuidedCopy('en');
+    expect(alerts()).toEqual([copy.errShip, copy.errGate, copy.errFlight]);
+    expect(document.activeElement?.id).toBe('booking-ship');
+    fireEvent.click(screen.getByLabelText("I don't know the ship name yet"));
+    fireEvent.click(screen.getByLabelText("I don't know my flight number yet"));
+    type('gate', "I don't know it yet");
+    expect(alerts()).toEqual([]);
+    expect((document.getElementById('booking-flight') as HTMLInputElement).disabled).toBe(true);
+    submit();
+    await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
+    const body = send.mock.calls[0][0];
+    expect(body.get('flight-number')).toBe("I don't know it yet"); expect(body.get('ship-name')).toBe("I don't know it yet"); expect(body.get('piraeus-gate')).toBe("I don't know it yet");
+    expect(body.get('piraeus-location-type')).toBe('ship'); expect(body.get('dropoff-address')).toBe('Athens International Airport (ATH)');
+  });
+  it('Piraeus hotel/address hides ship and gate and requires a full address', async () => {
+    await renderForm();
+    pick('port_to_athens');
+    fireEvent.click(screen.getByRole('button', {name: 'Hotel or address in Piraeus'}));
+    expect(document.getElementById('booking-ship')).toBeNull(); expect(document.getElementById('booking-gate')).toBeNull();
+    expect(screen.getByLabelText('Pick-up hotel or full address in Piraeus *').getAttribute('placeholder')).toBe('Hotel name or street, number, Piraeus, Greece');
+    expect(hidden('piraeus-location-type')).toBe('address');
+  });
+  it('Airport to Athens: fills the airport pick-up, requires a flight number and rejects "Ath"', async () => {
+    const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
+    await renderForm();
+    contact();
+    expect(hidden('pickup-address')).toBe('Athens International Airport (ATH)');
+    expect(document.getElementById('booking-pickup')).toBeNull();
+    expect((document.getElementById('booking-flight') as HTMLInputElement).placeholder).toBe('e.g. A3 601 / BA 632');
+    type('dropoff', 'Ath');
+    submit();
+    const copy = bookingGuidedCopy('en');
+    expect(alerts()).toEqual([copy.errFlight, copy.errAddress]);
+    expect(send).not.toHaveBeenCalled();
+    type('flight', 'A3 601'); type('dropoff', 'Hotel Grande Bretagne');
+    submit();
+    await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
+    expect(send.mock.calls[0][0].get('dropoff-address')).toBe('Hotel Grande Bretagne');
+    expect(send.mock.calls[0][0].get('flight-ship')).toBe('Flight: A3 601');
+  });
+  it.each([['rafina_to_airport', 'Rafina'], ['lavrio_to_athens', 'Lavrio']] as const)('%s asks for ship or address and never shows Piraeus gates', async (service, port) => {
+    await renderForm();
+    pick(service);
+    expect(screen.getByLabelText(`${port} Port: ship name or hotel/address *`).getAttribute('placeholder')).toBe(`Ship name (e.g. Superferry) or hotel/address in ${port}`);
+    expect(document.getElementById('booking-gate')).toBeNull();
+    expect(document.querySelector('[data-transfer-booking]')?.textContent).not.toMatch(/E1\b|E12|Gate/);
+    fireEvent.click(screen.getByLabelText("I don't know the ship name yet"));
+    expect(hidden('pickup-address')).toBe(`${port} Port – Ship: I don't know it yet`);
+    expect(hidden('piraeus-gate')).toBe('');
+  });
+  it('Athens City Tour: requires a pick-up address, keeps drop-off optional and hides flight, ship and gate', async () => {
+    const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
+    await renderForm();
+    pick('athens_sights'); contact();
+    for (const id of ['flight', 'ship', 'gate']) expect(document.getElementById(`booking-${id}`)).toBeNull();
+    expect(screen.getByLabelText('Drop-off hotel or address (optional)')).toBeTruthy();
+    submit();
+    expect(alerts()).toEqual([bookingGuidedCopy('en').errAddress]);
+    type('pickup', 'Plaka Hotel');
+    submit();
+    await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
+    expect(send.mock.calls[0][0].get('pickup-address')).toBe('Plaka Hotel');
+    expect(send.mock.calls[0][0].get('dropoff-address')).toBe('Same as pick-up');
+  });
+  it('clears stale answers when the service changes', async () => {
+    await renderForm();
+    type('flight', 'A3 601'); type('dropoff', 'Old Hotel');
+    pick('athens_to_airport');
+    expect((document.getElementById('booking-flight') as HTMLInputElement).value).toBe('');
+    expect((document.getElementById('booking-pickup') as HTMLInputElement).value).toBe('');
+    expect(hidden('dropoff-address')).toBe('Athens International Airport (ATH)');
+  });
+  it('confirms WhatsApp on the phone field and reports "I don\'t have WhatsApp"', async () => {
+    const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
+    await renderForm();
+    contact(); type('flight', 'A3 601'); type('dropoff', 'Example Hotel');
+    expect(document.querySelector('label[for="booking-phone"]')?.textContent).toBe('Mobile phone (with WhatsApp) *');
+    const box = screen.getByLabelText("I don't have WhatsApp") as HTMLInputElement;
+    expect(box.checked).toBe(false); expect(hidden('no-whatsapp')).toBe('No');
+    fireEvent.click(box);
+    expect(hidden('no-whatsapp')).toBe('Yes');
+    expect(new URL(screen.getByRole('link', {name: /BOOK VIA WHATSAPP/i}).getAttribute('href') ?? '').searchParams.get('text')).toContain('WhatsApp available: No – customer checked "I don\'t have WhatsApp"');
+    submit();
+    await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
+    expect(send.mock.calls[0][0].get('no-whatsapp')).toBe('Yes');
+    expect(send.mock.calls[0][0].get('booking-details')).toContain('WhatsApp available: No – customer checked "I don\'t have WhatsApp"');
+  });
+  it('posts every field name once from the visible form, old and new', async () => {
+    await renderForm();
+    const names = Array.from(document.querySelectorAll('[data-transfer-booking] form [name]')).map(field => field.getAttribute('name'));
+    expect(new Set(names).size).toBe(names.length);
+    for (const name of ['form-name', 'bot-field', ...booking.netlifyBookingFields].filter(name => name !== 'booking-details')) expect(names).toContain(name);
+    expect(booking.netlifyBookingFields).toEqual(expect.arrayContaining(['piraeus-location-type', 'piraeus-gate', 'flight-number', 'ship-name', 'no-whatsapp']));
+  });
+  it.each(languages)('shows translated labels, helpers and inline errors in %s', async language => {
+    const copy = bookingGuidedCopy(language);
+    const english = bookingGuidedCopy('en');
+    if (language !== 'en') for (const key of Object.keys(english) as (keyof typeof english)[]) {
+      if (!['shipPlaceholder'].includes(key)) expect(copy[key], `${language}.${key}`).not.toBe(english[key]);
+    }
+    for (const value of Object.values(copy)) {expect(value).not.toMatch(/1\s*[–-]\s*4\b|LTD|ΕΕ/); expect(value.trim()).not.toBe('');}
+    expect(copy.phoneLabel).toContain('WhatsApp'); expect(copy.noWhatsapp).toContain('WhatsApp'); expect(copy.airport).toContain('ATH');
+    expect(copy.gatePlaceholder).toContain('E1–E12'); expect(copy.gateHelp).toContain('E11'); expect(copy.gateHelp).toContain('E12');
+    await renderForm(language);
+    pick('port_to_airport');
+    submit();
+    const shown = alerts();
+    for (const message of [copy.errShip, copy.errGate, copy.errFlight]) expect(shown).toContain(message);
+    const text = document.querySelector('[data-transfer-booking]')?.textContent ?? '';
+    for (const label of [copy.phoneLabel, copy.noWhatsapp, copy.piraeusShip, copy.piraeusAddress, copy.shipLabel, copy.shipUnknown, copy.gateLabel, copy.gateHelp, copy.flightLabel, copy.flightHelp, copy.flightUnknown, copy.airport, `E11 – ${copy.gateE11}`, `E12 – ${copy.gateE12}`]) expect(text).toContain(label);
+    cleanup();
+    await renderForm(language);
+    submit();
+    expect(alerts()).toContain(copy.errAddress);
+  });
+  it('covers exactly the eight site languages', () => expect([...bookingGuidedLanguages].sort()).toEqual([...languages].sort()));
+});
+
+describe('mobile Iris replaces the floating WhatsApp button', () => {
+  const css = readFileSync('src/index.css', 'utf8');
+  const mobile = css.slice(css.indexOf('@media (max-width: 767px)'), css.indexOf('@layer base'));
+  it('hides the green floating button on phones only', () => {
+    expect(mobile).toContain('.floating-whatsapp { display: none; }');
+    expect(css.replace(mobile, '')).not.toContain('.floating-whatsapp');
+    expect(readFileSync('src/pages/Index.tsx', 'utf8')).toContain('data-testid="floating-whatsapp"');
+  });
+  it('puts a 56px Iris circle bottom right, without its label, in every language direction', () => {
+    expect(mobile).toContain('.iris-launcher { left: auto; right: 1.5rem; bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px) + var(--cookie-offset, 0px) + var(--iris-lift, 0px)); }');
+    expect(mobile).toContain('.iris-launcher:not(.iris-loading) { width: 56px; height: 56px;');
+    expect(mobile).toContain('.iris-launcher .iris-launcher-label { display: none; }');
+    expect(mobile).not.toMatch(/\[dir="rtl"\] \.iris-launcher/);
+    expect(mobile).toMatch(/\.iris-teaser \{ left: auto; right: 1\.5rem;/);
+  });
+});

@@ -8,6 +8,12 @@ import { Calendar } from '@/components/ui/calendar';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { localDate } from '@/lib/transferBooking';
 
+// Phone and desktop render different date controls; focus whichever one is on screen.
+export function focusBookingDate() {
+  const controls = ['booking-date-mobile', 'booking-date'].map(id => document.getElementById(id));
+  (controls.find(control => control?.getClientRects().length) ?? controls[1])?.focus();
+}
+
 const locales = { en: enGB, el, de, es, fr, he, it, ar: arSA };
 
 export default function BookingDatePicker({ value, onChange, label, language, error }: {

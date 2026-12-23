@@ -4,18 +4,24 @@ import { CheckCircle2, ChevronDown, Loader2, MessageCircle, Minus, Moon, Plus, M
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { bookingFormCopy } from '@/data/bookingFormCopy';
-import { bookingDefaults, bookingFare, bookingServices, bookingReference, bookingEmailSubject, netlifyBookingBody, NetlifyPreviewError, nightBookingTime, seatTypes, seatWeights, vehicleKeys, vehicleLabel, submitNetlifyBooking, transferBookingSchema, localDate, type BookingService, type SeatType } from '@/lib/transferBooking';
+import { bookingGuidedCopy } from '@/data/bookingGuidedCopy';
+import { bookingDefaults, bookingEndpoints, bookingFare, guidedDetailLines, piraeusGates, resolveBookingTrip, BOOKING_UNKNOWN, bookingServices, bookingReference, bookingEmailSubject, netlifyBookingBody, NetlifyPreviewError, nightBookingTime, seatTypes, seatWeights, vehicleKeys, vehicleLabel, submitNetlifyBooking, transferBookingSchema, localDate, type BookingService, type SeatType } from '@/lib/transferBooking';
 import type { BookingVehicle } from '@/data/homepageFares';
 import { calculatorEmailUrl } from '@/lib/calculatorBooking';
 import { trackBookingSubmitted } from '@/lib/bookingAnalytics';
 import { linkPath } from '@/lib/languagePaths';
 import CancellationPolicy from '@/components/CancellationPolicy';
-import BookingDatePicker from '@/components/BookingDatePicker';
+import BookingDatePicker, { focusBookingDate } from '@/components/BookingDatePicker';
 import { phoneCountries, phoneCountryLabels, internationalBookingPhone } from '@/data/phoneCountries';
+
+const blankFields = {date: '', time: '', name: '', email: '', phone: '', pickup: '', dropoff: '', flight: '', ship: '', requests: ''};
+const blankTrip = {flightUnknown: false, piraeusType: 'ship' as 'ship' | 'address', shipUnknown: false, gate: '', portUnknown: false};
+const choiceClass = (active: boolean) => `border-primary/60 ${active ? 'bg-primary text-primary-foreground hover:bg-primary/90' : 'bg-background text-primary hover:bg-primary/10'}`;
 
 export default function TransferBookingForm({hideChildSeats = false, initialService = bookingDefaults.service}: {hideChildSeats?: boolean; initialService?: BookingService}) {
   const {t, i18n} = useTranslation();
   const copy = bookingFormCopy(i18n.language);
+  const guide = bookingGuidedCopy(i18n.language);
   const [service, setService] = useState<BookingService>(initialService);
   const [vehicle, setVehicle] = useState<BookingVehicle>('vito');
   const [passengers, setPassengers] = useState(bookingDefaults.passengers);
@@ -26,7 +32,9 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   const selectedCountry = phoneCountries.find(item => item.country === phoneCountry) ?? phoneCountries[0];
   const countryNames = new Intl.DisplayNames([i18n.language], {type: 'region'});
   const countries = phoneCountries.map(item => ({...item, label: countryNames.of(item.country) ?? item.country})).sort((a, b) => a.label.localeCompare(b.label, i18n.language));
-  const [fields, setFields] = useState({date: '', time: '', name: '', email: '', phone: '', pickup: '', dropoff: '', flight: '', requests: ''});
+  const [fields, setFields] = useState(blankFields);
+  const [trip, setTrip] = useState(blankTrip);
+  const [noWhatsapp, setNoWhatsapp] = useState(false);
   const fullPhone = internationalBookingPhone(fields.phone, selectedCountry.dialCode, selectedCountry.country);
   const [honeypot, setHoneypot] = useState('');
   const [reference, setReference] = useState('');
@@ -34,18 +42,20 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<'idle' | 'sending' | 'saved' | 'failed' | 'preview'>('idle');
   const total = bookingFare(service, passengers, night, vehicle);
-  const tour = bookingServices.indexOf(service) >= 6;
+  const ends = bookingEndpoints(service);
+  const resolved = resolveBookingTrip({service, pickup: fields.pickup, dropoff: fields.dropoff, flight: fields.flight, ship: fields.ship, ...trip, gate: trip.gate as typeof piraeusGates[number] | '', noWhatsapp});
+  const guidedLines = guidedDetailLines(resolved);
   const serviceLabel = t(`calc.services.${service}`);
   const seatDescription = seats.map(type => `${copy[type]} (${seatWeights[type]})`).join(', ');
   const summary = [
     [t('calc.selectService'), serviceLabel], [copy.vehicle, vehicleLabel(vehicle)], [copy.date, fields.date], [t('calc.pickupTime'), fields.time],
     [t('calc.passengers'), String(passengers)], [t('calc.nightRate'), t(night ? 'calc.email.yes' : 'calc.email.no')],
-    [copy.pickup, fields.pickup], [copy.dropoff, fields.dropoff],
+    [copy.pickup, resolved.pickupAddress], [copy.dropoff, resolved.dropoffAddress],
     [t('calc.email.price'), `€${total}`], [copy.seats, `${seats.length}${seatDescription ? ` — ${seatDescription}` : ''}`], [copy.luggage, String(luggage)],
   ];
   const message = [t('calc.priceList.waMsg', {item: serviceLabel, price: `€${total}`}), ...summary.slice(1).map(([key, value]) => `${key}: ${value}`),
-    `${t('chat.bookingName')}: ${fields.name}`, `${t('chat.bookingEmail')}: ${fields.email}`, `${t('chat.bookingPhone')}: ${fullPhone}`,
-    `${copy.flight}: ${fields.flight}`, `${copy.requests}: ${fields.requests}`,
+    `${t('chat.bookingName')}: ${fields.name}`, `${t('chat.bookingEmail')}: ${fields.email}`, `${t('chat.bookingPhone')}: ${fullPhone}`, guidedLines.whatsapp,
+    ...guidedLines.trip, `${copy.flight}: ${resolved.flightShip}`, `${copy.requests}: ${fields.requests}`,
     ...(reference ? [`${copy.reference}: ${reference}`] : []),
   ].join('\n');
   const whatsappUrl = `https://wa.me/306949393700?text=${encodeURIComponent(message)}`;
@@ -58,21 +68,35 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
     if (key === 'time') setNight(nightBookingTime(value));
     if (status === 'failed' || status === 'preview') setStatus('idle');
   };
+  const clearErrors = (...keys: string[]) => setErrors(previous => {const next = {...previous}; keys.forEach(key => delete next[key]); return next;});
+  const updateTrip = (change: Partial<typeof blankTrip>, ...keys: string[]) => {
+    setTrip(previous => ({...previous, ...change}));
+    clearErrors(...keys);
+    if (status === 'failed' || status === 'preview') setStatus('idle');
+  };
+  // A new route asks different questions, so answers given for the previous one are dropped.
+  const changeService = (next: BookingService) => {
+    setService(next);
+    setFields(previous => ({...previous, pickup: '', dropoff: '', flight: '', ship: ''}));
+    setTrip(blankTrip);
+    clearErrors('pickup', 'dropoff', 'flight', 'ship', 'gate');
+  };
+  const sideKeys = (side: 'pickup' | 'dropoff') => ends[side] === 'airport' ? ['flight'] : ends[side] === 'piraeus' && trip.piraeusType === 'ship' ? ['ship', 'gate'] : [side];
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (status === 'sending') return;
-    const parsed = transferBookingSchema.safeParse({...fields, phone: fullPhone, service, vehicle, passengers, night, seats, luggage});
+    const parsed = transferBookingSchema.safeParse({...fields, ...trip, noWhatsapp, phone: fullPhone, service, vehicle, passengers, night, seats, luggage});
     if (!parsed.success) {
       const next: Record<string, string> = {};
       for (const issue of parsed.error.issues) {
         const key = String(issue.path[0]);
         const value = fields[key as keyof typeof fields];
-        next[key] = !value?.trim() ? copy.required : key === 'date' ? copy.invalidDate : key === 'time' ? copy.invalidTime : key === 'name' ? t('chat.bookingErrName') : key === 'email' ? t('chat.bookingErrEmail') : key === 'phone' ? t('chat.bookingErrPhone') : copy.required;
+        const port = (key === 'pickup' || key === 'dropoff') && ['rafina', 'lavrio'].includes(ends[key]);
+        next[key] = key === 'flight' ? guide.errFlight : key === 'ship' ? guide.errShip : key === 'gate' ? guide.errGate : (key === 'pickup' || key === 'dropoff') && !port ? guide.errAddress : !value?.trim() ? copy.required : key === 'date' ? copy.invalidDate : key === 'time' ? copy.invalidTime : key === 'name' ? t('chat.bookingErrName') : key === 'email' ? t('chat.bookingErrEmail') : key === 'phone' ? t('chat.bookingErrPhone') : copy.required;
       }
       setErrors(next);
-      const first = Object.keys(next)[0];
-      const focusId = first === 'date' && window.innerWidth < 768 ? 'booking-date-mobile' : `booking-${first}`;
-      document.getElementById(focusId)?.focus();
+      const first = ['date', 'time', 'name', 'email', 'phone', ...sideKeys('pickup'), ...sideKeys('dropoff')].find(key => next[key]) ?? Object.keys(next)[0];
+      if (first === 'date') focusBookingDate(); else document.getElementById(`booking-${first}`)?.focus();
       return;
     }
     if (honeypot) return;
@@ -84,11 +108,48 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
       trackBookingSubmitted({service, passengers, night, vehicle}, i18n.language);
     } catch (error) {setStatus(error instanceof NetlifyPreviewError ? 'preview' : 'failed');}
   }
-  const input = (key: keyof typeof fields, name: string, label: string, type = 'text', required = true, placeholder?: string, maxLength = 300) => <div className="min-w-0">
+  const input = (key: keyof typeof fields, name: string | undefined, label: string, type = 'text', required = true, placeholder?: string, maxLength = 300, helper?: string, disabled = false) => <div className="min-w-0">
     <label htmlFor={`booking-${key}`} className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{label}{required && ' *'}</label>
-    <Input id={`booking-${key}`} name={name} type={type} value={fields[key]} onChange={event => update(key, event.target.value)} onClick={type === 'time' ? event => {try {event.currentTarget.showPicker();} catch {/* ο δίαυλος μπορεί να είναι ήδη ανοιχτός */}} : undefined} required={required} maxLength={maxLength} placeholder={placeholder} min={type === 'date' ? localDate() : undefined} autoComplete={['name', 'email'].includes(key) ? key : key === 'phone' ? 'tel' : 'off'} aria-invalid={Boolean(errors[key])} aria-describedby={errors[key] ? `booking-${key}-error` : undefined} dir={['time', 'date', 'email', 'phone'].includes(key) ? 'ltr' : undefined} className={`h-10 md:h-11 min-w-0 ${errors[key] ? 'border-destructive' : ''}`} />
+    <Input id={`booking-${key}`} name={name} type={type} value={fields[key]} onChange={event => update(key, event.target.value)} onClick={type === 'time' ? event => {try {event.currentTarget.showPicker();} catch {/* ο δίαυλος μπορεί να είναι ήδη ανοιχτός */}} : undefined} required={required && !disabled} disabled={disabled} maxLength={maxLength} placeholder={placeholder} min={type === 'date' ? localDate() : undefined} autoComplete={['name', 'email'].includes(key) ? key : key === 'phone' ? 'tel' : 'off'} aria-invalid={Boolean(errors[key])} aria-describedby={errors[key] ? `booking-${key}-error` : undefined} dir={['time', 'date', 'email', 'phone'].includes(key) ? 'ltr' : undefined} className={`h-10 md:h-11 min-w-0 ${errors[key] ? 'border-destructive' : ''}`} />
+    {helper && <p className="mt-1.5 text-[11px] leading-4 text-muted-foreground">{helper}</p>}
     {errors[key] && <p id={`booking-${key}-error`} role="alert" className="mt-1.5 text-xs text-destructive">{errors[key]}</p>}
   </div>;
+  const checkbox = (id: string, checked: boolean, onChange: (checked: boolean) => void, label: string) => <label htmlFor={id} className="mt-2 flex min-h-6 cursor-pointer items-center gap-2 text-xs text-muted-foreground">
+    <input id={id} type="checkbox" checked={checked} onChange={event => onChange(event.target.checked)} className="h-4 w-4 shrink-0 accent-primary" /><span>{label}</span>
+  </label>;
+  const endpoint = (side: 'pickup' | 'dropoff') => {
+    const type = ends[side];
+    const pick = side === 'pickup';
+    const title = pick ? guide.pickupTitle : guide.dropoffTitle;
+    if (type === 'airport') return <div data-endpoint="airport" data-side={side} className="space-y-3 min-w-0">
+      <div><p className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{title}</p><p data-testid={`booking-${side}-airport`} className="min-h-10 md:min-h-11 flex items-center rounded-md border border-input bg-muted/30 px-3 py-2 text-sm">{guide.airport}</p></div>
+      <div>{input('flight', undefined, guide.flightLabel, 'text', true, guide.flightPlaceholder, 100, guide.flightHelp, trip.flightUnknown)}
+        {checkbox('booking-flight-unknown', trip.flightUnknown, checked => updateTrip({flightUnknown: checked}, 'flight'), guide.flightUnknown)}</div>
+    </div>;
+    if (type === 'piraeus') return <div data-endpoint="piraeus" data-side={side} className="space-y-3 min-w-0">
+      <div><p id={`booking-${side}-piraeus-label`} className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{title}</p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2" role="group" aria-labelledby={`booking-${side}-piraeus-label`}>{(['ship', 'address'] as const).map(key => <Button key={key} type="button" variant="outline" data-piraeus={key} aria-pressed={key === trip.piraeusType} onClick={() => updateTrip({piraeusType: key}, 'ship', 'gate', side)} className={`min-h-10 md:min-h-11 h-auto whitespace-normal px-3 py-2 ${choiceClass(key === trip.piraeusType)}`}>{key === 'ship' ? guide.piraeusShip : guide.piraeusAddress}</Button>)}</div>
+      </div>
+      {trip.piraeusType === 'ship' ? <>
+        <div>{input('ship', undefined, guide.shipLabel, 'text', true, guide.shipPlaceholder, 100, undefined, trip.shipUnknown)}
+          {checkbox('booking-ship-unknown', trip.shipUnknown, checked => updateTrip({shipUnknown: checked}, 'ship'), guide.shipUnknown)}</div>
+        <div><label htmlFor="booking-gate" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{guide.gateLabel} *</label>
+          <div className="relative"><select id="booking-gate" value={trip.gate} onChange={event => updateTrip({gate: event.target.value}, 'gate')} required aria-invalid={Boolean(errors.gate)} aria-describedby={errors.gate ? 'booking-gate-error' : undefined} className={`appearance-none w-full h-10 md:h-11 min-w-0 rounded-md bg-background border ps-3 pe-10 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${errors.gate ? 'border-destructive' : 'border-input'}`}>
+            <option value="">{guide.gatePlaceholder}</option>
+            {piraeusGates.map((gate, index) => <option key={gate} value={gate}>{gate === BOOKING_UNKNOWN ? guide.unknown : index === 10 ? `E11 – ${guide.gateE11}` : index === 11 ? `E12 – ${guide.gateE12}` : gate}</option>)}
+          </select><ChevronDown className="pointer-events-none absolute end-3 top-3 md:top-3.5 w-4 h-4 text-primary" /></div>
+          <p className="mt-1.5 text-[11px] leading-4 text-muted-foreground">{guide.gateHelp}</p>
+          {errors.gate && <p id="booking-gate-error" role="alert" className="mt-1.5 text-xs text-destructive">{errors.gate}</p>}
+        </div>
+      </> : input(side, undefined, pick ? guide.piraeusPickup : guide.piraeusDropoff, 'text', true, guide.piraeusPlaceholder, 300, guide.piraeusHelp)}
+    </div>;
+    if (type === 'rafina' || type === 'lavrio') return <div data-endpoint={type} data-side={side} className="min-w-0">
+      {input(side, undefined, guide[`${type}Label`], 'text', true, guide[`${type}Placeholder`], 300, undefined, trip.portUnknown)}
+      {checkbox('booking-port-unknown', trip.portUnknown, checked => updateTrip({portUnknown: checked}, side), guide.shipUnknown)}
+    </div>;
+    if (type === 'tourDropoff') return <div data-endpoint="tour-dropoff" data-side={side} className="min-w-0">{input(side, undefined, guide.tourDropoff, 'text', false, guide.addressPlaceholder, 300, guide.tourDropoffHelp)}</div>;
+    return <div data-endpoint="address" data-side={side} className="min-w-0">{input(side, undefined, pick ? guide.addressPickup : guide.addressDropoff, 'text', true, guide.addressPlaceholder, 300, guide.addressHelp)}</div>;
+  };
   const numericButtons = (name: string, count: number, selected: number, onSelect: (number: number) => void, grid: string) => <div className={`grid ${grid} gap-2 mt-3`} role="group" aria-label={name}>
     {Array.from({length: count}, (_, number) => <Button key={number} type="button" variant="outline" aria-pressed={number === selected} onClick={() => onSelect(number)} className={`h-10 border-primary/60 ${number === selected ? 'bg-primary text-primary-foreground hover:bg-primary/90' : 'bg-background text-primary hover:bg-primary/10'}`}>{number}</Button>)}
   </div>;
@@ -98,7 +159,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
       <p className="font-display text-xl leading-relaxed mb-6">{copy.success.replace('{{reference}}', reference)}</p>
       <h3 className="text-xs text-primary uppercase tracking-wider mb-3">{copy.summary}</h3>
       <dl className="space-y-3 text-sm">{summary.map(([key, value]) => <div key={key} className="flex flex-wrap justify-between gap-2 border-b border-border pb-2"><dt className="text-muted-foreground">{key}</dt><dd className="break-words"><bdi>{value}</bdi></dd></div>)}</dl>
-      <Button variant="outline" className="mt-6 w-full" onClick={() => {setStatus('idle'); setReference(''); setFields({date: '', time: '', name: '', email: '', phone: '', pickup: '', dropoff: '', flight: '', requests: ''}); setSeats([]); setLuggage(2); setNight(false); setPassengers(2); setVehicle('vito');}}>{copy.again}</Button>
+      <Button variant="outline" className="mt-6 w-full" onClick={() => {setStatus('idle'); setReference(''); setFields(blankFields); setTrip(blankTrip); setNoWhatsapp(false); setSeats([]); setLuggage(2); setNight(false); setPassengers(2); setVehicle('vito');}}>{copy.again}</Button>
     </div> : <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" onSubmit={submit} noValidate className="space-y-3 md:space-y-5" aria-label={t('chat.bookingTitle')}>
       <input type="hidden" name="form-name" value="booking" />
       <input type="hidden" name="subject" value={bookingEmailSubject(reference, service)} />
@@ -106,9 +167,11 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
       <input type="hidden" name="vehicle" value={vehicleLabel(vehicle)} /><input type="hidden" name="passengers" value={passengers} /><input type="hidden" name="night-rate" value={night ? 'Yes' : 'No'} /><input type="hidden" name="total-price" value={`€${total}`} />
       <input type="hidden" name="child-seats" value={seats.length} /><input type="hidden" name="child-seat-types" value={seats.map(type => `${type} (${seatWeights[type]})`).join(', ')} />
       <input type="hidden" name="luggage" value={luggage} /><input type="hidden" name="booking-reference" value={reference} /><input type="hidden" name="date" value={fields.date} /><input type="hidden" name="language" value={i18n.language} />
+      <input type="hidden" name="pickup-address" value={resolved.pickupAddress} /><input type="hidden" name="dropoff-address" value={resolved.dropoffAddress} /><input type="hidden" name="flight-ship" value={resolved.flightShip} />
+      <input type="hidden" name="piraeus-location-type" value={resolved.piraeusLocationType} /><input type="hidden" name="piraeus-gate" value={resolved.piraeusGate} /><input type="hidden" name="flight-number" value={resolved.flightNumber} /><input type="hidden" name="ship-name" value={resolved.shipName} /><input type="hidden" name="no-whatsapp" value={noWhatsapp ? 'Yes' : 'No'} />
       <fieldset disabled={status === 'sending'} className="space-y-3 md:space-y-5 min-w-0">
         <div><label htmlFor="booking-service" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{t('calc.selectService')}</label>
-          <div className="relative"><select id="booking-service" name="service" className="appearance-none w-full h-10 md:h-11 min-w-0 rounded-md bg-background border border-input ps-3 pe-10 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" value={service} onChange={event => setService(event.target.value as BookingService)}>{bookingServices.map(key => <option value={key} key={key}>{t(`calc.services.${key}`)}</option>)}</select><ChevronDown className="pointer-events-none absolute end-3 top-3 md:top-3.5 w-4 h-4 text-primary" /></div>
+          <div className="relative"><select id="booking-service" name="service" className="appearance-none w-full h-10 md:h-11 min-w-0 rounded-md bg-background border border-input ps-3 pe-10 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" value={service} onChange={event => changeService(event.target.value as BookingService)}>{bookingServices.map(key => <option value={key} key={key}>{t(`calc.services.${key}`)}</option>)}</select><ChevronDown className="pointer-events-none absolute end-3 top-3 md:top-3.5 w-4 h-4 text-primary" /></div>
         </div>
         <div><p id="booking-vehicle-label" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{copy.vehicle}</p>
           <div className="grid grid-cols-2 gap-2" role="group" aria-labelledby="booking-vehicle-label" dir="ltr">{vehicleKeys.map(key => <Button key={key} type="button" variant="outline" data-vehicle={key} aria-pressed={key === vehicle} onClick={() => setVehicle(key)} className={`h-10 md:h-11 border-primary/60 ${key === vehicle ? 'bg-primary text-primary-foreground hover:bg-primary/90' : 'bg-background text-primary hover:bg-primary/10'}`}>{vehicleLabel(key)}</Button>)}</div>
@@ -126,7 +189,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
         </div>
         {input('name', 'name', t('chat.bookingName'), 'text', true, undefined, 200)}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">{input('email', 'email', t('chat.bookingEmail'), 'email', true, undefined, 200)}<div className="min-w-0">
-          <label htmlFor="booking-phone" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{t('chat.bookingPhone')} *</label>
+          <label htmlFor="booking-phone" className="block text-xs text-muted-foreground mb-1.5 md:mb-2">{guide.phoneLabel} *</label>
           <div className="flex min-w-0 gap-1.5" dir="ltr">
             <div className="relative w-20 md:w-24 shrink-0 rounded-md focus-within:ring-2 focus-within:ring-ring">
               <select id="booking-phone-country" aria-label={phoneCountryLabels[i18n.language.split('-')[0]] ?? phoneCountryLabels.en} value={phoneCountry} onChange={event => setPhoneCountry(event.target.value)} className="absolute inset-0 z-10 w-full h-full opacity-0 cursor-pointer" autoComplete="tel-country-code">
@@ -137,10 +200,10 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
             <Input id="booking-phone" name="phone" type="tel" inputMode="tel" value={fields.phone} onChange={event => update('phone', event.target.value)} required maxLength={50} autoComplete="tel-national" placeholder="…" aria-invalid={Boolean(errors.phone)} aria-describedby={errors.phone ? 'booking-phone-error' : undefined} className={`h-10 md:h-11 min-w-0 flex-1 px-2 ${errors.phone ? 'border-destructive' : ''}`} />
           </div>
           {errors.phone && <p id="booking-phone-error" role="alert" className="mt-1.5 text-xs text-destructive">{errors.phone}</p>}
+          {checkbox('booking-no-whatsapp', noWhatsapp, setNoWhatsapp, guide.noWhatsapp)}
         </div></div>
-        {input('pickup', 'pickup-address', copy.pickup, 'text', true, copy.addressPlaceholder)}
-        {input('dropoff', 'dropoff-address', copy.dropoff, 'text', true, copy.addressPlaceholder)}
-        {input('flight', 'flight-ship', copy.flight, 'text', false, undefined, 100)}
+        {endpoint('pickup')}
+        {endpoint('dropoff')}
         <div className="pt-2"><h3 className="font-display text-lg">{copy.seats}</h3><p className="text-xs text-primary mt-1">{copy.freeSeats}</p>
           {numericButtons(copy.seats, 5, seats.length, count => setSeats(previous => Array.from({length: count}, (_, index) => previous[index] ?? 'infant')), 'grid-cols-5')}
           {seats.length > 0 && <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-3">{seats.map((type, index) => <div key={index}><label htmlFor={`booking-seat-${index}`} className="block text-xs text-muted-foreground mb-1">{copy.seat} {index + 1}</label><div className="relative"><select id={`booking-seat-${index}`} value={type} onChange={event => setSeats(previous => previous.map((value, position) => position === index ? event.target.value as SeatType : value))} className="appearance-none w-full h-10 rounded-md bg-background border border-input ps-3 pe-8 text-sm focus-visible:ring-2 focus-visible:ring-ring">{seatTypes.map(seat => <option value={seat} key={seat}>{copy[seat]} ({`\u2066${seatWeights[seat]}\u2069`})</option>)}</select><ChevronDown className="absolute end-3 top-3 h-4 w-4 pointer-events-none text-primary" /></div></div>)}</div>}

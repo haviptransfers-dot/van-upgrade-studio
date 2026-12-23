@@ -8,7 +8,7 @@ import * as booking from '@/lib/transferBooking';
 import {bookingFare} from '@/lib/transferBooking';
 import en from '@/i18n/locales/en';
 
-const customer = {time: '13:05', name: 'Private Person', email: 'private@example.com', phone: '6901234567', pickup: 'Secret Street 1', dropoff: 'Hidden Hotel', requests: 'Private comment'};
+const customer = {time: '13:05', name: 'Private Person', email: 'private@example.com', phone: '6901234567', flight: 'SECRET 77', dropoff: 'Hidden Hotel', requests: 'Private comment'};
 afterEach(() => {cleanup(); vi.restoreAllMocks(); vi.useRealTimers(); delete (window as unknown as {posthog?: unknown}).posthog;});
 
 async function fillForm(language = 'en') {

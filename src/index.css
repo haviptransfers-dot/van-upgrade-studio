@@ -12,12 +12,14 @@
   #mobile-music-slot { display: block; }
   html { scroll-padding-bottom: 150px; }
   #calculator { padding-bottom: 150px; }
-  .iris-launcher { left: 16px; right: auto; bottom: calc(16px + env(safe-area-inset-bottom, 0px) + var(--cookie-offset, 0px)); }
-  .iris-launcher[data-compact="true"] { width: 52px; height: 52px; padding: 0; border-radius: 50%; gap: 0; }
-  .iris-launcher[data-compact="true"] .iris-launcher-label { display: none; }
-  .iris-launcher[data-compact="true"] > img { width: 52px; height: 52px; }
-  .iris-launcher[data-compact="true"] > button { width: 52px; height: 52px; }
-  .floating-whatsapp { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px) + var(--cookie-offset, 0px)); width: 56px; height: 56px; }
+  /* Phones: Iris takes the floating WhatsApp button's place as a 56px photo circle, on the right in every language. */
+  .iris-launcher { left: auto; right: 1.5rem; bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px) + var(--cookie-offset, 0px) + var(--iris-lift, 0px)); }
+  .iris-launcher:not(.iris-loading) { width: 56px; height: 56px; padding: 0; border-radius: 50%; gap: 0; }
+  .iris-launcher .iris-launcher-label { display: none; }
+  .iris-launcher > img, .iris-launcher > button { width: 56px; height: 56px; }
+  .floating-whatsapp { display: none; }
+  .iris-teaser { left: auto; right: 1.5rem; bottom: calc(1.5rem + 56px + 14px + env(safe-area-inset-bottom, 0px) + var(--cookie-offset, 0px) + var(--iris-lift, 0px)); max-width: min(200px, calc(100vw - 3rem)); }
+  .iris-teaser::after { left: auto; right: 22px; }
   #mobile-music-slot .music-control { position: relative; inset: auto; width: 36px; height: 36px; }
   html[dir="rtl"] .home-navigation > div { padding-right: 60px; }
   html[dir="rtl"] #mobile-music-slot { position: absolute; right: 16px; top: 22px; }
