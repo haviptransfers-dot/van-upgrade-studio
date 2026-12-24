@@ -45,6 +45,17 @@ describe("delayed click-only chat and Iris teaser", () => {
     expect(loadChat).toHaveBeenCalledTimes(1);
   });
 
+  it("keeps desktop launchers, teaser and activated chat outside the hero stacking context", async () => {
+    vi.useFakeTimers();
+    render(<div className="home-iris-heading"><ClickToChat /></div>);
+    act(() => vi.advanceTimersByTime(3000));
+    expect(screen.getByTestId("iris-launcher").parentElement).toBe(document.body);
+    expect(document.querySelector(".iris-teaser")?.parentElement).toBe(document.body);
+    fireEvent.click(screen.getByRole("button", { name: "Chat with us" }));
+    vi.useRealTimers();
+    expect(await screen.findByRole("dialog", { name: "Chat" })).toBeVisible();
+    expect(document.querySelector(".iris-chat-host")?.parentElement).toBe(document.body);
+  });
   it("waits four seconds, hides behind the cookie banner, and shows once per session", () => {
     vi.useFakeTimers();
     render(<ClickToChat />);

@@ -1,5 +1,9 @@
 # Roadmap
 
+## Iris launcher overlap (Dec 24)
+- [done] Confirmed the homepage hero stacking context let lower content intercept mobile Iris taps; keep the title circle in place and portal all fixed launchers, teaser and chat host outside the hero.
+- [done] Payment methods, reviews, Why Choose Us and CTA hit testing, chat opening/reopening verified at 360/390/430/768/1280px; title return verified on phones. 1044 tests pass and build OK. No appearance, answers, fares, booking or publishing changes.
+
 ## Mobile Iris follows the visitor (Dec 23)
 - [done] Preserve the 56px title Iris and use a single observer-driven 48px photo-only follower across mobile pages; no-title pages wait 300px. Cookie/keyboard/booking/prices/chat suppression, RTL bottom-right placement, 200ms fade and tap-only opening verified.
 - [done] Browser checks at 360/390/430px in all eight languages, plus airport, Blog/article, tour, privacy, child-seat and VIP hub pages. Real cookie dismissal, simulated keyboard, chat opening/reopening and 768px/1280px checks pass; 1043 tests and build OK. No new dependencies, scripts, fonts or publishing.

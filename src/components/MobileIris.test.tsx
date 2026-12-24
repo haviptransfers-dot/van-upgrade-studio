@@ -51,6 +51,15 @@ describe("mobile Iris observer handover", () => {
     expect(launcher()).not.toHaveClass("iris-following");
     expect(screen.getAllByTestId("iris-launcher")).toHaveLength(1);
   });
+  it("keeps only the title launcher inside the hero and portals the follower outside it", () => {
+    start();
+    expect(launcher().closest(".home-iris-heading")).not.toBeNull();
+    intersection(anchor(), false);
+    expect(launcher().parentElement).toBe(document.body);
+    expect(screen.getAllByTestId("iris-launcher")).toHaveLength(1);
+    intersection(anchor(), true, 150);
+    expect(launcher().closest(".home-iris-heading")).not.toBeNull();
+  });
   it("uses a 300px marker on pages without title Iris", () => {
     start(false);
     const marker = document.querySelector('span[style*="height: 300px"]')!;
