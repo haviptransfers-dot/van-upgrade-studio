@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "Μεταφορά VIP Αθήνα από €85 | H&A Tours EE",
-  "homeDescription": "Αθήνα, σταθερή τιμή. Αεροδρόμιο από €85 (€100 για 5–7), Αθήνα–Πειραιάς €55. Mercedes Vito VIP, 24/7, δωρεάν παιδικά καθίσματα με αίτημα. WhatsApp.",
+  "homeTitle": "VIP Μεταφορές Αθήνα | Mercedes Vito & V-Class | H&A Tours EE",
+  "homeDescription": "Ιδιωτικός οδηγός στην Αθήνα με Mercedes Vito VIP ή V-Class. Αεροδρόμιο, λιμάνι, ξενοδοχείο, 24/7, διόδια στην τιμή. Από €85. Κράτηση online ή στο WhatsApp.",
   "homeH1": "VIP Μεταφορές στην Αθήνα",
   "piraeusTitle": "Μεταφορά Λιμάνι Πειραιά €55 | H&A Tours EE",
   "piraeusDescription": "Πειραιάς, σταθερή τιμή: Αθήνα–Πειραιάς €55, αεροδρόμιο από €100 (€110 για 5–7). Mercedes Vito VIP, 24/7, δωρεάν παιδικά καθίσματα με αίτημα. Κλείστε.",

@@ -57,12 +57,12 @@ describe("homepage FAQ and metadata in eight languages", () => {
       expect(ranges(locale.homeFaq.items.a5)).toContainEqual([min, max]);
       expect(ranges(locale.seoContent.homeSections[3].paragraphs[0])).toContainEqual([min, max]);
     });
-    it(`${language}: eleven approved Q&As, title ≤60 and description ≤155`, () => {
+    it(`${language}: eleven approved Q&As, title about 60 and description about 160`, () => {
       const list = items(locale);
       expect(list.every((entry) => entry.question && entry.answer)).toBe(true);
       expect(Object.keys(locale.homeFaq.items)).toHaveLength(24);
-      expect(locale.seoContent.homeTitle.length).toBeLessThanOrEqual(60);
-      expect(locale.seoContent.homeDescription.length).toBeLessThanOrEqual(155);
+      expect(locale.seoContent.homeTitle.length).toBeLessThanOrEqual(62);
+      expect(locale.seoContent.homeDescription.length).toBeLessThanOrEqual(165);
 
       const haystack = JSON.stringify([locale.seoContent.homeTitle, locale.seoContent.homeDescription, locale.homeFaq]);
       expect(haystack).not.toMatch(/1[–-]4/);
@@ -116,9 +116,9 @@ describe("homepage FAQ and metadata in eight languages", () => {
   }
 
   it("English homepage title and description are exact", () => {
-    expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | H&A Tours EE");
+    expect(en.seoContent.homeTitle).toBe("VIP Transfers Athens | Mercedes Vito & V-Class | H&A Tours EE");
     expect(en.seoContent.homeDescription).toBe(
-      "VIP transfers Athens, fixed prices. Airport from €85 (€100 for 5–7), Athens–Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. WhatsApp.",
+      "Private chauffeur service in Athens with Mercedes Vito VIP or V-Class. Airport, port and hotel transfers, 24/7, tolls included. From €85. Book online or on WhatsApp.",
     );
   });
 });

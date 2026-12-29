@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "VIP Transfer Athens from €85 | H&A Tours EE",
-  "homeDescription": "VIP transfers Athens, fixed prices. Airport from €85 (€100 for 5–7), Athens–Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. WhatsApp.",
+  "homeTitle": "VIP Transfers Athens | Mercedes Vito & V-Class | H&A Tours EE",
+  "homeDescription": "Private chauffeur service in Athens with Mercedes Vito VIP or V-Class. Airport, port and hotel transfers, 24/7, tolls included. From €85. Book online or on WhatsApp.",
   "homeH1": "VIP Transfers in Athens",
   "piraeusTitle": "Piraeus Port Transfer €55 | H&A Tours EE",
   "piraeusDescription": "Piraeus transfers at a fixed price: Athens–Piraeus €55, Airport from €100 (€110 for 5–7). Mercedes Vito VIP, 24/7, free child seats on request. Book now.",

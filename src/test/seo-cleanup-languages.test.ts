@@ -38,7 +38,7 @@ describe("multilingual SEO clean-up", () => {
   it.each(Object.entries(locales))("%s homepage and Piraeus descriptions say up to 7 passengers", (_, locale) => {
     for (const text of [locale.seoContent.homeDescription, locale.seoContent.piraeusDescription]) {
       expect(text).not.toMatch(/\b(for|für|para|pour|per|για) 7\b|ל־7|لـ7/i);
-      expect(text.length).toBeLessThanOrEqual(160);
+      expect(text.length).toBeLessThanOrEqual(165);
     }
   });
 

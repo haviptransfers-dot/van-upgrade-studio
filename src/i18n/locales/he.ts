@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "הסעה VIP באתונה מ-€85 | H&A Tours EE",
-  "homeDescription": "הסעות VIP באתונה במחיר קבוע. שדה התעופה מ-€85 (€100 ל-5–7), אתונה–פיראוס €55. Mercedes Vito VIP, 24/7, כיסאות ילדים חינם לפי בקשה. WhatsApp.",
+  "homeTitle": "הסעות VIP באתונה | Mercedes Vito & V-Class | H&A Tours EE",
+  "homeDescription": "שירות נהג פרטי באתונה עם Mercedes Vito VIP או V-Class. הסעות לשדה התעופה, לנמל ולמלון, 24/7, כולל אגרות כביש. החל מ-€85. הזמינו אונליין או ב-WhatsApp.",
   "homeH1": "הסעות VIP באתונה",
   "piraeusTitle": "הסעה מנמל פיראוס €55 | נמל התעופה מ־€100 | H&A Tours EE",
   "piraeusDescription": "הסעות פיראוס במחיר קבוע: אתונה–פיראוס €55, נמל התעופה מ־€100 (€110 ל־5–7). Mercedes Vito VIP, 24/7, מושבי ילדים בחינם לפי בקשה. הזמינו עכשיו.",

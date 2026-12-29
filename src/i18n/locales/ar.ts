@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "نقل VIP في أثينا من €85 | H&A Tours EE",
-  "homeDescription": "نقل VIP في أثينا بسعر ثابت. المطار من €85 (€100 لـ 5–7)، أثينا–بيرايوس €55. Mercedes Vito VIP، 24/7، مقاعد أطفال مجانية عند الطلب. WhatsApp.",
+  "homeTitle": "نقل VIP في أثينا | Mercedes Vito & V-Class | H&A Tours EE",
+  "homeDescription": "خدمة سائق خاص في أثينا بسيارة Mercedes Vito VIP أو V-Class. نقل للمطار والميناء والفندق، 24/7، شاملة رسوم الطرق. ابتداءً من €85. احجز عبر الإنترنت أو WhatsApp.",
   "homeH1": "تنقلات VIP في أثينا",
   "piraeusTitle": "نقل ميناء بيرايوس €55 | المطار من €100 | H&A Tours EE",
   "piraeusDescription": "نقل بيرايوس بسعر ثابت: أثينا–بيرايوس €55، المطار من €100 (€110 لـ5–7). Mercedes Vito VIP، 24/7، مقاعد أطفال مجانية عند الطلب. احجز الآن.",

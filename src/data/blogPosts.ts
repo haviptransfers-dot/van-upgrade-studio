@@ -318,9 +318,9 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       "Family with luggage boarding a black Mercedes Vito VIP with a chauffeur, with Athens Airport and a cruise ship at Piraeus in the background",
     date: "2026-10-16",
-    metaTitle: "Athens Airport to Piraeus Port: Transport & Prices 2026",
+    metaTitle: "Athens Airport to Piraeus Port: Transport & Prices",
     metaDescription:
-      "Compare the Metro, X96 bus, taxi and private Mercedes Vito VIP from Athens Airport to Piraeus Port, including 2026 prices, travel times and cruise tips.",
+      "Private Mercedes van from €100 to your cruise terminal or ferry gate, tolls included. Book online or on WhatsApp, 24/7.",
     sections: [
       {
         paragraphs: [

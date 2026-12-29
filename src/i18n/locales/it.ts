@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "Transfer VIP Atene da €85 | H&A Tours EE",
-  "homeDescription": "Transfer Atene a prezzo fisso. Aeroporto da €85 (€100 per 5–7), Atene–Pireo €55. Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. WhatsApp.",
+  "homeTitle": "Transfer VIP Atene | Mercedes Vito & V-Class | H&A Tours EE",
+  "homeDescription": "Autista privato ad Atene con Mercedes Vito VIP o V-Class. Transfer per aeroporto, porto e hotel, 24/7, pedaggi inclusi. Da €85. Prenota online o su WhatsApp.",
   "homeH1": "Trasferimenti VIP ad Atene",
   "piraeusTitle": "Transfer Porto del Pireo €55 | H&A Tours EE",
   "piraeusDescription": "Pireo a prezzo fisso: Atene–Pireo €55, aeroporto da €100 (€110 per 5–7). Mercedes Vito VIP, 24/7, seggiolini gratuiti su richiesta. Prenota ora.",

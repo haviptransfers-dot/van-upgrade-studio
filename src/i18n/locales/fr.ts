@@ -172,8 +172,8 @@ export default {
   }
 },
   seoContent: {
-  "homeTitle": "Transfert VIP Athènes dès €85 | H&A Tours EE",
-  "homeDescription": "Transferts Athènes, prix fixe. Aéroport dès €85 (€100 pour 5–7), Athènes–Pirée €55. Mercedes Vito VIP, 24/7, sièges enfant gratuits sur demande. WhatsApp.",
+  "homeTitle": "Transfert VIP Athènes | Mercedes Vito & V-Class | H&A Tours EE",
+  "homeDescription": "Chauffeur privé à Athènes en Mercedes Vito VIP ou V-Class. Transferts aéroport, port et hôtel, 24/7, péages inclus. Dès €85. Réservez en ligne ou sur WhatsApp.",
   "homeH1": "Transferts VIP à Athènes",
   "piraeusTitle": "Transfert Port du Pirée €55 | H&A Tours EE",
   "piraeusDescription": "Pirée à prix fixe : Athènes–Pirée €55, aéroport dès €100 (€110 pour 5–7). Mercedes Vito VIP, 24/7, sièges enfants gratuits sur demande. Réservez.",

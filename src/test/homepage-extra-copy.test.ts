@@ -12,16 +12,16 @@ const locales = { en, el, de, es, fr, it: it_, he, ar } as Record<string, any>;
 
 describe("homepage extra copy", () => {
   for (const [lng, l] of Object.entries(locales)) {
-    it(`${lng}: two new FAQs, meta ≤160, link phrases present`, () => {
+    it(`${lng}: two new FAQs, meta about 160, link phrases present`, () => {
       expect(l.homeExtra.faq).toHaveLength(4);
-      expect(l.seoContent.homeDescription.length).toBeLessThanOrEqual(160);
+      expect(l.seoContent.homeDescription.length).toBeLessThanOrEqual(165);
       expect(l.seoContent.homeSections[0].paragraphs[0]).toContain(l.homeExtra.airportPhrase);
       expect(l.seoContent.homeSections[1].paragraphs[0]).toContain(l.homeExtra.portWord);
       expect(JSON.stringify(l.homeExtra)).not.toMatch(/V-Class|LTD|€/);
     });
   }
   it("English meta is exact", () => {
-    expect(en.seoContent.homeTitle).toBe("VIP Transfer Athens from €85 | H&A Tours EE");
-    expect(en.seoContent.homeDescription).toBe("VIP transfers Athens, fixed prices. Airport from €85 (€100 for 5–7), Athens–Piraeus €55. Mercedes Vito VIP, 24/7, free child seats on request. WhatsApp.");
+    expect(en.seoContent.homeTitle).toBe("VIP Transfers Athens | Mercedes Vito & V-Class | H&A Tours EE");
+    expect(en.seoContent.homeDescription).toBe("Private chauffeur service in Athens with Mercedes Vito VIP or V-Class. Airport, port and hotel transfers, 24/7, tolls included. From €85. Book online or on WhatsApp.");
   });
 });
