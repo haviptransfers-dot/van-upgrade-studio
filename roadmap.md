@@ -1,5 +1,9 @@
 # Roadmap
 
+## Three-part luggage booking (Dec 30)
+- [done] Replaced only the booking form's luggage selector with translated cabin, medium and large 0–7 counters, all defaulting to zero; combined totals above seven are rejected with the short translated message.
+- [done] Added separate Netlify fields and kept luggage as the total; booking email, confirmation and WhatsApp/email drafts include all three counts. All 1,062 tests pass, build OK, and eight-language phone plus English desktop visual checks pass. No fares, other layout, dependencies, scripts or publishing changes.
+
 ## Iris launcher overlap (Dec 24)
 - [done] Confirmed the homepage hero stacking context let lower content intercept mobile Iris taps; keep the title circle in place and portal all fixed launchers, teaser and chat host outside the hero.
 - [done] Payment methods, reviews, Why Choose Us and CTA hit testing, chat opening/reopening verified at 360/390/430/768/1280px; title return verified on phones. 1044 tests pass and build OK. No appearance, answers, fares, booking or publishing changes.

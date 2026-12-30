@@ -23,7 +23,8 @@ export function bookingEmailSubject(reference: string, service: BookingService) 
 export const seatTypes = ['infant', 'child', 'booster'] as const;
 export type SeatType = typeof seatTypes[number];
 export const seatWeights = {infant: '0–13 kg', child: '9–18 kg', booster: '15–36 kg'} as const;
-export const bookingDefaults = {service: 'airport_to_athens' as BookingService, passengers: 2, luggage: 2, seats: [] as SeatType[]};
+export const bookingDefaults = {service: 'airport_to_athens' as BookingService, passengers: 2, luggage: 0, luggageCabin: 0, luggageMedium: 0, luggageLarge: 0, seats: [] as SeatType[]};
+export const bookingLuggageTotal = (booking: {luggageCabin?: number; luggageMedium?: number; luggageLarge?: number}) => (booking.luggageCabin ?? 0) + (booking.luggageMedium ?? 0) + (booking.luggageLarge ?? 0);
 export const bookingTours: readonly BookingService[] = ['sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi'];
 export const vehicleKeys = ['vito', 'vclass'] as const satisfies readonly BookingVehicle[];
 export const vehicleLabel = (vehicle: BookingVehicle) => bookingVehicles.find(item => item.key === vehicle)!.label;
@@ -66,7 +67,10 @@ export const transferBookingSchema = z.object({
   flightUnknown: z.boolean().default(false), piraeusType: z.enum(['ship', 'address']).default('ship'), ship: z.string().trim().max(100).default(''), shipUnknown: z.boolean().default(false),
   gate: z.union([z.enum(piraeusGates), z.literal('')]).default(''), portUnknown: z.boolean().default(false), noWhatsapp: z.boolean().default(false),
   seats: z.array(z.enum(seatTypes)).max(4), luggage: z.number().int().min(0).max(7),
+  luggageCabin: z.number().int().min(0).max(7), luggageMedium: z.number().int().min(0).max(7), luggageLarge: z.number().int().min(0).max(7),
 }).superRefine((booking, context) => {
+  const luggageTotal = bookingLuggageTotal(booking);
+  if (luggageTotal > 7 || booking.luggage !== luggageTotal) context.addIssue({code: z.ZodIssueCode.custom, path: ['luggage'], message: 'luggage'});
   const ends = bookingEndpoints(booking.service);
   const missing = (field: string) => context.addIssue({code: z.ZodIssueCode.custom, path: [field], message: field});
   for (const side of ['pickup', 'dropoff'] as const) {
@@ -113,7 +117,7 @@ export function bookingReference(now = new Date(), random = globalThis.crypto) {
   const suffix = Array.from(random.getRandomValues(new Uint8Array(4)), value => '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'[value % 36]).join('');
   return `HA-${localDate(now).slice(2).replace(/-/g, '')}-${suffix}`;
 }
-export const netlifyBookingFields = ['subject', 'booking-details', 'service', 'vehicle', 'date', 'time', 'passengers', 'night-rate', 'total-price', 'name', 'email', 'phone', 'pickup-address', 'dropoff-address', 'flight-ship', 'piraeus-location-type', 'piraeus-gate', 'flight-number', 'ship-name', 'no-whatsapp', 'child-seats', 'child-seat-types', 'luggage', 'special-requests', 'booking-reference', 'language'] as const;
+export const netlifyBookingFields = ['subject', 'booking-details', 'service', 'vehicle', 'date', 'time', 'passengers', 'night-rate', 'total-price', 'name', 'email', 'phone', 'pickup-address', 'dropoff-address', 'flight-ship', 'piraeus-location-type', 'piraeus-gate', 'flight-number', 'ship-name', 'no-whatsapp', 'child-seats', 'child-seat-types', 'luggage', 'luggage-cabin', 'luggage-medium', 'luggage-large', 'special-requests', 'booking-reference', 'language'] as const;
 export function netlifyBookingBody(booking: z.input<typeof transferBookingSchema>, reference: string, serviceLabel: string, language: string, honeypot = '') {
   const valid = transferBookingSchema.parse(booking);
   const total = `€${bookingFare(valid.service, valid.passengers, valid.night, valid.vehicle)}`;
@@ -126,7 +130,7 @@ export function netlifyBookingBody(booking: z.input<typeof transferBookingSchema
     name: valid.name, email: valid.email, phone: valid.phone, 'pickup-address': trip.pickupAddress, 'dropoff-address': trip.dropoffAddress, 'flight-ship': trip.flightShip,
     'piraeus-location-type': trip.piraeusLocationType, 'piraeus-gate': trip.piraeusGate, 'flight-number': trip.flightNumber, 'ship-name': trip.shipName, 'no-whatsapp': trip.noWhatsapp ? 'Yes' : 'No',
     'child-seats': String(valid.seats.length), 'child-seat-types': valid.seats.map(type => `${type} (${seatWeights[type]})`).join(', '),
-    luggage: String(valid.luggage), 'special-requests': valid.requests, 'booking-reference': reference, language,
+    luggage: String(bookingLuggageTotal(valid)), 'luggage-cabin': String(valid.luggageCabin), 'luggage-medium': String(valid.luggageMedium), 'luggage-large': String(valid.luggageLarge), 'special-requests': valid.requests, 'booking-reference': reference, language,
   });
 }
 // Owner-requested compact layout: one "Label: Value" line per field, one blank line between sections.
@@ -136,7 +140,7 @@ export function compactBookingDetails(b: TransferBooking, reference: string, ser
   return [
     [`Booking reference: ${reference}`, `Name: ${b.name}`, `Telephone (WhatsApp & Viber): ${b.phone}`, guided.whatsapp, `Email: ${b.email}`],
     [`Service: ${serviceLabel}`, `Vehicle: ${vehicleLabel(b.vehicle)}`, `Pickup: ${trip.pickupAddress}`, `Destination: ${trip.dropoffAddress}`, ...guided.trip, `Flight number or Ship name: ${trip.flightShip}`, `Date: ${b.date}`, `Time: ${b.time}`],
-    [`Passengers: ${b.passengers}`, `Child seats: ${b.seats.length}`, `Child seat types: ${seatTypesText}`, `Luggage: ${b.luggage}`],
+    [`Passengers: ${b.passengers}`, `Child seats: ${b.seats.length}`, `Child seat types: ${seatTypesText}`, `Luggage: ${b.luggageCabin} cabin, ${b.luggageMedium} medium, ${b.luggageLarge} large (${bookingLuggageTotal(b)} total)`],
     [`Night Rate: ${b.night ? 'Yes' : 'No'}`, `Total Price: ${total}`],
     [`Additional information: ${b.requests}`, `Language: ${language}`],
   ].map(section => section.join('\n')).join('\n\n');

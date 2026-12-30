@@ -1,5 +1,5 @@
 import {afterEach, describe, expect, it, vi} from 'vitest';
-import {cleanup, fireEvent, render, screen, waitFor} from '@testing-library/react';
+import {cleanup, fireEvent, render, screen, waitFor, within} from '@testing-library/react';
 import {createInstance} from 'i18next';
 import {I18nextProvider} from 'react-i18next';
 import {readFileSync} from 'node:fs';
@@ -7,10 +7,11 @@ import TransferBookingForm from '@/components/TransferBookingForm';
 import * as booking from '@/lib/transferBooking';
 import {bookingEndpoints, bookingServices, netlifyBookingBody, piraeusGates, resolveBookingTrip, transferBookingSchema, type BookingService} from '@/lib/transferBooking';
 import {bookingGuidedCopy, bookingGuidedLanguages} from '@/data/bookingGuidedCopy';
+import {bookingFormCopy} from '@/data/bookingFormCopy';
 import en from '@/i18n/locales/en';
 
 const languages = ['en', 'el', 'de', 'es', 'fr', 'it', 'he', 'ar'];
-const base = {passengers: 2, night: false, date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', seats: [], luggage: 2, requests: ''};
+const base = {passengers: 2, night: false, date: '2099-12-12', time: '12:00', name: 'Alex Example', email: 'alex@example.com', phone: '+30 690 123 4567', seats: [], luggage: 2, luggageCabin: 1, luggageMedium: 1, luggageLarge: 0, requests: ''};
 const valid = (service: BookingService, extra: Record<string, unknown> = {}) => transferBookingSchema.safeParse({...base, service, ...extra}).success;
 afterEach(() => {cleanup(); vi.restoreAllMocks();});
 
@@ -75,7 +76,7 @@ describe('route-aware endpoints for all 21 services', () => {
       'flight-ship': 'Flight: A3 601 | Ship: Viking Neptune (Gate E11 – Cruise Terminal A)', 'piraeus-location-type': 'ship', 'piraeus-gate': 'E11 – Cruise Terminal A (Miaoulis)', 'flight-number': 'A3 601', 'ship-name': 'Viking Neptune', 'no-whatsapp': 'No',
     });
     const details = body.get('booking-details') ?? '';
-    for (const line of ['WhatsApp available: Yes', 'Flight number: A3 601', 'Ship name: Viking Neptune', 'Piraeus gate: E11 – Cruise Terminal A (Miaoulis)', 'Pickup: Piraeus Port', 'Destination: Athens International Airport (ATH)', 'Flight number or Ship name: Flight: A3 601 | Ship', 'Booking reference: HA-261223-ABCD', 'Service: Piraeus to Airport', 'Vehicle: Vito VIP', 'Date: 2099-12-12', 'Time: 12:00', 'Passengers: 2', 'Child seats: 0', 'Luggage: 2', 'Night Rate: No', 'Total Price: €100', 'Additional information:', 'Language: en']) expect(details).toContain(line);
+    for (const line of ['WhatsApp available: Yes', 'Flight number: A3 601', 'Ship name: Viking Neptune', 'Piraeus gate: E11 – Cruise Terminal A (Miaoulis)', 'Pickup: Piraeus Port', 'Destination: Athens International Airport (ATH)', 'Flight number or Ship name: Flight: A3 601 | Ship', 'Booking reference: HA-261223-ABCD', 'Service: Piraeus to Airport', 'Vehicle: Vito VIP', 'Date: 2099-12-12', 'Time: 12:00', 'Passengers: 2', 'Child seats: 0', 'Luggage: 1 cabin, 1 medium, 0 large (2 total)', 'Night Rate: No', 'Total Price: €100', 'Additional information:', 'Language: en']) expect(details).toContain(line);
     expect(details).not.toMatch(/\n\n\n/);
   });
   it('submits "I don\'t know it yet" for unknown flight, ship and Rafina/Lavrio ship', () => {
@@ -185,12 +186,55 @@ describe('guided booking form', () => {
     expect(send.mock.calls[0][0].get('no-whatsapp')).toBe('Yes');
     expect(send.mock.calls[0][0].get('booking-details')).toContain('WhatsApp available: No – customer checked "I don\'t have WhatsApp"');
   });
+  it('uses three zero-default counters, enforces seven total and confirms each luggage count', async () => {
+    const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
+    await renderForm();
+    const copy = bookingFormCopy('en');
+    for (const [label, name] of [[copy.luggageCabin, 'luggage-cabin'], [copy.luggageMedium, 'luggage-medium'], [copy.luggageLarge, 'luggage-large']] as const) {
+      const group = screen.getByRole('group', {name: label});
+      expect(within(group).getByRole('button', {name: '0'}).getAttribute('aria-pressed')).toBe('true');
+      expect(hidden(name)).toBe('0');
+    }
+    expect(hidden('luggage')).toBe('0');
+    const cabin = screen.getByRole('group', {name: copy.luggageCabin});
+    const medium = screen.getByRole('group', {name: copy.luggageMedium});
+    fireEvent.click(within(cabin).getByRole('button', {name: '7'}));
+    fireEvent.click(within(medium).getByRole('button', {name: '1'}));
+    expect(screen.getByRole('alert').textContent).toBe(copy.luggageError);
+    expect(hidden('luggage-medium')).toBe('0');
+    expect(hidden('luggage')).toBe('7');
+    fireEvent.click(within(cabin).getByRole('button', {name: '2'}));
+    fireEvent.click(within(medium).getByRole('button', {name: '1'}));
+    expect(screen.queryByText(copy.luggageError)).toBeNull();
+    expect(hidden('luggage-cabin')).toBe('2'); expect(hidden('luggage-medium')).toBe('1'); expect(hidden('luggage-large')).toBe('0'); expect(hidden('luggage')).toBe('3');
+    contact(); type('flight', 'A3 601'); type('dropoff', 'Example Hotel');
+    const draft = new URL(screen.getByRole('link', {name: /BOOK VIA WHATSAPP/i}).getAttribute('href') ?? '').searchParams.get('text');
+    expect(draft).toContain('Luggage: 2 cabin, 1 medium, 0 large (3 total)');
+    submit();
+    await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
+    const body = send.mock.calls[0][0];
+    expect(body.get('luggage-cabin')).toBe('2'); expect(body.get('luggage-medium')).toBe('1'); expect(body.get('luggage-large')).toBe('0'); expect(body.get('luggage')).toBe('3');
+    expect(body.get('booking-details')).toContain('Luggage: 2 cabin, 1 medium, 0 large (3 total)');
+    await waitFor(() => expect(screen.getByRole('status')).toBeInTheDocument());
+    expect(screen.getByRole('status').textContent).toContain('2 cabin, 1 medium, 0 large (3 total)');
+  });
+  it.each(languages)('translates all three luggage rows, the total warning and summary in %s', language => {
+    const copy = bookingFormCopy(language);
+    const english = bookingFormCopy('en');
+    for (const key of ['luggageCabin', 'luggageMedium', 'luggageLarge', 'luggageError'] as const) {
+      expect(copy[key]).not.toBe('');
+      if (language !== 'en') expect(copy[key]).not.toBe(english[key]);
+    }
+    expect(copy.luggageCabin).toContain('8–10 kg'); expect(copy.luggageMedium).toContain('23 kg'); expect(copy.luggageLarge).toContain('23–32 kg');
+    const summary = copy.luggageSummary(2, 1, 0);
+    expect(summary).not.toContain('{{'); expect(summary).toContain('2'); expect(summary).toContain('1'); expect(summary).toContain('0'); expect(summary).toContain('3');
+  });
   it('posts every field name once from the visible form, old and new', async () => {
     await renderForm();
     const names = Array.from(document.querySelectorAll('[data-transfer-booking] form [name]')).map(field => field.getAttribute('name'));
     expect(new Set(names).size).toBe(names.length);
     for (const name of ['form-name', 'bot-field', ...booking.netlifyBookingFields].filter(name => name !== 'booking-details')) expect(names).toContain(name);
-    expect(booking.netlifyBookingFields).toEqual(expect.arrayContaining(['piraeus-location-type', 'piraeus-gate', 'flight-number', 'ship-name', 'no-whatsapp']));
+    expect(booking.netlifyBookingFields).toEqual(expect.arrayContaining(['piraeus-location-type', 'piraeus-gate', 'flight-number', 'ship-name', 'no-whatsapp', 'luggage-cabin', 'luggage-medium', 'luggage-large']));
   });
   it.each(languages)('shows translated labels, helpers and inline errors in %s', async language => {
     const copy = bookingGuidedCopy(language);
