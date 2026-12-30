@@ -225,7 +225,9 @@ describe('guided booking form', () => {
       expect(copy[key]).not.toBe('');
       if (language !== 'en') expect(copy[key]).not.toBe(english[key]);
     }
-    expect(copy.luggageCabin).toContain('8–10 kg'); expect(copy.luggageMedium).toContain('23 kg'); expect(copy.luggageLarge).toContain('23–32 kg');
+    expect(copy.luggageCabin).toContain('~55 cm'); expect(copy.luggageCabin).toContain('8–10 kg');
+    expect(copy.luggageMedium).toContain('~65 cm'); expect(copy.luggageMedium).toContain('23 kg');
+    expect(copy.luggageLarge).toContain('~75 cm'); expect(copy.luggageLarge).toContain('23 kg'); expect(copy.luggageLarge).toContain('32 kg');
     const summary = copy.luggageSummary(2, 1, 0);
     expect(summary).not.toContain('{{'); expect(summary).toContain('2'); expect(summary).toContain('1'); expect(summary).toContain('0'); expect(summary).toContain('3');
   });
