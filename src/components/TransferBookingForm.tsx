@@ -10,6 +10,7 @@ import type { BookingVehicle } from '@/data/homepageFares';
 import { calculatorEmailUrl } from '@/lib/calculatorBooking';
 import { trackBookingSubmitted } from '@/lib/bookingAnalytics';
 import { linkPath } from '@/lib/languagePaths';
+import { hostedImageUrl } from '@/lib/mediaUrl';
 import CancellationPolicy from '@/components/CancellationPolicy';
 import BookingDatePicker, { focusBookingDate } from '@/components/BookingDatePicker';
 import { phoneCountries, phoneCountryLabels, internationalBookingPhone } from '@/data/phoneCountries';
@@ -221,7 +222,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
         {endpoint('dropoff')}
         <div className="pt-2"><h3 className="font-display text-lg">{copy.seats}</h3><p className="text-xs text-primary mt-1">{copy.freeSeats}</p>
           {seatTypes.map(type => <div key={type} className="mt-4 flex items-start gap-3" dir="ltr">
-            <img src={seatIcons[type].url} alt="" width={44} height={48} loading="lazy" decoding="async" className="w-11 h-12 shrink-0 self-end translate-y-1 object-contain" />
+            <img src={hostedImageUrl(seatIcons[type].url)} alt="" width={44} height={48} loading="lazy" decoding="async" className="w-11 h-12 shrink-0 self-end translate-y-1 object-contain" />
             <div className="min-w-0 flex-1" dir={['he', 'ar'].includes(i18n.language.split('-')[0]) ? 'rtl' : 'ltr'}><p className="text-xs text-muted-foreground">{seatCopy[type]}</p>
               {numericButtons(seatCopy[type], 5, seatCounts[type], count => setSeats(previous => [...previous.filter(seat => seat !== type), ...Array<SeatType>(count).fill(type)]), 'grid-cols-5')}
             </div>
