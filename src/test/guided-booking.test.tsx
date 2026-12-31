@@ -186,6 +186,30 @@ describe('guided booking form', () => {
     expect(send.mock.calls[0][0].get('no-whatsapp')).toBe('Yes');
     expect(send.mock.calls[0][0].get('booking-details')).toContain('WhatsApp available: No – customer checked "I don\'t have WhatsApp"');
   });
+  it.each(languages)('keeps three independent 0–4 seat rows and sends and confirms counts in %s', async language => {
+    const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
+    await renderForm(language);
+    const copy = bookingFormCopy(language);
+    const labels = [copy.childSeat, copy.backSeat, copy.boosterSeat];
+    for (const [index, label] of labels.entries()) {
+      const group = screen.getByRole('group', {name: label});
+      expect(within(group).getAllByRole('button').map(button => button.textContent)).toEqual(['0', '1', '2', '3', '4']);
+      expect(within(group).getByRole('button', {name: '0'}).getAttribute('aria-pressed')).toBe('true');
+      fireEvent.click(within(group).getByRole('button', {name: String([2, 1, 4][index])}));
+    }
+    expect(hidden('child-seat-child')).toBe('2'); expect(hidden('child-seat-back')).toBe('1'); expect(hidden('child-seat-booster')).toBe('4'); expect(hidden('child-seats')).toBe('7');
+    expect(hidden('luggage')).toBe('0');
+    contact(); type('flight', 'A3 601'); type('dropoff', 'Example Hotel');
+    submit();
+    await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
+    const body = send.mock.calls[0][0];
+    expect(body.get('child-seat-child')).toBe('2'); expect(body.get('child-seat-back')).toBe('1'); expect(body.get('child-seat-booster')).toBe('4'); expect(body.get('child-seats')).toBe('7');
+    expect(body.get('booking-details')).toContain('Child seat (1–4 years): 2');
+    expect(body.get('booking-details')).toContain('Booster with back (4–12 years): 1');
+    expect(body.get('booking-details')).toContain('Booster seat (6–12 years): 4');
+    await waitFor(() => expect(screen.getByRole('status')).toBeInTheDocument());
+    labels.forEach((label, index) => expect(screen.getByRole('status').textContent).toContain(`${label}: ${[2, 1, 4][index]}`));
+  });
   it('uses three zero-default counters, enforces seven total and confirms each luggage count', async () => {
     const send = vi.spyOn(booking, 'submitNetlifyBooking').mockResolvedValue(undefined);
     await renderForm();

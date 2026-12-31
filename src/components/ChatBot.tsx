@@ -8,7 +8,8 @@ import { X, Send, Loader2, MessageCircle, Trash2, RotateCcw, ArrowLeft, Mail, Mo
 import { Button } from "@/components/ui/button";
 import { captureLead } from "@/lib/leadCapture";
 import { validateContact, type ContactErrors } from "@/lib/contactValidation";
-import { bookingFare, bookingServices, localDate, nightBookingTime, vehicleKeys, vehicleLabel, type BookingService } from "@/lib/transferBooking";
+import { bookingFare, bookingServices, localDate, nightBookingTime, vehicleKeys, vehicleLabel, bookingSeatCounts, bookingSeatDescription, seatTypes, type SeatType, type BookingService } from "@/lib/transferBooking";
+import { readChatSeats } from "@/lib/childSeatChat";
 import { NIGHT_SURCHARGE, type BookingVehicle } from "@/data/homepageFares";
 import { bookingFormCopy } from "@/data/bookingFormCopy";
 import irisAvatar from "@/assets/iris-face.webp.asset.json";
@@ -44,6 +45,10 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
     if (el) el.scrollTop = el.scrollHeight;
   }, [messages, loading, open]);
   const [showBooking, setShowBooking] = useState(false);
+  const [seats, setSeats] = useState<SeatType[]>([]);
+  const seatCounts = bookingSeatCounts(seats);
+  const seatCopy = bookingFormCopy(i18n.language);
+  const seatNames = {child: seatCopy.childSeat, back: seatCopy.backSeat, booster: seatCopy.boosterSeat};
 
   // Booking form state
   const [booking, setBooking] = useState({
@@ -104,6 +109,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
   const clearChat = () => {
     if (loading) return;
     setMessages([]);
+    setSeats([]);
     setInput("");
   };
 
@@ -175,7 +181,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
               assistantText += delta;
               setMessages((prev) => {
                 const copy = [...prev];
-                copy[copy.length - 1] = { role: "assistant", content: assistantText };
+                copy[copy.length - 1] = { role: "assistant", content: readChatSeats(assistantText).text };
                 return copy;
               });
             }
@@ -186,6 +192,8 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
         }
       }
       if (!assistantText.trim()) throw new Error("empty reply");
+      const requestedSeats = readChatSeats(assistantText).seats;
+      if (requestedSeats) setSeats(requestedSeats);
     } catch (e) {
       console.error(e);
       setMessages((prev) => {
@@ -220,6 +228,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
       `Date: ${booking.date}\n` +
       `Time: ${booking.time}${nightPickup ? ` (night rate +€${NIGHT_SURCHARGE} per trip)` : ""}\n` +
       `Passengers: ${booking.pax}\n` +
+      `Child seats: ${bookingSeatDescription(seats)}\n` +
       `Total Price: ${totalPrice}\n` +
       `Flight / Ship #: ${booking.flight}\n` +
       `Notes: ${booking.notes}\n`
@@ -241,6 +250,9 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
       travelDate: booking.date,
       travelTime: booking.time,
       passengers: booking.pax,
+      childSeatChild: seatCounts.child,
+      childSeatBack: seatCounts.back,
+      childSeatBooster: seatCounts.booster,
       flight: booking.flight || undefined,
       notes: booking.notes || undefined,
       pageUrl: window.location.href,
@@ -250,7 +262,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
       ...prev,
       {
         role: "assistant",
-        content: bookingReadyMessage(i18n.language, booking.name),
+        content: bookingReadyMessage(i18n.language, booking.name) + `\n${seatCopy.seats}: ` + seatTypes.map(type => `${seatNames[type]}: ${seatCounts[type]}`).join(', '),
       },
     ]);
   };
@@ -489,6 +501,14 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
                     onChange={(e) => setBooking({ ...booking, flight: e.target.value })}
                     className="w-full min-w-0 bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none"
                   />
+                </div>
+                <div className="space-y-2">
+                  <p className="text-xs text-primary">{seatCopy.freeSeats}</p>
+                  {seatTypes.map(type => <label key={type} className="block text-xs text-muted-foreground">{seatNames[type]}
+                    <select aria-label={seatNames[type]} value={seatCounts[type]} onChange={event => setSeats(previous => [...previous.filter(seat => seat !== type), ...Array<SeatType>(Number(event.target.value)).fill(type)])} className="mt-1 w-full min-w-0 bg-background border border-border rounded px-3 py-2 text-sm focus:border-primary outline-none">
+                      {[0, 1, 2, 3, 4].map(count => <option key={count} value={count}>{count}</option>)}
+                    </select>
+                  </label>)}
                 </div>
                 <textarea
                   rows={2}

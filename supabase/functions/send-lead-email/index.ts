@@ -50,6 +50,9 @@ const LeadSchema = z.discriminatedUnion("type", [
     travelDate: z.string().trim().min(1).max(50),
     travelTime: z.string().trim().min(1).max(50),
     passengers: z.string().trim().min(1).max(20),
+    childSeatChild: z.number().int().min(0).max(4).optional(),
+    childSeatBack: z.number().int().min(0).max(4).optional(),
+    childSeatBooster: z.number().int().min(0).max(4).optional(),
     flight: z.string().trim().max(100).optional(),
     notes: z.string().trim().max(2000).optional(),
     pageUrl: z.string().trim().url().max(500),
@@ -116,6 +119,12 @@ Deno.serve(async (req) => {
     }
 
     const route = `${lead.service}: ${lead.pickup} → ${lead.dropoff}`;
+    const hasSeats = lead.childSeatChild !== undefined || lead.childSeatBack !== undefined || lead.childSeatBooster !== undefined;
+    const seatLines = hasSeats ? [
+      `Child seat (1–4 years): ${lead.childSeatChild ?? 0}`,
+      `Booster with back (4–12 years): ${lead.childSeatBack ?? 0}`,
+      `Booster seat (6–12 years): ${lead.childSeatBooster ?? 0}`,
+    ] : [];
     const { error } = await supabase.from("booking_attempts").insert({
       route,
       travel_date: lead.travelDate,
@@ -128,7 +137,7 @@ Deno.serve(async (req) => {
       dropoff: lead.dropoff,
       travel_time: lead.travelTime,
       flight: lead.flight || null,
-      notes: lead.notes || null,
+      notes: [lead.notes, ...seatLines].filter(Boolean).join('\n') || null,
       page_url: lead.pageUrl,
       language: lead.language,
     });
@@ -149,6 +158,7 @@ Deno.serve(async (req) => {
         row("Date", lead.travelDate) +
         row("Time", lead.travelTime) +
         row("Passengers", lead.passengers) +
+        (hasSeats ? row("Child seat (1–4 years)", String(lead.childSeatChild ?? 0)) + row("Booster with back (4–12 years)", String(lead.childSeatBack ?? 0)) + row("Booster seat (6–12 years)", String(lead.childSeatBooster ?? 0)) : "") +
         row("Flight / Ship #", lead.flight) +
         row("Notes", lead.notes) +
         row("Page URL", lead.pageUrl) +
@@ -169,6 +179,7 @@ Deno.serve(async (req) => {
       `Date: ${lead.travelDate}`,
       `Time: ${lead.travelTime}`,
       `Passengers: ${lead.passengers}`,
+      ...seatLines,
       `Flight / Ship #: ${lead.flight || ""}`,
       `Notes: ${lead.notes || ""}`,
       `Page URL: ${lead.pageUrl}`,

@@ -1,5 +1,10 @@
 # Roadmap
 
+## Three child-seat counters (Dec 31)
+- [done] Cropped transparent supplied icons; translated three independent 0–4 rows; separate counts in Netlify inventory, POST, notification, confirmation and drafts. Preserved total child-seats, luggage and fares.
+- [done] Updated and deployed only Iris child-seat knowledge and email-count mappings. Eight-language 360px and English desktop checks pass; live Iris requests type/count and fills reviewable booking fields. Tested outgoing email payload with delivery mocked, not a real inbox delivery.
+- [open] Real Netlify notification and published Mobile PageSpeed await owner-approved publishing and a published-site check.
+
 ## Three-part luggage booking (Dec 30)
 - [done] Replaced only the booking form's luggage selector with translated cabin, medium and large 0–7 counters, all defaulting to zero; combined totals above seven are rejected with the short translated message.
 - [done] Added separate Netlify fields and kept luggage as the total; booking email, confirmation and WhatsApp/email drafts include all three counts. All 1,062 tests pass, build OK, and eight-language phone plus English desktop visual checks pass. No fares, other layout, dependencies, scripts or publishing changes.

@@ -8,8 +8,51 @@ const translations = {
   he: ['תאריך', 'הזמינו עכשיו', 'שולח…', 'בקשת ההזמנה נשלחה. מספר הפנייה: {{reference}}. נאשר בדוא״ל.', 'ניתן לשלוח בקשות לאחר הפעלת Netlify Forms באתר שפורסם. בינתיים השתמשו ב-WhatsApp או בדוא״ל.', 'כתובת / מלון לאיסוף', 'שם מלון או כתובת', 'מספר טיסה או אונייה (לא חובה)', 'בקשות מיוחדות (לא חובה)', 'למשל עצירה נוספת, מטען גדול, חיית מחמד', 'מושבי ילדים', 'ללא תשלום לפי בקשה', 'תינוק', 'ילד', 'בוסטר', 'מטען', 'עד 7 מזוודות', 'סיכום ההזמנה שלכם', 'בקשה חדשה', 'נא למלא שדה זה.', 'הזינו תאריך תקין.', 'הזינו שעה תקינה.', 'מושב', 'מספר פנייה', 'לא ניתן לשלוח את הבקשה. נסו שוב או פנו אלינו דרך WhatsApp או דוא״ל.', 'כתובת / מלון היעד', 'רכב', "מזוודות קבינה (עד ~55 cm, 8–10 kg)", "מזוודות בינוניות (~65 cm, עד 23 kg)", "מזוודות גדולות (~75 cm, מעל 23 kg ועד 32 kg)", "עד 7 מזוודות בסך הכול.", "קבינה: {{cabin}}, בינוניות: {{medium}}, גדולות: {{large}} (סך הכול: {{total}})"],
   ar: ['التاريخ', 'احجز الآن', 'جارٍ الإرسال…', 'تم إرسال طلب الحجز. رقمك المرجعي: {{reference}}. سنؤكد عبر البريد الإلكتروني.', 'يمكن إرسال الطلبات بعد تفعيل Netlify Forms على الموقع المنشور. استخدم WhatsApp أو البريد الإلكتروني في الوقت الحالي.', 'عنوان / فندق الاستلام', 'اسم الفندق أو العنوان', 'رقم الرحلة أو السفينة (اختياري)', 'طلبات خاصة (اختياري)', 'مثل توقف إضافي، أمتعة كبيرة، حيوان أليف', 'مقاعد الأطفال', 'مجانية عند الطلب', 'رضيع', 'طفل', 'مقعد معزز', 'الأمتعة', 'حتى 7 حقائب', 'ملخص حجزك', 'طلب جديد', 'يرجى إكمال هذا الحقل.', 'أدخل تاريخًا صحيحًا.', 'أدخل وقتًا صحيحًا.', 'مقعد', 'مرجع الحجز', 'تعذر إرسال الطلب. حاول مرة أخرى أو تواصل معنا عبر WhatsApp أو البريد الإلكتروني.', 'عنوان / فندق الوجهة', 'المركبة', "حقائب اليد (حتى ~55 cm، 8–10 kg)", "حقائب متوسطة (~65 cm، حتى 23 kg)", "حقائب كبيرة (~75 cm، أكثر من 23 kg وحتى 32 kg)", "حتى 7 حقائب في المجموع.", "الكابينة: {{cabin}}، المتوسطة: {{medium}}، الكبيرة: {{large}} (المجموع: {{total}})"],
 } as const;
+const childSeatLabels = {
+  "en": [
+    "Child seat (1–4 years)",
+    "Booster with back (4–12 years)",
+    "Booster seat (6–12 years)"
+  ],
+  "el": [
+    "Παιδικό κάθισμα (1–4 ετών)",
+    "Booster με πλάτη (4–12 ετών)",
+    "Booster χωρίς πλάτη (6–12 ετών)"
+  ],
+  "de": [
+    "Kindersitz (1–4 Jahre)",
+    "Sitzerhöhung mit Rückenlehne (4–12 Jahre)",
+    "Sitzerhöhung ohne Rückenlehne (6–12 Jahre)"
+  ],
+  "fr": [
+    "Siège enfant (1–4 ans)",
+    "Rehausseur avec dossier (4–12 ans)",
+    "Rehausseur sans dossier (6–12 ans)"
+  ],
+  "it": [
+    "Seggiolino (1–4 anni)",
+    "Rialzo con schienale (4–12 anni)",
+    "Rialzo senza schienale (6–12 anni)"
+  ],
+  "es": [
+    "Silla infantil (1–4 años)",
+    "Elevador con respaldo (4–12 años)",
+    "Elevador sin respaldo (6–12 años)"
+  ],
+  "he": [
+    "מושב בטיחות לילד (גיל 1–4)",
+    "בוסטר עם גב (גיל 4–12)",
+    "בוסטר ללא גב (גיל 6–12)"
+  ],
+  "ar": [
+    "مقعد طفل (1–4 سنوات)",
+    "مقعد معزز بظهر (4–12 سنة)",
+    "مقعد معزز دون ظهر (6–12 سنة)"
+  ]
+} as const;
 export function bookingFormCopy(language: string) {
   const row = translations[language.split('-')[0] as keyof typeof translations] ?? translations.en;
   const [date, bookNow, sending, success, preview, pickup, addressPlaceholder, flight, requests, requestsPlaceholder, seats, freeSeats, infant, child, booster, luggage, luggageLimit, summary, again, required, invalidDate, invalidTime, seat, reference, failure, dropoff, vehicle, luggageCabin, luggageMedium, luggageLarge, luggageError, luggageSummaryText] = row;
-  return {date, bookNow, sending, success, preview, pickup, addressPlaceholder, flight, requests, requestsPlaceholder, seats, freeSeats, infant, child, booster, luggage, luggageLimit, luggageCabin, luggageMedium, luggageLarge, luggageError, luggageSummary: (cabin: number, medium: number, large: number) => luggageSummaryText.replace('{{cabin}}', String(cabin)).replace('{{medium}}', String(medium)).replace('{{large}}', String(large)).replace('{{total}}', String(cabin + medium + large)), summary, again, required, invalidDate, invalidTime, seat, reference, failure, dropoff, vehicle};
+  const [childSeat, backSeat, boosterSeat] = childSeatLabels[language.split("-")[0] as keyof typeof childSeatLabels] ?? childSeatLabels.en;
+  return {childSeat, backSeat, boosterSeat, date, bookNow, sending, success, preview, pickup, addressPlaceholder, flight, requests, requestsPlaceholder, seats, freeSeats, infant, child, booster, luggage, luggageLimit, luggageCabin, luggageMedium, luggageLarge, luggageError, luggageSummary: (cabin: number, medium: number, large: number) => luggageSummaryText.replace('{{cabin}}', String(cabin)).replace('{{medium}}', String(medium)).replace('{{large}}', String(large)).replace('{{total}}', String(cabin + medium + large)), summary, again, required, invalidDate, invalidTime, seat, reference, failure, dropoff, vehicle};
 }

@@ -29,6 +29,9 @@ export type BookingRequest = {
   travelDate: string;
   travelTime: string;
   passengers: string;
+  childSeatChild?: number;
+  childSeatBack?: number;
+  childSeatBooster?: number;
   flight?: string;
   notes?: string;
   pageUrl: string;

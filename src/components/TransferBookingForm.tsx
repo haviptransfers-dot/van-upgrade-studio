@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { bookingFormCopy } from '@/data/bookingFormCopy';
 import { bookingGuidedCopy } from '@/data/bookingGuidedCopy';
-import { bookingDefaults, bookingEndpoints, bookingFare, guidedDetailLines, piraeusGates, resolveBookingTrip, BOOKING_UNKNOWN, bookingServices, bookingReference, bookingEmailSubject, netlifyBookingBody, NetlifyPreviewError, nightBookingTime, bookingLuggageTotal, seatTypes, seatWeights, vehicleKeys, vehicleLabel, submitNetlifyBooking, transferBookingSchema, localDate, type BookingService, type SeatType } from '@/lib/transferBooking';
+import { bookingDefaults, bookingEndpoints, bookingFare, guidedDetailLines, piraeusGates, resolveBookingTrip, BOOKING_UNKNOWN, bookingServices, bookingReference, bookingEmailSubject, netlifyBookingBody, NetlifyPreviewError, nightBookingTime, bookingLuggageTotal, seatTypes, bookingSeatCounts, bookingSeatDescription, vehicleKeys, vehicleLabel, submitNetlifyBooking, transferBookingSchema, localDate, type BookingService, type SeatType } from '@/lib/transferBooking';
 import type { BookingVehicle } from '@/data/homepageFares';
 import { calculatorEmailUrl } from '@/lib/calculatorBooking';
 import { trackBookingSubmitted } from '@/lib/bookingAnalytics';
@@ -14,6 +14,11 @@ import CancellationPolicy from '@/components/CancellationPolicy';
 import BookingDatePicker, { focusBookingDate } from '@/components/BookingDatePicker';
 import { phoneCountries, phoneCountryLabels, internationalBookingPhone } from '@/data/phoneCountries';
 
+import childSeatIcon from '@/assets/child-harness-icon.webp.asset.json';
+import backSeatIcon from '@/assets/backed-booster-icon.webp.asset.json';
+import boosterSeatIcon from '@/assets/backless-booster-icon.webp.asset.json';
+
+const seatIcons = {child: childSeatIcon, back: backSeatIcon, booster: boosterSeatIcon};
 const blankFields = {date: '', time: '', name: '', email: '', phone: '', pickup: '', dropoff: '', flight: '', ship: '', requests: ''};
 const blankTrip = {flightUnknown: false, piraeusType: 'ship' as 'ship' | 'address', shipUnknown: false, gate: '', portUnknown: false};
 const choiceClass = (active: boolean) => `border-primary/60 ${active ? 'bg-primary text-primary-foreground hover:bg-primary/90' : 'bg-background text-primary hover:bg-primary/10'}`;
@@ -48,7 +53,9 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   const resolved = resolveBookingTrip({service, pickup: fields.pickup, dropoff: fields.dropoff, flight: fields.flight, ship: fields.ship, ...trip, gate: trip.gate as typeof piraeusGates[number] | '', noWhatsapp});
   const guidedLines = guidedDetailLines(resolved);
   const serviceLabel = t(`calc.services.${service}`);
-  const seatDescription = seats.map(type => `${copy[type]} (${seatWeights[type]})`).join(', ');
+  const seatCounts = bookingSeatCounts(seats);
+  const seatCopy = {child: copy.childSeat, back: copy.backSeat, booster: copy.boosterSeat};
+  const seatDescription = seatTypes.map(type => `${seatCopy[type]}: ${seatCounts[type]}`).join(', ');
   const summary = [
     [t('calc.selectService'), serviceLabel], [copy.vehicle, vehicleLabel(vehicle)], [copy.date, fields.date], [t('calc.pickupTime'), fields.time],
     [t('calc.passengers'), String(passengers)], [t('calc.nightRate'), t(night ? 'calc.email.yes' : 'calc.email.no')],
@@ -172,7 +179,8 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
       <input type="hidden" name="subject" value={bookingEmailSubject(reference, service)} />
       <p hidden aria-hidden="true"><label>Leave this empty <input name="bot-field" value={honeypot} onChange={event => setHoneypot(event.target.value)} tabIndex={-1} autoComplete="off" /></label></p>
       <input type="hidden" name="vehicle" value={vehicleLabel(vehicle)} /><input type="hidden" name="passengers" value={passengers} /><input type="hidden" name="night-rate" value={night ? 'Yes' : 'No'} /><input type="hidden" name="total-price" value={`€${total}`} />
-      <input type="hidden" name="child-seats" value={seats.length} /><input type="hidden" name="child-seat-types" value={seats.map(type => `${type} (${seatWeights[type]})`).join(', ')} />
+      {seatTypes.map(type => <input key={type} type="hidden" name={`child-seat-${type}`} value={seatCounts[type]} />)}
+      <input type="hidden" name="child-seats" value={seats.length} /><input type="hidden" name="child-seat-types" value={bookingSeatDescription(seats)} />
       <input type="hidden" name="luggage" value={luggageTotal} /><input type="hidden" name="luggage-cabin" value={luggage.cabin} /><input type="hidden" name="luggage-medium" value={luggage.medium} /><input type="hidden" name="luggage-large" value={luggage.large} /><input type="hidden" name="booking-reference" value={reference} /><input type="hidden" name="date" value={fields.date} /><input type="hidden" name="language" value={i18n.language} />
       <input type="hidden" name="pickup-address" value={resolved.pickupAddress} /><input type="hidden" name="dropoff-address" value={resolved.dropoffAddress} /><input type="hidden" name="flight-ship" value={resolved.flightShip} />
       <input type="hidden" name="piraeus-location-type" value={resolved.piraeusLocationType} /><input type="hidden" name="piraeus-gate" value={resolved.piraeusGate} /><input type="hidden" name="flight-number" value={resolved.flightNumber} /><input type="hidden" name="ship-name" value={resolved.shipName} /><input type="hidden" name="no-whatsapp" value={noWhatsapp ? 'Yes' : 'No'} />
@@ -212,8 +220,12 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
         {endpoint('pickup')}
         {endpoint('dropoff')}
         <div className="pt-2"><h3 className="font-display text-lg">{copy.seats}</h3><p className="text-xs text-primary mt-1">{copy.freeSeats}</p>
-          {numericButtons(copy.seats, 5, seats.length, count => setSeats(previous => Array.from({length: count}, (_, index) => previous[index] ?? 'infant')), 'grid-cols-5')}
-          {seats.length > 0 && <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-3">{seats.map((type, index) => <div key={index}><label htmlFor={`booking-seat-${index}`} className="block text-xs text-muted-foreground mb-1">{copy.seat} {index + 1}</label><div className="relative"><select id={`booking-seat-${index}`} value={type} onChange={event => setSeats(previous => previous.map((value, position) => position === index ? event.target.value as SeatType : value))} className="appearance-none w-full h-10 rounded-md bg-background border border-input ps-3 pe-8 text-sm focus-visible:ring-2 focus-visible:ring-ring">{seatTypes.map(seat => <option value={seat} key={seat}>{copy[seat]} ({`\u2066${seatWeights[seat]}\u2069`})</option>)}</select><ChevronDown className="absolute end-3 top-3 h-4 w-4 pointer-events-none text-primary" /></div></div>)}</div>}
+          {seatTypes.map(type => <div key={type} className="mt-4 flex items-start gap-3" dir="ltr">
+            <img src={seatIcons[type].url} alt="" width={44} height={48} loading="lazy" decoding="async" className="w-11 h-12 shrink-0 object-contain" />
+            <div className="min-w-0 flex-1" dir={['he', 'ar'].includes(i18n.language.split('-')[0]) ? 'rtl' : 'ltr'}><p className="text-xs text-muted-foreground">{seatCopy[type]}</p>
+              {numericButtons(seatCopy[type], 5, seatCounts[type], count => setSeats(previous => [...previous.filter(seat => seat !== type), ...Array<SeatType>(count).fill(type)]), 'grid-cols-5')}
+            </div>
+          </div>)}
         </div>
         <div className="pt-2"><h3 className="font-display text-lg">{copy.luggage}</h3><p className="text-xs text-muted-foreground mt-1">{copy.luggageLimit}</p>
           {([['cabin', copy.luggageCabin], ['medium', copy.luggageMedium], ['large', copy.luggageLarge]] as const).map(([key, label]) => <div key={key} className="mt-4"><p className="text-xs text-muted-foreground">{label}</p>{numericButtons(label, 8, luggage[key], count => selectLuggage(key, count), 'grid-cols-4 sm:grid-cols-8')}</div>)}
