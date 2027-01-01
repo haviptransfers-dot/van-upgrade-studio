@@ -2,7 +2,7 @@ import { corsHeaders } from "npm:@supabase/supabase-js@2/cors";
 import { createOpenAI } from "npm:@ai-sdk/openai";
 import { streamText, type ModelMessage } from "npm:ai";
 import { createLovableAiGatewayRunIdFetch, getLovableAiGatewayRunId } from "./run-id.ts";
-import { SYSTEM_PROMPT } from "./concierge-prompt.ts";
+import { LEGACY_PROMPT, SYSTEM_PROMPT } from "./concierge-prompt.ts";
 
 const GATEWAY_URL = "https://ai.gateway.lovable.dev/v1";
 const MODEL = "openai/gpt-6-astra";
@@ -23,7 +23,7 @@ Deno.serve(async (req) => {
     if (!LOVABLE_API_KEY) throw new Error("LOVABLE_API_KEY not configured");
 
     // --- Validate input ---
-    const { messages } = await req.json();
+    const { messages, handover } = await req.json();
     if (!Array.isArray(messages)) {
       return jsonError(400, "messages must be an array");
     }
@@ -51,7 +51,7 @@ Deno.serve(async (req) => {
 
     const result = streamText({
       model: provider.responses(MODEL),
-      instructions: `${SYSTEM_PROMPT}\n\nCurrent date and time in Athens (Europe/Athens): ${new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Athens", dateStyle: "full", timeStyle: "short", hourCycle: "h23" }).format(new Date())}.`,
+      instructions: `${handover === true ? SYSTEM_PROMPT : LEGACY_PROMPT}\n\nCurrent date and time in Athens (Europe/Athens): ${new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Athens", dateStyle: "full", timeStyle: "short", hourCycle: "h23" }).format(new Date())}.`,
       messages: history,
       abortSignal: req.signal,
       providerOptions: {

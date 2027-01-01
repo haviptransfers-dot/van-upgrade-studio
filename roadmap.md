@@ -1,5 +1,10 @@
 # Roadmap
 
+## Iris really submits booking requests (Jan 1, 2027)
+- [done] Free-text chat and Quick Booking send the request with a reference HA-YYMMDD-XXXX, the form-style "New booking request" email and every detail; Iris asks for missing name, email, phone, date, time, pickup and drop-off; a failed send shows the translated "Sorry, something went wrong…" text and never "received". 24-hour rule and request wording kept. Chat and email functions deployed; real test request delivered to haviptransfers@gmail.com from the preview.
+- [open] info@haviptransfers.gr: the email service refuses that inbox until the owner verifies haviptransfers.gr as a sending domain with it; requests reach the Gmail inbox meanwhile.
+- [open] The published site keeps the old chat until the owner publishes; until then Iris there sends visitors to Book Now / WhatsApp and no longer says a request was received.
+
 ## Three child-seat counters (Dec 31)
 - [done] Cropped transparent supplied icons; translated three independent 0–4 rows; separate counts in Netlify inventory, POST, notification, confirmation and drafts. Preserved total child-seats, luggage and fares.
 - [done] Updated and deployed only Iris child-seat knowledge and email-count mappings. Eight-language 360px and English desktop checks pass; live Iris requests type/count and fills reviewable booking fields. Tested outgoing email payload with delivery mocked, not a real inbox delivery.

@@ -3,9 +3,11 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 import { z } from "npm:zod@3";
 
 const GATEWAY_URL = "https://connector-gateway.lovable.dev/resend";
-// Resend test mode only delivers to the account owner's exact address.
-// Gmail ignores dots, so this reaches the same h.a.viptransfers@gmail.com inbox.
-const NOTIFY_EMAIL = "haviptransfers@gmail.com";
+// Booking requests go to both business inboxes. Resend test mode only delivers to the
+// account owner's exact address (Gmail ignores dots, so this reaches h.a.viptransfers@gmail.com),
+// so when the pair is refused the request is still delivered to the owner's inbox.
+const OWNER_EMAIL = "haviptransfers@gmail.com";
+const NOTIFY_EMAILS = [OWNER_EMAIL, "info@haviptransfers.gr"];
 // onboarding@resend.dev only delivers to the Resend account owner.
 // To email any address, verify a domain in Resend and change this sender.
 const FROM_EMAIL = "H&A Tours EE Website <onboarding@resend.dev>";
@@ -38,6 +40,13 @@ const tooSoon = (date: string, time: string) => {
   return wall - (athensWallClock(guess) - guess) - Date.now() < 24 * 3600000;
 };
 
+// Same reference format as the main booking form: HA-YYMMDD-XXXX.
+const newReference = () => {
+  const day = Object.fromEntries(athensClock.formatToParts(Date.now()).map((item) => [item.type, item.value]));
+  const suffix = Array.from(crypto.getRandomValues(new Uint8Array(4)), (value) => "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"[value % 36]).join("");
+  return `HA-${day.year.slice(2)}${day.month}${day.day}-${suffix}`;
+};
+
 const LeadSchema = z.discriminatedUnion("type", [
   // Chat questions are stored only; they never trigger an email.
   z.object({
@@ -57,6 +66,10 @@ const LeadSchema = z.discriminatedUnion("type", [
     email: emailField,
     phone: phoneField,
     service: z.string().trim().min(1).max(300),
+    // Optional so requests from an older published page are still accepted.
+    reference: z.string().regex(/^HA-\d{6}-[0-9A-Z]{4}$/).optional(),
+    route: z.string().trim().min(1).max(100).optional(),
+    luggage: z.number().int().min(0).max(7).optional(),
     // Optional so requests from an older published page are still accepted.
     vehicle: z.enum(["Vito VIP", "V-Class VIP"]).optional(),
     totalPrice: z.string().trim().regex(/^€\d{1,5}$/).optional(),
@@ -137,6 +150,9 @@ Deno.serve(async (req) => {
     }
 
     const route = `${lead.service}: ${lead.pickup} → ${lead.dropoff}`;
+    const reference = lead.reference ?? newReference();
+    const night = /^([01]\d|2[0-3]):[0-5]\d$/.test(lead.travelTime) && lead.travelTime <= "05:00";
+    const luggage = lead.luggage === undefined ? "Not specified" : String(lead.luggage);
     const hasSeats = lead.childSeatChild !== undefined || lead.childSeatBack !== undefined || lead.childSeatBooster !== undefined;
     const seatLines = hasSeats ? [
       `Child seat (1–4 years): ${lead.childSeatChild ?? 0}`,
@@ -155,21 +171,26 @@ Deno.serve(async (req) => {
       dropoff: lead.dropoff,
       travel_time: lead.travelTime,
       flight: lead.flight || null,
-      notes: [lead.notes, ...seatLines].filter(Boolean).join('\n') || null,
+      notes: [`Booking reference: ${reference}`, lead.notes, ...seatLines, `Luggage: ${luggage}`].filter(Boolean).join('\n'),
+      quoted_price: lead.totalPrice ? Number(lead.totalPrice.slice(1)) : null,
+      night_rate: night,
       page_url: lead.pageUrl,
       language: lead.language,
     });
     if (error) throw new Error(`DB insert failed: ${error.message}`);
 
-    const subject = `New booking request: ${lead.name} - ${route} - ${lead.travelDate}`;
+    // Same subject as the main booking form's notification.
+    const subject = `New booking request ${reference} – ${lead.route ?? lead.service}`;
     const html = `<div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto">
       <table style="border-collapse:collapse;width:100%;background:#fdf7e8;border:1px solid #D4A83A;margin-bottom:16px">
         ${contactRow("Name", lead.name)}${contactRow("Email", lead.email)}${contactRow("Phone / WhatsApp", lead.phone)}
       </table>
       <h2 style="color:#0D0D0D;border-bottom:2px solid #D4A83A;padding-bottom:8px">${escapeHtml(subject)}</h2>
       <table style="border-collapse:collapse;width:100%">${
+        row("Booking reference", reference) +
         row("Service", lead.service) +
         row("Vehicle", lead.vehicle) +
+        row("Night Rate", night ? "Yes" : "No") +
         row("Total Price", lead.totalPrice) +
         row("Pickup", lead.pickup) +
         row("Drop-off", lead.dropoff) +
@@ -177,6 +198,7 @@ Deno.serve(async (req) => {
         row("Time", lead.travelTime) +
         row("Passengers", lead.passengers) +
         (hasSeats ? row("Child seat (1–4 years)", String(lead.childSeatChild ?? 0)) + row("Booster with back (4–12 years)", String(lead.childSeatBack ?? 0)) + row("Booster seat (6–12 years)", String(lead.childSeatBooster ?? 0)) : "") +
+        row("Luggage", luggage) +
         row("Flight / Ship #", lead.flight) +
         row("Notes", lead.notes) +
         row("Page URL", lead.pageUrl) +
@@ -184,45 +206,43 @@ Deno.serve(async (req) => {
       }</table>
       <p style="color:#888;font-size:12px;margin-top:16px">Sent automatically from haviptransfers.gr. Press Reply to answer the customer.</p>
     </div>`;
+    // Same compact layout as the main booking form's notification: one line per field, one blank line between sections.
     const text = [
-      `Name: ${lead.name}`,
-      `Email: ${lead.email}`,
-      `Phone / WhatsApp: ${lead.phone}`,
-      "",
-      `Service: ${lead.service}`,
-      ...(lead.vehicle ? [`Vehicle: ${lead.vehicle}`] : []),
-      ...(lead.totalPrice ? [`Total Price: ${lead.totalPrice}`] : []),
-      `Pickup: ${lead.pickup}`,
-      `Drop-off: ${lead.dropoff}`,
-      `Date: ${lead.travelDate}`,
-      `Time: ${lead.travelTime}`,
-      `Passengers: ${lead.passengers}`,
-      ...seatLines,
-      `Flight / Ship #: ${lead.flight || ""}`,
-      `Notes: ${lead.notes || ""}`,
-      `Page URL: ${lead.pageUrl}`,
-      `Site language: ${lead.language}`,
-    ].join("\n");
+      [`Booking reference: ${reference}`, `Name: ${lead.name}`, `Telephone (WhatsApp & Viber): ${lead.phone}`, `Email: ${lead.email}`],
+      [`Service: ${lead.service}`, ...(lead.vehicle ? [`Vehicle: ${lead.vehicle}`] : []), `Pickup: ${lead.pickup}`, `Destination: ${lead.dropoff}`, `Flight number or Ship name: ${lead.flight || ""}`, `Date: ${lead.travelDate}`, `Time: ${lead.travelTime}`],
+      [`Passengers: ${lead.passengers}`, ...seatLines, `Luggage: ${luggage}`],
+      [`Night Rate: ${night ? "Yes" : "No"}`, ...(lead.totalPrice ? [`Total Price: ${lead.totalPrice}`] : [])],
+      [`Additional information: ${lead.notes || ""}`, `Language: ${lead.language}`, `Sent from: Iris chat – ${lead.pageUrl}`],
+    ].map((section) => section.join("\n")).join("\n\n");
 
-    const resendResp = await fetch(`${GATEWAY_URL}/emails`, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Authorization: `Bearer ${LOVABLE_API_KEY}`,
-        "X-Connection-Api-Key": RESEND_API_KEY,
-      },
-      body: JSON.stringify({ from: FROM_EMAIL, to: [NOTIFY_EMAIL], reply_to: lead.email, subject, html, text }),
-    });
+    const send = (to: string[]) =>
+      fetch(`${GATEWAY_URL}/emails`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${LOVABLE_API_KEY}`,
+          "X-Connection-Api-Key": RESEND_API_KEY,
+        },
+        body: JSON.stringify({ from: FROM_EMAIL, to, reply_to: lead.email, subject, html, text }),
+      });
+
+    let recipients = NOTIFY_EMAILS;
+    let resendResp = await send(recipients);
+    if (!resendResp.ok) {
+      console.error(`Resend gateway refused both inboxes [${resendResp.status}]: ${await resendResp.text()}`);
+      recipients = [OWNER_EMAIL];
+      resendResp = await send(recipients);
+    }
 
     if (!resendResp.ok) {
       const errorBody = await resendResp.text();
       console.error(`Resend gateway failed [${resendResp.status}]: ${errorBody}`);
       // The request is already saved in the database — report email failure but don't lose it.
-      return json({ saved: true, emailSent: false, status: resendResp.status, details: errorBody });
+      return json({ saved: true, emailSent: false, reference, status: resendResp.status, details: errorBody });
     }
 
     const sent = await resendResp.json().catch(() => ({}));
-    return json({ saved: true, emailSent: true, emailId: sent?.id ?? null });
+    return json({ saved: true, emailSent: true, reference, recipients, emailId: sent?.id ?? null });
   } catch (e) {
     console.error("send-lead-email error:", e);
     return json({ error: e instanceof Error ? e.message : "Unknown error" }, 500);

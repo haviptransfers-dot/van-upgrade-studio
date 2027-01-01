@@ -22,6 +22,11 @@ export type BookingRequest = {
   email: string;
   phone: string;
   service: string;
+  /** Booking reference shown to the customer, HA-YYMMDD-XXXX. */
+  reference: string;
+  /** English route name for the notification subject. */
+  route: string;
+  luggage?: number;
   vehicle?: string;
   totalPrice?: string;
   pickup: string;
@@ -53,7 +58,8 @@ export const captureLead = (lead: AiChatLead | BookingRequest): Promise<boolean>
         return false;
       }
       const result = await resp.json().catch(() => null);
-      return result?.saved === true;
+      // A booking request counts as sent only when the notification email went out.
+      return result?.saved === true && (lead.type !== "booking_request" || result.emailSent === true);
     })
     .catch((e) => {
       console.error("lead capture error:", e);

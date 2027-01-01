@@ -2,14 +2,14 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
 import { MAX_PASSENGERS } from "@/lib/languagePaths";
-import { bookingReadyMessage } from "@/lib/bookingReadyMessage";
 import { AnimatePresence, motion } from "framer-motion";
 import { X, Send, Loader2, MessageCircle, Trash2, RotateCcw, ArrowLeft, Mail, Moon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { captureLead } from "@/lib/leadCapture";
 import { validateContact, type ContactErrors } from "@/lib/contactValidation";
-import { bookingFare, bookingServices, localDate, nightBookingTime, vehicleKeys, vehicleLabel, bookingSeatCounts, bookingSeatDescription, seatTypes, type SeatType, type BookingService } from "@/lib/transferBooking";
+import { bookingFare, bookingServices, localDate, nightBookingTime, vehicleKeys, vehicleLabel, bookingSeatCounts, bookingSeatDescription, bookingReference, bookingEnglishRoutes, seatTypes, type SeatType, type BookingService } from "@/lib/transferBooking";
 import { readChatSeats } from "@/lib/childSeatChat";
+import { readChatBooking, type ChatBooking } from "@/lib/irisBooking";
 import { bookingNoticeCopy, bookingTooSoon, NOTICE_WHATSAPP_URL } from "@/lib/bookingNotice";
 import { NIGHT_SURCHARGE, type BookingVehicle } from "@/data/homepageFares";
 import { bookingFormCopy } from "@/data/bookingFormCopy";
@@ -46,6 +46,9 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
     if (el) el.scrollTop = el.scrollHeight;
   }, [messages, loading, open]);
   const [showBooking, setShowBooking] = useState(false);
+  // What happened to the latest booking request, so Iris never claims more than was really sent.
+  const requestStatus = useRef("");
+  const sentRequests = useRef(new Set<string>());
   const [seats, setSeats] = useState<SeatType[]>([]);
   const seatCounts = bookingSeatCounts(seats);
   const seatCopy = bookingFormCopy(i18n.language);
@@ -112,7 +115,47 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
     setMessages([]);
     setSeats([]);
     setInput("");
+    requestStatus.current = "";
   };
+
+  // Sends one booking request to the business and returns what the customer may be told.
+  const sendRequest = async (request: ChatBooking): Promise<Msg> => {
+    const reference = bookingReference();
+    const night = nightBookingTime(request.time);
+    const sent = await captureLead({
+      type: "booking_request",
+      reference,
+      route: bookingEnglishRoutes[request.service],
+      name: request.name,
+      email: request.email,
+      phone: request.phone,
+      service: t(`calc.services.${request.service}`),
+      vehicle: vehicleLabel(request.vehicle),
+      totalPrice: `€${bookingFare(request.service, request.passengers, night, request.vehicle)}`,
+      pickup: request.pickup,
+      dropoff: request.dropoff,
+      travelDate: request.date,
+      travelTime: request.time,
+      passengers: String(request.passengers),
+      luggage: request.luggage ?? undefined,
+      childSeatChild: request.child,
+      childSeatBack: request.back,
+      childSeatBooster: request.booster,
+      flight: request.flight || undefined,
+      notes: request.notes || undefined,
+      pageUrl: window.location.href,
+      language: i18n.language.split("-")[0],
+    });
+    requestStatus.current = sent ? `received, reference ${reference}` : "sending failed";
+    const copy = bookingNoticeCopy(i18n.language);
+    return sent
+      ? { role: "assistant", content: `✅ ${copy.received}\n\n${bookingFormCopy(i18n.language).success.replace("{{reference}}", reference)}` }
+      : { role: "assistant", content: copy.failed, error: true };
+  };
+
+  // Adds the outcome below Iris's reply, dropping a reply that held nothing but the hand-over line.
+  const showVerdict = (verdict: Msg) =>
+    setMessages((prev) => [...prev.filter((m, i) => i < prev.length - 1 || m.content || m.role === "user"), verdict]);
 
   const sendMessage = async (text: string) => {
     if (!text.trim() || loading) return;
@@ -136,7 +179,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
     });
 
     // Tag user language so Claude replies in the right one
-    const langHint = `[Page language: ${i18n.language.split("-")[0]}]\n${userMsg.content}`;
+    const langHint = `[Page language: ${i18n.language.split("-")[0]}]\n${requestStatus.current ? `[Booking request: ${requestStatus.current}]\n` : ""}${userMsg.content}`;
     const apiMessages = next.map((m, i) =>
       i === next.length - 1 && m.role === "user" ? { ...m, content: langHint } : m
     );
@@ -148,7 +191,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
           "Content-Type": "application/json",
           Authorization: `Bearer ${PUBLISHABLE_KEY}`,
         },
-        body: JSON.stringify({ messages: apiMessages }),
+        body: JSON.stringify({ messages: apiMessages, handover: true }),
       });
 
       if (!resp.ok || !resp.body) throw new Error("stream failed");
@@ -182,7 +225,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
               assistantText += delta;
               setMessages((prev) => {
                 const copy = [...prev];
-                copy[copy.length - 1] = { role: "assistant", content: readChatSeats(assistantText).text };
+                copy[copy.length - 1] = { role: "assistant", content: readChatBooking(readChatSeats(assistantText).text).text };
                 return copy;
               });
             }
@@ -195,6 +238,21 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
       if (!assistantText.trim()) throw new Error("empty reply");
       const requestedSeats = readChatSeats(assistantText).seats;
       if (requestedSeats) setSeats(requestedSeats);
+      // Iris has every detail: really send the request before anything is said about it.
+      const handover = readChatBooking(assistantText);
+      const signature = JSON.stringify(handover.booking ?? null);
+      if (handover.invalid) {
+        requestStatus.current = "sending failed";
+        showVerdict({ role: "assistant", content: noticeCopy.failed, error: true });
+      } else if (handover.booking && !sentRequests.current.has(signature)) {
+        if (bookingTooSoon(handover.booking.date, handover.booking.time)) {
+          showVerdict({ role: "assistant", content: noticeCopy.tooSoon, error: true });
+        } else {
+          const verdict = await sendRequest(handover.booking);
+          if (!verdict.error) sentRequests.current.add(signature);
+          showVerdict(verdict);
+        }
+      }
     } catch (e) {
       console.error(e);
       setMessages((prev) => {
@@ -241,33 +299,24 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
 
   const finishBooking = async () => {
     setShowBooking(false);
-    const received = await captureLead({
-      type: "booking_request",
+    const verdict = await sendRequest({
+      service: booking.service as BookingService,
+      vehicle: booking.vehicle,
       name: booking.name.trim(),
       email: booking.email.trim(),
       phone: booking.phone.trim(),
-      service: serviceLabel,
-      vehicle: vehicleLabel(booking.vehicle),
-      totalPrice: totalPrice || undefined,
       pickup: booking.pickup,
       dropoff: booking.dropoff,
-      travelDate: booking.date,
-      travelTime: booking.time,
-      passengers: booking.pax,
-      childSeatChild: seatCounts.child,
-      childSeatBack: seatCounts.back,
-      childSeatBooster: seatCounts.booster,
-      flight: booking.flight || undefined,
-      notes: booking.notes || undefined,
-      pageUrl: window.location.href,
-      language: i18n.language.split("-")[0],
+      date: booking.date,
+      time: booking.time,
+      passengers: paxCount,
+      flight: booking.flight,
+      notes: booking.notes,
+      ...seatCounts,
     });
     setMessages((prev) => [
       ...prev,
-      {
-        role: "assistant",
-        content: (received ? `✅ ${noticeCopy.received}` : bookingReadyMessage(i18n.language, booking.name)) + `\n${seatCopy.seats}: ` + seatTypes.map(type => `${seatNames[type]}: ${seatCounts[type]}`).join(', '),
-      },
+      verdict.error ? verdict : { ...verdict, content: `${verdict.content}\n\n${seatCopy.seats}: ` + seatTypes.map(type => `${seatNames[type]}: ${seatCounts[type]}`).join(', ') },
     ]);
   };
 
@@ -564,7 +613,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
                       <MessageContent className="group-[.is-user]:bg-primary group-[.is-user]:text-primary-foreground break-words">
                         {m.error ? (
                           <span role="alert" className="block space-y-2">
-                            <span className="block">{t("chat.error")}</span>
+                            <span className="block">{m.content}</span>
                             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-semibold text-primary underline">
                               <MessageCircle className="w-3.5 h-3.5" /> WhatsApp +30 694 939 3700
                             </a>

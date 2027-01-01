@@ -146,14 +146,14 @@ describe('Iris quick booking', () => {
     await waitFor(() => expect(capture).toHaveBeenCalledTimes(1));
     expect(await screen.findByText(new RegExp(bookingNoticeCopy('en').received.slice(0, 50)))).toBeTruthy();
   });
-  it('keeps the send-it-yourself wording when the request did not reach the business', async () => {
+  it('apologises and never says received when the request did not reach the business', async () => {
     vi.useFakeTimers({toFake: ['Date']}); vi.setSystemTime(NOW);
     vi.spyOn(leads, 'captureLead').mockResolvedValue(false);
     vi.stubGlobal('open', vi.fn());
     await openQuickBooking();
     fireEvent.change(screen.getByLabelText(en.chat.bookingTime), {target: {value: '13:00'}});
     fireEvent.click(screen.getByRole('button', {name: 'WhatsApp'}));
-    expect(await screen.findByText(/ready to send/)).toBeTruthy();
+    expect(await screen.findByText(/Sorry, something went wrong\. Please contact us on WhatsApp: .\+30 694 939 3700/)).toBeTruthy();
     expect(screen.queryByText(/has been received/)).toBeNull();
   });
 });
@@ -189,6 +189,6 @@ describe('Iris instructions and notification email', () => {
     vi.useFakeTimers({toFake: ['Date']}); vi.setSystemTime(NOW);
     const {handler, send} = emailHandler();
     expect((await handler(post({...lead, travelTime: '13:00'}))).status).toBe(200);
-    expect(JSON.parse(send.mock.calls[0][1].body).subject).toMatch(/^New booking request: Alex Example/);
+    expect(JSON.parse(send.mock.calls[0][1].body).subject).toMatch(/^New booking request HA-\d{6}-[0-9A-Z]{4} – Airport to Athens$/);
   });
 });
