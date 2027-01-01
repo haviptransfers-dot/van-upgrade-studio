@@ -23,6 +23,21 @@ const phoneField = z
     return digits >= 7 && digits <= 20;
   }, "Phone needs at least 7 digits");
 
+// Same 24-hour minimum notice (Athens time) as src/lib/bookingNotice.ts.
+const athensClock = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Athens", hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" });
+const athensWallClock = (instant: number) => {
+  const part = Object.fromEntries(athensClock.formatToParts(instant).map((item) => [item.type, item.value]));
+  return Date.UTC(Number(part.year), Number(part.month) - 1, Number(part.day), Number(part.hour), Number(part.minute));
+};
+const tooSoon = (date: string, time: string) => {
+  const day = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date);
+  const clock = /^([01]\d|2[0-3]):([0-5]\d)/.exec(time);
+  if (!day || !clock) return false;
+  const wall = Date.UTC(Number(day[1]), Number(day[2]) - 1, Number(day[3]), Number(clock[1]), Number(clock[2]));
+  const guess = wall - (athensWallClock(wall) - wall);
+  return wall - (athensWallClock(guess) - guess) - Date.now() < 24 * 3600000;
+};
+
 const LeadSchema = z.discriminatedUnion("type", [
   // Chat questions are stored only; they never trigger an email.
   z.object({
@@ -91,6 +106,9 @@ Deno.serve(async (req) => {
       return json({ error: parsed.error.flatten().fieldErrors }, 400);
     }
     const lead = parsed.data;
+    if (lead.type === "booking_request" && tooSoon(lead.travelDate, lead.travelTime)) {
+      return json({ error: { travelTime: ["Bookings need at least 24 hours' notice. Please contact us on WhatsApp: +30 694 939 3700"] } }, 400);
+    }
 
     const supabase = createClient(
       Deno.env.get("SUPABASE_URL")!,
@@ -143,7 +161,7 @@ Deno.serve(async (req) => {
     });
     if (error) throw new Error(`DB insert failed: ${error.message}`);
 
-    const subject = `NEW BOOKING REQUEST: ${lead.name} - ${route} - ${lead.travelDate}`;
+    const subject = `New booking request: ${lead.name} - ${route} - ${lead.travelDate}`;
     const html = `<div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto">
       <table style="border-collapse:collapse;width:100%;background:#fdf7e8;border:1px solid #D4A83A;margin-bottom:16px">
         ${contactRow("Name", lead.name)}${contactRow("Email", lead.email)}${contactRow("Phone / WhatsApp", lead.phone)}

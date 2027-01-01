@@ -10,6 +10,7 @@ import { captureLead } from "@/lib/leadCapture";
 import { validateContact, type ContactErrors } from "@/lib/contactValidation";
 import { bookingFare, bookingServices, localDate, nightBookingTime, vehicleKeys, vehicleLabel, bookingSeatCounts, bookingSeatDescription, seatTypes, type SeatType, type BookingService } from "@/lib/transferBooking";
 import { readChatSeats } from "@/lib/childSeatChat";
+import { bookingNoticeCopy, bookingTooSoon, NOTICE_WHATSAPP_URL } from "@/lib/bookingNotice";
 import { NIGHT_SURCHARGE, type BookingVehicle } from "@/data/homepageFares";
 import { bookingFormCopy } from "@/data/bookingFormCopy";
 import irisAvatar from "@/assets/iris-face.webp.asset.json";
@@ -208,6 +209,9 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
 
   const serviceLabel = booking.service ? t(`calc.services.${booking.service}`) : "";
   const nightPickup = nightBookingTime(booking.time);
+  const noticeCopy = bookingNoticeCopy(i18n.language);
+  // Under 24 hours' notice (Athens time) Iris sends nothing and points to WhatsApp.
+  const tooSoon = bookingTooSoon(booking.date, booking.time);
   const vehicleCopy = bookingFormCopy(i18n.language).vehicle;
   const paxCount = Number(booking.pax);
   // Same fare rules as the main booking form: route, passenger tier, vehicle and night rate.
@@ -235,9 +239,9 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
     );
   };
 
-  const finishBooking = () => {
+  const finishBooking = async () => {
     setShowBooking(false);
-    captureLead({
+    const received = await captureLead({
       type: "booking_request",
       name: booking.name.trim(),
       email: booking.email.trim(),
@@ -262,7 +266,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
       ...prev,
       {
         role: "assistant",
-        content: bookingReadyMessage(i18n.language, booking.name) + `\n${seatCopy.seats}: ` + seatTypes.map(type => `${seatNames[type]}: ${seatCounts[type]}`).join(', '),
+        content: (received ? `✅ ${noticeCopy.received}` : bookingReadyMessage(i18n.language, booking.name)) + `\n${seatCopy.seats}: ` + seatTypes.map(type => `${seatNames[type]}: ${seatCounts[type]}`).join(', '),
       },
     ]);
   };
@@ -270,11 +274,12 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
   const submitBooking = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!checkContact()) return;
+    if (bookingTooSoon(booking.date, booking.time)) return;
     if (!e.currentTarget.checkValidity()) {
       e.currentTarget.reportValidity();
       return;
     }
-    const subject = `New Booking Request — ${booking.name}`;
+    const subject = `New booking request — ${booking.name}`;
     window.location.href = `mailto:info@haviptransfers.gr?subject=${encodeURIComponent(
       subject
     )}&body=${encodeURIComponent(buildBookingText())}`;
@@ -287,6 +292,7 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
       alert(t("chat.bookingFillRequired") || "Please fill in all required fields first.");
       return;
     }
+    if (bookingTooSoon(booking.date, booking.time)) return;
     const url = `https://wa.me/306949393700?text=${encodeURIComponent(buildBookingText())}`;
     window.open(url, "_blank", "noopener,noreferrer");
     finishBooking();
@@ -475,6 +481,14 @@ const ChatBot = ({ initiallyOpen = false, compactLauncher = false, openRequest =
                     />
                   </label>
                 </div>
+                {tooSoon && (
+                  <div role="alert" data-testid="iris-notice" className="rounded border border-primary/60 bg-primary/5 px-3 py-2 text-xs leading-relaxed">
+                    <p>{noticeCopy.tooSoon}</p>
+                    <a href={NOTICE_WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1.5 font-semibold text-primary underline">
+                      <MessageCircle className="w-3.5 h-3.5" /> WhatsApp
+                    </a>
+                  </div>
+                )}
                 {nightPickup && (
                   <p role="status" className="flex items-start gap-2 text-xs text-primary">
                     <Moon className="w-4 h-4 shrink-0" />

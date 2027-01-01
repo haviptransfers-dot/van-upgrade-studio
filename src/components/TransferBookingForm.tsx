@@ -11,6 +11,7 @@ import { calculatorEmailUrl } from '@/lib/calculatorBooking';
 import { trackBookingSubmitted } from '@/lib/bookingAnalytics';
 import { linkPath } from '@/lib/languagePaths';
 import { hostedImageUrl } from '@/lib/mediaUrl';
+import { bookingNoticeCopy, bookingTooSoon, NOTICE_WHATSAPP_URL } from '@/lib/bookingNotice';
 import CancellationPolicy from '@/components/CancellationPolicy';
 import BookingDatePicker, { focusBookingDate } from '@/components/BookingDatePicker';
 import { phoneCountries, phoneCountryLabels, internationalBookingPhone } from '@/data/phoneCountries';
@@ -28,6 +29,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   const {t, i18n} = useTranslation();
   const copy = bookingFormCopy(i18n.language);
   const guide = bookingGuidedCopy(i18n.language);
+  const notice = bookingNoticeCopy(i18n.language);
   const [service, setService] = useState<BookingService>(initialService);
   const [vehicle, setVehicle] = useState<BookingVehicle>('vito');
   const [passengers, setPassengers] = useState(bookingDefaults.passengers);
@@ -50,6 +52,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<'idle' | 'sending' | 'saved' | 'failed' | 'preview'>('idle');
   const total = bookingFare(service, passengers, night, vehicle);
+  const tooSoon = bookingTooSoon(fields.date, fields.time);
   const ends = bookingEndpoints(service);
   const resolved = resolveBookingTrip({service, pickup: fields.pickup, dropoff: fields.dropoff, flight: fields.flight, ship: fields.ship, ...trip, gate: trip.gate as typeof piraeusGates[number] | '', noWhatsapp});
   const guidedLines = guidedDetailLines(resolved);
@@ -100,6 +103,8 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (status === 'sending') return;
+    // Under 24 hours' notice nothing is sent: the customer is pointed to WhatsApp instead.
+    if (bookingTooSoon(fields.date, fields.time)) {const box = document.getElementById('booking-notice'); box?.scrollIntoView?.({block: 'center'}); box?.focus(); return;}
     const parsed = transferBookingSchema.safeParse({...fields, ...trip, noWhatsapp, phone: fullPhone, service, vehicle, passengers, night, seats, luggage: luggageTotal, luggageCabin: luggage.cabin, luggageMedium: luggage.medium, luggageLarge: luggage.large});
     if (!parsed.success) {
       const next: Record<string, string> = {};
@@ -171,7 +176,7 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
   return <div data-transfer-booking className="max-w-2xl mx-auto">
     {status === 'saved' ? <div role="status" className="border border-primary/40 rounded-lg p-6 md:p-8">
       <CheckCircle2 className="w-10 h-10 text-primary mb-4" />
-      <p className="font-display text-xl leading-relaxed mb-6">{copy.success.replace('{{reference}}', reference)}</p>
+      <p className="font-display text-xl leading-relaxed mb-6">{notice.received}<span className="block mt-3">{copy.success.replace('{{reference}}', reference)}</span></p>
       <h3 className="text-xs text-primary uppercase tracking-wider mb-3">{copy.summary}</h3>
       <dl className="space-y-3 text-sm">{summary.map(([key, value]) => <div key={key} className="flex flex-wrap justify-between gap-2 border-b border-border pb-2"><dt className="text-muted-foreground">{key}</dt><dd className="break-words"><bdi>{value}</bdi></dd></div>)}</dl>
       <Button variant="outline" className="mt-6 w-full" onClick={() => {setStatus('idle'); setReference(''); setFields(blankFields); setTrip(blankTrip); setNoWhatsapp(false); setSeats([]); setLuggage({cabin: 0, medium: 0, large: 0}); setLuggageError(false); setNight(false); setPassengers(2); setVehicle('vito');}}>{copy.again}</Button>
@@ -200,6 +205,10 @@ export default function TransferBookingForm({hideChildSeats = false, initialServ
           <div className="flex items-center justify-between gap-4"><span className="text-xs text-muted-foreground flex items-start gap-2"><Moon className="text-primary w-4 h-4 shrink-0" />{t('calc.nightRate').replace(/00:00\s*[–-]\s*05:00/, '\u206600:00–05:00\u2069').replace('+€20', '\u2066+€20\u2069')}</span><Button type="button" role="switch" aria-checked={night} aria-label={t('calc.nightRate')} onClick={() => setNight(value => !value)} className={`relative h-6 w-12 p-0 rounded-full shrink-0 ${night ? 'bg-primary' : 'bg-muted hover:bg-muted/80'}`}><span className={`absolute top-0.5 start-0.5 h-5 w-5 rounded-full bg-foreground transition-transform ${night ? 'translate-x-6 rtl:-translate-x-6' : ''}`} /></Button></div>
         </div>
         <div className="grid grid-cols-2 gap-3 min-w-0"><BookingDatePicker value={fields.date} onChange={value => update('date', value)} label={copy.date} language={i18n.language} error={errors.date} />{input('time', 'time', t('calc.pickupTime'), 'time')}</div>
+        {tooSoon && <div id="booking-notice" role="alert" tabIndex={-1} className="rounded-md border border-primary/60 bg-primary/5 px-4 py-3 text-sm leading-relaxed">
+          <p>{notice.tooSoon}</p>
+          <Button asChild variant="outline" className="mt-3 w-full min-h-11 h-auto whitespace-normal px-4 py-3 border-primary text-primary hover:bg-primary/10 hover:text-primary"><a href={NOTICE_WHATSAPP_URL} target="_blank" rel="noopener noreferrer"><MessageCircle />WhatsApp</a></Button>
+        </div>}
         <div className="border border-primary/60 rounded-md px-4 py-3 md:px-5 md:py-5 text-center bg-primary/5" aria-live="polite" aria-atomic="true">
           <p className="font-display text-4xl md:text-5xl font-bold text-primary leading-none"><bdi>€{total}</bdi></p><p className="mt-2 text-[11px] text-muted-foreground">{t('calc.fixedPrice')} · {t('calc.perVehicle')}</p>{night && <p className="mt-2 text-xs text-primary">{t('calc.nightIncluded')}</p>}
         </div>

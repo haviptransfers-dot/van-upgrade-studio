@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { bookingVehicles, calculatorFixedPrices, calculatorTieredPrices, NIGHT_SURCHARGE, type BookingVehicle } from '@/data/homepageFares';
 import { isValidName, isValidPhone } from './contactValidation';
+import { bookingTooSoon } from './bookingNotice';
 
 export const bookingServices = ['airport_to_athens', 'athens_to_airport', 'port_to_athens', 'athens_to_port', 'airport_to_port', 'port_to_airport', 'lavrio_to_athens', 'athens_to_lavrio', 'lavrio_to_port', 'port_to_lavrio', 'airport_to_lavrio', 'lavrio_to_airport', 'rafina_to_athens', 'athens_to_rafina', 'airport_to_rafina', 'rafina_to_airport', 'sounio', 'athens_sights', 'nafplio', 'meteora', 'delphi'] as const;
 export type BookingService = typeof bookingServices[number];
@@ -18,7 +19,7 @@ export const bookingEnglishRoutes: Record<BookingService, string> = {
   delphi: 'Delphi Tour (Full Day (10 hours))',
 };
 export function bookingEmailSubject(reference: string, service: BookingService) {
-  return `New booking ${reference} – ${bookingEnglishRoutes[service]}`;
+  return `New booking request ${reference} – ${bookingEnglishRoutes[service]}`;
 }
 export const seatTypes = ['child', 'back', 'booster'] as const;
 export type SeatType = typeof seatTypes[number];
@@ -71,6 +72,7 @@ export const transferBookingSchema = z.object({
   seats: z.array(z.enum(seatTypes)).max(12).refine(seats => seatTypes.every(type => seats.filter(seat => seat === type).length <= 4)), luggage: z.number().int().min(0).max(7),
   luggageCabin: z.number().int().min(0).max(7), luggageMedium: z.number().int().min(0).max(7), luggageLarge: z.number().int().min(0).max(7),
 }).superRefine((booking, context) => {
+  if (bookingTooSoon(booking.date, booking.time)) context.addIssue({code: z.ZodIssueCode.custom, path: ['notice'], message: 'notice'});
   const luggageTotal = bookingLuggageTotal(booking);
   if (luggageTotal > 7 || booking.luggage !== luggageTotal) context.addIssue({code: z.ZodIssueCode.custom, path: ['luggage'], message: 'luggage'});
   const ends = bookingEndpoints(booking.service);

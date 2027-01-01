@@ -51,7 +51,7 @@ Deno.serve(async (req) => {
 
     const result = streamText({
       model: provider.responses(MODEL),
-      instructions: SYSTEM_PROMPT,
+      instructions: `${SYSTEM_PROMPT}\n\nCurrent date and time in Athens (Europe/Athens): ${new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Athens", dateStyle: "full", timeStyle: "short", hourCycle: "h23" }).format(new Date())}.`,
       messages: history,
       abortSignal: req.signal,
       providerOptions: {

@@ -144,3 +144,6 @@
 - [open] Dec 3 airport-to-hotel mobile PageSpeed >=90 confirmation: requires publishing the changes and a fresh external lab measurement; no new dependencies, images, fonts or tracking added.
 
 - [done] Dec 5: Latin EE brand site-wide; eight-language homepage family/FAQ/fleet/tours/booking wording and child-seat trust check. Prices/calculator/design preserved, 734 tests pass, mobile homepage and privacy verified in all eight languages plus desktop €55/€75 night-rate WhatsApp draft; metadata under strict 60/155 limits, preview build OK. No scripts/libraries or publishing; mobile PageSpeed ≥90 unmeasured. Live chat/email functions still await deployment approval under the existing blocker.
+
+- [done] Jan 1 2027: 24-hour minimum notice (Athens time) with WhatsApp message in the booking form and Iris (chat, Quick Booking, email function); request-not-confirmed confirmation wording in 8 languages; "New booking request" subjects. 1,122 tests pass; form checked at 360/1280 (en, he, airport page) and Iris live. Chat/email functions deployed; site not published.
+- [open] Real Netlify delivery of the new subject and Mobile PageSpeed need a check on the published site.

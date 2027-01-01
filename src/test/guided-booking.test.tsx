@@ -72,7 +72,7 @@ describe('route-aware endpoints for all 21 services', () => {
   it('sends clear English values for a hub-to-hub route', () => {
     const body = netlifyBookingBody({...base, service: 'port_to_airport', ship: 'Viking Neptune', gate: 'E11 – Cruise Terminal A (Miaoulis)', flight: 'A3 601'}, 'HA-261223-ABCD', 'Piraeus to Airport', 'en');
     expect(Object.fromEntries(body)).toMatchObject({
-      subject: 'New booking HA-261223-ABCD – Piraeus to Airport', 'pickup-address': 'Piraeus Port – Viking Neptune – Gate E11 – Cruise Terminal A (Miaoulis)', 'dropoff-address': 'Athens International Airport (ATH)',
+      subject: 'New booking request HA-261223-ABCD – Piraeus to Airport', 'pickup-address': 'Piraeus Port – Viking Neptune – Gate E11 – Cruise Terminal A (Miaoulis)', 'dropoff-address': 'Athens International Airport (ATH)',
       'flight-ship': 'Flight: A3 601 | Ship: Viking Neptune (Gate E11 – Cruise Terminal A)', 'piraeus-location-type': 'ship', 'piraeus-gate': 'E11 – Cruise Terminal A (Miaoulis)', 'flight-number': 'A3 601', 'ship-name': 'Viking Neptune', 'no-whatsapp': 'No',
     });
     const details = body.get('booking-details') ?? '';

@@ -38,7 +38,7 @@ export type BookingRequest = {
   language: string;
 };
 
-export const captureLead = (lead: AiChatLead | BookingRequest): void => {
+export const captureLead = (lead: AiChatLead | BookingRequest): Promise<boolean> =>
   fetch(LEAD_URL, {
     method: "POST",
     headers: {
@@ -50,7 +50,12 @@ export const captureLead = (lead: AiChatLead | BookingRequest): void => {
     .then(async (resp) => {
       if (!resp.ok) {
         console.error("lead capture failed:", resp.status, await resp.text().catch(() => ""));
+        return false;
       }
+      const result = await resp.json().catch(() => null);
+      return result?.saved === true;
     })
-    .catch((e) => console.error("lead capture error:", e));
-};
+    .catch((e) => {
+      console.error("lead capture error:", e);
+      return false;
+    });
